@@ -18,7 +18,8 @@ Cómo se trocea el texto
 
 Regla de las 24 horas (para no traducir lo que aún no es definitivo)
 - Una página solo se traduce cuando su texto lleva 24 horas sin cambiar: se compara con
-  la versión que había en git hace 24 horas. El menú, el pie y los hilos («interfaz
+  la versión que había en git hace 24 horas (quitar o reordenar texto no cuenta como cambio;
+  añadir o reescribir, sí). El menú, el pie y los hilos («interfaz
   común») se miden aparte, para que un cambio en el menú no frene todas las páginas.
 - `--todo` se salta la regla (solo si Mannu lo pide).
 
@@ -421,9 +422,13 @@ class Pagina:
                 elif isinstance(v, (dict, list)):
                     yield from Pagina._textos_ld(v)
 
-    # huellas para la regla de las 24 horas
-    def huella(self, zona):
-        return clave("|".join(s.clave for s in self.segs if s.zona == zona))
+    # regla de las 24 horas: ¿ha aparecido texto nuevo en esta zona desde la versión `vieja`?
+    def claves(self, zona):
+        return {s.clave for s in self.segs if s.zona == zona}
+
+    def estable_desde(self, vieja, zona):
+        """Estable si no hay ningún texto que no estuviera ya en la versión vieja (quitar o mover no cuenta)."""
+        return vieja is not None and self.claves(zona) <= vieja.claves(zona)
 
 
 # ───────────────────────── montaje de la página inglesa
@@ -707,7 +712,7 @@ def calcular_estado(todo=False, horas=HORAS):
                 viejo = antiguas.get(rel)
                 pv = Pagina(viejo, rel) if viejo else None
                 for z in listo:
-                    listo[z] = bool(pv) and pv.huella(z) == p.huella(z)
+                    listo[z] = p.estable_desde(pv, z)
             info["listo"] = listo
             if not all(listo.values()):
                 info["listo_hacia"] = (ultimo_cambio(rel) + timedelta(hours=horas)).strftime("%Y-%m-%d %H:%M UTC")
@@ -1023,6 +1028,15 @@ def orden_montar(argv):
         hechas = sum(palabras(s.texto) for s in p.segs if s.tipo == "tramo" and s.zona == "contenido" and s.clave in mem)
         if tot and hechas / tot >= UMBRAL_NUEVA:
             en.add(rel)
+    # Sin el menú y el pie en inglés no se crean páginas nuevas (saldrían con el menú en español)
+    portada = Pagina((DOCS / "index.html").read_text(encoding="utf-8"), "index.html")
+    menu_falta = [s for s in portada.segs if s.zona == "interfaz" and s.clave not in mem]
+    if menu_falta:
+        nuevas = {r for r in en if not (en_dir / r).is_file()}
+        en -= nuevas
+        if nuevas:
+            print(f"El menú y el pie aún no están en inglés ({len(menu_falta)} segmentos): no se crean las "
+                  f"{len(nuevas)} páginas nuevas hasta que lo estén.")
     montador = Montador(mem, en, psico)
     escritas, coberturas = 0, []
     for rel in sorted(en, key=prioridad):
