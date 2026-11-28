@@ -293,6 +293,7 @@ def portada(L):
     cuenta = {t: sum(1 for x in L["az"] if x["tipo"] == t) for t, _, _ in L["tipos"]}
     total = sum(1 for x in L["az"] if x["slug"])
     n_otras = sum(len(g["items"]) for g in json.loads(leer(os.path.join(AQUI, "otras.json")))["grupos"])
+    n_gen = sum(len(g["items"]) for g in json.loads(leer(os.path.join(AQUI, "generos.json")))["grupos"])
     faltan = sum(1 for x in L["az"] if not x["slug"] and not x.get("otras"))
     h = []
     atajos = "".join(f'<a href="{pre}{u}">{n}</a>' for n, u in L["atajos"])
@@ -337,7 +338,7 @@ def portada(L):
             det = "" if x["detalle"] == x["nombre"] else f' <i>{x["detalle"]}</i>' if x["tipo"] in ("planta", "hongo", "cactus", "animal") else f' · {x["detalle"]}'
             filas += f'<a href="{x["slug"]}/">{x["nombre"]}</a>' if x["slug"] else (f'<a class="o" href="otras/#{x["otras"]}">{x["nombre"]}{det}</a>' if x.get("otras") else f'<span>{x["nombre"]}{det}</span>')
         az += f'<div class="e-letra"><b>{letra}</b>{filas}</div>'
-    h.append(f'<section class="e-sec ancho" id="az"><div class="e-cab"><div><p class="etq">Índice alfabético</p><h2>Todas, de la A a la Z</h2></div><p class="nota">{"En negrita y con flecha, las fichas ya escritas. Con flecha clara, las que están en «Otras plantas psicoactivas». Las demás, solo el nombre por ahora." if faltan else "Todas tienen ficha. Las plantas de efecto leve o poco estudiado están en «Otras plantas psicoactivas»."}</p></div><div class="e-az">{az}</div><p class="e-mas"><a href="otras/">Ver otras {n_otras} plantas psicoactivas</a></p></section>')
+    h.append(f'<section class="e-sec ancho" id="az"><div class="e-cab"><div><p class="etq">Índice alfabético</p><h2>Todas, de la A a la Z</h2></div><p class="nota">{"En negrita y con flecha, las fichas ya escritas. Con flecha clara, las que están en «Otras plantas psicoactivas». Las demás, solo el nombre por ahora. Y, aparte, los <a href=\"generos/\">" + str(n_gen) + " géneros del resto del libro de Rätsch</a>." if faltan else "Todas tienen ficha. Las plantas de efecto leve o poco estudiado están en «Otras plantas psicoactivas»."}</p></div><div class="e-az">{az}</div><p class="e-mas"><a href="otras/">Ver otras {n_otras} plantas psicoactivas</a> · <a href="generos/">Ver el resto del mapa: {n_gen} géneros</a></p></section>')
     libros = ""
     for b in L["libros"]:
         cub = f'<img src="{pre}{b["img"]}" alt="" loading="lazy">' if b.get("img") else f'<span class="tapa"><small>Biblioteca de APDER</small><span>{b["titulo"]}</span></span>'
@@ -372,10 +373,32 @@ def otras(O):
     assert usadas == {str(i + 1) for i in range(len(O["fuentes"]))}, "fuentes de otras.json sin cuadrar"
     return pagina("enciclopedia/otras/", "Otras plantas psicoactivas", O["descripcion"], cuerpo, pre, "sustancias/ayahuasca/index.html")
 
+def generos(D):
+    pre = "../../"
+    total = sum(len(g["items"]) for g in D["grupos"])
+    h = []
+    chips = "".join(f'<a href="#g-{g["id"]}">{g["titulo"]}</a>' for g in D["grupos"])
+    h.append(f'''<section class="e-portada"><div class="ancho o-cabeza"><p class="etq oro"><a href="../">Enciclopedia de medicinas</a> · Otros géneros</p><h1>El resto del <em>mapa</em></h1>
+<p class="e-intro">{total} géneros de plantas y hongos que el libro de Christian Rätsch recoge además de las fichas de APDER. Aquí solo se da el nombre y el género: todavía no tienen ficha ni fuentes revisadas, y esta lista no afirma nada sobre sus efectos.</p>
+<p class="e-atajos">Ir a {chips}</p></div></section>''')
+    for g in D["grupos"]:
+        lis = "".join(f'<li><b>{x["nombre"]}</b> <i>{x["cientifico"]}</i></li>' for x in g["items"])
+        h.append(f'<section class="e-sec ancho o-grupo" id="g-{g["id"]}"><div class="e-cab"><div><p class="etq">{len(g["items"])} géneros</p><h2>{g["titulo"]}</h2></div><p class="nota">{g["texto"]}</p></div><ul class="g-lista">{lis}</ul></section>')
+    h.append('''<section class="ancho o-porque"><div class="e-caja b"><p class="etq">Cómo leer esta página</p><h2>Un índice, no una guía</h2><ul>
+<li>Es la lista de géneros del libro que aún no tienen ficha en la enciclopedia ni una línea en «Otras plantas psicoactivas».</li>
+<li>Cuando un género tiene un nombre común claro en español, va delante; si no, se deja el nombre botánico.</li>
+<li>Estar en esta lista no significa que la planta sea psicoactiva: el libro recoge también plantas dudosas, de efecto no confirmado o solo citadas en la tradición.</li>
+<li>Las que reúnan fuentes fiables pasarán a «Otras plantas psicoactivas» o tendrán ficha propia.</li>
+<li>APDER no anima a consumir: informa.</li></ul></div></section>''')
+    h.append('<section class="e-sec ancho" id="fuentes"><p class="etq">Fuente</p><h2>De dónde sale la lista</h2><ol class="f-fuentes"><li>Rätsch, C. <em>The Encyclopedia of Psychoactive Plants: Ethnopharmacology and Its Applications</em>. Park Street Press. Los géneros y su agrupación en monografías mayores, menores, «legal highs» y hongos se han tomado de los índices del libro (<a href="../../biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/">ficha en la Biblioteca de APDER</a>).</li></ol><p class="f-revision">Última revisión: 28 de noviembre de 2026. Si ves un error, escríbenos a info@apder.org.</p><p class="e-mas"><a href="../">Volver a la enciclopedia</a> · <a href="../otras/">Otras plantas psicoactivas</a></p></section>')
+    cuerpo = "\n".join(h)
+    return pagina("enciclopedia/generos/", "Otros géneros del libro de Rätsch", D["descripcion"], cuerpo, pre, "sustancias/ayahuasca/index.html")
+
 if __name__ == "__main__":
     n = portada(json.loads(leer(os.path.join(AQUI, "lista.json"))))
     print("portada", n)
     print("otras", otras(json.loads(leer(os.path.join(AQUI, "otras.json")))))
+    print("generos", generos(json.loads(leer(os.path.join(AQUI, "generos.json")))))
     for ruta in sorted(glob.glob(os.path.join(AQUI, "fichas", "*.json"))):
         d = json.loads(leer(ruta))
         print(d["slug"], ficha(d))

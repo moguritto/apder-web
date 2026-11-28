@@ -1,0 +1,765 @@
+{
+ "descripcion": "Géneros de plantas y hongos que el libro de Rätsch recoge además de las fichas de APDER: solo nombre y género, como mapa de lo que falta por documentar.",
+ "grupos": [
+  {
+   "id": "mayores",
+   "titulo": "Monografías mayores de Rätsch",
+   "texto": "Géneros a los que el libro dedica una monografía extensa y que aún no tienen ficha propia en la enciclopedia.",
+   "items": [
+    {
+     "nombre": "Alstonia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Arándano",
+     "cientifico": "Vaccinium spp."
+    },
+    {
+     "nombre": "Canela",
+     "cientifico": "Cinnamomum spp."
+    },
+    {
+     "nombre": "Carrizo",
+     "cientifico": "Phragmites spp."
+    },
+    {
+     "nombre": "Correhuela",
+     "cientifico": "Convolvulus spp."
+    },
+    {
+     "nombre": "Corynanthe",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Echinops",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Eléboro blanco",
+     "cientifico": "Veratrum spp."
+    },
+    {
+     "nombre": "Enebro",
+     "cientifico": "Juniperus spp."
+    },
+    {
+     "nombre": "Fitolaca",
+     "cientifico": "Phytolacca spp."
+    },
+    {
+     "nombre": "Galán de noche",
+     "cientifico": "Cestrum spp."
+    },
+    {
+     "nombre": "Guayabo",
+     "cientifico": "Psidium spp."
+    },
+    {
+     "nombre": "Mammillaria",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Nenúfar amarillo",
+     "cientifico": "Nuphar spp."
+    },
+    {
+     "nombre": "Perejil",
+     "cientifico": "Petroselinum spp."
+    },
+    {
+     "nombre": "Retama",
+     "cientifico": "Cytisus spp."
+    },
+    {
+     "nombre": "Rhynchosia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Saguaro",
+     "cientifico": "Carnegiea gigantea"
+    },
+    {
+     "nombre": "Sasafrás",
+     "cientifico": "Sassafras spp."
+    },
+    {
+     "nombre": "Solanum",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Té del Labrador",
+     "cientifico": "Ledum spp."
+    },
+    {
+     "nombre": "Vid",
+     "cientifico": "Vitis spp."
+    }
+   ]
+  },
+  {
+   "id": "menores",
+   "titulo": "Monografías menores",
+   "texto": "Plantas de las que casi no hay investigación etnobotánica ni química, o cuya identificación botánica es dudosa. Muchas se usan solo como aditivo de otras mezclas.",
+   "items": [
+    {
+     "nombre": "Adelfa amarilla",
+     "cientifico": "Thevetia spp."
+    },
+    {
+     "nombre": "Aguacate",
+     "cientifico": "Persea spp."
+    },
+    {
+     "nombre": "Ailanto",
+     "cientifico": "Ailanthus spp."
+    },
+    {
+     "nombre": "Ají",
+     "cientifico": "Capsicum spp."
+    },
+    {
+     "nombre": "Albahaca",
+     "cientifico": "Ocimum spp."
+    },
+    {
+     "nombre": "Alchornea",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Alquequenje",
+     "cientifico": "Physalis spp."
+    },
+    {
+     "nombre": "Altramuz",
+     "cientifico": "Lupinus spp."
+    },
+    {
+     "nombre": "Amaranto",
+     "cientifico": "Amaranthus spp."
+    },
+    {
+     "nombre": "Anarmita",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Archontophoenix",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Armatocereus",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Atherosperma",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Azucena de mar",
+     "cientifico": "Pancratium spp."
+    },
+    {
+     "nombre": "Benthamia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Bernoullia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Berro",
+     "cientifico": "Cardamine spp."
+    },
+    {
+     "nombre": "Boophone",
+     "cientifico": "Boophane spp."
+    },
+    {
+     "nombre": "Brosimum",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Caesalpinia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Carissa",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Castanopsis",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Castaño mexicano",
+     "cientifico": "Ungnadia spp."
+    },
+    {
+     "nombre": "Clavel del aire",
+     "cientifico": "Tillandsia spp."
+    },
+    {
+     "nombre": "Clemátide",
+     "cientifico": "Clematis spp."
+    },
+    {
+     "nombre": "Comandra",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Copal (Bursera)",
+     "cientifico": "Bursera spp."
+    },
+    {
+     "nombre": "Cordia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Cordyline",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Coriaria",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Crotalaria",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Cymbopetalum",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Dictyoloma",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Dictyonema",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Dimorphandra",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Dondiego de noche",
+     "cientifico": "Mirabilis spp."
+    },
+    {
+     "nombre": "Elaeophorbia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Espirea",
+     "cientifico": "Spiraea spp."
+    },
+    {
+     "nombre": "Espuela de caballero",
+     "cientifico": "Delphinium spp."
+    },
+    {
+     "nombre": "Ferraria",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Filodendro",
+     "cientifico": "Philodendron spp."
+    },
+    {
+     "nombre": "Galanga",
+     "cientifico": "Kaempferia spp."
+    },
+    {
+     "nombre": "Gaulteria",
+     "cientifico": "Gaultheria spp."
+    },
+    {
+     "nombre": "Gloeospermum",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Goodenia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Guaco",
+     "cientifico": "Mikania spp."
+    },
+    {
+     "nombre": "Helicostylis",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Hiedra",
+     "cientifico": "Hedera spp."
+    },
+    {
+     "nombre": "Hierba limón",
+     "cientifico": "Cymbopogon spp."
+    },
+    {
+     "nombre": "Hierba loca",
+     "cientifico": "Oxytropis spp."
+    },
+    {
+     "nombre": "Hipomosa",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Homalomena",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Huperzia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Iresine",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Iryanthera",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Jatrofa",
+     "cientifico": "Jatropha spp."
+    },
+    {
+     "nombre": "Jazmín",
+     "cientifico": "Jasminum spp."
+    },
+    {
+     "nombre": "Jazmín de Carolina",
+     "cientifico": "Gelsemium spp."
+    },
+    {
+     "nombre": "Juanulloa",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Juncia",
+     "cientifico": "Cyperus spp."
+    },
+    {
+     "nombre": "Junco",
+     "cientifico": "Scirpus spp."
+    },
+    {
+     "nombre": "Lancea",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Laurel de California",
+     "cientifico": "Umbellularia spp."
+    },
+    {
+     "nombre": "Licopodio",
+     "cientifico": "Lycopodium spp."
+    },
+    {
+     "nombre": "Lotus",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Lúcuma",
+     "cientifico": "Lucuma spp."
+    },
+    {
+     "nombre": "Macropiper",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Magnolia",
+     "cientifico": "Magnolia spp."
+    },
+    {
+     "nombre": "Malva",
+     "cientifico": "Malva spp."
+    },
+    {
+     "nombre": "Marula",
+     "cientifico": "Sclerocarya spp."
+    },
+    {
+     "nombre": "Matayba",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Maíz",
+     "cientifico": "Zea spp."
+    },
+    {
+     "nombre": "Menta",
+     "cientifico": "Mentha spp."
+    },
+    {
+     "nombre": "Metteniusa",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Monadenium",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Mostuea",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Neoraimondia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Nuez moscada de Calabar",
+     "cientifico": "Monodora spp."
+    },
+    {
+     "nombre": "Osteophloeum",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Pandano",
+     "cientifico": "Pandanus spp."
+    },
+    {
+     "nombre": "Pedilanthus",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Peperomia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Petunia",
+     "cientifico": "Petunia spp."
+    },
+    {
+     "nombre": "Peucedano",
+     "cientifico": "Peucedanum spp."
+    },
+    {
+     "nombre": "Pithecellobium",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Polipodio",
+     "cientifico": "Polypodium spp."
+    },
+    {
+     "nombre": "Pontederia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Pseuderanthemum",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Queule",
+     "cientifico": "Gomortega spp."
+    },
+    {
+     "nombre": "Rambután",
+     "cientifico": "Nephelium spp."
+    },
+    {
+     "nombre": "Ranúnculo",
+     "cientifico": "Ranunculus spp."
+    },
+    {
+     "nombre": "Sanango",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Scoparia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Securidaca",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Senecio",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Sida",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Siempreviva",
+     "cientifico": "Helichrysum spp."
+    },
+    {
+     "nombre": "Siempreviva marina",
+     "cientifico": "Limonium spp."
+    },
+    {
+     "nombre": "Sloanea",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Stephanomeria",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Sándalo",
+     "cientifico": "Santalum spp."
+    },
+    {
+     "nombre": "Teliostachys",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Terminalia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Thamnosma",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Trichocline",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Trichodesma",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Tríbulo",
+     "cientifico": "Tribulus spp."
+    },
+    {
+     "nombre": "Urmenetea",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Utricularia",
+     "cientifico": "Utricularia spp."
+    },
+    {
+     "nombre": "Vanda",
+     "cientifico": "Vanda spp."
+    },
+    {
+     "nombre": "Vellosilla",
+     "cientifico": "Hieracium spp."
+    },
+    {
+     "nombre": "Yarumo",
+     "cientifico": "Cecropia spp."
+    },
+    {
+     "nombre": "Yuca",
+     "cientifico": "Manihot spp."
+    },
+    {
+     "nombre": "Zapatito de dama",
+     "cientifico": "Cypripedium spp."
+    },
+    {
+     "nombre": "Ñame",
+     "cientifico": "Dioscorea spp."
+    }
+   ]
+  },
+  {
+   "id": "legal",
+   "titulo": "«Legal highs» y plantas supuestas",
+   "texto": "Plantas que se han probado como «alternativa legal» o a las que se atribuye un efecto que, en muchos casos, no se ha podido confirmar.",
+   "items": [
+    {
+     "nombre": "Actinidia",
+     "cientifico": "Actinidia spp."
+    },
+    {
+     "nombre": "Arisaema",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Banano",
+     "cientifico": "Musa spp."
+    },
+    {
+     "nombre": "Borraja",
+     "cientifico": "Borago spp."
+    },
+    {
+     "nombre": "Cineraria",
+     "cientifico": "Cineraria spp."
+    },
+    {
+     "nombre": "Cola de caballo",
+     "cientifico": "Equisetum spp."
+    },
+    {
+     "nombre": "Digital",
+     "cientifico": "Digitalis spp."
+    },
+    {
+     "nombre": "Dioon",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Eneldo",
+     "cientifico": "Anethum spp."
+    },
+    {
+     "nombre": "Escutelaria",
+     "cientifico": "Scutellaria spp."
+    },
+    {
+     "nombre": "Evodia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Ginseng",
+     "cientifico": "Panax spp."
+    },
+    {
+     "nombre": "Hinojo",
+     "cientifico": "Foeniculum spp."
+    },
+    {
+     "nombre": "Hortensia",
+     "cientifico": "Hydrangea spp."
+    },
+    {
+     "nombre": "Laurel",
+     "cientifico": "Laurus spp."
+    },
+    {
+     "nombre": "Liriosma",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Manzanilla",
+     "cientifico": "Matricaria spp."
+    },
+    {
+     "nombre": "Phrygilanthus",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Podófilo",
+     "cientifico": "Podophyllum spp."
+    },
+    {
+     "nombre": "Poligala",
+     "cientifico": "Polygala spp."
+    },
+    {
+     "nombre": "Sebastiana",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Swainsonia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Ungernia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Vinca de Madagascar",
+     "cientifico": "Catharanthus spp."
+    },
+    {
+     "nombre": "Zanahoria",
+     "cientifico": "Daucus spp."
+    }
+   ]
+  },
+  {
+   "id": "hongos",
+   "titulo": "Hongos poco estudiados",
+   "texto": "Géneros de hongos que el libro cita como psicoactivos o posiblemente psicoactivos, sin la tradición ni la química de los psilocibios o de la matamoscas.",
+   "items": [
+    {
+     "nombre": "Agrocybe",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Balansia",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Boleto",
+     "cientifico": "Boletus spp."
+    },
+    {
+     "nombre": "Galerina",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Gerronema",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Heimiella",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Higrocibe",
+     "cientifico": "Hygrocybe spp."
+    },
+    {
+     "nombre": "Hongo de azufre",
+     "cientifico": "Laetiporus spp."
+    },
+    {
+     "nombre": "Hongo del abedul",
+     "cientifico": "Piptoporus spp."
+    },
+    {
+     "nombre": "Hongo oruga",
+     "cientifico": "Cordyceps spp."
+    },
+    {
+     "nombre": "Hypomyces",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Micena",
+     "cientifico": "Mycena spp."
+    },
+    {
+     "nombre": "Moho Aspergillus",
+     "cientifico": "Aspergillus spp."
+    },
+    {
+     "nombre": "Naematoloma",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Panaeolina",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Pholiotina",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Polyporus",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Psathyrella",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Rúsula",
+     "cientifico": "Russula spp."
+    },
+    {
+     "nombre": "Scleroderma",
+     "cientifico": "género"
+    },
+    {
+     "nombre": "Stropharia",
+     "cientifico": "género"
+    }
+   ]
+  }
+ ]
+}
