@@ -28,7 +28,7 @@ Regla de las 24 horas (para no traducir lo que aún no es definitivo)
   python3 scripts/ingles.py lotes [--todo]           lotes para traducir en el chat (traduccion/lotes/)
   python3 scripts/ingles.py importar ARCHIVOS…       mete en la memoria las traducciones de los lotes
   python3 scripts/ingles.py api [--todo] [--modelo M] [--esfuerzo E] [--max-peticiones N]
-                                                     traduce lo listo con la API de lotes (ANTHROPIC_API_KEY)
+                                                     traduce lo listo con la API de lotes (APDER_API_KEY)
   python3 scripts/ingles.py api --recoger            recoge un lote de la API ya enviado
   python3 scripts/ingles.py montar [--solo CARPETA]  escribe docs/en/, el buscador inglés y el selector ES | EN
 
@@ -925,9 +925,11 @@ def peticion_api(custom_id, paginas, modelo, esfuerzo):
 
 
 def api_cabeceras():
-    clave_api = os.environ.get("ANTHROPIC_API_KEY")
+    # APDER_API_KEY: así no se llama ANTHROPIC_API_KEY, que en un entorno de Claude Code haría que
+    # toda la sesión se cobrase por la API en vez de por la suscripción.
+    clave_api = os.environ.get("APDER_API_KEY") or os.environ.get("ANTHROPIC_API_KEY")
     if not clave_api:
-        sys.exit("Falta ANTHROPIC_API_KEY en el entorno. Sin ella, usa `lotes` y traduce en el chat.")
+        sys.exit("Falta APDER_API_KEY en el entorno. Sin ella, usa `lotes` y traduce en el chat.")
     return {"x-api-key": clave_api, "anthropic-version": "2026-10-21", "content-type": "application/json"}
 
 
