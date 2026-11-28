@@ -26,3 +26,9 @@ h-wp|psiconautica/perspective-hallucination/index.html
 h-wp|psiconautica/shadow-people/index.html
 h-wp|psiconautica/visual-effects/index.html
 h-wp|psiconautica/visual-effects-psychedelics/index.html
+# Versión inglesa (28-11-2026): las mismas referencias externas de las páginas españolas de arriba
+h-wp|en/sustancias/amanita-muscaria/index.html
+h-wp|en/sustancias/datura/index.html
+h-wp|en/sustancias/psilocibina/index.html
+h-wp|en/terapia/ayahuasca/index.html
+h-wp|en/terapia/ibogaina/index.html

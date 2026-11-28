@@ -2,12 +2,13 @@
 (function(){
   var cab=document.querySelector('.cabecera'); if(!cab)return;
   var html=document.documentElement,menu=cab.querySelector('#menu'),tog=cab.querySelector('.menu-toggle');
+  var en=/^en/.test(html.lang);
   var desps=[].slice.call(cab.querySelectorAll('.menu-desp'));
   var ancho=window.matchMedia('(min-width:1001px)'),raton=window.matchMedia('(hover:hover)');
 
   function movil(o){
     cab.classList.toggle('menu-abierto',o);html.classList.toggle('menu-fijo',o);
-    if(tog){tog.setAttribute('aria-expanded',o?'true':'false');tog.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú')}
+    if(tog){tog.setAttribute('aria-expanded',o?'true':'false');tog.setAttribute('aria-label',o?(en?'Close menu':'Cerrar menú'):(en?'Open menu':'Abrir menú'))}
     if(o)html.style.setProperty('--cab-alto',cab.getBoundingClientRect().height+'px');
     /* móvil: al abrir o cerrar el menú, todos los paneles vuelven plegados y el menú arranca arriba;
        si no, «Medicinas» se queda abierto, ocupa la pantalla y las demás entradas quedan fuera de vista */
@@ -60,15 +61,16 @@
   if(!ficha||!titulo)return;
   var autor='';
   document.querySelectorAll('.lb-dl dt').forEach(function(campo){
-    if(campo.textContent.trim()==='Autoría'&&campo.nextElementSibling)autor=campo.nextElementSibling.textContent.trim();
+    if(/^(Autoría|Author)/.test(campo.textContent.trim())&&campo.nextElementSibling)autor=campo.nextElementSibling.textContent.trim();
   });
   var firma=document.querySelector('.lb-autor');
   if(!autor&&firma)autor=firma.textContent.trim();
   var enlace=document.createElement('a');
   enlace.className='btn c';
-  enlace.href='https://www.amazon.es/s?k='+encodeURIComponent(titulo.textContent.trim()+' '+autor)+'&i=stripbooks';
+  var en=/^en/.test(document.documentElement.lang);
+  enlace.href=(en?'https://www.amazon.com/s?k=':'https://www.amazon.es/s?k=')+encodeURIComponent(titulo.textContent.trim()+' '+autor)+'&i=stripbooks';
   enlace.target='_blank';
   enlace.rel='noopener noreferrer';
-  enlace.textContent='Buscar en Amazon';
+  enlace.textContent=en?'Search on Amazon':'Buscar en Amazon';
   ficha.insertBefore(enlace,ficha.querySelector('.lb-guias')||ficha.querySelector('.lb-volver'));
 })();

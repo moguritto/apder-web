@@ -31,7 +31,7 @@ REGLAS = {
     "a-enlaces": "Enlaces internos rotos (href/src)",
     "b-h1": "Exactamente un <h1> por página",
     "c-descripcion": f"<meta name=\"description\" presente y de {DESC_MIN} a {DESC_MAX} caracteres",
-    "d-idioma": "<html lang=\"es\"> y og:locale es_ES",
+    "d-idioma": "<html lang=\"es\"> y og:locale es_ES (en docs/en/: lang \"en\" y og:locale en_GB)",
     "e-alt": "Imágenes sin alt (alt vacío = aviso)",
     "f-peso": f"Peso de las páginas HTML (aviso > {PESO_AVISO // 1024} KB) y peso total",
     "g-terceros": "Llamadas a recursos de terceros (css/js/img/fuentes/iframe)",
@@ -201,6 +201,7 @@ class Comprobador:
         p.close()
         redir = p.redireccion
         noindex = "noindex" in p.robots
+        ingles = rel.startswith("en/")   # versión inglesa (scripts/ingles.py): otro idioma y descripción solo avisa
         sin_seo = redir or noindex
 
         # a) enlaces rotos
@@ -224,17 +225,18 @@ class Comprobador:
             else:
                 n = len(p.descripcion.strip())
                 if not DESC_MIN <= n <= DESC_MAX:
-                    self.anota("c-descripcion", "error", rel,
+                    self.anota("c-descripcion", "aviso" if ingles else "error", rel,
                                f"descripción de {n} caracteres (debe tener de {DESC_MIN} a {DESC_MAX})")
 
         # d) idioma
         lang = (p.lang or "").lower()
-        if not (lang == "es" or lang.startswith("es-")):
-            self.anota("d-idioma", "error", rel, f"<html lang> es {p.lang!r} (debe ser \"es\")")
-        if not sin_seo and p.og_locale != "es_ES":
+        idioma, locale = ("en", "en_GB") if ingles else ("es", "es_ES")
+        if not (lang == idioma or lang.startswith(idioma + "-")):
+            self.anota("d-idioma", "error", rel, f"<html lang> es {p.lang!r} (debe ser \"{idioma}\")")
+        if not sin_seo and p.og_locale != locale:
             self.anota("d-idioma", "error", rel,
-                       f"og:locale es {p.og_locale!r} (debe ser \"es_ES\")" if p.og_locale
-                       else "falta <meta property=\"og:locale\" content=\"es_ES\">")
+                       f"og:locale es {p.og_locale!r} (debe ser \"{locale}\")" if p.og_locale
+                       else f"falta <meta property=\"og:locale\" content=\"{locale}\">")
 
         # e) alt
         for linea, alt in p.imagenes:
@@ -277,7 +279,7 @@ class Comprobador:
             for m in INGLES_PIE.finditer(t):
                 frases.add(m.group(0).lower())
                 primera = primera or linea
-        if frases:
+        if frases and not ingles:
             self.anota("i-ingles", "error", rel, "texto en inglés en el pie: " + ", ".join(sorted(frases)), primera)
 
         # j) almohadillas vacías

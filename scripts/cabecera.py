@@ -14,6 +14,11 @@ así que basta con lanzar este guion después de ellos.
 
 También pone, bajo la cabecera, el hilo de cada medicina (enlaces a las demás
 páginas de la misma medicina): los datos y el dibujo están en scripts/hilo.py.
+
+Versión inglesa: las páginas de docs/en/ no se tocan aquí (las monta scripts/ingles.py).
+En las españolas, el EN del selector se activa cuando existe su copia en docs/en/ (y en
+Psiconáutica lleva al original de PsychonautWiki); entonces se ponen también los
+<link rel="alternate" hreflang>.
 """
 import re
 import sys
@@ -23,14 +28,15 @@ import hilo  # noqa: E402  (scripts/hilo.py: el hilo de cada medicina)
 
 RAIZ = Path(__file__).resolve().parent.parent
 DOCS = RAIZ / "docs"
-VERSION_CSS = "20261128a"   # se cambia cuando cambia tierra.css, para que el navegador no use la copia vieja
+VERSION_CSS = "20261128en"   # se cambia cuando cambia tierra.css, para que el navegador no use la copia vieja
 
 FLECHA = ('<svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4.2 6 8l4-3.8" fill="none" '
           'stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 LUPA = ('<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" '
         'fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 20 20" fill="none" stroke="currentColor" '
         'stroke-width="2.2" stroke-linecap="round"/></svg>')
-# Selector de idioma (EN aún no existe). Va dos veces: en la barra (ordenador) y dentro del menú (móvil y tableta).
+# Selector de idioma. Va dos veces: en la barra (ordenador) y dentro del menú (móvil y tableta).
+# IDIOMA es el de las páginas que aún no tienen versión inglesa; con versión inglesa, ver Pagina.poner_idioma().
 IDIOMA = ('<div class="idioma" role="group" aria-label="Idioma"><span class="idioma-act" lang="es" aria-current="true">ES</span>'
           '<button type="button" class="idioma-en" lang="en" disabled title="Próximamente / Coming soon">EN</button></div>')
 
@@ -158,6 +164,27 @@ class Pagina:
         fondo = ruta.count("/")
         self.r = "/" if ruta == "404.html" else "../" * fondo
         self.sec = seccion(ruta)
+        self.idioma = IDIOMA
+        self.en = None                                    # dirección de la versión inglesa, si la hay
+
+    def poner_idioma(self, texto):
+        """EN activo si la página tiene copia en docs/en/ (o, en Psiconáutica, su original en PsychonautWiki)."""
+        if (DOCS / "en" / self.ruta).is_file():
+            self.en = "https://apder.org/en/" + self.propia
+            href, extra = f"{self.r}en/{self.propia}", ' title="English version"'
+        elif self.ruta.startswith("psiconautica/"):
+            if self.ruta == "psiconautica/index.html":
+                href = "https://psychonautwiki.org/"
+            else:
+                m = RE_PW.search(texto, max(texto.find("</header>"), 0))   # el de la página, no el del selector
+                if not m:
+                    return
+                href = m.group(1)
+            extra = ' rel="noopener" title="PsychonautWiki (original in English)"'
+        else:
+            return
+        self.idioma = ('<div class="idioma" role="group" aria-label="Idioma"><span class="idioma-act" lang="es" '
+                       f'aria-current="true">ES</span><a class="idioma-en" lang="en" hreflang="en" href="{href}"{extra}>EN</a></div>')
 
     def h(self, destino):
         """href hacia una dirección del sitio (relativa a docs/), con aria-current si es esta página."""
@@ -246,10 +273,10 @@ class Pagina:
 {self.panel_texto("biblioteca", "Biblioteca", "Biblioteca", "Más de 800 libros para leer a fondo y las personas que abrieron el camino.", BIBLIOTECA, "b")}
         <li class="menu-item menu-somos"><a class="menu-enlace" {self.h("#about")}>Quiénes somos</a></li>
       </ul>
-      <div class="menu-pie"><a class="menu-buscar" {self.h("buscar/")}>{LUPA}<span>Buscar</span></a>{IDIOMA}</div>
+      <div class="menu-pie"><a class="menu-buscar" {self.h("buscar/")}>{LUPA}<span>Buscar</span></a>{self.idioma}</div>
     </nav>
     <div class="cab-acciones">
-      {IDIOMA}
+      {self.idioma}
       <a class="cab-buscar" {self.h("buscar/")} aria-label="Buscar">{LUPA}<span>Buscar</span></a>
       <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><i></i><span>Menú</span></button>
     </div>
@@ -293,10 +320,30 @@ class Pagina:
 RE_CAB = re.compile(r'<header class="cabecera".*?</header>', re.S)
 RE_PIE = re.compile(r'<footer class="pie.*?</footer>', re.S)
 RE_CSS = re.compile(r'tierra\.css\?v=[0-9a-z]+')
+RE_PW = re.compile(r'href="(https://psychonautwiki\.org/wiki/[^"#]+)"')
+RE_ALT = re.compile(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n')
+RE_CANON = re.compile(r'<link rel="canonical"[^>]*>\n')
+
+
+def alternativas(texto, p):
+    """<link rel="alternate" hreflang> en las páginas que tienen versión inglesa (y fuera en las que no)."""
+    texto = RE_ALT.sub("", texto)
+    if not p.en:
+        return texto
+    es = "https://apder.org/" + p.propia
+    lineas = (f'<link rel="alternate" hreflang="es" href="{es}">\n'
+              f'<link rel="alternate" hreflang="en" href="{p.en}">\n'
+              f'<link rel="alternate" hreflang="x-default" href="{es}">\n')
+    m = RE_CANON.search(texto)
+    if m:
+        return texto[:m.end()] + lineas + texto[m.end():]
+    return texto.replace("</head>", lineas + "</head>", 1)
 
 
 def aplicar(texto, ruta):
     p = Pagina(ruta)
+    p.poner_idioma(texto)
+    texto = alternativas(texto, p)
     texto, n1 = RE_CAB.subn(lambda m: p.cabecera(), texto, count=1)
     texto, n2 = RE_PIE.subn(lambda m: p.pie(), texto, count=1)
     texto = RE_CSS.sub("tierra.css?v=" + VERSION_CSS, texto)
@@ -309,6 +356,8 @@ def main():
     cambiadas = sin_cab = sin_pie = 0
     for f in sorted(DOCS.rglob("*.html")):
         ruta = f.relative_to(DOCS).as_posix()
+        if ruta.startswith("en/"):
+            continue                                      # la versión inglesa la monta scripts/ingles.py
         antes = f.read_text(encoding="utf-8")
         if '<header class="cabecera"' not in antes:
             continue

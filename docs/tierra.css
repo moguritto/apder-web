@@ -1133,3 +1133,6 @@ footer.pie-2 a:focus-visible{outline:3px solid #ebcc92;outline-offset:3px;border
 .legal-texto .creditos-lista li{margin:0 0 .7em;break-inside:avoid;overflow-wrap:anywhere}
 .legal-texto .creditos-lista li::marker{content:none}
 @media (max-width:760px){.legal-texto .creditos-lista{columns:1}}
+/* Selector de idioma: .idioma-en es el idioma al que se puede cambiar (en inglés, el ES). Como enlace, se puede pulsar. */
+a.idioma-en{cursor:pointer;color:var(--texto);text-decoration:none}
+a.idioma-en:hover,a.idioma-en:focus-visible{background:var(--arena)}

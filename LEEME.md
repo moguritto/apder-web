@@ -59,6 +59,17 @@ Decisión de Mannu (21-11-2026): el nombre completo va **siempre en inglés y nu
 - **Estilos:** `docs/hilo.css`, que el guion enlaza solo en esas páginas, justo después de `tierra.css` (si cambia la hoja, subir `VERSION` en `scripts/hilo.py`). No usa JavaScript.
 - En Psiconáutica sustituye a los «puentes» que preparaban `scripts/psiconautica/puentes.py` y las funciones `tambien()` y `sigue()` de `ficha.py`: no conectarlos, para no repetir los mismos enlaces.
 
+## Versión inglesa (docs/en/, desde el 28-11-2026)
+
+- **Las páginas españolas mandan.** `docs/en/` no se edita a mano ni la toca ningún otro generador: la monta `python3 scripts/ingles.py montar` a partir de cada página española (misma estructura, imágenes y estilos) y de la memoria de traducción `traduccion/memoria.json`. Si una página española cambia, basta con volver a montar: lo ya traducido se reutiliza y solo queda pendiente lo nuevo, que mientras tanto sale en español (con `lang="es"`).
+- **Regla de las 24 horas (decisión de Mannu).** No se traduce lo que aún no es definitivo: un texto entra en traducción cuando lleva 24 horas sin cambiar (`python3 scripts/ingles.py estado` lo compara con la versión de git de hace 24 horas). El menú, el pie y los hilos se miden aparte. Una tarea programada diaria mira el estado y, si hay algo listo, pregunta a Mannu antes de traducir.
+- **Psiconáutica no se traduce:** ya existe el original en inglés. En inglés, sus enlaces van a PsychonautWiki y, en las páginas españolas de Psiconáutica, el EN del selector lleva a su original. Tampoco tienen versión inglesa las redirecciones ni `404.html`.
+- **Selector ES | EN y hreflang:** `scripts/cabecera.py` activa el EN (y pone los `<link rel="alternate" hreflang>`) en cada página española que ya tiene copia en `docs/en/`; en las que no, sigue el EN apagado. El guion se salta `docs/en/`. Estilo del EN como enlace: final de `docs/tierra.css`.
+- **Qué no se traduce** (`NO_TRADUCIR` en el guion): títulos, subtítulos, autoría y cubiertas de los libros de la Biblioteca, y todo lo que lleve `lang` de otro idioma, `translate="no"` o `class="notranslate"`. Términos fijos: `traduccion/glosario.md` (inglés británico).
+- **Traducir:** con la API de lotes (`api`, necesita `ANTHROPIC_API_KEY`; Sonnet 5.5, esfuerzo bajo) o en el chat (`lotes` → cada `lote-NNN.json` se traduce en `lote-NNN.en.json` → `importar`). La importación rechaza las traducciones que rompen las marcas de enlaces y negritas; lo rechazado sigue pendiente. Después: `montar` y `python3 scripts/comprobar_web.py`.
+- **Buscador inglés:** `montar` genera `docs/en/buscar/indice.json` con `scripts/construir_indice.py`. Los mensajes del buscador y los filtros de la Biblioteca (JS) siguen en español; `menu.js` y `tierra.js` ya hablan inglés cuando la página es `lang="en-GB"`.
+- **Comprobador:** en `docs/en/` exige `lang="en"` y `og:locale` `en_GB`, la longitud de la descripción solo avisa y no mira el «inglés residual en el pie».
+
 ## Una seña por puerta del menú (25-11-2026, decisión de Mannu)
 
 Mannu pidió que las secciones no se parezcan tanto entre sí. La cabecera, el pie, las letras y la paleta son comunes; cada puerta tiene su seña:
