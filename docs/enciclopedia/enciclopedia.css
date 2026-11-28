@@ -291,3 +291,6 @@
 .enc .o-porque{margin-top:64px}
 @container enc (max-width:1100px){.enc .o-lista{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @container enc (max-width:560px){.enc .o-lista{grid-template-columns:minmax(0,1fr)}.enc .o-item{padding:18px}}
+
+.enc .e-letra a.o{color:var(--suave);font-weight:400}
+.enc .e-letra a.o::after{color:var(--suave)}

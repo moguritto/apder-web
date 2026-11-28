@@ -19,7 +19,7 @@ import unicodedata
 AQUI = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.normpath(os.path.join(AQUI, "..", "docs"))
 SALIDA = os.path.join(DOCS, "enciclopedia")
-HOY = "2026-11-25"
+HOY = "2026-11-28"
 
 def leer(ruta):
     with open(ruta, encoding="utf-8") as f:
@@ -291,9 +291,9 @@ JS_PORTADA = '''<script>
 def portada(L):
     pre, img = "../", "img/"
     cuenta = {t: sum(1 for x in L["az"] if x["tipo"] == t) for t, _, _ in L["tipos"]}
-    total = len(L["az"])
+    total = sum(1 for x in L["az"] if x["slug"])
     n_otras = sum(len(g["items"]) for g in json.loads(leer(os.path.join(AQUI, "otras.json")))["grupos"])
-    faltan = sum(1 for x in L["az"] if not x["slug"])
+    faltan = sum(1 for x in L["az"] if not x["slug"] and not x.get("otras"))
     h = []
     atajos = "".join(f'<a href="{pre}{u}">{n}</a>' for n, u in L["atajos"])
     h.append(f'''<section class="e-portada"><div class="ancho e-portada-in">
@@ -334,10 +334,10 @@ def portada(L):
     for letra, items in grupos.items():
         filas = ""
         for x in items:
-            det = f' <i>{x["detalle"]}</i>' if x["tipo"] in ("planta", "hongo", "cactus", "animal") else f' · {x["detalle"]}'
-            filas += f'<a href="{x["slug"]}/">{x["nombre"]}</a>' if x["slug"] else f'<span>{x["nombre"]}{det}</span>'
+            det = "" if x["detalle"] == x["nombre"] else f' <i>{x["detalle"]}</i>' if x["tipo"] in ("planta", "hongo", "cactus", "animal") else f' · {x["detalle"]}'
+            filas += f'<a href="{x["slug"]}/">{x["nombre"]}</a>' if x["slug"] else (f'<a class="o" href="otras/#{x["otras"]}">{x["nombre"]}{det}</a>' if x.get("otras") else f'<span>{x["nombre"]}{det}</span>')
         az += f'<div class="e-letra"><b>{letra}</b>{filas}</div>'
-    h.append(f'<section class="e-sec ancho" id="az"><div class="e-cab"><div><p class="etq">Índice alfabético</p><h2>Todas, de la A a la Z</h2></div><p class="nota">{"En negrita y con flecha, las fichas ya escritas. Las demás están en preparación." if faltan else "Todas tienen ficha. Las plantas de efecto leve o poco estudiado están en «Otras plantas psicoactivas»."}</p></div><div class="e-az">{az}</div><p class="e-mas"><a href="otras/">Ver otras {n_otras} plantas psicoactivas</a></p></section>')
+    h.append(f'<section class="e-sec ancho" id="az"><div class="e-cab"><div><p class="etq">Índice alfabético</p><h2>Todas, de la A a la Z</h2></div><p class="nota">{"En negrita y con flecha, las fichas ya escritas. Con flecha clara, las que están en «Otras plantas psicoactivas». Las demás, solo el nombre por ahora." if faltan else "Todas tienen ficha. Las plantas de efecto leve o poco estudiado están en «Otras plantas psicoactivas»."}</p></div><div class="e-az">{az}</div><p class="e-mas"><a href="otras/">Ver otras {n_otras} plantas psicoactivas</a></p></section>')
     libros = ""
     for b in L["libros"]:
         cub = f'<img src="{pre}{b["img"]}" alt="" loading="lazy">' if b.get("img") else f'<span class="tapa"><small>Biblioteca de APDER</small><span>{b["titulo"]}</span></span>'
