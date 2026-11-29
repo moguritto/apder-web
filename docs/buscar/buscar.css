@@ -16,6 +16,13 @@
 .bq-ej a:hover,.nf-foto .acciones a:hover{border-color:#ebcc92;background:rgba(0,0,0,.25)}
 .bq-ej a:focus-visible,.nf-foto .acciones a:focus-visible{outline:3px solid #ebcc92;outline-offset:2px}
 .guia-cuerpo .nf-foto{margin-bottom:0;padding:110px 0 120px}
+/* salto rápido a cada sección de resultados */
+.bq-saltos{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.bq-saltos a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--linea);border-radius:999px;background:#fff;color:var(--tierra-osc);font-weight:700;text-decoration:none}
+.bq-saltos a small{margin-left:.4em;font-weight:600;color:var(--suave)}
+.bq-saltos a:hover{border-color:var(--tierra-osc)}
+.bq-saltos a:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+.bq-grupo{scroll-margin-top:90px}
 @media (max-width:640px){
   .bq-portada,.guia-cuerpo .nf-foto{padding:44px 0 42px;border-radius:0 0 28px 28px}
   .guia-cuerpo .nf-foto{padding:64px 0 70px}
