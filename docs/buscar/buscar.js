@@ -133,7 +133,21 @@
     marca(a, texto, ts);
     return a;
   }
-  var ETIQUETA = { 'Sustancias': 'Medicinas', 'Medicinas': 'Por familias', 'Investigación': 'Investigación', 'Terapia': 'Terapia', 'Biblioteca': 'Biblioteca', 'Inicio': 'Inicio', 'Información legal': 'Información legal' };
+  /* secciones del índice -> etiqueta de cada resultado */
+  var ETIQUETA = { 'Sustancias': 'Guía de medicinas', 'Terapia': 'Guía de terapia', 'Guías de terapia': 'Guía de terapia', 'Enciclopedia': 'Enciclopedia', 'Psiconáutica': 'Psiconáutica', 'Medicinas': 'Medicinas por familias', 'Investigación': 'Investigación', 'Quién es quién': 'Quién es quién', 'Formaciones': 'Formaciones', 'La experiencia': 'La experiencia', 'Biblioteca': 'Biblioteca', 'Inicio': 'Inicio', 'Información legal': 'Información legal' };
+  /* grupos de resultados, en este orden; las secciones que no estén aquí van a «Otras páginas» */
+  var GRUPOS = [
+    { id: 'guias', titulo: 'Guías de medicinas', corto: 'guías de medicinas', secs: ['Sustancias'] },
+    { id: 'terapia', titulo: 'Guías de terapia', corto: 'guías de terapia', secs: ['Terapia', 'Guías de terapia'] },
+    { id: 'enciclopedia', titulo: 'Enciclopedia', corto: 'Enciclopedia', secs: ['Enciclopedia'] },
+    { id: 'psiconautica', titulo: 'Psiconáutica (wiki)', corto: 'Psiconáutica', secs: ['Psiconáutica'] },
+    { id: 'medinv', titulo: 'Medicinas e investigación', corto: 'medicinas e investigación', secs: ['Medicinas', 'Investigación'] },
+    { id: 'quien', titulo: 'Quién es quién', corto: 'Quién es quién', secs: ['Quién es quién'] },
+    { id: 'formaciones', titulo: 'Formaciones', corto: 'Formaciones', secs: ['Formaciones'] },
+    { id: 'libros', titulo: 'Libros', corto: 'Biblioteca', libros: true },
+    { id: 'otras', titulo: 'Otras páginas', corto: 'otras páginas', resto: true }
+  ];
+  var PAGINA_PAGS = 10;
 
   function itemPagina(p, ts) {
     var url = '../' + p.url;
@@ -207,9 +221,16 @@
     libs.forEach(function (l) { l._pt = puntuaLibro(l, ts); });
     libs.sort(function (a, b) { return b._pt - a._pt; });
 
-    var guias = pags.filter(function (p) { return p.seccion === 'Sustancias'; });
-    var medinv = pags.filter(function (p) { return p.seccion === 'Medicinas' || p.seccion === 'Investigación' || p.seccion === 'Terapia'; });
-    var otras = pags.filter(function (p) { return guias.indexOf(p) < 0 && medinv.indexOf(p) < 0; });
+    var usadas = [];
+    GRUPOS.forEach(function (g) {
+      if (g.libros) { g.items = libs; return; }
+      g.items = pags.filter(function (p) {
+        if (g.secs) return g.secs.indexOf(p.seccion) > -1;
+        return usadas.indexOf(p) < 0;
+      });
+      g.items.forEach(function (p) { usadas.push(p); });
+    });
+    var activos = GRUPOS.filter(function (g) { return g.items.length; });
     var total = pags.length + libs.length;
     var txt = valor.trim();
 
@@ -219,7 +240,7 @@
       v.appendChild(el('p', '', 'No hemos encontrado nada para «' + txt + '». Prueba con otra palabra, con menos palabras o revisa la ortografía.'));
       var p2 = el('p');
       p2.appendChild(document.createTextNode('También puedes explorar las '));
-      [['../sustancias/', 'guías de medicinas'], ['../medicinas/', 'medicinas por familias'], ['../investigacion-terapeutica/', 'investigación'], ['../biblioteca/', 'biblioteca']].forEach(function (x, i, a) {
+      [['../sustancias/', 'guías de medicinas'], ['../terapia/', 'guías de terapia'], ['../enciclopedia/', 'Enciclopedia'], ['../psiconautica/', 'Psiconáutica'], ['../investigacion-terapeutica/', 'investigación'], ['../biblioteca/', 'biblioteca']].forEach(function (x, i, a) {
         var l = document.createElement('a');
         l.href = x[0]; l.textContent = x[1];
         p2.appendChild(l);
@@ -229,53 +250,52 @@
       salida.appendChild(v);
       return;
     }
-    var partes = [];
-    if (guias.length) partes.push(guias.length + (guias.length === 1 ? ' guía' : ' guías'));
-    if (medinv.length) partes.push(medinv.length + ' de medicinas e investigación');
-    if (libs.length) partes.push(libs.length + (libs.length === 1 ? ' libro' : ' libros'));
-    if (otras.length) partes.push(otras.length + (otras.length === 1 ? ' página más' : ' páginas más'));
-    recuento.textContent = total + (total === 1 ? ' resultado' : ' resultados') + ' para «' + txt + '»: ' + partes.join(', ') + '.';
+    recuento.textContent = total + (total === 1 ? ' resultado' : ' resultados') + ' para «' + txt + '» en toda la web.';
 
-    function simple(id, titulo, lista) {
-      if (!lista.length) return;
-      var g = grupo(id, titulo, lista.length);
-      lista.forEach(function (p) { g._lista.appendChild(itemPagina(p, ts)); });
-      salida.appendChild(g);
+    /* salto rápido a cada grupo */
+    if (activos.length > 1) {
+      var nav = el('nav', 'bq-saltos');
+      nav.setAttribute('aria-label', 'Resultados por sección');
+      activos.forEach(function (g) {
+        var a = document.createElement('a');
+        a.href = '#bq-g-' + g.id;
+        a.appendChild(document.createTextNode(g.titulo + ' '));
+        a.appendChild(el('small', '', '(' + g.items.length + ')'));
+        nav.appendChild(a);
+      });
+      salida.appendChild(nav);
     }
-    simple('bq-g-guias', 'Guías', guias);
-    simple('bq-g-medinv', 'Medicinas e Investigación', medinv);
-    if (libs.length) {
-      var g = grupo('bq-g-libros', 'Libros', libs.length);
+
+    /* un grupo con «Mostrar más» cuando tiene muchos */
+    function pintaGrupo(g, crea, porPagina, mas) {
+      var s = grupo('bq-g-' + g.id, g.titulo, g.items.length);
       var mostrados = 0;
+      var envoltura = el('p', 'bq-mas');
       var boton = el('button', 'btn c');
       boton.type = 'button';
-      var envoltura = el('p', 'bq-mas');
       envoltura.appendChild(boton);
-      function mas() {
-        var hasta = Math.min(libs.length, mostrados + PAGINA_LIBROS);
-        var primero = null;
-        for (; mostrados < hasta; mostrados++) {
-          var it = itemLibro(libs[mostrados], ts);
-          if (!primero) primero = it;
-          g._lista.appendChild(it);
-        }
-        var resto = libs.length - mostrados;
+      function siguientes() {
+        var hasta = Math.min(g.items.length, mostrados + porPagina);
+        for (; mostrados < hasta; mostrados++) s._lista.appendChild(crea(g.items[mostrados], ts));
+        var resto = g.items.length - mostrados;
         envoltura.hidden = !resto;
-        boton.textContent = 'Mostrar más libros (' + resto + ' más)';
-        return primero;
+        boton.textContent = mas + ' (' + resto + ' más)';
       }
-      mas();
+      siguientes();
       boton.addEventListener('click', function () {
         var ya = mostrados;
-        mas();
-        var it = g._lista.children[ya];
+        siguientes();
+        var it = s._lista.children[ya];
         var a = it && it.querySelector('a');
         if (a) a.focus();
       });
-      g.appendChild(envoltura);
-      salida.appendChild(g);
+      s.appendChild(envoltura);
+      salida.appendChild(s);
     }
-    simple('bq-g-otras', 'Otras páginas', otras);
+    activos.forEach(function (g) {
+      if (g.libros) pintaGrupo(g, itemLibro, PAGINA_LIBROS, 'Mostrar más libros');
+      else pintaGrupo(g, itemPagina, PAGINA_PAGS, 'Mostrar más resultados');
+    });
   }
 
   /* ---- arranque ---- */

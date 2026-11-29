@@ -5,7 +5,7 @@ Solo usa la biblioteca estándar de Python 3. Se lanza desde cualquier carpeta:
     python3 scripts/construir_indice.py [RUTA/docs]
 
 Qué indexa (las páginas ya rehechas con el diseño Tierra):
-- Recorre docs/**/index.html. Se salta: 404.html, las redirecciones (meta refresh), las páginas noindex,
+- Recorre docs/**/index.html. Se salta: la portada, las fichas docs/biblioteca/<libro>/ (entran como libros), docs/en/ (la versión inglesa tiene su propio índice), 404.html, las redirecciones (meta refresh), las páginas noindex,
   las páginas que todavía son WordPress (cargan wp-content/wp-includes) y la propia página buscar/.
 - Por página: url (relativa a docs/), título (h1), descripción (meta description), sección,
   resumen (máx. 600 caracteres de los primeros párrafos de <main>) y los h2/h3 (t = texto; id = ancla del
@@ -34,6 +34,7 @@ SECCIONES = {
     'enciclopedia': 'Enciclopedia',
     'psiconautica': 'Psiconáutica',
     'experiencia': 'La experiencia',
+    'formaciones': 'Formaciones',
     'investigacion-terapeutica': 'Investigación',
     'biblioteca': 'Biblioteca',
     'quien-es-quien': 'Quién es quién',
@@ -176,6 +177,12 @@ def paginas():
             rel = os.path.relpath(ruta, RAIZ).replace(os.sep, '/')
             if rel.startswith('buscar/') or rel.startswith('wp-'):
                 continue
+            if rel == 'index.html':
+                continue   # la portada no es un resultado útil
+            if rel.startswith('biblioteca/') and rel != 'biblioteca/index.html':
+                continue   # las fichas de libros ya entran como «libros» (sin repetirlas como páginas)
+            if rel.startswith('en/'):
+                continue   # la versión inglesa tiene su propio índice (docs/en/buscar/indice.json)
             with open(ruta, encoding='utf-8') as fh:
                 texto = fh.read()
             p = Pagina()
