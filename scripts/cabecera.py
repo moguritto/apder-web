@@ -310,7 +310,7 @@ class Pagina:
 {cols}
 </nav>
 <div class="pie-abajo">
-<p>Somos una asociación sin ánimo de lucro dedicada a la divulgación. <span lang="en">Association for Psychedelic Divulgation, Education and Research</span><br/>© 2026 APDER. Todos los derechos reservados.</p>
+<p>Somos una asociación sin ánimo de lucro dedicada a la divulgación. <span lang="en">Association for Psychedelic Divulgation, Education and Research</span><br/>© 2021–2026 APDER. Todos los derechos reservados.</p>
 <p><a {self.h("aviso-legal/")}>Aviso legal</a> <a {self.h("politica-de-privacidad/")}>Privacidad y cookies</a> <a {self.h("creditos/")}>Créditos de las fotos</a></p>
 </div>
 </div>
