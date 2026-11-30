@@ -45,6 +45,7 @@ TARJETAS = [
     ("biblioteca", "Biblioteca", "logo"),
     ("formaciones", "Formaciones en el mundo", "svg:formaciones"),
     ("experiencia", "La experiencia", "svg:experiencia"),
+    ("camino-acompanado", "El camino acompañado", "svg:camino-acompanado"),
     ("quien-es-quien", "Quién es quién", "logo"),
     ("persona-albert-hofmann", "Albert Hofmann", "mol:lsd"),
     ("persona-stanislav-grof", "Stanislav Grof", "logo"),

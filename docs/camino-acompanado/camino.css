@@ -1,0 +1,218 @@
+/* APDER · «El camino acompañado» (docs/camino-acompanado/index.html).
+   Seña de la página: el río y la barca. La orilla, la travesía y la otra orilla son los tres
+   tiempos (antes, durante y después); quien acompaña es el barquero: no cruza por nadie,
+   pero conoce el río. Todo bajo .ca, con prefijo ca-. Sin JavaScript propio. */
+
+.ca{--ca-tinta:#16393c;--ca-agua:#1f4f52;--ca-agua2:#2a6664;--ca-rio:#8fb9b2;--ca-bruma:#e3eeea;--ca-bruma2:#d3e4df;
+  --ca-arenal:#ead9bb;--ca-sol:#f3bf86;--ca-barca:#9c4a26;--ca-papel:#fbf7f0}
+.ca section{padding:0}
+.ca a{color:inherit}
+.ca a:focus-visible,.ca summary:focus-visible{outline:2px solid var(--ca-agua2);outline-offset:3px;border-radius:6px}
+.ca .ca-sec{padding:96px 0 0}
+.ca .ca-sec:last-of-type{padding-bottom:110px}
+.ca-defs{position:absolute;width:0;height:0;overflow:hidden}
+
+/* ---------- Portada: el cielo, el río y la orilla ---------- */
+.ca-portada{position:relative;overflow:hidden;background:linear-gradient(180deg,#f8eddc 0%,#f1f0e6 38%,#e2ede8 100%)}
+.ca-portada .ancho{position:relative;z-index:1}
+.ca-portada-txt{padding:58px 0 0;max-width:700px}
+.ca-miga{color:var(--ca-agua2)!important;letter-spacing:.16em}
+.ca-miga a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.ca-miga a:hover{color:var(--ca-tinta)}
+.ca-portada h1{font-size:clamp(3rem,7.4vw,5.6rem);margin:12px 0 18px;letter-spacing:-.01em;color:var(--ca-tinta)}
+.ca-portada h1 i{color:var(--tierra-osc)}
+.ca-entrada{font-size:clamp(1.1rem,1.9vw,1.32rem);line-height:1.6;color:#2f3d3a;max-width:640px;margin:0}
+.ca-entrada+.ca-entrada{margin-top:12px;font-size:1.02rem;color:#48544f}
+.ca-rio{display:block;width:100%;height:auto;margin-top:-34px;overflow:visible}
+
+/* el índice, sobre la arena de la orilla */
+.ca-indice{background:var(--ca-arenal)}
+.ca-indice ol{list-style:none;padding-top:10px;padding-bottom:22px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.ca-indice a{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:baseline;padding:10px 10px;border-radius:14px;min-height:44px;font-weight:700;font-size:.95rem;line-height:1.25;color:var(--ca-tinta);transition:background .25s}
+.ca-indice a b{grid-row:1/span 2;font-family:var(--serif);font-weight:400;font-size:1.5rem;line-height:1;color:var(--ca-barca)}
+.ca-indice a small{grid-column:2;font-weight:400;font-size:.8rem;color:#5a5140;margin-top:2px}
+.ca-indice a:hover{background:rgba(255,255,255,.55)}
+
+/* ---------- Cabecera de cada apartado ---------- */
+.ca-cab{max-width:820px;margin-bottom:28px}
+.ca-cab .mini{display:flex;align-items:center;gap:12px;color:var(--ca-agua2);margin:0 0 10px}
+.ca-cab .mini svg{width:46px;height:20px;flex:none}
+.ca-cab h2{font-size:clamp(2.2rem,4.6vw,3.3rem);margin:0;color:var(--ca-tinta);letter-spacing:-.005em}
+.ca-cab h2 i{color:var(--tierra-osc)}
+.ca-lead{font-size:clamp(1.12rem,1.7vw,1.3rem);line-height:1.6;color:#3b4744;max-width:780px;margin:0 0 38px}
+
+/* ---------- Texto y notas al margen ---------- */
+.ca-cuerpo{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px 64px;align-items:start}
+.ca-texto>p{margin:0 0 1.05em;max-width:66ch}
+.ca-texto>p:last-child{margin-bottom:0}
+.ca-texto>p a,.ca-nota a,.ca-faq a,.ca-refs a{color:var(--ca-agua2);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.ca-texto>p a:hover,.ca-nota a:hover,.ca-faq a:hover,.ca-refs a:hover{color:var(--texto)}
+.ca-notas{display:grid;gap:22px}
+.ca-nota{border-left:3px solid var(--ca-rio);padding:2px 0 2px 18px;font-size:.98rem;line-height:1.6;color:#4a4540}
+.ca-nota p{margin:0}
+.ca-voz{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--ca-agua2);margin-bottom:6px}
+.ca-nota.sol{border-color:var(--ca-sol)}
+.ca-nota.sol .ca-voz{color:#8a4a1f}
+.ca .ref{font-size:.72em;vertical-align:super;line-height:0;font-weight:700;margin-left:1px}
+.ca .ref a{text-decoration:none;color:var(--ca-agua2)}
+
+/* ---------- Cuatro maneras de llegar ---------- */
+.ca-rotulo{font-size:1.7rem;color:var(--ca-tinta);margin:54px 0 18px}
+.ca-vias{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.ca-via{display:flex;flex-direction:column;background:var(--ca-papel);border:1px solid #e6dccb;border-radius:22px;padding:24px 22px 22px}
+.ca-via small{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--ca-agua2)}
+.ca-via h4{font-family:var(--serif);font-weight:400;font-size:1.5rem;line-height:1.1;color:var(--ca-tinta);margin:8px 0 10px}
+.ca-via p{font-size:.98rem;line-height:1.6;color:#4a4540;margin:0 0 16px;flex:1}
+.ca-via a,.ca-via>span{font-weight:700;font-size:.93rem;line-height:1.3}
+.ca-via a{align-self:flex-start;display:inline-flex;align-items:center;min-height:32px;color:var(--ca-agua2);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.ca-via>span{display:inline-flex;align-items:center;min-height:32px}
+.ca-via a:hover{color:var(--texto)}
+.ca-via.aqui{background:var(--ca-agua);border-color:var(--ca-agua);box-shadow:0 18px 40px -22px rgba(22,57,60,.7)}
+.ca-via.aqui small,.ca-via.aqui>span{color:var(--ca-sol)}
+.ca-via.aqui h4{color:#fff}
+.ca-via.aqui p{color:#dbe9e5}
+.ca-claro{margin:26px 0 0;padding:18px 22px;border-radius:18px;background:var(--ca-bruma);font-size:1rem;line-height:1.6;color:#2f3d3a;max-width:860px}
+.ca-claro b{color:var(--ca-tinta)}
+
+/* ---------- Tres tiempos: la orilla, el río y la otra orilla ---------- */
+.ca-tiempos{list-style:none;margin:0 0 44px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.ca-tiempo{display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:var(--ca-papel);border:1px solid #e6dccb}
+.ca-tiempo>svg{display:block;width:100%;height:auto;background:linear-gradient(180deg,#f6ecdc,#e6efe9)}
+.ca-tiempo>div{display:flex;flex-direction:column;flex:1;padding:22px 24px 24px}
+.ca-tiempo small{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--ca-agua2)}
+.ca-tiempo h3{font-size:1.7rem;color:var(--ca-tinta);margin:6px 0 12px}
+.ca-tiempo ul{margin:0 0 18px;padding:0;list-style:none;flex:1}
+.ca-tiempo li{position:relative;padding-left:22px;margin:0 0 .55em;font-size:.98rem;line-height:1.55;color:#3f3a34}
+.ca-tiempo li::before{content:"";position:absolute;left:2px;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--ca-rio)}
+.ca-tiempo a{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;background:var(--ca-bruma);font-weight:700;font-size:.93rem;color:var(--ca-tinta);transition:background .25s}
+.ca-tiempo a::after{content:"→";margin-left:8px}
+.ca-tiempo a:hover{background:var(--ca-bruma2)}
+
+/* para seguir */
+.ca-sigue{margin:40px 0 0;padding:22px 0 0;border-top:1px dashed #b9d0ca}
+.ca-sigue>p{margin:0 0 12px;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--ca-agua2)}
+.ca-sigue ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.ca-sigue a{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 16px 8px 8px;border-radius:999px;background:var(--ca-bruma);font-weight:700;font-size:.93rem;line-height:1.25;color:var(--ca-tinta);transition:background .25s,transform .25s}
+.ca-sigue a:hover{background:var(--ca-bruma2);transform:translateY(-1px)}
+.ca-sigue a i{font-style:normal;font-weight:700;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;border-radius:999px;background:#fff;color:var(--ca-agua2)}
+
+/* ---------- Qué mirar: señales y preguntas ---------- */
+.ca-dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.ca-col{border-radius:22px;padding:26px 28px}
+.ca-col.si{background:#e4eee6}
+.ca-col.no{background:#f3e6dc}
+.ca-col h3{font-size:1.45rem;margin:0 0 14px;color:var(--ca-tinta)}
+.ca-col ul{margin:0;padding:0;list-style:none}
+.ca-col li{position:relative;padding-left:26px;margin:0 0 .55em;font-size:.98rem;line-height:1.55}
+.ca-col li:last-child{margin-bottom:0}
+.ca-col li::before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:10px;border-radius:50%}
+.ca-col.si li::before{background:#5f8a63}
+.ca-col.no li::before{background:transparent;border:2px solid #b5653c;width:8px;height:8px}
+.ca-llevar{margin:22px 0 0;padding:30px 34px 28px;border-radius:24px;background:var(--ca-papel);border:1px solid #e3d8c3}
+.ca-llevar h3{font-size:1.7rem;color:var(--ca-tinta);margin:0 0 6px}
+.ca-llevar>p{margin:0;color:#5a5249;font-size:.98rem}
+.ca-llevar ol{margin:20px 0 0;padding:0 0 0 1.5em;columns:2;column-gap:56px}
+.ca-llevar li{break-inside:avoid;margin:0 0 .7em;padding-left:6px;font-size:1.04rem;line-height:1.45;color:var(--texto)}
+.ca-llevar li::marker{font-family:var(--serif);font-size:1.15em;color:var(--ca-barca)}
+.ca-llevar .ca-llevar-pie{margin-top:14px;padding-top:16px;border-top:1px dashed #d9cdb6;color:#3f3a34;font-size:1rem}
+
+/* ---------- Un ejemplo ---------- */
+.ca-ejemplo{display:grid;grid-template-columns:230px minmax(0,1fr);max-width:980px;border-radius:26px;overflow:hidden;background:var(--ca-papel);border:1px solid #dccfb6}
+.ca-ejemplo-lado{display:flex;flex-direction:column;background:var(--ca-arenal);padding:30px 26px}
+.ca-ejemplo-lado small{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#6b4a22}
+.ca-ejemplo-lado b{font-family:var(--serif);font-weight:400;font-size:2.4rem;line-height:1.05;color:var(--ca-tinta);margin-top:10px}
+.ca-ejemplo-lado span{font-size:1.02rem;color:#4a4032;margin-top:4px;flex:1}
+.ca-ejemplo-lado em{font-style:normal;font-weight:700;font-size:.82rem;line-height:1.35;color:#6b4a22;margin-top:26px;padding-top:14px;border-top:1px solid #cdb98f}
+.ca-ejemplo-txt{padding:30px 34px 28px}
+.ca-ejemplo-txt p{margin:0 0 .9em;max-width:62ch}
+.ca-ejemplo-txt ul{margin:0 0 1em;padding:0;list-style:none}
+.ca-ejemplo-txt li{position:relative;padding-left:22px;margin:0 0 .5em;font-size:.99rem;line-height:1.55;max-width:60ch}
+.ca-ejemplo-txt li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--ca-rio)}
+.ca-ejemplo-txt .ca-ejemplo-nota{margin:0;font-size:.88rem;color:#5a5249}
+
+/* ---------- La mirada: la foto del río y la banda honda ---------- */
+.ca .ca-honda{margin-top:96px;padding:0 0 96px;background:linear-gradient(180deg,#16393c,#1f4f52);color:#e3eeea}
+.ca-foto{position:relative;margin:0 0 70px;background:#35584f}
+.ca-foto img{display:block;width:100%;height:clamp(300px,40vw,560px);object-fit:cover;object-position:50% 64%}
+.ca-foto figcaption{position:absolute;left:0;right:0;bottom:0;padding:110px 0 34px;background:linear-gradient(180deg,rgba(22,57,60,0),rgba(22,57,60,.9));color:#fbf6ec}
+.ca-foto figcaption p{font-family:var(--serif);font-size:clamp(1.9rem,4.6vw,3.6rem);line-height:1.1;margin:0;max-width:900px}
+.ca-foto figcaption p i{color:var(--ca-sol)}
+.ca-foto figcaption small{display:block;margin-top:12px;font-size:.88rem;color:#cfe0db}
+.ca-honda .ca-cab .mini{color:#a9cdc6}
+.ca-honda .ca-cab h2{color:#fbf6ec}
+.ca-honda .ca-cab h2 i{color:var(--ca-sol)}
+.ca-honda .ca-lead{color:#cfe0db}
+.ca-notas3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 38px}
+.ca-honda .ca-nota{color:#dbe9e5;border-color:#4c8480;font-size:1.02rem}
+.ca-honda .ca-nota .ca-voz{color:#a9cdc6}
+.ca-honda .ca-nota.sol{border-color:var(--ca-sol)}
+.ca-honda .ca-nota.sol .ca-voz{color:var(--ca-sol)}
+.ca-honda .ca-nota a{color:#fbf6ec}
+.ca-honda .ca-nota a:hover{color:var(--ca-sol)}
+.ca-honda .ref a{color:#a9cdc6}
+.ca-honda a:focus-visible{outline-color:var(--ca-sol)}
+
+/* ---------- Toda la web, en el orden del camino ---------- */
+.ca-mapa{list-style:none;margin:0;padding:0;max-width:980px;counter-reset:parada}
+.ca-mapa>li{position:relative;padding:0 0 36px 76px;counter-increment:parada}
+.ca-mapa>li:last-child{padding-bottom:0}
+.ca-mapa>li::before{content:counter(parada);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--ca-agua);color:#fff;font-family:var(--serif);font-size:1.3rem}
+.ca-mapa>li:not(:last-child)::after{content:"";position:absolute;left:21px;top:52px;bottom:8px;border-left:2px dashed var(--ca-rio)}
+.ca-mapa h3{font-size:1.7rem;color:var(--ca-tinta);margin:0 0 4px;padding-top:5px}
+.ca-mapa p{margin:0 0 14px;color:#4a4540}
+.ca-mapa ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.ca-mapa ul a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;background:var(--ca-bruma);font-weight:700;font-size:.95rem;color:var(--ca-tinta);transition:background .25s,transform .25s}
+.ca-mapa ul a:hover{background:var(--ca-bruma2);transform:translateY(-1px)}
+.ca-cierre{margin:64px 0 0;max-width:820px;font-family:var(--serif);font-size:clamp(1.5rem,2.9vw,2.15rem);line-height:1.28;color:var(--ca-tinta);padding-left:24px;border-left:3px solid var(--ca-sol)}
+
+/* ---------- Preguntas, referencias y descargo ---------- */
+.ca-faq{max-width:820px}
+.ca-faq details{border-bottom:1px solid #e2d8c6}
+.ca-faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 0;font-family:var(--serif);font-size:1.32rem;line-height:1.25;color:var(--ca-tinta);min-height:44px}
+.ca-faq summary::-webkit-details-marker{display:none}
+.ca-faq summary::after{content:"";flex:none;width:14px;height:14px;border-right:2px solid var(--ca-agua2);border-bottom:2px solid var(--ca-agua2);transform:rotate(45deg) translateY(-4px);transition:transform .3s}
+.ca-faq details[open] summary::after{transform:rotate(225deg) translateY(-2px)}
+.ca-faq details p{margin:0 0 20px;max-width:70ch}
+.ca-refs{max-width:860px;font-size:.92rem;line-height:1.55;color:#4a4540;padding-left:1.4em;margin:0}
+.ca-refs li{margin-bottom:.55em;scroll-margin-top:96px}
+.ca-refs li:target{background:var(--ca-bruma);border-radius:8px}
+.ca-descargo{max-width:860px;margin:26px 0 0;font-size:.9rem;color:#5a5249}
+
+/* ---------- Móvil y tableta ---------- */
+@media (max-width:1180px){
+  .ca-indice ol{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (max-width:1080px){
+  .ca-cuerpo{grid-template-columns:1fr;gap:28px}
+  .ca-notas{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ca-vias{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ca-notas3{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .ca-portada-txt{padding-top:40px}
+  .ca-rio{width:200%;max-width:none;margin-left:-50%;margin-top:-10px}
+  .ca-indice ol{grid-template-columns:repeat(2,minmax(0,1fr));padding-top:6px}
+  .ca .ca-sec{padding-top:72px}
+  .ca .ca-honda{margin-top:72px;padding:0 0 72px}
+  .ca-foto{margin-bottom:54px}
+  .ca-tiempos,.ca-dos{grid-template-columns:1fr}
+  .ca-llevar{padding:26px 22px 24px}
+  .ca-llevar ol{columns:1}
+  .ca-ejemplo{grid-template-columns:1fr}
+  .ca-ejemplo-lado{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:22px 24px}
+  .ca-ejemplo-lado small{width:100%}
+  .ca-ejemplo-lado b{margin-top:0;font-size:2rem}
+  .ca-ejemplo-lado span{flex:none;margin-top:0}
+  .ca-ejemplo-lado em{width:100%;margin-top:10px;padding-top:10px}
+  .ca-ejemplo-txt{padding:24px 24px 22px}
+  .ca-rotulo{margin-top:44px}
+  .ca-mapa>li{padding-left:64px}
+  .ca-cierre{margin-top:48px}
+}
+@media (max-width:560px){
+  .ca-notas,.ca-notas3,.ca-vias{grid-template-columns:1fr}
+  .ca-foto figcaption{padding-top:70px;padding-bottom:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  .ca *{transition:none!important}
+}

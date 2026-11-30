@@ -253,6 +253,17 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 - Foto: `docs/experiencia/img/peregrinacion.webp` (recorte de la peregrinación wixárika de la Enciclopedia), con su fila en `CREDITOS.md`. Tarjeta para compartir: `docs/img/og/experiencia.png`, dibujo `docs/img/experiencia.svg`.
 - Las preguntas frecuentes están también en los datos estructurados del `<head>`: si cambian, hay que cambiar los dos.
 
+## El camino acompañado (página propia, 30-11-2026)
+
+- Qué es: una página que explica el camino de la reducción de riesgos (un lugar preparado y un equipo que evalúa, acompaña e integra) y reúne toda la web en el orden en que se recorre. `docs/camino-acompanado/index.html` está hecha a mano (diseño y texto); estilos en `docs/camino-acompanado/camino.css` (todo bajo `.ca`, prefijo `ca-`). Sin JavaScript propio. Si cambia la hoja, sube su `?v=`.
+- Seña de la página: el río y la barca. La orilla, la travesía y la otra orilla son los tres tiempos (antes, durante y después); el índice va sobre la arena de la orilla. La barca es un `<symbol>` (`#ca-barca`) que se reutiliza en la portada y en los tres dibujos de «Por dentro».
+- Apartados y anclas: Qué es `#que-es` (cuatro maneras de llegar), Por dentro `#por-dentro` (tres tiempos), Qué mirar `#que-mirar` (señales y ocho preguntas), Un ejemplo `#ejemplo`, Para quién `#para-quien`, La mirada `#mirada` (foto del río y banda honda) y Toda la web `#mapa` (seis paradas con enlaces a todas las secciones). Después, Preguntas frecuentes y Referencias.
+- Reglas que respeta: informa, no ofrece (sin llamadas a la acción; lleva el descargo «APDER divulga: no ofrece sesiones ni terapias»); sin legalidad, sin dosis y sin tono alarmista; dice en lenguaje clínico que no es un ensayo clínico ni un tratamiento aprobado.
+- El ejemplo (Mokxa, Barcelona) va sin enlace y recoge solo lo que el centro cuenta en su web, consultada el 30-11-2026 (inicio, «Reducción de riesgos» y «Preguntas frecuentes»); si su web cambia, hay que revisarlo. No es una recomendación y la página lo dice.
+- No está en el menú ni enlazada desde otras páginas (lo decide Mannu); sí en `sitemap.xml` y en el buscador. Sin versión inglesa todavía.
+- Foto: reutiliza `docs/terapia/img/mdma-rio.webp` (ya tiene su fila en `CREDITOS.md`). Tarjeta para compartir: `docs/img/og/camino-acompanado.png`, dibujo `docs/img/camino-acompanado.svg`.
+- Las preguntas frecuentes están también en los datos estructurados del `<head>`: si cambian, hay que cambiar los dos.
+
 ## Ayudas de lectura (tierra.js)
 
 - `docs/tierra.js` (se carga en guías, medicinas, investigación, biblioteca y terapia asistida): cabecera fija que se encoge al bajar, botón «Contenido» en móvil y botón «Volver arriba».
