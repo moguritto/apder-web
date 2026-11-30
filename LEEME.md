@@ -207,6 +207,7 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 - Reglas: sin cifras de dosis; sin legalidad («dónde se ofrece» solo en lenguaje clínico); sin tono alarmista; APDER no ofrece terapias (lo dicen el aviso y el descargo). Pendiente de revisión experta.
 - Se generaron con un guion que vive fuera del repo: los cambios futuros se hacen sobre el HTML publicado. Las cifras de ensayos recientes (psilocibina, LSD, 5-MeO-DMT) vienen de notas de las empresas y de prensa médica especializada; hay que revisarlas cuando se publiquen los artículos.
 - Excepciones del comprobador (`revision/excepciones-comprobador.txt`): `h-wp` en ayahuasca e ibogaína, por dos PDF de ICEERS alojados en `wp-content`.
+- Desde el 30-11-2026 la de psilocibina ya no usa esta plantilla: tiene el diseño editorial de la guía de MDMA (ver «Terapia asistida con psilocibina: diseño editorial»). Las otras seis siguen como se describe aquí.
 
 ## Portada de Guías de terapia (26-11-2026)
 
@@ -217,7 +218,7 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 - Fotos: cuatro recortes en `docs/terapia/img/portada-*.webp` (hongos, peyote, liana de ayahuasca e iboga), de fotos con licencia de la Enciclopedia, con su fila en `CREDITOS.md`.
 - Enfoque del texto (decisiones de Mannu del 25 y 26-11-2026): desde la experiencia y las raíces; la ciencia es una voz más, en pequeño, y el detalle está en Investigación terapéutica. Fuera lo que había de requisitos y de marco médico-legal: «Lo que da seguridad» (evaluación médica, profesionales, calidad farmacéutica), «Antes de dar el paso», las fases de investigación en tarjetas y tabla, la pregunta sobre España y «dónde se ofrece». La duración va en palabras, sin horas ni número de sesiones. Se mantiene, con calma, lo que protege: «Lo que cuida un buen acompañamiento» y la pregunta «¿Son para todo el mundo?».
 - Datos estructurados: `CollectionPage` con la lista de las ocho guías, migas y `FAQPage` con las siete preguntas (el mismo texto que se ve).
-- Las siete guías de `docs/terapia/<slug>/` siguen con la plantilla `art-*` y el enfoque anterior: están pendientes de pasar a este diseño.
+- De las siete guías de `docs/terapia/<slug>/`, la de psilocibina ya está pasada al diseño editorial (30-11-2026). Las otras seis siguen con la plantilla `art-*` y el enfoque anterior: están pendientes.
 
 ## Terapia asistida con MDMA: diseño editorial (26-11-2026)
 
@@ -235,13 +236,31 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 - «Voces»: cada tarjeta enlaza a la entrevista, el reportaje o el artículo donde esa persona lo cuenta. Las citas literales son breves (menos de quince palabras), una por fuente y con su atribución; las de otros idiomas son traducción de APDER y la página lo dice. Antes de añadir una voz hay que abrir la fuente y comprobar la cita.
 - «Lo que suele quedar»: seis cambios que se repiten en los relatos y dos recuentos (29 de 29 en el primero que se publicó, de 1986, y 19 de 19 en un seguimiento a un año), con el párrafo de realismo debajo. Si se tocan las cifras, hay que volver a las referencias 2 y 3.
 - Lo que se mantiene a propósito, en tono sereno y sin lista de requisitos: un párrafo sobre a quién y cuándo no le conviene y sobre la medicación («El cuerpo y los cuidados»). Los titulares de prensa son los de cada medio; alguno habla de aprobaciones en otros países.
-- Estilos y guion propios, pensados para llevarlos después a las otras siete guías: `docs/terapia/guia.css` (todo bajo `.tg`, con prefijo `tg-`) y `docs/terapia/guia.js` (barra de lectura, capítulo en curso, aparición suave al llegar y vídeos que solo conectan con YouTube al pulsar). Esta página no usa las clases `art-*`; las otras siete guías sí, y no se han tocado. Si cambia cualquiera de los dos archivos, hay que subir el `?v=` con el que la página los pide.
+- Estilos y guion propios, pensados para llevarlos después a las otras siete guías: `docs/terapia/guia.css` (todo bajo `.tg`, con prefijo `tg-`) y `docs/terapia/guia.js` (barra de lectura, capítulo en curso, aparición suave al llegar y vídeos que solo conectan con YouTube al pulsar). Esta página no usa las clases `art-*`. Desde el 30-11-2026 los comparte la guía de psilocibina (`docs/terapia/psilocibina/`); las otras seis guías siguen con `art-*`. Si cambia cualquiera de los dos archivos, hay que subir el `?v=` en las dos páginas que los piden.
 - Ojo con las dos hojas de Terapia: `docs/terapia/terapia.css` es ahora solo de la portada de Guías de terapia (junto a `portada.css`) y no se ha tocado; `guia.css` es la de esta página. Comparten el prefijo `tg-` con definiciones distintas, así que no deben cargarse juntas en una misma página. `docs/terapia/terapia.js` ya no lo pide ninguna página (era el guion anterior de esta); se puede borrar en la próxima limpieza.
 - Las ilustraciones (portada, portadillas y «Un atisbo de la cumbre») son SVG escritos dentro de la página, sin archivos aparte.
 - Fotos: cinco recortes en `docs/terapia/img/` (peregrinación wixárika, kené shipibo, monguis, loto azul y río), sacados de las fotos con licencia de la Enciclopedia; cada uno con su fila en `CREDITOS.md`. Las portadas de los libros son las de la Biblioteca (`docs/biblioteca/portadas/`); los libros sin portada buena llevan una tapa dibujada con CSS.
 - La cabecera y el pie siguen saliendo de `scripts/cabecera.py`. El índice del móvil lleva también la clase `s-toc-movil` para que `tierra.js` ponga el botón «Contenido».
 - Los datos estructurados (artículo, migas y preguntas frecuentes) van en el `<head>`. Si cambian las preguntas frecuentes, hay que rehacer ese bloque para que digan lo mismo.
 - La selección de medios, voces y vídeos se revisa con la página, cada tres meses: los enlaces externos caducan.
+
+## Terapia asistida con psilocibina: diseño editorial (30-11-2026)
+
+- `docs/terapia/psilocibina/index.html` está hecha a mano con el mismo diseño y enfoque que la guía de MDMA: todo el cuerpo en un `<main class="tg">`, con `docs/terapia/guia.css` y `docs/terapia/guia.js` (los mismos archivos, sin cambios; se piden como `../guia.css` y `../guia.js`). Ya no usa las clases `art-*`.
+- Mismo orden y mismas anclas que la de MDMA: portada con una escena dibujada (la persona tumbada con antifaz y auriculares, el cielo interior, los hongos y quien acompaña), franja de cuatro datos, tira «Lo han contado», barra de capítulos y cinco capítulos (Conocer, Vivirlo, Con cuidado, Comprender y Seguir).
+- Propio de esta guía: el bloque «¿Seta, trufa o molécula?» (en «Qué es» y en las preguntas), con lo poco que se sabe: nadie ha comparado especies con personas, la única comparación de extracto y molécula no halló diferencias y lo que más cambia es la fuerza de una seta a otra. Sin cifras.
+- En lugar de «Un atisbo de la cumbre», el bloque dibujado es «Islas en el mar» (la cita de William James que abre el estudio de Watts de 2017): dos islas unidas bajo el agua. Reutiliza la clase `tg-cumbre`.
+- Lo que se quitó de la versión anterior: «En pocas palabras» con «Dónde», «Lo que da seguridad», «¿Una sesión o dos?», los enlaces a registros de ensayos, las fases y el estado regulatorio, «háblalo con tu médico» como requisito y las cifras de notas de empresa. Se mantiene, en tono sereno, el párrafo sobre a quién y cuándo no le conviene y sobre la medicación.
+- Reglas del texto, las de la guía de MDMA: sin dosis, horas ni número de sesiones (la duración es «media jornada»); sin legalidad, requisitos ni costes; sin tono alarmista; la ciencia es «una voz más» (un párrafo, una cifra y su contrapeso); APDER no ofrece terapias ni sesiones.
+- «Voces»: una cita grande (Nature, 2021), siete tarjetas y la nota «No todas las historias son redondas». Las citas literales tienen menos de quince palabras, una por fuente. Se abrieron y comprobaron Nature, VICE en español, ICEERS, BBC Mundo (en T13), Cáñamo y Quartz. Las tres que salen de CBS News (Kerry Pappas, Jon Kostakopoulos y Carine McLaughlin) se comprobaron solo con el titular y el extracto que devuelve el buscador, porque la página no se pudo abrir: hay que abrirla y confirmarlas en la próxima revisión.
+- Vídeos (solo conectan con YouTube al pulsar): RTVE «La Semana» (2026), la charla de Rosalind Watts en TEDxOxford (2017) y la de Roland Griffiths en TEDMED. El nombre accesible de cada botón incluye el texto que se ve.
+- Dibujos: SVG escritos dentro de la página (portada, cinco portadillas e «Islas en el mar»).
+- Fotos: tres recortes en `docs/terapia/img/psilocibina-*.webp` (monguis, Jalapa de Díaz y el cerro Rabón), de fotos con licencia de la Enciclopedia, con su fila en `CREDITOS.md`.
+- Libros: doce, con los españoles primero; portadas de la Biblioteca o tapa dibujada con CSS.
+- Datos estructurados en el `<head>`: artículo, migas y diez preguntas frecuentes (el mismo texto que se ve). Si cambian las preguntas, hay que rehacer ese bloque.
+- La cabecera, el hilo y el pie no se tocaron (siguen saliendo de `scripts/cabecera.py` y `scripts/hilo.py`).
+- Versión inglesa: `docs/en/terapia/psilocibina/` se volvió a montar; el texto nuevo sale en español hasta que se traduzca (regla de las 24 horas).
+- La selección de medios, voces y vídeos se revisa con la página, cada tres meses.
 
 ## La experiencia (página propia, 27-11-2026)
 
