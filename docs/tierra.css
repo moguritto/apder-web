@@ -770,7 +770,8 @@ nav.s-toc{top:84px}
 /* ==========================================================================
    Cabecera y menú (rediseño 21-11-2026)
    Marcado: header.cabecera > .cab-fila > a.marca + nav.menu#menu + .cab-acciones
-   Lo memorable es el panel «Medicinas»: cada guía con su molécula, como un herbario.
+   Aquí, la barra y la mecánica (abrir, cerrar, menú del móvil). Lo que va dentro de los desplegables
+   (láminas, casillas, tarjetas) está al final de la hoja: «Menú con la seña de cada puerta».
    ========================================================================== */
 .cabecera{position:sticky;top:0;z-index:50;background:var(--crema);border-bottom:1px solid transparent;transition:background .3s,box-shadow .3s,border-color .3s}
 .cabecera.compacta{background:rgba(247,241,230,.97);border-bottom-color:rgba(217,204,180,.8);box-shadow:0 14px 30px -24px rgba(60,40,20,.5)}
@@ -801,39 +802,13 @@ nav.s-toc{top:84px}
 .cab-escribe:hover{background:var(--tierra-hondo)}
 .menu-toggle,.menu-pie{display:none}
 
-/* panel «Medicinas» */
-.panel-titulo{margin:0 0 10px;font-family:var(--serif);font-size:1.6rem;line-height:1.15}
-.panel-intro>p:not(.panel-titulo){margin:0 0 18px;color:var(--suave);font-size:.95rem;line-height:1.5}
-.panel-atajos{list-style:none;margin:0;padding:0;border-top:1px solid var(--linea)}
-.panel-atajos li{margin:0;border-bottom:1px solid var(--linea)}
-.panel-atajos a{display:flex;align-items:center;justify-content:space-between;min-height:46px;color:var(--texto);font-weight:600;text-decoration:none}
-.panel-atajos a::after{content:"";width:7px;height:7px;border-top:2px solid var(--tierra-osc);border-right:2px solid var(--tierra-osc);transform:rotate(45deg);transition:transform .2s}
-.panel-atajos a:hover{color:var(--tierra-hondo)}
-.panel-atajos a:hover::after{transform:translateX(3px) rotate(45deg)}
-.panel-sub{margin:0 0 8px;font-weight:700;font-size:.85rem;color:#3f5a3c}
-.panel-grupo ul{list-style:none;margin:0;padding:0}
-.panel-grupo li{margin:0}
-.panel-grupo a{display:flex;align-items:center;gap:12px;min-height:44px;padding:4px 10px 4px 4px;margin:0 0 0 -4px;border-radius:12px;color:var(--texto);font-weight:600;font-size:.95rem;line-height:1.3;text-decoration:none;transition:background .18s}
-.panel-grupo a img{flex:none;width:44px;height:34px;object-fit:contain;mix-blend-mode:multiply;opacity:.8;transition:opacity .18s,transform .18s}
-.panel-grupo a:hover{background:var(--arena)}
-.panel-grupo a:hover img,.panel-grupo a[aria-current="page"] img{opacity:1;transform:scale(1.06)}
-.panel-grupo a[aria-current="page"]{color:var(--tierra-hondo)}
-.panel-grupo a.pend{color:var(--suave)}
-.panel-grupo a.pend:hover{color:var(--texto)}
 
 @media (min-width:1001px){
   .menu-desp{position:static}
-  .panel{position:absolute;left:0;right:0;top:100%;background:var(--crema);border-top:1px solid var(--linea);box-shadow:0 30px 40px -28px rgba(60,40,20,.35);visibility:hidden;opacity:0;transform:translateY(-6px);transition:opacity .22s ease,transform .22s ease,visibility 0s linear .22s}
+  .panel{position:absolute;left:0;right:0;top:100%;visibility:hidden;opacity:0;transform:translateY(-6px);transition:opacity .22s ease,transform .22s ease,visibility 0s linear .22s}
   .menu-desp.abierto .panel{visibility:visible;opacity:1;transform:none;transition-delay:0s}
-  .panel-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:56px;padding-top:34px;padding-bottom:38px}
-  .panel-grupos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 }
 @media (min-width:1001px) and (max-width:1180px){
-  .panel-in{grid-template-columns:1fr;gap:26px}
-  .panel-intro{display:grid;grid-template-columns:1fr 1.4fr;gap:8px 40px;align-items:start}
-  .panel-intro .panel-titulo,.panel-intro>p{grid-column:1}
-  .panel-titulo{margin-top:-4px}
-  .panel-atajos{grid-column:2;grid-row:1 / span 2}
   .menu-enlace{padding:0 11px}
 }
 
@@ -863,14 +838,6 @@ nav.s-toc{top:84px}
   .menu-abre svg{width:16px;height:16px}
   .panel{display:none;padding:0 0 18px}
   .menu-desp.abierto .panel,html:not(.js) .panel{display:block}
-  .panel-in.ancho{padding:0;max-width:none}
-  .panel-intro .panel-titulo,.panel-intro>p{display:none}
-  .panel-atajos{margin:0 0 18px;border-top:0}
-  .panel-atajos li:last-child{border-bottom:0}
-  .panel-grupos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}
-  .panel-grupo{grid-column:span 1}
-  .panel-grupo:first-child{grid-column:1 / -1}
-  .panel-grupo:first-child ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px}
   /* 28-11-2026: Buscar y el idioma van dentro del menú, al final; en la barra quedan el logo y «Menú».
      El selector de idioma está dos veces en la página (barra y menú): solo se ve uno a la vez. */
   .cab-acciones .idioma,.cab-acciones .cab-buscar{display:none}
@@ -882,12 +849,9 @@ nav.s-toc{top:84px}
   .menu-pie .idioma-act,.menu-pie .idioma-en{min-width:42px;height:38px;font-size:inherit}
   html.menu-fijo{overflow:hidden}
 }
-@media (max-width:520px){
-  .panel-grupos,.panel-grupo:first-child ul{grid-template-columns:1fr}
-}
 @media (max-width:380px){.menu-toggle span{display:none}.menu-toggle{padding:0 14px}}
 @media (prefers-reduced-motion:reduce){
-  .cabecera,.cab-fila,.cabecera .marca img,.menu-enlace::after,.menu-abre svg,.panel,.menu,.panel-grupo a img{transition:none}
+  .cabecera,.cab-fila,.cabecera .marca img,.menu-enlace::after,.menu-abre svg,.panel,.menu{transition:none}
 }
 @media print{.cabecera{display:none!important}}
 
@@ -1025,10 +989,6 @@ body .guia-cuerpo .lb-info h2{font-size:1.3rem;margin:.8em 0 .3em;padding-top:.6
 @media (min-width:1440px){.cabecera .marca-txt small{display:block!important}.cabecera.compacta .marca-txt small{display:none!important}}
 .portada p.portada-sigla{margin:0 0 6px;max-width:none;font-size:.78rem;line-height:1.5;letter-spacing:.1em;text-wrap:balance;text-transform:uppercase;color:var(--suave)}
 .portada-sigla b{color:var(--tierra-osc);font-weight:800}
-/* Panel «Aprender» (23-11-2026): enlaces con una línea de descripción */
-.panel-grupo a span{display:block}
-.panel-grupo a small{display:block;margin-top:2px;font-weight:400;font-size:.82rem;line-height:1.35;color:var(--suave)}
-@media (max-width:1000px){.panel-grupo a small{display:none}}
 /* Cabecera con cinco entradas (23-11-2026): más compacta por debajo de 1440 px */
 @media (min-width:1001px) and (max-width:1439px){
   .cab-fila{gap:14px}
@@ -1070,24 +1030,10 @@ body .guia-cuerpo .lb-info h2{font-size:1.3rem;margin:.8em 0 .3em;padding-top:.6
 .cabecera .marca .marca-letras{height:21px;width:auto;display:block;transition:height .25s}
 .cabecera.compacta .marca .marca-letras{height:18px}
 .cabecera .marca-original{gap:11px}
-/* ficha destacada de la Enciclopedia, dentro del desplegable Medicinas */
-.panel-destacado{display:flex;align-items:center;gap:14px;margin-top:18px;padding:10px 16px 10px 10px;border-radius:18px;background:#fff;color:var(--texto);text-decoration:none;transition:background .18s}
-.panel-destacado:hover,.panel-destacado[aria-current="page"]{background:var(--arena)}
-.panel-destacado img{flex:none;width:58px;height:58px;border-radius:50%;object-fit:cover}
-.panel-destacado b{display:block;font-family:var(--serif);font-weight:400;font-size:1.12rem;line-height:1.2}
-.panel-destacado small{display:block;margin-top:2px;font-size:.82rem;line-height:1.35;color:var(--suave)}
 /* la cabecera queda dentro de la columna de la página: lupa sola.
    Desde el 28-11-2026, sin «Escríbenos» en la barra, «Quiénes somos» cabe también entre 1001 y 1079 px. */
 @media (min-width:1001px){.cab-buscar{width:44px;padding:0;justify-content:center}.cab-buscar span{display:none}}
-/* el desplegable nunca es más alto que la pantalla */
-@media (min-width:1001px){.panel{max-height:calc(100vh - 90px);overflow-y:auto;overscroll-behavior:contain}}
-@media (min-width:1001px) and (max-width:1180px){
-  #panel-medicinas .panel-intro{grid-template-columns:1fr 1fr}
-  #panel-medicinas .panel-intro>p:not(.panel-titulo){display:none}
-  #panel-medicinas .panel-atajos{grid-column:1;grid-row:2}
-  #panel-medicinas .panel-destacado{grid-column:2;grid-row:1 / span 2;align-self:end;margin-top:0}
-}
-@media (max-width:1000px){.panel-destacado{margin:0 0 18px}.cabecera .marca .marca-letras{height:15px}.cabecera .marca-original{gap:9px}}
+@media (max-width:1000px){.cabecera .marca .marca-letras{height:15px}.cabecera .marca-original{gap:9px}}
 @media (max-width:420px){.menu-toggle span{display:block;position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.menu-toggle{position:relative;width:44px;padding:0;justify-content:center}}
 @media (max-width:340px){.cabecera .marca .marca-letras{height:12px}.cabecera .marca>img{height:32px}.cab-fila{gap:6px}}
 
@@ -1136,3 +1082,246 @@ footer.pie-2 a:focus-visible{outline:3px solid #ebcc92;outline-offset:3px;border
 /* Selector de idioma: .idioma-en es el idioma al que se puede cambiar (en inglés, el ES). Como enlace, se puede pulsar. */
 a.idioma-en{cursor:pointer;color:var(--texto);text-decoration:none}
 a.idioma-en:hover,a.idioma-en:focus-visible{background:var(--arena)}
+
+/* ==========================================================================
+   Menú con la seña de cada puerta (30-11-2026) · lo que va dentro de los desplegables
+   Cada desplegable es una hoja con dos partes: a la izquierda, la lámina de la puerta (.panel-intro: la portada de
+   su sección en pequeño, con el título y los atajos); a la derecha, los enlaces (.panel-grupos).
+     Medicinas (.p-medicinas)        papel cuadriculado; cada guía, con la casilla de su símbolo (.sim) y el color de
+                                     su familia (.fam-1 a .fam-3); la Enciclopedia, en verde pino y con fotos (.pd-fotos)
+     La experiencia (.p-experiencia) la noche en la lámina y el alba en los enlaces, unidas por el arco del viaje
+     Terapia (.p-terapia)            el paisaje de las guías de terapia; tres tarjetas
+     Biblioteca (.p-biblioteca)      lacre y cubiertas; tres tarjetas, con los monogramas de Quién es quién (.panel-monos)
+   En móvil y tableta (hasta 1000 px) no hay lámina: cada entrada lleva su emblema y el panel abierto, el fondo de su puerta.
+   Marcado: scripts/cabecera.py. Los dibujos son SVG escritos en esta hoja; las fotos, docs/img/inicio/menu-*.webp.
+   No añade texto: lo que es adorno va por CSS o con translate="no", para que la versión inglesa reutilice las traducciones.
+   La mecánica (abrir, cerrar, menú del móvil) sigue en el bloque «Cabecera y menú» y en menu.js, que no cambia.
+   ========================================================================== */
+
+/* color de cada puerta (los de las cuentas del hilo): --p, su tinte y su tono para texto */
+.panel{--p:#9c4a26;--p-t:#f6e6d9;--p-tx:#7a3519}
+.p-experiencia{--p:#2f2c63;--p-t:#e9e8f4;--p-tx:#2f2c63}
+.p-terapia{--p:#5f7d5c;--p-t:#e8eee1;--p-tx:#3f5a3c}
+.p-biblioteca{--p:#813a1d;--p-t:#f6e7dc;--p-tx:#5c2412}
+
+/* la barra: el subrayado y la flecha de cada entrada toman el color de su puerta */
+.menu-abre[aria-controls="panel-experiencia"]{--p:#2f2c63;--p-tx:#2f2c63}
+.menu-abre[aria-controls="panel-terapia"]{--p:#5f7d5c;--p-tx:#3f5a3c}
+.menu-abre[aria-controls="panel-biblioteca"]{--p:#813a1d;--p-tx:#5c2412}
+.menu-abre::after{background:var(--p,var(--tierra-osc))}
+.menu-abre svg{color:var(--p,var(--tierra-osc))}
+.menu-abre.actual{color:var(--p-tx,var(--tierra-hondo))}
+/* emblema de cada puerta: su lámina en miniatura. Va en el menú del móvil y, desde 1200 px, en la barra del ordenador,
+   donde ocupa el sitio de la flecha (entre 1001 y 1199 px no cabe: ahí siguen el texto y la flecha) */
+.menu-abre[aria-controls="panel-medicinas"]::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' fill='%23f6ddcc'/%3E%3Cpath d='M0 11h44M0 22h44M0 33h44M11 0v44M22 0v44M33 0v44' stroke='%239c4a26' stroke-opacity='.16'/%3E%3Crect x='.9' y='.9' width='42.200' height='42.200' rx='13' fill='none' stroke='%239c4a26' stroke-opacity='.32' stroke-width='1.800'/%3E%3Cpath d='M19 11.500l8.500 4.900v9.800L19 31.100l-8.500-4.900v-9.800z' fill='%23fdf8f0' stroke='%239c4a26' stroke-width='2.200' stroke-linejoin='round'/%3E%3Cpath d='M14.800 18.500v5.600' stroke='%239c4a26' stroke-width='1.700' stroke-linecap='round'/%3E%3Cpath d='M27.500 26.200l5.300 3.100' stroke='%239c4a26' stroke-width='2.200' stroke-linecap='round'/%3E%3Ccircle cx='34.600' cy='30.400' r='2.800' fill='%239c4a26'/%3E%3C/svg%3E")}
+.menu-abre[aria-controls="panel-experiencia"]::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Cdefs%3E%3ClinearGradient id='n' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop stop-color='%23141834'/%3E%3Cstop offset='1' stop-color='%232f2f63'/%3E%3C/linearGradient%3E%3CradialGradient id='a' cx='1' cy='1' r='.85'%3E%3Cstop stop-color='%23eaa56b' stop-opacity='.8'/%3E%3Cstop offset='1' stop-color='%23eaa56b' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='44' height='44' fill='url(%23n)'/%3E%3Crect width='44' height='44' fill='url(%23a)'/%3E%3Cpath d='M5.500 37C11 17 33 17 38.500 37' fill='none' stroke='%23f7f1e6' stroke-opacity='.8' stroke-width='1.700' stroke-linecap='round' stroke-dasharray='.1 4.200'/%3E%3Ccircle cx='22' cy='12.500' r='5' fill='%23f7f1e6'/%3E%3Ccircle cx='9' cy='9' r='.9' fill='%23fff'/%3E%3Ccircle cx='35.500' cy='11.500' r='.8' fill='%23fff'/%3E%3Ccircle cx='31' cy='5.500' r='.6' fill='%23fff'/%3E%3Ccircle cx='13.500' cy='16.500' r='.6' fill='%23fff'/%3E%3C/svg%3E")}
+.menu-abre[aria-controls="panel-terapia"]::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' fill='%23f7e6d9'/%3E%3Ccircle cx='29.500' cy='19' r='9' fill='%23c2643c'/%3E%3Cpath d='M0 25c8-5 16 2 24-1s14-5 20-2v22H0z' fill='%2386a083'/%3E%3Cpath d='M0 33.500c9-5 18 2 27-1 7-2 12-2 17-1V44H0z' fill='%235f7d5c'/%3E%3Cpath d='M16.500 44c-1-5 8-5 6.500-10-1-3.400 3.600-4.300 4.800-6.500' fill='none' stroke='%23f7f1e6' stroke-width='2.800' stroke-linecap='round'/%3E%3C/svg%3E")}
+.menu-abre[aria-controls="panel-biblioteca"]::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' fill='%235c2412'/%3E%3Crect x='8.500' y='12' width='7.500' height='22.500' rx='1.600' fill='%23e6c27a'/%3E%3Crect x='18' y='8.500' width='7.500' height='26' rx='1.600' fill='%23f7f1e6'/%3E%3Crect x='27' y='13' width='7.500' height='22' rx='1.600' fill='%23d9d2ee' transform='rotate(11 30.700 35)'/%3E%3Cpath d='M6.500 36h31' stroke='%23e6c27a' stroke-width='1.700' stroke-linecap='round'/%3E%3Cpath d='M10.200 16.500h4.200M19.700 13h4.200M19.700 16h4.200' stroke='%235c2412' stroke-opacity='.55' stroke-width='1.200' stroke-linecap='round'/%3E%3C/svg%3E")}
+@media (min-width:1200px){
+  .menu-abre{gap:8px}
+  .menu-abre::before{content:"";flex:none;width:24px;height:24px;border-radius:7.5px;background-position:center;background-size:100% 100%;background-repeat:no-repeat}
+  .menu-abre svg{display:none}
+}
+
+/* --- piezas comunes --- */
+.panel-titulo{margin:0 0 10px;font-family:var(--serif);font-size:2rem;line-height:1.05;color:var(--texto)}
+.panel-intro>p:not(.panel-titulo){margin:0 0 16px;color:#5d5449;font-size:.93rem;line-height:1.5}
+
+/* atajos: fichas con su emblema y una flecha */
+.panel-atajos{display:grid;gap:6px;list-style:none;margin:0;padding:0}
+.panel-atajos li{margin:0}
+.panel-atajos a{display:flex;align-items:center;gap:12px;min-height:46px;padding:4px 14px 4px 8px;border:1px solid #eadfcd;border-radius:14px;background:#fff;color:var(--texto);font-weight:600;font-size:.95rem;line-height:1.25;text-decoration:none;transition:border-color .2s,background .2s}
+.panel-atajos a::before{content:"";flex:none;width:30px;height:30px;border-radius:9px;background:var(--p-t) center/100% 100% no-repeat}
+.panel-atajos a::after{content:"";flex:none;width:7px;height:7px;margin-left:auto;border-top:2px solid var(--p);border-right:2px solid var(--p);transform:rotate(45deg);transition:transform .2s}
+.panel-atajos a:hover,.panel-atajos a[aria-current="page"]{border-color:var(--p)}
+.panel-atajos a:hover::after{transform:translateX(3px) rotate(45deg)}
+.panel-atajos .at-guias::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' fill='%23fbf5ea'/%3E%3Crect x='4.500' y='4.500' width='9.500' height='9.500' rx='2.600' fill='%23f4dfd0' stroke='%239c4a26' stroke-width='1.300'/%3E%3Crect x='16' y='4.500' width='9.500' height='9.500' rx='2.600' fill='%23dfe5f0' stroke='%233f5479' stroke-width='1.300'/%3E%3Crect x='4.500' y='16' width='9.500' height='9.500' rx='2.600' fill='%23dfeadb' stroke='%233f6b45' stroke-width='1.300'/%3E%3Crect x='16' y='16' width='9.500' height='9.500' rx='2.600' fill='%23f4dfd0' stroke='%239c4a26' stroke-width='1.300'/%3E%3C/svg%3E")}
+.panel-atajos .at-familias::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' fill='%23e7ecf4'/%3E%3Cpath d='M15 10v5.500M7.500 20.500v-2q0-3 3-3h9q3 0 3 3v2M15 15.500v5' fill='none' stroke='%233f5479' stroke-width='1.500' stroke-linecap='round'/%3E%3Ccircle cx='15' cy='7.500' r='3.200' fill='%233f5479'/%3E%3Ccircle cx='7.500' cy='22.500' r='2.900' fill='%23f4dfd0' stroke='%239c4a26' stroke-width='1.300'/%3E%3Ccircle cx='15' cy='22.500' r='2.900' fill='%23fff' stroke='%233f5479' stroke-width='1.300'/%3E%3Ccircle cx='22.500' cy='22.500' r='2.900' fill='%23dfeadb' stroke='%233f6b45' stroke-width='1.300'/%3E%3C/svg%3E")}
+.panel-atajos .at-micro::before{content:"μ";display:grid;place-items:center;background:#f3e6c6;color:#8a5d12;font-family:var(--serif);font-weight:400;font-size:1.15rem;line-height:1}
+.panel-atajos .at-arco::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' fill='%23141834'/%3E%3Cpath d='M4.500 22.500C8.500 8.500 21.500 8.500 25.500 22.500' fill='none' stroke='%23f7f1e6' stroke-opacity='.85' stroke-width='1.500' stroke-linecap='round' stroke-dasharray='.1 3.500'/%3E%3Ccircle cx='4.800' cy='22.300' r='2.300' fill='%23f7f1e6'/%3E%3Ccircle cx='15' cy='12' r='2.500' fill='%23eaa56b'/%3E%3Ccircle cx='25.200' cy='22.300' r='2.300' fill='%23f7f1e6'/%3E%3C/svg%3E")}
+.panel-atajos .at-psico::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' fill='%23141834'/%3E%3Ccircle cx='15' cy='15' r='9.300' fill='none' stroke='%23f7f1e6' stroke-width='1.600'/%3E%3Cpath d='M19.300 10.700l-2.700 5.900-5.900 2.700 2.700-5.900z' fill='%23eaa56b' stroke='%23eaa56b' stroke-width='1.200' stroke-linejoin='round'/%3E%3C/svg%3E")}
+
+/* grupos de enlaces */
+.panel-sub{margin:0 0 8px;font-weight:700;font-size:.82rem;line-height:1.3;color:var(--p-tx)}
+.panel-grupo ul{list-style:none;margin:0;padding:0}
+.panel-grupo li{margin:0}
+.panel-grupo a{display:flex;align-items:center;gap:12px;min-height:44px;padding:5px 10px;margin:0 -10px;border-radius:13px;color:var(--texto);font-weight:600;font-size:.95rem;line-height:1.3;text-decoration:none;transition:background .18s,color .18s}
+.panel-grupo a span{display:block}
+.panel-grupo a small{display:block;margin-top:2px;font-weight:400;font-size:.82rem;line-height:1.35;color:var(--suave)}
+.panel-grupo a:hover{background:var(--p-t)}
+.panel-grupo a[aria-current="page"]{color:var(--p-tx)}
+
+/* emblema de cada grupo de Terapia y de Biblioteca: icono a línea sobre el color de la puerta
+   (el tamaño y el sitio, más abajo, en cada ancho). Por tema: los tres iconos de temática de la Biblioteca */
+.pg-guias .panel-sub::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fbf6ec' stroke-width='1.700' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='8.500' cy='8' r='3'/%3E%3Cpath d='M3 19c.5-3.300 2.600-5.200 5.500-5.200s5 1.900 5.500 5.200'/%3E%3Ccircle cx='16.800' cy='9' r='2.300'/%3E%3Cpath d='M16.300 13.900c2.500.2 4.100 1.800 4.700 4.600'/%3E%3C/svg%3E")}
+.pg-investigacion .panel-sub::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fbf6ec' stroke-width='1.700' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 3.500h6'/%3E%3Cpath d='M10 3.500v5.700l-4.700 8.300a2 2 0 0 0 1.700 3h10a2 2 0 0 0 1.700-3L14 9.200V3.500'/%3E%3Cpath d='M7.600 14.500h8.800'/%3E%3C/svg%3E")}
+.pg-formacion .panel-sub::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fbf6ec' stroke-width='1.700' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18M12 3c3.200 3.400 3.200 14.600 0 18M12 3c-3.200 3.400-3.200 14.600 0 18'/%3E%3C/svg%3E")}
+.pg-libros .panel-sub::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fbf6ec' stroke-width='1.700' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6.500C10 5 7 4.600 4 5v13c3-.4 6 0 8 1.500 2-1.500 5-1.900 8-1.500V5c-3-.4-6 0-8 1.500z'/%3E%3Cpath d='M12 6.500v13'/%3E%3C/svg%3E")}
+.pg-temas .panel-sub::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 114 42' fill='none' stroke='%23ebcc92' stroke-width='2.400' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg fill='%23813a1d' stroke='%23fff' stroke-width='2'%3E%3Ccircle cx='21' cy='21' r='20'/%3E%3Ccircle cx='57' cy='21' r='20'/%3E%3Ccircle cx='93' cy='21' r='20'/%3E%3C/g%3E%3Cg transform='translate(10.500 10.500) scale(.875)'%3E%3Cpath d='M12 20.500S4 15.600 4 9.800A4.300 4.300 0 0 1 12 7.600a4.300 4.300 0 0 1 8 2.200c0 5.800-8 10.700-8 10.700z' stroke-width='1.950'/%3E%3C/g%3E%3Cg transform='translate(46.500 10.500) scale(.875)'%3E%3Cpath d='M10.500 12.750a1.500 1.500 0 0 1 3 0a3 3 0 0 1-6 0a4.500 4.500 0 0 1 9 0a6 6 0 0 1-12 0a7.500 7.500 0 0 1 15 0' stroke-width='1.950'/%3E%3C/g%3E%3Cg transform='translate(82.500 10.500) scale(.875)'%3E%3Cpath d='m4 20 1.200-5L16.500 3.700a1.600 1.600 0 0 1 2.300 0l1.500 1.500a1.600 1.600 0 0 1 0 2.300L9 18.800zM14.500 5.700l3.800 3.800' stroke-width='1.950'/%3E%3C/g%3E%3C/svg%3E")}
+
+/* Medicinas: la casilla de cada guía, con el color de su familia (los de la tabla de «Todas las guías») */
+.fam-1{--f:#9c4a26;--t:#f6e1d3;--b:#e6c2aa;--h:#fbefe6}
+.fam-2{--f:#3f5479;--t:#e1e7f1;--b:#bfc9dd;--h:#eef2f8}
+.fam-3{--f:#3f6b45;--t:#e0ebdc;--b:#b8cfb3;--h:#eef4eb}
+.sim{flex:none;display:grid;place-items:center;width:46px;height:40px;padding-bottom:1px;border:1px solid var(--b);border-radius:11px;background:var(--t);color:var(--f);font-family:var(--serif);font-style:normal;font-weight:400;font-size:1.22rem;line-height:1;transition:background .18s,border-color .18s,color .18s}
+.sim.m{font-size:.95rem}
+.sim.l{font-size:.8rem;letter-spacing:-.01em}
+.p-medicinas .panel-sub{display:flex;align-items:center;gap:8px;margin-left:3px;color:var(--f)}
+.p-medicinas .panel-sub::before{content:"";flex:none;width:11px;height:11px;border:1.6px solid var(--f);border-radius:3.5px;background:var(--t)}
+.p-medicinas .panel-grupo a{min-height:46px;padding:3px 10px 3px 3px;margin:0}
+.p-medicinas .panel-grupo a:hover{background:var(--h)}
+.p-medicinas .panel-grupo a:hover .sim,.p-medicinas .panel-grupo a[aria-current="page"] .sim{border-color:var(--f);background:var(--f);color:#fff}
+.p-medicinas .panel-grupo a[aria-current="page"]{color:var(--f)}
+
+/* Medicinas: la ficha de la Enciclopedia, en verde pino y con tres fotos */
+.panel-destacado{display:flex;align-items:center;gap:14px;padding:12px 16px 12px 12px;border-radius:16px;background:linear-gradient(120deg,#132923,#1f3a30);color:#fbf6ec;text-decoration:none;transition:box-shadow .2s}
+.pd-fotos{flex:none;display:flex}
+.pd-fotos img{display:block;width:46px;height:46px;border:2px solid #17302a;border-radius:50%;box-shadow:0 0 0 1px rgba(225,186,113,.65);object-fit:cover;transition:margin .25s cubic-bezier(.2,.7,.2,1)}
+.pd-fotos img+img{margin-left:-14px}
+.panel-destacado b{display:block;font-family:var(--serif);font-weight:400;font-size:1.1rem;line-height:1.15;color:#fbf6ec}
+.panel-destacado small{display:block;margin-top:3px;font-size:.8rem;line-height:1.35;color:#b9cbb6}
+.panel-destacado:hover,.panel-destacado[aria-current="page"]{box-shadow:0 0 0 2px #e1ba71}
+.panel-destacado:hover .pd-fotos img+img{margin-left:-9px}
+.panel-destacado:focus-visible{outline-color:#1f3a30}
+
+/* por si una página en caché, o generada con una copia vieja de la cabecera, trae aún el menú anterior
+   (una foto grande en la ficha de la Enciclopedia y los dibujos de las moléculas): que no se desborden */
+.panel-destacado>img{flex:none;width:46px;height:46px;border-radius:50%;object-fit:cover}
+.panel-grupo a img{flex:none;width:44px;height:34px;object-fit:contain}
+
+/* Biblioteca: monogramas de Quién es quién */
+.panel-monos{display:flex;margin:0 0 14px}
+.panel-monos i{display:grid;place-items:center;width:42px;height:42px;border:2px solid #fff;border-radius:50%;background:#813a1d;color:#fbf6ec;font-family:var(--serif);font-style:normal;font-weight:400;font-size:.9rem;line-height:1;letter-spacing:.02em}
+.panel-monos i+i{margin-left:-6px}
+
+/* --- ordenador: la hoja y sus dos partes --- */
+@media (min-width:1001px){
+  .panel{padding:10px 16px 0;pointer-events:none}
+  /* pasillo invisible entre la barra y la hoja, para que no se cierre al bajar despacio con el ratón */
+  .panel::before{content:"";position:absolute;left:16px;right:16px;top:-12px;height:22px;pointer-events:auto}
+  .panel-in.ancho{pointer-events:auto;display:grid;grid-template-columns:344px minmax(0,1fr);gap:28px;max-width:1144px;max-height:calc(100vh - 118px);padding:14px;overflow-y:auto;overscroll-behavior:contain;border:1px solid #e9dcc5;border-radius:32px;background:#fdfaf3;box-shadow:0 44px 90px -40px rgba(60,40,20,.6),0 14px 30px -20px rgba(60,40,20,.3)}
+  .panel-intro{position:relative;display:flex;flex-direction:column;overflow:hidden;padding:24px 22px 20px;border-radius:20px}
+  .panel-grupos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-content:start;padding:14px 12px 10px 0}
+
+  /* Medicinas: papel cuadriculado */
+  .p-medicinas .panel-intro{border:1px solid #ecdcc4;background-color:#fbf5ea;background-image:linear-gradient(rgba(156,74,38,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(156,74,38,.075) 1px,transparent 1px);background-size:22px 22px;background-position:-1px -1px}
+  .p-medicinas .panel-atajos{margin-bottom:14px}
+  .p-medicinas .panel-destacado{margin-top:auto}
+
+  /* La experiencia: la noche (lámina) y el alba (enlaces) */
+  .p-experiencia .panel-in.ancho{grid-template-columns:372px minmax(0,1fr);gap:14px}
+  .p-experiencia .panel-intro{padding-top:122px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 100' preserveAspectRatio='none'%3E%3Cpath d='M-6 100C56 14 244 14 306 100' fill='none' stroke='%23f7f1e6' stroke-opacity='.7' stroke-width='2' stroke-linecap='round' stroke-dasharray='.1 7' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M40 100C92 44 208 44 260 100' fill='none' stroke='%23eaa56b' stroke-opacity='.5' stroke-width='1.6' stroke-linecap='round' stroke-dasharray='.1 6' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 50% 30px/calc(100% - 36px) 84px no-repeat,radial-gradient(ellipse 85% 55% at 100% 108%,rgba(234,165,107,.55),rgba(234,165,107,0) 70%),radial-gradient(ellipse 60% 36% at 50% 10%,rgba(185,181,224,.22),rgba(185,181,224,0) 70%),linear-gradient(180deg,#141834 0%,#1b2042 55%,#2b2b58 100%)}
+  .p-experiencia .panel-intro::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(1.3px 1.3px at 9% 12%,#fff 50%,transparent 52%),radial-gradient(1px 1px at 24% 30%,rgba(255,255,255,.8) 50%,transparent 52%),radial-gradient(1.4px 1.4px at 38% 7%,#fff 50%,transparent 52%),radial-gradient(1px 1px at 71% 9%,rgba(255,255,255,.85) 50%,transparent 52%),radial-gradient(1.5px 1.5px at 88% 21%,#fff 50%,transparent 52%),radial-gradient(1px 1px at 93% 44%,rgba(255,255,255,.7) 50%,transparent 52%),radial-gradient(1.2px 1.2px at 6% 52%,rgba(255,255,255,.75) 50%,transparent 52%),radial-gradient(1px 1px at 60% 26%,rgba(255,255,255,.6) 50%,transparent 52%)}
+  .p-experiencia .panel-intro::after{content:"";position:absolute;left:50%;top:22px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:#f7f1e6;box-shadow:0 0 0 6px rgba(247,241,230,.13),0 0 30px 6px rgba(234,165,107,.45)}
+  .p-experiencia .panel-titulo{color:#fbf6ec}
+  .p-experiencia .panel-intro>p:not(.panel-titulo){color:#cfcdea}
+  .p-experiencia .panel-atajos{position:relative;margin-top:auto}
+  .p-experiencia .panel-atajos a{border-color:rgba(185,181,224,.3);background:rgba(255,255,255,.07);color:#f7f1e6}
+  .p-experiencia .panel-atajos a::after{border-color:#eaa56b}
+  .p-experiencia .panel-atajos a:hover,.p-experiencia .panel-atajos a[aria-current="page"]{border-color:#eaa56b;background:rgba(255,255,255,.12)}
+  .p-experiencia .panel-atajos a:focus-visible{outline-color:#eaa56b}
+  .p-experiencia .panel-grupos{gap:0;padding:148px 22px 24px 30px;border-radius:20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 84' preserveAspectRatio='none'%3E%3Cpath d='M0 62C40 40 62 12 100 12c38 0 66 14 100 28 36 15 68 30 100 38' fill='none' stroke='%232f2c63' stroke-opacity='.55' stroke-width='2.4' stroke-linecap='round' stroke-dasharray='.1 7.5' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 9px -112px/100% 96px no-repeat content-box border-box,radial-gradient(circle at 100% 100%,rgba(234,165,107,.8),rgba(234,165,107,0) 44%),linear-gradient(100deg,#e6e4f3 0%,#f1eaf1 52%,#fae8d7 100%)}
+  .p-experiencia .panel-grupo{position:relative;padding-right:20px}
+  .p-experiencia .panel-grupo::before{content:"";position:absolute;left:0;width:18px;height:18px;border-radius:50%;background:#2f2c63;box-shadow:0 0 0 5px rgba(47,44,99,.14)}
+  .p-experiencia .panel-grupo::after{content:"";position:absolute;left:8px;bottom:calc(100% + 6px);border-left:2px dotted rgba(47,44,99,.38)}
+  .p-experiencia .pg-antes::before{top:-50px}
+  .p-experiencia .pg-antes::after{height:20px}
+  .p-experiencia .pg-durante::before{top:-107px}
+  .p-experiencia .pg-durante::after{height:77px}
+  .p-experiencia .pg-despues::before{top:-75px;background:#b85f2e;box-shadow:0 0 0 5px rgba(184,95,46,.16)}
+  .p-experiencia .pg-despues::after{height:45px;border-left-color:rgba(184,95,46,.45)}
+  .p-experiencia .panel-sub{margin-bottom:4px;font-family:var(--serif);font-weight:400;font-size:1.35rem;line-height:1.15;color:#2f2c63}
+  .p-experiencia .panel-grupo a{padding-left:0;margin-left:0}
+  .p-experiencia .panel-grupo a small{color:#5d5873}
+  .p-experiencia .panel-grupo a:hover{background:none;color:#2f2c63}
+  .p-experiencia .panel-grupo a:hover span{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;text-decoration-color:#eaa56b}
+  .p-experiencia .panel-grupo a:hover small{text-decoration:none}
+
+  /* Terapia y Biblioteca: lámina y tres tarjetas */
+  .p-terapia .panel-in.ancho,.p-biblioteca .panel-in.ancho{gap:14px}
+  .p-terapia .panel-grupos,.p-biblioteca .panel-grupos{gap:12px;align-content:stretch;padding:0}
+  .p-terapia .panel-grupo,.p-biblioteca .panel-grupo{padding:20px 18px 12px;border:1px solid #ece2d0;border-radius:20px;background:#fff}
+  .p-terapia .panel-sub,.p-biblioteca .panel-sub{margin-bottom:6px;font-family:var(--serif);font-weight:400;font-size:1.3rem;line-height:1.15;color:var(--texto)}
+  .p-terapia .panel-sub::before,.pg-libros .panel-sub::before,.pg-temas .panel-sub::before{content:"";display:block;width:42px;height:42px;margin-bottom:14px;border-radius:50%;background-color:var(--p);background-position:center;background-size:22px 22px;background-repeat:no-repeat}
+  .pg-temas .panel-sub::before{width:114px;border-radius:0;background-color:transparent;background-position:0 0;background-size:114px 42px}
+  .pg-personas{display:flex;flex-direction:column}
+  .pg-personas .panel-monos{order:-1}
+  .p-terapia .panel-intro{padding-bottom:128px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 344 140' preserveAspectRatio='xMidYMax slice'%3E%3Ccircle cx='252' cy='50' r='48' fill='%23f3cdb3'/%3E%3Ccircle cx='252' cy='50' r='34' fill='%23c2643c'/%3E%3Crect x='222' y='38' width='62' height='6' rx='3' fill='%23f7f1e6' fill-opacity='.9'/%3E%3Cpath d='M0 60C52 42 102 68 160 56s102-22 184-6v90H0z' fill='%23cdd6c5'/%3E%3Cpath d='M0 84c62-20 126 10 196-8s104-12 148 0v64H0z' fill='%2386a083'/%3E%3Cpath d='M0 108c74-20 144 10 228-8 50-11 88-6 116 0v40H0z' fill='%235f7d5c'/%3E%3Cpath d='M0 128c94-14 176 8 258-4 40-6 68-4 86-2v18H0z' fill='%232f3e33'/%3E%3Cpath d='M130 140c-6-22 46-22 38-44-7-19 35-20 29-37-4-11 16-14 21-22h7c-2 10-21 13-17 23 8 20-34 19-26 38 10 23-37 22-29 42z' fill='%23f7f1e6'/%3E%3Cg fill='%239c4a26' stroke='%23f7f1e6' stroke-width='2.200'%3E%3Ccircle cx='153' cy='127' r='6.500'/%3E%3Ccircle cx='174' cy='92' r='5.500'/%3E%3Ccircle cx='209' cy='56' r='4.500'/%3E%3C/g%3E%3Cpath d='M302 114V88' stroke='%232f3e33' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='302' cy='80' r='15' fill='%232f3e33'/%3E%3Ccircle cx='290' cy='90' r='9' fill='%232f3e33'/%3E%3Ccircle cx='314' cy='91' r='8' fill='%232f3e33'/%3E%3Cpath d='M52 114c0-9 7-15 15-15s15 6 15 15z' fill='%23c2643c'/%3E%3Cpath d='M67 114v12' stroke='%23f1e2cd' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M83 120c0-6 5-10 10-10s10 4 10 10z' fill='%23f1cdb4'/%3E%3Cpath d='M93 120v9' stroke='%23f1e2cd' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") 50% 100%/100% 140px no-repeat,linear-gradient(180deg,#fcf4ec 0%,#f7e6d9 100%)}
+  .p-biblioteca .panel-intro{padding-bottom:142px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 170'%3E%3Cg transform='rotate(-16 84 180)'%3E%3Crect x='30' y='50' width='88' height='126' rx='5' fill='%232a0e05' fill-opacity='.45' transform='translate(4 5)'/%3E%3Crect x='30' y='50' width='88' height='126' rx='5' fill='%23d9d2ee'/%3E%3Crect x='30' y='50' width='7' height='126' rx='3' fill='%232f2c63' fill-opacity='.22'/%3E%3Ccircle cx='77' cy='96' r='17' fill='none' stroke='%232f2c63' stroke-width='2'/%3E%3Ccircle cx='77' cy='96' r='7' fill='%232f2c63'/%3E%3Cpath d='M53 132h48M59 142h36' stroke='%232f2c63' stroke-width='3' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='rotate(15 186 180)'%3E%3Crect x='146' y='46' width='88' height='128' rx='5' fill='%232a0e05' fill-opacity='.45' transform='translate(4 5)'/%3E%3Crect x='146' y='46' width='88' height='128' rx='5' fill='%23e6c27a'/%3E%3Crect x='146' y='46' width='7' height='128' rx='3' fill='%23431709' fill-opacity='.22'/%3E%3Cpath d='M192 76c12 12 12 30 0 44-12-14-12-32 0-44z' fill='none' stroke='%23431709' stroke-width='2.200' stroke-linejoin='round'/%3E%3Cpath d='M192 120v14M173 134h38' stroke='%23431709' stroke-width='2.600' stroke-linecap='round'/%3E%3Cpath d='M173 146h38' stroke='%23431709' stroke-opacity='.6' stroke-width='2.600' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='rotate(-1 130 180)'%3E%3Crect x='84' y='24' width='92' height='144' rx='5' fill='%232a0e05' fill-opacity='.5' transform='translate(4 6)'/%3E%3Crect x='84' y='24' width='92' height='144' rx='5' fill='%23f7f1e6'/%3E%3Crect x='84' y='24' width='7' height='144' rx='3' fill='%239c4a26' fill-opacity='.28'/%3E%3Cpath d='M109 86c0-13 9.500-22 22-22s22 9 22 22z' fill='%239c4a26'/%3E%3Cpath d='M131 86v26' stroke='%239c4a26' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M107 130h48M115 142h32' stroke='%23431709' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='121' cy='76' r='2.400' fill='%23f7f1e6'/%3E%3Ccircle cx='133' cy='72' r='2.800' fill='%23f7f1e6'/%3E%3Ccircle cx='144' cy='78' r='2.200' fill='%23f7f1e6'/%3E%3C/g%3E%3C/svg%3E") right -6px bottom -40px/246px auto no-repeat,radial-gradient(ellipse 90% 60% at 15% 0%,rgba(225,186,113,.2),rgba(225,186,113,0) 70%),linear-gradient(160deg,#6c2b15 0%,#5c2412 45%,#431709 100%)}
+  .p-biblioteca .panel-titulo{color:#fbf6ec}
+  .p-biblioteca .panel-intro>p:not(.panel-titulo){color:#ebcc92}
+}
+@media (min-width:1001px) and (max-width:1180px){
+  .panel-in.ancho{grid-template-columns:292px minmax(0,1fr);gap:20px}
+  .p-experiencia .panel-in.ancho{grid-template-columns:312px minmax(0,1fr)}
+  .panel-intro{padding:22px 18px 18px}
+  .panel-titulo{font-size:1.8rem}
+  .panel-grupos{gap:14px;padding-right:6px}
+  .p-experiencia .panel-grupos{padding-left:22px;padding-right:14px}
+  .p-terapia .panel-grupo,.p-biblioteca .panel-grupo{padding:18px 14px 10px}
+  .pd-fotos img{width:40px;height:40px}
+}
+
+/* --- móvil y tableta: emblema en cada entrada y, al abrirla, el fondo de su puerta --- */
+@media (max-width:1000px){
+  .menu-enlace,.cabecera.compacta .menu-enlace{justify-content:flex-start;gap:14px;min-height:72px}
+  .menu-enlace::before{content:"";flex:none;width:44px;height:44px;border-radius:14px;background-color:var(--arena);background-position:center;background-size:100% 100%;background-repeat:no-repeat}
+  .menu-abre svg{margin-left:auto}
+  .menu-somos .menu-enlace::before{background-image:url(img/apder-icono.webp);background-size:74% auto}
+
+  .panel{padding:0 0 22px}
+  .panel-in.ancho{max-width:none;padding:14px;border-radius:22px;background:var(--p-t)}
+  .panel-intro .panel-titulo,.panel-intro>p:not(.panel-titulo){display:none}
+  .panel-atajos{margin-bottom:12px}
+  .panel-destacado{margin-bottom:16px}
+  .panel-grupos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+  .panel-grupo a{min-height:46px}
+  .panel-grupo a:hover{background:rgba(255,255,255,.6)}
+
+  .p-medicinas .panel-in.ancho{border:1px solid #ecdcc4;background-color:#fbf5ea;background-image:linear-gradient(rgba(156,74,38,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(156,74,38,.075) 1px,transparent 1px);background-size:22px 22px;background-position:-1px -1px}
+  .p-medicinas .panel-grupos{grid-template-columns:1fr;gap:14px}
+  .p-medicinas .panel-grupo ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:10px}
+  .p-medicinas .panel-grupo a:hover{background:rgba(255,255,255,.7)}
+
+  /* La experiencia: el viaje, de la noche al alba */
+  .p-experiencia .panel-in.ancho{background:linear-gradient(180deg,#e7e6f4 0%,#f1ebf2 60%,#fae8d7 100%)}
+  .p-experiencia .panel-grupos{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding-top:30px;background:linear-gradient(90deg,rgba(47,44,99,.4) 50%,transparent 0) 9px 8px/8px 2px repeat-x}
+  .p-experiencia .panel-grupo{position:relative;padding-right:12px}
+  .p-experiencia .panel-grupo::before{content:"";position:absolute;left:0;top:-30px;width:18px;height:18px;border-radius:50%;background:#2f2c63;box-shadow:0 0 0 4px #e9e8f4}
+  .p-experiencia .pg-despues::before{background:#b85f2e}
+  .p-experiencia .panel-sub{font-family:var(--serif);font-weight:400;font-size:1.25rem;color:#2f2c63}
+  .p-experiencia .panel-grupo a{padding-left:0;margin-left:0}
+
+  /* Terapia y Biblioteca: el emblema, junto al título de cada grupo */
+  .p-terapia .panel-grupos,.p-biblioteca .panel-grupos{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .p-terapia .panel-sub,.p-biblioteca .panel-sub{font-family:var(--serif);font-weight:400;font-size:1.2rem;color:var(--texto)}
+  .p-terapia .panel-sub::before,.pg-libros .panel-sub::before,.pg-temas .panel-sub::before{content:"";display:block;width:38px;height:38px;margin-bottom:10px;border-radius:50%;background-color:var(--p);background-position:center;background-size:20px 20px;background-repeat:no-repeat}
+  .pg-temas .panel-sub::before{width:103px;border-radius:0;background-color:transparent;background-position:0 0;background-size:103px 38px}
+  .pg-personas{display:flex;flex-direction:column}
+  .pg-personas .panel-monos{order:-1;margin-bottom:10px}
+  .panel-monos i{width:38px;height:38px;border-color:#f6e7dc;font-size:.82rem}
+}
+@media (max-width:620px){
+  .panel-grupo a small{display:none}
+  .p-medicinas .panel-grupo ul{grid-template-columns:1fr}
+  /* La experiencia: el viaje baja en vertical */
+  .p-experiencia .panel-grupos{grid-template-columns:1fr;gap:16px;padding:4px 0 0 34px;background:linear-gradient(rgba(47,44,99,.4) 50%,transparent 0) 8px 12px/2px 8px repeat-y}
+  .p-experiencia .panel-grupo{padding-right:0}
+  .p-experiencia .panel-grupo::before{left:-34px;top:5px}
+  /* Terapia y Biblioteca: un grupo debajo de otro, con el emblema a la izquierda del título */
+  .p-terapia .panel-grupos,.p-biblioteca .panel-grupos{grid-template-columns:1fr;gap:16px}
+  .p-terapia .panel-sub,.p-biblioteca .panel-sub{display:flex;align-items:center;gap:12px;margin-bottom:4px}
+  .p-terapia .panel-sub::before,.pg-libros .panel-sub::before,.pg-temas .panel-sub::before{flex:none;margin-bottom:0}
+  .pg-personas{flex-direction:row;flex-wrap:wrap;align-items:center;gap:0 12px}
+  .pg-personas .panel-monos{margin-bottom:0}
+  .pg-personas .panel-sub{flex:1}
+  .pg-personas ul{flex-basis:100%}
+}
+@media (max-width:400px){
+  .panel-destacado{gap:11px;padding:10px 12px 10px 10px}
+  .pd-fotos img{width:38px;height:38px}
+  .pd-fotos img+img{margin-left:-15px}
+}
+@media (prefers-reduced-motion:reduce){
+  .panel-atajos a,.panel-atajos a::after,.panel-grupo a,.sim,.panel-destacado,.pd-fotos img{transition:none}
+}

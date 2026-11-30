@@ -8,7 +8,7 @@ y se puede lanzar las veces que haga falta (no cambia lo que ya está al día):
 
 - Apertura (`section.s-cabeza` → añade `s-cab-guia` y la familia, `f1`, `f2` o `f3`): cada dato de la ficha en su línea
   (`<p class="s-ficha-dato"><strong>Familia:</strong> <span>…</span></p>`) y el símbolo de la guía en la esquina
-  (SIMBOLOS, en scripts/guias/generar.py). La apertura no lleva fotos: la seña de las guías es la molécula.
+  (SIMBOLOS, en scripts/cabecera.py). La apertura no lleva fotos: la seña de las guías es la molécula.
 - Una foto dentro del texto, tras el primer párrafo de «Qué es», en las guías que la tienen (FOTOS, en generar.py).
 - «En pocas palabras» (`ul.s-claves` → añade `s-resumen`): el texto de cada punto va en un `<span>`.
 - Enlaza `docs/sustancias/guia.css`, donde están los estilos de las dos piezas.

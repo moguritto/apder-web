@@ -12,6 +12,12 @@ BIBLIOTECA, PIE_COLUMNAS) y se vuelve a lanzar. Los generadores de la
 Enciclopedia y de Quién es quién copian la cabecera de una página publicada,
 así que basta con lanzar este guion después de ellos.
 
+El menú lleva la seña de cada puerta (30-11-2026): casillas con el símbolo de cada guía
+(SIMBOLOS) en Medicinas, tres fotos en la ficha de la Enciclopedia, y una clase por grupo
+(`pg-…`) y por atajo (`at-…`) con la que docs/tierra.css pone los dibujos. Lo que es solo
+adorno va con translate="no" o por CSS: así el texto del menú no cambia y la versión
+inglesa reutiliza las mismas traducciones (ver «Menú con la seña de cada puerta» en LEEME.md).
+
 También pone, bajo la cabecera, el hilo de cada medicina (enlaces a las demás
 páginas de la misma medicina): los datos y el dibujo están en scripts/hilo.py.
 
@@ -28,7 +34,7 @@ import hilo  # noqa: E402  (scripts/hilo.py: el hilo de cada medicina)
 
 RAIZ = Path(__file__).resolve().parent.parent
 DOCS = RAIZ / "docs"
-VERSION_CSS = "20261128en"   # se cambia cuando cambia tierra.css, para que el navegador no use la copia vieja
+VERSION_CSS = "20261130a"   # se cambia cuando cambia tierra.css, para que el navegador no use la copia vieja
 
 FLECHA = ('<svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4.2 6 8l4-3.8" fill="none" '
           'stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>')
@@ -69,45 +75,57 @@ MEDICINAS = [
     ]),
 ]
 
-# --- Paneles de texto: (título del grupo, [(dirección, nombre, aclaración)]) ---
+# Símbolo de cada guía, como en una tabla de elementos: para las casillas del menú, la tabla de
+# «Todas las guías» y la esquina de cada ficha (scripts/guias/generar.py y plantilla.py lo leen de aquí).
+SIMBOLOS = {
+    "psilocibina": "Ps", "lsd": "LSD", "mescalina": "Me", "dmt": "DMT", "ayahuasca": "Ay", "5-meo-dmt": "5-MeO",
+    "mdma": "MDMA", "ketamina": "K", "ibogaina": "Ib", "2c-b": "2C-B", "4-aco-dmt": "4-AcO",
+    "amanita-muscaria": "Am", "salvia-divinorum": "Sa", "cannabis": "Ca", "kanna": "Kn", "kratom": "Kr",
+    "datura": "Da", "cacao": "Cc", "tabaco": "Tb", "microdosis": "μ",
+}
+# Fotos de la ficha de la Enciclopedia en el desplegable Medicinas (recortes de scripts/fotos_portada.py)
+FOTOS_ENCICLOPEDIA = ["menu-matamoscas", "menu-peyote", "menu-loto"]
+
+# --- Paneles de texto: (título del grupo, seña, [(dirección, nombre, aclaración)]) ---
+# La seña es la clase del grupo (pg-<seña>): con ella docs/tierra.css le pone su dibujo.
 EXPERIENCIA = [
-    ("Antes", [
+    ("Antes", "antes", [
         ("experiencia/#preparar", "Preparar", "La intención, la disposición y el entorno"),
         ("experiencia/#cuidarse", "Cuidarse", "Mezclas, análisis y compañía"),
     ]),
-    ("Durante", [
+    ("Durante", "durante", [
         ("experiencia/#acompanar", "Acompañar", "Quién acompaña y cómo hacerlo bien"),
         ("experiencia/#atravesar", "Experiencias difíciles", "Qué son y cómo atravesarlas"),
     ]),
-    ("Después", [
+    ("Después", "despues", [
         ("experiencia/#integrar", "Integrar", "Traer lo vivido a la vida"),
         ("experiencia/#profundizar", "Profundizar", "Lo transpersonal: unidad, muerte y renacimiento"),
     ]),
 ]
 TERAPIA = [
-    ("Guías de terapia", [
+    ("Guías de terapia", "guias", [
         ("terapia/", "Las ocho guías", "MDMA, psilocibina, LSD, ketamina, ayahuasca, ibogaína, mescalina y 5-MeO-DMT"),
         ("terapia/#en-comun", "Lo que tienen en común", "Preparar, acompañar e integrar"),
     ]),
-    ("Investigación", [
+    ("Investigación", "investigacion", [
         ("investigacion-terapeutica/", "Investigación terapéutica", "Qué se ha estudiado, por problema de salud"),
         ("investigacion-terapeutica/#participar", "Participar en un ensayo", "Cómo hacerlo con garantías"),
     ]),
-    ("Formación", [
+    ("Formación", "formacion", [
         ("formaciones/", "Dónde formarse", "Directorio de formaciones en el mundo"),
     ]),
 ]
 BIBLIOTECA = [
-    ("Libros", [
+    ("Libros", "libros", [
         ("biblioteca/", "Todos los libros", "Con buscador y filtros por tema, medicina e idioma"),
         ("biblioteca/?idioma=espa%C3%B1ol", "En español", "Los que se pueden leer en castellano"),
     ]),
-    ("Por tema", [
+    ("Por tema", "temas", [
         ("biblioteca/?cat=Terapia%20y%20cl%C3%ADnica", "Terapia y clínica", ""),
         ("biblioteca/?cat=Antropolog%C3%ADa%2C%20etnobot%C3%A1nica%20y%20chamanismo", "Antropología y chamanismo", ""),
         ("biblioteca/?cat=Memorias%20y%20testimonios", "Memorias y testimonios", ""),
     ]),
-    ("Personas", [
+    ("Personas", "personas", [
         ("quien-es-quien/", "Quién es quién", "Hofmann, María Sabina, Grof, Naranjo y otras personas"),
     ]),
 ]
@@ -141,6 +159,20 @@ PIE_COLUMNAS = [
         ("buscar/", "Buscar"),
     ]),
 ]
+
+
+# Adorno de un grupo (por su seña): va antes de la lista, oculto a los lectores de pantalla y sin traducir.
+# Personas: los monogramas de Quién es quién (Hofmann, María Sabina, Grof y Naranjo, los que nombra el enlace).
+ADORNOS = {
+    "personas": '<p class="panel-monos" translate="no" aria-hidden="true"><i>AH</i><i>MS</i><i>SG</i><i>CN</i></p>',
+}
+
+
+def casilla(guia):
+    """Casilla con el símbolo de una guía. Es adorno (el nombre va al lado) y no se traduce."""
+    sim = SIMBOLOS[guia]
+    largo = " l" if len(sim) > 3 else " m" if len(sim) == 3 else ""
+    return f'<i class="sim{largo}" translate="no" aria-hidden="true">{sim}</i>'
 
 
 def seccion(ruta):
@@ -201,28 +233,34 @@ class Pagina:
 
     def grupos_texto(self, grupos, pre):
         out = []
-        for i, (titulo, enlaces) in enumerate(grupos, 1):
+        for i, (titulo, sena, enlaces) in enumerate(grupos, 1):
             lis = "".join(
                 f'<li><a {self.h(d)}><span>{n}' + (f"<small>{a}</small>" if a else "") + "</span></a></li>"
                 for d, n, a in enlaces)
-            out.append(f'<div class="panel-grupo"><p class="panel-sub" id="grupo-{pre}{i}">{titulo}</p>'
-                       f'<ul aria-labelledby="grupo-{pre}{i}">{lis}</ul></div>')
+            out.append(f'<div class="panel-grupo pg-{sena}"><p class="panel-sub" id="grupo-{pre}{i}">{titulo}</p>'
+                       f'{ADORNOS.get(sena, "")}<ul aria-labelledby="grupo-{pre}{i}">{lis}</ul></div>')
         return "\n".join(out)
 
     def grupos_medicinas(self):
+        """Las guías, por familias: cada una con su casilla (el símbolo de la guía, con el color de su familia)."""
         out = []
         for i, (titulo, guias) in enumerate(MEDICINAS, 1):
             lis = "".join(
-                f'<li><a {self.h("sustancias/" + d + "/")}><img src="{self.r}sustancias/moleculas/{m}.svg" alt="" '
-                f'width="40" height="32" loading="lazy" decoding="async">{n}</a></li>' for d, m, n in guias)
-            out.append(f'<div class="panel-grupo"><p class="panel-sub" id="grupo-{i}">{titulo}</p>'
+                f'<li><a {self.h("sustancias/" + d + "/")}>{casilla(d)}{n}</a></li>' for d, m, n in guias)
+            out.append(f'<div class="panel-grupo fam-{i}"><p class="panel-sub" id="grupo-{i}">{titulo}</p>'
                        f'<ul aria-labelledby="grupo-{i}">{lis}</ul></div>')
         return "\n".join(out)
+
+    def fotos_enciclopedia(self):
+        """Las tres fotos de la ficha de la Enciclopedia: un solo elemento, para que el texto del enlace no cambie."""
+        imgs = "".join(f'<img src="{self.r}img/inicio/{f}.webp" alt="" width="144" height="144" loading="lazy" '
+                       f'decoding="async">' for f in FOTOS_ENCICLOPEDIA)
+        return f'<span class="pd-fotos" translate="no">{imgs}</span>'
 
     def panel_texto(self, clave, nombre, titulo, intro, grupos, pre, atajos=""):
         return f"""        <li class="menu-item menu-desp">
           {self.boton(clave, nombre)}
-          <div class="panel panel-aprender" id="panel-{clave}">
+          <div class="panel panel-aprender p-{clave}" id="panel-{clave}">
             <div class="ancho panel-in">
               <div class="panel-intro">
                 <p class="panel-titulo">{titulo}</p>
@@ -240,8 +278,8 @@ class Pagina:
         inicio = "./" if r == "" else r
         atajos_exp = f"""
                 <ul class="panel-atajos">
-                  <li><a {self.h("experiencia/")}>La experiencia, de principio a fin</a></li>
-                  <li><a {self.h("psiconautica/")}>Psiconáutica: efectos y sustancias</a></li>
+                  <li><a class="at-arco" {self.h("experiencia/")}>La experiencia, de principio a fin</a></li>
+                  <li><a class="at-psico" {self.h("psiconautica/")}>Psiconáutica: efectos y sustancias</a></li>
                 </ul>"""
         return f"""<header class="cabecera">
   <div class="ancho cab-fila">
@@ -250,17 +288,17 @@ class Pagina:
       <ul class="menu-lista">
         <li class="menu-item menu-desp">
           {self.boton("medicinas", "Medicinas")}
-          <div class="panel" id="panel-medicinas">
+          <div class="panel p-medicinas" id="panel-medicinas">
             <div class="ancho panel-in">
               <div class="panel-intro">
                 <p class="panel-titulo">Medicinas</p>
                 <p>Dos maneras de conocer cada una: la guía, para la práctica; la ficha de la Enciclopedia, para la planta y su historia.</p>
                 <ul class="panel-atajos">
-                  <li><a {self.h("sustancias/")}>Todas las guías</a></li>
-                  <li><a {self.h("medicinas/")}>Medicinas por familias</a></li>
-                  <li><a {self.h("sustancias/microdosis/")}>Microdosis</a></li>
+                  <li><a class="at-guias" {self.h("sustancias/")}>Todas las guías</a></li>
+                  <li><a class="at-familias" {self.h("medicinas/")}>Medicinas por familias</a></li>
+                  <li><a class="at-micro" {self.h("sustancias/microdosis/")}>Microdosis</a></li>
                 </ul>
-                <a class="panel-destacado" {self.h("enciclopedia/")}><img src="{r}img/inicio/matamoscas.webp" alt="" width="560" height="700" loading="lazy" decoding="async"><span><b>Enciclopedia de medicinas</b><small>Plantas, hongos y preparados: origen, territorio y cultura</small></span></a>
+                <a class="panel-destacado" {self.h("enciclopedia/")}>{self.fotos_enciclopedia()}<span><b>Enciclopedia de medicinas</b><small>Plantas, hongos y preparados: origen, territorio y cultura</small></span></a>
               </div>
               <div class="panel-grupos">
 {self.grupos_medicinas()}
@@ -270,7 +308,7 @@ class Pagina:
         </li>
 {self.panel_texto("experiencia", "La experiencia", "La experiencia", "Lo que pasa antes, durante y después cuenta tanto como la sustancia. Aquí, lo que ayuda a prepararla, acompañarla y cuidarla.", EXPERIENCIA, "e", atajos_exp)}
 {self.panel_texto("terapia", "Terapia", "Terapia e investigación", "Qué se sabe del uso terapéutico de estas medicinas y qué falta todavía por saber. APDER no ofrece sesiones ni terapias.", TERAPIA, "t")}
-{self.panel_texto("biblioteca", "Biblioteca", "Biblioteca", "Más de 800 libros para leer a fondo y las personas que abrieron el camino.", BIBLIOTECA, "b")}
+{self.panel_texto("biblioteca", "Biblioteca", "Biblioteca", "Más de 1.300 libros para leer a fondo y las personas que abrieron el camino.", BIBLIOTECA, "b")}
         <li class="menu-item menu-somos"><a class="menu-enlace" {self.h("#about")}>Quiénes somos</a></li>
       </ul>
       <div class="menu-pie"><a class="menu-buscar" {self.h("buscar/")}>{LUPA}<span>Buscar</span></a>{self.idioma}</div>

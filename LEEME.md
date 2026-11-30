@@ -44,10 +44,30 @@ Decisión de Mannu (21-11-2026): el nombre completo va **siempre en inglés y nu
 - Qué sección se marca: `seccion()` en el guion (Enciclopedia y Microdosis → Medicinas; `/experiencia/` y Psiconáutica → La experiencia; Formaciones e Investigación → Terapia; Quién es quién → Biblioteca).
 - El logo lleva las letras originales (`docs/img/apder-letras.webp`), no texto. El lema en inglés ya no va bajo el logo: sigue en el pie, en la portada y en el aviso legal.
 - Pie: marca, texto y contacto una sola vez, y cinco columnas de navegación (`PIE_COLUMNAS`). Conserva el ancla `#contact`.
-- Estilos: bloque «Menú por intención y pie con navegación», al final de `docs/tierra.css`. El desplegable nunca es más alto que la pantalla.
+- Estilos: bloque «Menú por intención y pie con navegación», al final de `docs/tierra.css`. El desplegable nunca es más alto que la pantalla. Desde el 30-11-2026, lo que va dentro de los desplegables está en el bloque «Menú con la seña de cada puerta» (ver el apartado siguiente).
 - **Desde el 28-11-2026, sin «Escríbenos» ni WhatsApp en la cabecera ni en el menú.** El contacto (WhatsApp, correo y teléfono) queda en el pie. En móvil y tableta (hasta 1000 px), «Buscar» y el selector de idioma van dentro del menú, en una fila al final (`.menu-pie`, con `.menu-buscar`); en la barra quedan solo el logo y «Menú». El selector de idioma está dos veces en el HTML (barra y menú, `IDIOMA` en el guion) y solo se ve uno a la vez. Sin el botón «Escríbenos», «Quiénes somos» cabe también entre 1001 y 1079 px.
 - Los generadores de la Enciclopedia y de Quién es quién copian la cabecera de una página publicada y marcan su sección; después de lanzarlos conviene lanzar `scripts/cabecera.py`.
 - Los párrafos más antiguos de este archivo que hablan del menú de cinco entradas con «Aprender» quedan como historia.
+
+## Menú con la seña de cada puerta (30-11-2026)
+
+Mannu pidió un menú más visual y bonito. Los enlaces y los textos son los mismos; cambia cómo se ven.
+
+- **Idea:** cada desplegable enseña la portada de su sección en pequeño. Es una hoja con dos partes: a la izquierda, la **lámina** de la puerta (`.panel-intro`: título, entradilla y atajos); a la derecha, los enlaces (`.panel-grupos`).
+  - **Medicinas** (`.p-medicinas`): lámina de papel cuadriculado; cada guía lleva la **casilla con su símbolo** (`.sim`: Ps, LSD, K…) y el color de su familia (`.fam-1` a `.fam-3`), como en la tabla de «Todas las guías». Ya no se cargan los 19 dibujos de moléculas. La ficha de la Enciclopedia va en verde pino con tres fotos redondas (`.pd-fotos`).
+  - **La experiencia** (`.p-experiencia`): la noche en la lámina (luna, estrellas y arco) y el alba en los enlaces, con el arco del viaje y una cuenta por momento (antes, durante y después).
+  - **Terapia** (`.p-terapia`): el paisaje de las guías de terapia en la lámina y tres tarjetas, cada una con su emblema.
+  - **Biblioteca** (`.p-biblioteca`): lámina en lacre con un abanico de cubiertas **dibujadas** (no son cubiertas de libros reales) y tres tarjetas; «Personas» lleva los monogramas de Quién es quién (`.panel-monos`: Hofmann, María Sabina, Grof y Naranjo, los que nombra el enlace).
+- **Barra:** desde 1200 px, cada entrada lleva su **emblema** (la lámina en miniatura) en lugar de la flecha; entre 1001 y 1199 px no cabe y siguen el texto y la flecha. El subrayado de la entrada abierta o de la sección actual toma el color de su puerta (los mismos de las cuentas del hilo).
+- **Móvil y tableta (hasta 1000 px):** no hay lámina. Cada entrada lleva su emblema y, al abrirla, el panel toma el fondo de su puerta. En La experiencia, el viaje es una línea con tres cuentas (en vertical hasta 620 px). Con la página bajada, las entradas ya no salen apretadas (antes medían 40 px).
+- **Dónde se toca:**
+  - Marcado: `scripts/cabecera.py`. `SIMBOLOS` (el símbolo de cada guía; antes estaba en `scripts/guias/generar.py`, que ahora lo lee de aquí), `FOTOS_ENCICLOPEDIA`, la **seña** de cada grupo (segundo dato de cada grupo en `EXPERIENCIA`, `TERAPIA` y `BIBLIOTECA`: sale como clase `pg-<seña>`), `ADORNOS` (lo que se pinta antes de la lista de un grupo) y las clases de los atajos (`at-…`). Guía nueva: su fila en `MEDICINAS` y su símbolo en `SIMBOLOS`.
+  - Estilos: bloque «Menú con la seña de cada puerta», al final de `docs/tierra.css`. Los dibujos (emblemas, arco, paisaje, abanico, iconos) son SVG escritos dentro de la hoja. La mecánica (abrir, cerrar, menú del móvil) sigue en el bloque «Cabecera y menú» y en `docs/menu.js`, que no cambia.
+  - Fotos: `docs/img/inicio/menu-*.webp` (144 px), recortes de `scripts/fotos_portada.py`, con su fila en `CREDITOS.md`.
+- **Regla para no romper la versión inglesa: el menú no gana texto.** `scripts/ingles.py` traduce el menú por tramos (cada enlace, con sus etiquetas dentro) y los busca en `traduccion/memoria.json`; si a un tramo se le añade o se le quita una etiqueta, deja de encontrarse y sale en español. Por eso lo que es solo adorno va por CSS (`::before`, fondos) o en **un** elemento con `translate="no"` puesto donde ya había uno opaco (la casilla ocupa el sitio de la imagen de la molécula; las tres fotos van dentro de un solo `<span translate="no">`), o como bloque aparte con `translate="no"` y `aria-hidden="true"` (los monogramas). Tras tocar el menú: `python3 scripts/ingles.py estado` no debe sacar la línea «Menú, pie e hilos: … segmentos» (si la saca, el menú tiene texto nuevo sin traducir).
+- **Recuento de libros:** la entradilla de Biblioteca decía «Más de 800 libros»; ahora, «Más de 1.300 libros», como la portada. Su traducción entró en la memoria adaptando la anterior (solo cambia la cifra).
+- **Versión inglesa el 30-11-2026:** en `docs/en/` solo se cambió la cabecera (y la versión de `tierra.css`) de cada página. Un `montar` completo habría traído además texto de otras secciones a medio traducir (110 páginas, entre ellas la guía de terapia con psilocibina, rehecha ese día), que no era de este trabajo. El próximo `montar` deja la misma cabecera.
+- **Peso:** al cargar una página en el ordenador, el menú pedía 20 imágenes (213 KB: las 19 moléculas y una foto de 58 KB); ahora pide 3 (13 KB). `tierra.css` pasa de 17 a 23 KB comprimida. El comprobador baja de 97.484 a 31.420 avisos (casi todos eran las imágenes sin texto alternativo del menú), sin errores.
 
 ## Hilo de cada medicina (28-11-2026)
 
@@ -104,7 +124,7 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 ## Todas las guías (rehecha el 25-11-2026)
 
 - `docs/sustancias/index.html` ya no se edita a mano: sale de `python3 scripts/guias/generar.py`.
-- Parte alta en `<div class="enc gui">` (estilos en `docs/sustancias/guias.css`, todo bajo `.gui`; de `enciclopedia.css` solo usa la rejilla y el buscador): apertura de cuaderno con buscador de guías (por nombre y por apodos) y la **tabla de símbolos** (una celda por guía, una fila por familia; `SIMBOLOS` en el guion), las 19 tarjetas por familias, el esquema «Cuánto dura cada una» y cuatro puertas. Debajo sigue el texto de siempre (`scripts/guias/texto.html`), con los estilos de lectura de `tierra.css`.
+- Parte alta en `<div class="enc gui">` (estilos en `docs/sustancias/guias.css`, todo bajo `.gui`; de `enciclopedia.css` solo usa la rejilla y el buscador): apertura de cuaderno con buscador de guías (por nombre y por apodos) y la **tabla de símbolos** (una celda por guía, una fila por familia; `SIMBOLOS`, en `scripts/cabecera.py` desde el 30-11-2026), las 19 tarjetas por familias, el esquema «Cuánto dura cada una» y cuatro puertas. Debajo sigue el texto de siempre (`scripts/guias/texto.html`), con los estilos de lectura de `tierra.css`.
 - Las familias y el orden son los del menú (`MEDICINAS`, en `scripts/cabecera.py`). Familia y duración de cada tarjeta se leen de la ficha de cada guía publicada; el esquema de duraciones usa la tabla `DURA` del guion, copiada a mano de esas fichas (si cambia una duración en una guía, hay que cambiarla ahí). El tabaco no tiene duración en su guía y no sale en el esquema.
 - Cada tarjeta lleva la molécula y su símbolo, sin fotos. Las fotos van en la franja «Las plantas, de cerca» (`FRANJA`), que enlaza a la Enciclopedia.
 
@@ -112,7 +132,7 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 
 - Las 20 guías (`docs/sustancias/<guía>/`) abren como una hoja de cuaderno, con el color de su familia: título grande, apodos, aviso y, a la derecha, la ficha con el símbolo, la molécula y los datos en líneas (familia, vía, inicio, duración). «En pocas palabras» es una sola tarjeta con la pregunta a la izquierda. Los apartados van separados por una línea fina.
 - Estilos en `docs/sustancias/guia.css` (apertura bajo `.s-cab-guia`, resumen bajo `.s-resumen`). El resto sigue en `tierra.css`.
-- Las guías se siguen escribiendo a mano. `python3 scripts/guias/plantilla.py` pone al día el marcado de esas dos piezas sin tocar el texto y se puede lanzar las veces que haga falta. Guía nueva: copiar una carpeta, cambiar el texto y lanzarlo. El símbolo de cada guía está en `SIMBOLOS` (`scripts/guias/generar.py`).
+- Las guías se siguen escribiendo a mano. `python3 scripts/guias/plantilla.py` pone al día el marcado de esas dos piezas sin tocar el texto y se puede lanzar las veces que haga falta. Guía nueva: copiar una carpeta, cambiar el texto y lanzarlo. El símbolo de cada guía está en `SIMBOLOS` (`scripts/cabecera.py` desde el 30-11-2026: el menú lo usa también en sus casillas; `scripts/guias/generar.py` y `plantilla.py` lo leen de ahí).
 
 ## Biblioteca (rehecha el 25-11-2026)
 
@@ -129,7 +149,7 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 - Orden: apertura con buscador y tres fotos en arcos; tira de seis puertas; Enciclopedia (tres fichas); Guías de medicinas (las 19, por familias); La experiencia y Terapia e investigación; Biblioteca y Quién es quién; cita; Quiénes somos (`#about`) y Hablemos (`#contacto`). Esas dos anclas se enlazan desde la cabecera de todas las páginas: no hay que cambiarlas.
 - Fotos: recortes ligeros en `docs/img/inicio/*.webp`, hechos con `python3 scripts/fotos_portada.py` (necesita `pip install pillow`) a partir de `docs/enciclopedia/img/`. Autor y licencia de cada una, en `CREDITOS.md` y en la página de créditos (la portada ya no los lleva). El arco grande (`peyote.webp`) es la imagen principal de la página: se precarga en el `<head>` y no lleva animación de opacidad.
 - Bajo la tira de seis puertas hay una línea de **extras** («Y además»: Quién es quién, Dónde formarse, Medicinas por familias y Microdosis), en pequeño y aparte, para lo que no es una de las seis secciones principales (25-11-2026). Lo nuevo que no sea principal va ahí, no como séptima puerta.
-- Recuentos escritos a mano: «19 guías» y «más de 1.300 libros» (portada y `formaciones/`). Si cambian, hay que cambiarlos ahí (antes decía 425 libros cuando la Biblioteca ya tenía 807, y «más de 800» hasta el 28-11-2026).
+- Recuentos escritos a mano: «19 guías» y «más de 1.300 libros» (portada, `formaciones/` y, desde el 30-11-2026, el desplegable Biblioteca del menú, en `scripts/cabecera.py`). Si cambian, hay que cambiarlos ahí (antes decía 425 libros cuando la Biblioteca ya tenía 807, y «más de 800» hasta el 28-11-2026). El 30-11-2026 seguía «más de 800 libros» en el cuerpo de tres páginas: la portada (apartado «Biblioteca»), Investigación terapéutica («Sigue leyendo») y La experiencia (pie del estante).
 - Los enlaces «Entrar por» de la Biblioteca usan sus filtros por dirección (`biblioteca/?idioma=español`, `biblioteca/?cat=…`).
 - La portada no regenera `docs/buscar/indice.json`: su resumen se actualiza la próxima vez que alguien lance `scripts/construir_indice.py`.
 

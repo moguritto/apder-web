@@ -2,7 +2,7 @@
 """Recortes de las fotos de la portada (docs/index.html).
 
 Parte de fotos que ya están en docs/enciclopedia/img/ (autoría y licencia en CREDITOS.md)
-y escribe versiones recortadas y ligeras en docs/img/inicio/*.webp.
+y escribe versiones recortadas y ligeras en docs/img/inicio/*.webp (las de la portada y las tres del menú).
 
 Uso (desde la raíz del repositorio):  python3 scripts/fotos_portada.py
 Necesita Pillow (pip install pillow).
@@ -29,6 +29,10 @@ RECORTES = [
     # fondos de «Buscar» y de la página no encontrada (docs/buscar/buscar.css)
     ("bosque.webp",     "ama-bosque.jpg",    (0.000, 0.300, 1.000, 0.880), 1600, 62),
     ("rio.webp",        "aya-rio.jpg",       (0.000, 0.180, 1.000, 0.900), 1600, 62),
+    # menú: las tres fotos redondas de la ficha de la Enciclopedia, en el desplegable Medicinas (scripts/cabecera.py)
+    ("menu-matamoscas.webp", "ama-joven.jpg", (0.198, 0.022, 0.802, 0.857), 144, 78),
+    ("menu-peyote.webp",     "pey-flor.jpg",  (0.179, 0.031, 0.821, 0.964), 144, 78),
+    ("menu-loto.webp",       "idx-loto.jpg",  (0.122, 0.012, 0.856, 0.990), 144, 78),
 ]
 
 

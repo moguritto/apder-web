@@ -24,7 +24,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(RAIZ / "scripts"))
-from cabecera import MEDICINAS  # noqa: E402
+from cabecera import MEDICINAS, SIMBOLOS  # noqa: E402,F401  (SIMBOLOS: el símbolo de cada guía; lo leen de aquí plantilla.py y este guion)
 
 DOCS = RAIZ / "docs"
 PAG = DOCS / "sustancias" / "index.html"
@@ -37,13 +37,8 @@ ENTRADILLAS = [
     "Plantas y hongos de acción muy distinta entre sí. Varias no son psicodélicos: cada guía explica qué es y qué cuidados pide.",
 ]
 
-# símbolo de cada guía, para la tabla de la apertura y la esquina de su ficha (como en una tabla de elementos)
-SIMBOLOS = {
-    "psilocibina": "Ps", "lsd": "LSD", "mescalina": "Me", "dmt": "DMT", "ayahuasca": "Ay", "5-meo-dmt": "5-MeO",
-    "mdma": "MDMA", "ketamina": "K", "ibogaina": "Ib", "2c-b": "2C-B", "4-aco-dmt": "4-AcO",
-    "amanita-muscaria": "Am", "salvia-divinorum": "Sa", "cannabis": "Ca", "kanna": "Kn", "kratom": "Kr",
-    "datura": "Da", "cacao": "Cc", "tabaco": "Tb", "microdosis": "μ",
-}
+# El símbolo de cada guía (tabla de la apertura y esquina de su ficha, como en una tabla de elementos) está en
+# SIMBOLOS, en scripts/cabecera.py: el menú lo usa también en sus casillas.
 # Fotos, de cuando en cuando (25-11-2026): una dentro del texto de la guía cuando la medicina es una planta, un hongo
 # o un animal, y una franja en «Todas las guías». Nunca en las tarjetas (ahí, solo molécula).
 # guía: (origen en docs/enciclopedia/img, caja x0,y0,x1,y1 en fracciones, pie de foto)
