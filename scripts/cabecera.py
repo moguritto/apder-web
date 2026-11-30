@@ -12,11 +12,12 @@ BIBLIOTECA, PIE_COLUMNAS) y se vuelve a lanzar. Los generadores de la
 Enciclopedia y de Quién es quién copian la cabecera de una página publicada,
 así que basta con lanzar este guion después de ellos.
 
-El menú lleva la seña de cada puerta (30-11-2026): casillas con el símbolo de cada guía
-(SIMBOLOS) en Medicinas, tres fotos en la ficha de la Enciclopedia, y una clase por grupo
-(`pg-…`) y por atajo (`at-…`) con la que docs/tierra.css pone los dibujos. Lo que es solo
-adorno va con translate="no" o por CSS: así el texto del menú no cambia y la versión
-inglesa reutiliza las mismas traducciones (ver «Menú con la seña de cada puerta» en LEEME.md).
+Menú del 30-11-2026 (versión sobria, tras la corrección de Mannu): cada guía con el dibujo
+de su molécula, tres fotos en la ficha de la Enciclopedia, La experiencia con solo dos
+enlaces y una clase por grupo (`pg-…`) con la que docs/tierra.css pone su icono. «Quiénes
+somos» ya no va en el menú (sigue en el pie y en la portada). Lo que es solo adorno va por
+CSS o con translate="no": así el texto del menú no cambia y la versión inglesa reutiliza
+las mismas traducciones (ver «Menú con la seña de cada puerta» en LEEME.md).
 
 También pone, bajo la cabecera, el hilo de cada medicina (enlaces a las demás
 páginas de la misma medicina): los datos y el dibujo están en scripts/hilo.py.
@@ -34,7 +35,7 @@ import hilo  # noqa: E402  (scripts/hilo.py: el hilo de cada medicina)
 
 RAIZ = Path(__file__).resolve().parent.parent
 DOCS = RAIZ / "docs"
-VERSION_CSS = "20261130a"   # se cambia cuando cambia tierra.css, para que el navegador no use la copia vieja
+VERSION_CSS = "20261130b"   # se cambia cuando cambia tierra.css, para que el navegador no use la copia vieja
 
 FLECHA = ('<svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4.2 6 8l4-3.8" fill="none" '
           'stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>')
@@ -75,8 +76,8 @@ MEDICINAS = [
     ]),
 ]
 
-# Símbolo de cada guía, como en una tabla de elementos: para las casillas del menú, la tabla de
-# «Todas las guías» y la esquina de cada ficha (scripts/guias/generar.py y plantilla.py lo leen de aquí).
+# Símbolo de cada guía, como en una tabla de elementos: para la tabla de «Todas las guías» y la esquina
+# de cada ficha (scripts/guias/generar.py y plantilla.py lo leen de aquí). El menú no lo usa: lleva la molécula.
 SIMBOLOS = {
     "psilocibina": "Ps", "lsd": "LSD", "mescalina": "Me", "dmt": "DMT", "ayahuasca": "Ay", "5-meo-dmt": "5-MeO",
     "mdma": "MDMA", "ketamina": "K", "ibogaina": "Ib", "2c-b": "2C-B", "4-aco-dmt": "4-AcO",
@@ -88,20 +89,6 @@ FOTOS_ENCICLOPEDIA = ["menu-matamoscas", "menu-peyote", "menu-loto"]
 
 # --- Paneles de texto: (título del grupo, seña, [(dirección, nombre, aclaración)]) ---
 # La seña es la clase del grupo (pg-<seña>): con ella docs/tierra.css le pone su dibujo.
-EXPERIENCIA = [
-    ("Antes", "antes", [
-        ("experiencia/#preparar", "Preparar", "La intención, la disposición y el entorno"),
-        ("experiencia/#cuidarse", "Cuidarse", "Mezclas, análisis y compañía"),
-    ]),
-    ("Durante", "durante", [
-        ("experiencia/#acompanar", "Acompañar", "Quién acompaña y cómo hacerlo bien"),
-        ("experiencia/#atravesar", "Experiencias difíciles", "Qué son y cómo atravesarlas"),
-    ]),
-    ("Después", "despues", [
-        ("experiencia/#integrar", "Integrar", "Traer lo vivido a la vida"),
-        ("experiencia/#profundizar", "Profundizar", "Lo transpersonal: unidad, muerte y renacimiento"),
-    ]),
-]
 TERAPIA = [
     ("Guías de terapia", "guias", [
         ("terapia/", "Las ocho guías", "MDMA, psilocibina, LSD, ketamina, ayahuasca, ibogaína, mescalina y 5-MeO-DMT"),
@@ -159,20 +146,6 @@ PIE_COLUMNAS = [
         ("buscar/", "Buscar"),
     ]),
 ]
-
-
-# Adorno de un grupo (por su seña): va antes de la lista, oculto a los lectores de pantalla y sin traducir.
-# Personas: los monogramas de Quién es quién (Hofmann, María Sabina, Grof y Naranjo, los que nombra el enlace).
-ADORNOS = {
-    "personas": '<p class="panel-monos" translate="no" aria-hidden="true"><i>AH</i><i>MS</i><i>SG</i><i>CN</i></p>',
-}
-
-
-def casilla(guia):
-    """Casilla con el símbolo de una guía. Es adorno (el nombre va al lado) y no se traduce."""
-    sim = SIMBOLOS[guia]
-    largo = " l" if len(sim) > 3 else " m" if len(sim) == 3 else ""
-    return f'<i class="sim{largo}" translate="no" aria-hidden="true">{sim}</i>'
 
 
 def seccion(ruta):
@@ -238,15 +211,16 @@ class Pagina:
                 f'<li><a {self.h(d)}><span>{n}' + (f"<small>{a}</small>" if a else "") + "</span></a></li>"
                 for d, n, a in enlaces)
             out.append(f'<div class="panel-grupo pg-{sena}"><p class="panel-sub" id="grupo-{pre}{i}">{titulo}</p>'
-                       f'{ADORNOS.get(sena, "")}<ul aria-labelledby="grupo-{pre}{i}">{lis}</ul></div>')
+                       f'<ul aria-labelledby="grupo-{pre}{i}">{lis}</ul></div>')
         return "\n".join(out)
 
     def grupos_medicinas(self):
-        """Las guías, por familias: cada una con su casilla (el símbolo de la guía, con el color de su familia)."""
+        """Las guías, por familias: cada una con el dibujo de su molécula."""
         out = []
         for i, (titulo, guias) in enumerate(MEDICINAS, 1):
             lis = "".join(
-                f'<li><a {self.h("sustancias/" + d + "/")}>{casilla(d)}{n}</a></li>' for d, m, n in guias)
+                f'<li><a {self.h("sustancias/" + d + "/")}><img src="{self.r}sustancias/moleculas/{m}.svg" alt="" '
+                f'width="40" height="32" loading="lazy" decoding="async">{n}</a></li>' for d, m, n in guias)
             out.append(f'<div class="panel-grupo fam-{i}"><p class="panel-sub" id="grupo-{i}">{titulo}</p>'
                        f'<ul aria-labelledby="grupo-{i}">{lis}</ul></div>')
         return "\n".join(out)
@@ -258,6 +232,9 @@ class Pagina:
         return f'<span class="pd-fotos" translate="no">{imgs}</span>'
 
     def panel_texto(self, clave, nombre, titulo, intro, grupos, pre, atajos=""):
+        """Desplegable de texto. Sin grupos (La experiencia, que es una sola página), los atajos van a la derecha."""
+        derecha = self.grupos_texto(grupos, pre) if grupos else atajos.strip()
+        atajos = atajos if grupos else ""
         return f"""        <li class="menu-item menu-desp">
           {self.boton(clave, nombre)}
           <div class="panel panel-aprender p-{clave}" id="panel-{clave}">
@@ -267,7 +244,7 @@ class Pagina:
                 <p>{intro}</p>{atajos}
               </div>
               <div class="panel-grupos">
-{self.grupos_texto(grupos, pre)}
+{derecha}
               </div>
             </div>
           </div>
@@ -306,10 +283,9 @@ class Pagina:
             </div>
           </div>
         </li>
-{self.panel_texto("experiencia", "La experiencia", "La experiencia", "Lo que pasa antes, durante y después cuenta tanto como la sustancia. Aquí, lo que ayuda a prepararla, acompañarla y cuidarla.", EXPERIENCIA, "e", atajos_exp)}
+{self.panel_texto("experiencia", "La experiencia", "La experiencia", "Lo que pasa antes, durante y después cuenta tanto como la sustancia. Aquí, lo que ayuda a prepararla, acompañarla y cuidarla.", None, "e", atajos_exp)}
 {self.panel_texto("terapia", "Terapia", "Terapia e investigación", "Qué se sabe del uso terapéutico de estas medicinas y qué falta todavía por saber. APDER no ofrece sesiones ni terapias.", TERAPIA, "t")}
 {self.panel_texto("biblioteca", "Biblioteca", "Biblioteca", "Más de 1.300 libros para leer a fondo y las personas que abrieron el camino.", BIBLIOTECA, "b")}
-        <li class="menu-item menu-somos"><a class="menu-enlace" {self.h("#about")}>Quiénes somos</a></li>
       </ul>
       <div class="menu-pie"><a class="menu-buscar" {self.h("buscar/")}>{LUPA}<span>Buscar</span></a>{self.idioma}</div>
     </nav>

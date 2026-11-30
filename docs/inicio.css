@@ -140,6 +140,31 @@
 .ini .i-somos-cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:12px 40px;align-items:end;margin-bottom:34px}
 .ini .i-somos-cab h2{margin:8px 0 0;font-size:clamp(2.1rem,4cqw,3.1rem)}
 .ini .i-somos-cab>p{color:var(--suave)}
+/* Quiénes somos, ampliado (30-11-2026): presentación, cifras, tres líneas de trabajo y cómo trabajamos */
+.ini .i-somos-txt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 40px;margin-bottom:30px}
+.ini .i-somos-txt p{font-size:1.02rem;line-height:1.65}
+.ini .i-somos .i-cifras{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin:0 0 36px;padding:0;border:1px solid var(--linea);border-radius:18px;background:var(--papel,#fcf8ef)}
+.ini .i-somos .i-cifras li{margin:0;padding:18px 22px;border-left:1px solid var(--linea)}
+.ini .i-somos .i-cifras li:first-child{border-left:0}
+.ini .i-somos .i-cifras b{display:block;font-family:var(--serif);font-weight:400;font-size:2rem;line-height:1.1;color:var(--tierra-osc)}
+.ini .i-somos .i-cifras span{display:block;margin-top:4px;font-size:.88rem;line-height:1.35;color:var(--suave)}
+.ini .i-somos-sub{margin:0 0 14px;font-family:var(--sans);font-weight:700;font-size:.95rem;line-height:1.3;color:var(--texto)}
+.ini .i-raices+.i-somos-sub{margin-top:38px}
+.ini .i-somos .i-principios{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 28px;list-style:none;margin:0;padding:22px 0 0;border-top:1px solid var(--linea)}
+.ini .i-somos .i-principios li{margin:0}
+.ini .i-somos .i-principios b{display:block;margin-bottom:6px;font-size:1rem;line-height:1.3}
+.ini .i-somos .i-principios span{display:block;font-size:.93rem;line-height:1.55;color:var(--suave)}
+@media (max-width:900px){
+  .ini .i-somos-txt{grid-template-columns:minmax(0,1fr)}
+  .ini .i-somos .i-cifras,.ini .i-somos .i-principios{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ini .i-somos .i-cifras li:nth-child(3){border-left:0}
+  .ini .i-somos .i-cifras li:nth-child(n+3){border-top:1px solid var(--linea)}
+}
+@media (max-width:520px){
+  .ini .i-somos .i-principios{grid-template-columns:minmax(0,1fr)}
+  .ini .i-somos .i-cifras li{padding:14px 16px}
+  .ini .i-somos .i-cifras b{font-size:1.6rem}
+}
 .ini .i-raices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--linea)}
 .ini .i-raices>div{display:flex;flex-direction:column;align-items:flex-start;padding:26px 28px 0;border-left:1px solid var(--linea)}
 .ini .i-raices>div:first-child{padding-left:0;border-left:0}
