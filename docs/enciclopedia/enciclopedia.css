@@ -300,3 +300,6 @@
 .enc .g-lista i{font-family:var(--serif);font-size:.95rem}
 @container enc (max-width:1100px){.enc .g-lista{columns:2}}
 @container enc (max-width:620px){.enc .g-lista{columns:1}}
+.enc .g-lista .g-lib{display:block;font-size:.72rem;line-height:1.3;letter-spacing:.01em;color:var(--suave);opacity:.8;margin-top:1px}
+.enc .g-lista a{color:inherit;text-decoration:underline;text-decoration-color:var(--linea);text-underline-offset:3px}
+.enc .g-lista a:hover{text-decoration-color:currentColor}

@@ -1,5 +1,5 @@
 {
- "descripcion": "Géneros de plantas y hongos que el libro de Rätsch recoge además de las fichas de APDER: solo nombre y género, como mapa de lo que falta por documentar.",
+ "descripcion": "Plantas, hongos, animales, preparados y moléculas que citan Rätsch, Ott, Schultes y otros libros y aún no tienen ficha en APDER: nombre y libros.",
  "grupos": [
   {
    "id": "mayores",
@@ -8,91 +8,720 @@
    "items": [
     {
      "nombre": "Alstonia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Arándano",
-     "cientifico": "Vaccinium spp."
+     "cientifico": "Vaccinium spp.",
+     "libros": [
+      "Rätsch",
+      "Schultes y Hofmann",
+      "69 plantas"
+     ]
     },
     {
      "nombre": "Canela",
-     "cientifico": "Cinnamomum spp."
+     "cientifico": "Cinnamomum spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Carrizo",
-     "cientifico": "Phragmites spp."
+     "cientifico": "Phragmites spp.",
+     "libros": [
+      "Rätsch",
+      "Schultes y Hofmann",
+      "Saroya y Singh"
+     ]
     },
     {
      "nombre": "Correhuela",
-     "cientifico": "Convolvulus spp."
+     "cientifico": "Convolvulus spp.",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Saroya y Singh"
+     ]
     },
     {
      "nombre": "Corynanthe",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Stafford",
+      "69 plantas"
+     ]
     },
     {
      "nombre": "Echinops",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Eléboro blanco",
-     "cientifico": "Veratrum spp."
+     "cientifico": "Veratrum spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Enebro",
-     "cientifico": "Juniperus spp."
+     "cientifico": "Juniperus spp.",
+     "libros": [
+      "Rätsch",
+      "69 plantas"
+     ]
     },
     {
      "nombre": "Fitolaca",
-     "cientifico": "Phytolacca spp."
+     "cientifico": "Phytolacca spp.",
+     "libros": [
+      "Rätsch",
+      "Schultes y Hofmann",
+      "Saroya y Singh"
+     ]
     },
     {
      "nombre": "Galán de noche",
-     "cientifico": "Cestrum spp."
+     "cientifico": "Cestrum spp.",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann"
+     ]
     },
     {
      "nombre": "Guayabo",
-     "cientifico": "Psidium spp."
+     "cientifico": "Psidium spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Mammillaria",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann",
+      "Gottlieb",
+      "Saroya y Singh"
+     ]
     },
     {
      "nombre": "Nenúfar amarillo",
-     "cientifico": "Nuphar spp."
+     "cientifico": "Nuphar spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Perejil",
-     "cientifico": "Petroselinum spp."
+     "cientifico": "Petroselinum spp.",
+     "libros": [
+      "Rätsch",
+      "69 plantas"
+     ]
     },
     {
      "nombre": "Retama",
-     "cientifico": "Cytisus spp."
+     "cientifico": "Cytisus spp.",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann",
+      "Schultes",
+      "Gottlieb",
+      "69 plantas"
+     ]
     },
     {
      "nombre": "Rhynchosia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann",
+      "Saroya y Singh"
+     ]
     },
     {
      "nombre": "Saguaro",
-     "cientifico": "Carnegiea gigantea"
+     "cientifico": "Carnegiea gigantea",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Stafford",
+      "Saroya y Singh"
+     ]
     },
     {
      "nombre": "Sasafrás",
-     "cientifico": "Sassafras spp."
+     "cientifico": "Sassafras spp.",
+     "libros": [
+      "Rätsch",
+      "69 plantas",
+      "Saroya y Singh"
+     ]
     },
     {
      "nombre": "Solanum",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Té del Labrador",
-     "cientifico": "Ledum spp."
+     "cientifico": "Ledum spp.",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Saroya y Singh"
+     ]
     },
     {
      "nombre": "Vid",
-     "cientifico": "Vitis spp."
+     "cientifico": "Vitis spp.",
+     "libros": [
+      "Rätsch"
+     ]
+    }
+   ],
+   "unidad": "géneros"
+  },
+  {
+   "id": "cactos",
+   "titulo": "Otros cactos",
+   "texto": "Cactos que Ott recoge entre los que contienen mescalina u otras fenetilaminas, y otros que citan Gottlieb, Schultes y Hofmann o el catálogo de Saroya y Singh.",
+   "unidad": "géneros",
+   "items": [
+    {
+     "nombre": "Astrophytum",
+     "cientifico": "Astrophytum asterias",
+     "libros": [
+      "Ott",
+      "Gottlieb"
+     ]
+    },
+    {
+     "nombre": "Aztekium",
+     "cientifico": "Aztekium ritteri",
+     "libros": [
+      "Ott",
+      "Gottlieb",
+      "Saroya y Singh"
+     ]
+    },
+    {
+     "nombre": "Echinocereus",
+     "cientifico": "Echinocereus triglochidiatus",
+     "libros": [
+      "Ott",
+      "Schultes y Hofmann",
+      "Saroya y Singh"
+     ]
+    },
+    {
+     "nombre": "Gymnocalycium",
+     "cientifico": "Gymnocalycium gibbosum",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Hikuli mulato",
+     "cientifico": "Epithelantha micromeris",
+     "libros": [
+      "Ott",
+      "Schultes y Hofmann",
+      "Schultes",
+      "Gottlieb",
+      "Saroya y Singh"
+     ]
+    },
+    {
+     "nombre": "Nopal",
+     "cientifico": "Opuntia acanthocarpa, O. cylindrica",
+     "libros": [
+      "Ott",
+      "Gottlieb"
+     ]
+    },
+    {
+     "nombre": "Obregonia",
+     "cientifico": "Obregonia denegrii",
+     "libros": [
+      "Ott",
+      "Gottlieb"
+     ]
+    },
+    {
+     "nombre": "Pereskia",
+     "cientifico": "Pereskia corrugata, P. tampicana",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Pereskiopsis",
+     "cientifico": "Pereskiopsis scandens",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Polaskia",
+     "cientifico": "Polaskia chende",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Pterocereus",
+     "cientifico": "Pterocereus gaumeri",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Stenocereus",
+     "cientifico": "Stenocereus beneckei",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Stetsonia",
+     "cientifico": "Stetsonia coryne",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Strombocactus",
+     "cientifico": "Strombocactus disciformis",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Turbinicarpus",
+     "cientifico": "Turbinicarpus pseudomacrochele",
+     "libros": [
+      "Saroya y Singh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ayahuasca",
+   "titulo": "Plantas que acompañan a la ayahuasca",
+   "texto": "Aditivos de la bebida que Ott reúne en su cuadro de plantas que se añaden a la ayahuasca. Muchas se suman por su uso medicinal o simbólico, no por su efecto.",
+   "unidad": "géneros",
+   "items": [
+    {
+     "nombre": "Abuta",
+     "cientifico": "Abuta grandifolia",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Alternanthera",
+     "cientifico": "Alternanthera lehmannii",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Ayahuma",
+     "cientifico": "Couroupita guianensis",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Bellaco caspi",
+     "cientifico": "Himatanthus sucuuba",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Cabomba",
+     "cientifico": "Cabomba aquatica",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Calathea",
+     "cientifico": "Calathea veitchiana",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Callaeum",
+     "cientifico": "Callaeum antifebrile (Cabi paraensis)",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Campsiandra",
+     "cientifico": "Campsiandra laurifolia",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Capirona",
+     "cientifico": "Calycophyllum spruceanum",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Carludovica",
+     "cientifico": "Carludovica divergens",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Catahua",
+     "cientifico": "Hura crepitans",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Cavanillesia",
+     "cientifico": "Cavanillesia hylogeiton",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Cornutia",
+     "cientifico": "Cornutia odorata",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Coussapoa",
+     "cientifico": "Coussapoa tessmannii",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Gnetum",
+     "cientifico": "Gnetum nodiflorum",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Lomariopsis",
+     "cientifico": "Lomariopsis japurensis",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Lupuna",
+     "cientifico": "Ceiba pentandra",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Lygodium",
+     "cientifico": "Lygodium venustum",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Malouetia",
+     "cientifico": "Malouetia tamaquarina",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Mandevilla",
+     "cientifico": "Mandevilla scabra",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Mezia",
+     "cientifico": "Mezia includens",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Montrichardia",
+     "cientifico": "Montrichardia arborescens",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Ojé",
+     "cientifico": "Ficus insipida",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Pata de vaca",
+     "cientifico": "Bauhinia guianensis",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Phthirusa",
+     "cientifico": "Phthirusa pyrifolia",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Prestonia",
+     "cientifico": "Prestonia amazonica",
+     "libros": [
+      "Ott",
+      "Saroya y Singh"
+     ]
+    },
+    {
+     "nombre": "Rinorea",
+     "cientifico": "Rinorea viridifolia",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Rudgea",
+     "cientifico": "Rudgea retifolia",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Sabicea",
+     "cientifico": "Sabicea amazonensis",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Sclerobium",
+     "cientifico": "Sclerobium setiferum",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Tahuarí",
+     "cientifico": "Tabebuia heteropoda, T. incana",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Tangarana",
+     "cientifico": "Triplaris surinamensis",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Tornillo",
+     "cientifico": "Cedrelinga castaneiformis",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Tynanthus",
+     "cientifico": "Tynanthus panurensis",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Vitex",
+     "cientifico": "Vitex triflora",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Vouacapoua",
+     "cientifico": "Vouacapoua americana",
+     "libros": [
+      "Ott"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maestras",
+   "titulo": "Más plantas maestras amazónicas",
+   "texto": "Plantas de la dieta que describe Ross Heaven en su libro sobre la ayahuasca, con su nombre amazónico. El científico se da cuando no hay duda.",
+   "unidad": "nombres",
+   "items": [
+    {
+     "nombre": "Chiric sanango",
+     "cientifico": "Brunfelsia grandiflora",
+     "libros": [
+      "Ott",
+      "Heaven"
+     ]
+    },
+    {
+     "nombre": "Chuchuhuasi",
+     "cientifico": "Maytenus macrocarpa",
+     "libros": [
+      "Ott",
+      "Heaven"
+     ]
+    },
+    {
+     "nombre": "Chullachaqui caspi",
+     "cientifico": "",
+     "libros": [
+      "Heaven"
+     ]
+    },
+    {
+     "nombre": "Guayusa",
+     "cientifico": "Ilex guayusa",
+     "libros": [
+      "Ott",
+      "Heaven"
+     ]
+    },
+    {
+     "nombre": "Jergón sacha",
+     "cientifico": "Dracontium loretense",
+     "libros": [
+      "Heaven",
+      "Shoemaker"
+     ]
+    },
+    {
+     "nombre": "Mucura",
+     "cientifico": "Petiveria alliacea",
+     "libros": [
+      "Ott",
+      "Heaven"
+     ]
+    },
+    {
+     "nombre": "Ortega",
+     "cientifico": "",
+     "libros": [
+      "Heaven"
+     ]
+    },
+    {
+     "nombre": "Piñón colorado",
+     "cientifico": "Jatropha gossypiifolia",
+     "libros": [
+      "Heaven"
+     ]
+    },
+    {
+     "nombre": "Piri piri",
+     "cientifico": "Cyperus spp.",
+     "libros": [
+      "Heaven"
+     ]
+    },
+    {
+     "nombre": "Rosa sisa",
+     "cientifico": "Tagetes erecta",
+     "libros": [
+      "Heaven"
+     ]
+    },
+    {
+     "nombre": "Uña de gato",
+     "cientifico": "Uncaria tomentosa",
+     "libros": [
+      "Ott",
+      "Heaven",
+      "Shoemaker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "triptaminas",
+   "titulo": "Otras plantas con triptaminas",
+   "texto": "Plantas en las que se ha descrito DMT u otras triptaminas y que recogen Ott (en «Ayahuasca Analogues») y el catálogo de Saroya y Singh.",
+   "unidad": "géneros",
+   "items": [
+    {
+     "nombre": "Albizia",
+     "cientifico": "Albizia inundata",
+     "libros": [
+      "Saroya y Singh"
+     ]
+    },
+    {
+     "nombre": "Delosperma",
+     "cientifico": "Delosperma cooperi",
+     "libros": [
+      "Saroya y Singh"
+     ]
+    },
+    {
+     "nombre": "Desmodium",
+     "cientifico": "Desmodium gangeticum, D. pulchellum",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Horsfieldia",
+     "cientifico": "Horsfieldia superba",
+     "libros": [
+      "Saroya y Singh"
+     ]
+    },
+    {
+     "nombre": "Jaborandi",
+     "cientifico": "Pilocarpus organensis",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Petalostylis",
+     "cientifico": "Petalostylis cassioides",
+     "libros": [
+      "Saroya y Singh"
+     ]
     }
    ]
   },
@@ -103,465 +732,893 @@
    "items": [
     {
      "nombre": "Adelfa amarilla",
-     "cientifico": "Thevetia spp."
+     "cientifico": "Thevetia spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Aguacate",
-     "cientifico": "Persea spp."
+     "cientifico": "Persea spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Ailanto",
-     "cientifico": "Ailanthus spp."
+     "cientifico": "Ailanthus spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Ají",
-     "cientifico": "Capsicum spp."
+     "cientifico": "Capsicum spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Albahaca",
-     "cientifico": "Ocimum spp."
+     "cientifico": "Ocimum spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Alchornea",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Alquequenje",
-     "cientifico": "Physalis spp."
+     "cientifico": "Physalis spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Altramuz",
-     "cientifico": "Lupinus spp."
+     "cientifico": "Lupinus spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Amaranto",
-     "cientifico": "Amaranthus spp."
+     "cientifico": "Amaranthus spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Anarmita",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Archontophoenix",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Armatocereus",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Atherosperma",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Azucena de mar",
-     "cientifico": "Pancratium spp."
+     "cientifico": "Pancratium spp.",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann",
+      "Schultes"
+     ]
     },
     {
      "nombre": "Benthamia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Bernoullia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
-     "nombre": "Berro",
-     "cientifico": "Cardamine spp."
+     "nombre": "Cardamine",
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Boophone",
-     "cientifico": "Boophane spp."
+     "cientifico": "Boophane spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Brosimum",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Caesalpinia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann"
+     ]
     },
     {
      "nombre": "Carissa",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Saroya y Singh"
+     ]
     },
     {
      "nombre": "Castanopsis",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
-     "nombre": "Castaño mexicano",
-     "cientifico": "Ungnadia spp."
+     "nombre": "Ungnadia",
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Clavel del aire",
-     "cientifico": "Tillandsia spp."
+     "cientifico": "Tillandsia spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Clemátide",
-     "cientifico": "Clematis spp."
+     "cientifico": "Clematis spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Comandra",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Copal (Bursera)",
-     "cientifico": "Bursera spp."
+     "cientifico": "Bursera spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Cordia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Cordyline",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Coriaria",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann",
+      "Schultes",
+      "69 plantas",
+      "Saroya y Singh"
+     ]
     },
     {
      "nombre": "Crotalaria",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Cymbopetalum",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Dictyoloma",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Dictyonema",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Dimorphandra",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Dondiego de noche",
-     "cientifico": "Mirabilis spp."
+     "cientifico": "Mirabilis spp.",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "69 plantas"
+     ]
     },
     {
      "nombre": "Elaeophorbia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Espirea",
-     "cientifico": "Spiraea spp."
+     "cientifico": "Spiraea spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Espuela de caballero",
-     "cientifico": "Delphinium spp."
+     "cientifico": "Delphinium spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Ferraria",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Filodendro",
-     "cientifico": "Philodendron spp."
+     "cientifico": "Philodendron spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Galanga",
-     "cientifico": "Kaempferia spp."
+     "cientifico": "Kaempferia spp.",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann",
+      "Schultes",
+      "69 plantas"
+     ]
     },
     {
      "nombre": "Gaulteria",
-     "cientifico": "Gaultheria spp."
+     "cientifico": "Gaultheria spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Gloeospermum",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Goodenia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Guaco",
-     "cientifico": "Mikania spp."
+     "cientifico": "Mikania spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Helicostylis",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann"
+     ]
     },
     {
      "nombre": "Hiedra",
-     "cientifico": "Hedera spp."
+     "cientifico": "Hedera spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Hierba limón",
-     "cientifico": "Cymbopogon spp."
+     "cientifico": "Cymbopogon spp.",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann"
+     ]
     },
     {
      "nombre": "Hierba loca",
-     "cientifico": "Oxytropis spp."
+     "cientifico": "Oxytropis spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Hipomosa",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Homalomena",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann",
+      "Schultes"
+     ]
     },
     {
      "nombre": "Huperzia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Iresine",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Iryanthera",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Saroya y Singh"
+     ]
     },
     {
      "nombre": "Jatrofa",
-     "cientifico": "Jatropha spp."
+     "cientifico": "Jatropha spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Jazmín",
-     "cientifico": "Jasminum spp."
+     "cientifico": "Jasminum spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Jazmín de Carolina",
-     "cientifico": "Gelsemium spp."
+     "cientifico": "Gelsemium spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Juanulloa",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Juncia",
-     "cientifico": "Cyperus spp."
+     "cientifico": "Cyperus spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Junco",
-     "cientifico": "Scirpus spp."
+     "cientifico": "Scirpus spp.",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann"
+     ]
     },
     {
      "nombre": "Lancea",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Laurel de California",
-     "cientifico": "Umbellularia spp."
+     "cientifico": "Umbellularia spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Licopodio",
-     "cientifico": "Lycopodium spp."
+     "cientifico": "Lycopodium spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Lotus",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Greenwell"
+     ]
     },
     {
      "nombre": "Lúcuma",
-     "cientifico": "Lucuma spp."
+     "cientifico": "Lucuma spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Macropiper",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Magnolia",
-     "cientifico": "Magnolia spp."
+     "cientifico": "Magnolia spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Malva",
-     "cientifico": "Malva spp."
+     "cientifico": "Malva spp.",
+     "libros": [
+      "Rätsch",
+      "Schultes y Hofmann"
+     ]
     },
     {
      "nombre": "Marula",
-     "cientifico": "Sclerocarya spp."
+     "cientifico": "Sclerocarya spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Matayba",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Maíz",
-     "cientifico": "Zea spp."
+     "cientifico": "Zea spp.",
+     "libros": [
+      "Rätsch",
+      "Saroya y Singh"
+     ]
     },
     {
      "nombre": "Menta",
-     "cientifico": "Mentha spp."
+     "cientifico": "Mentha spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Metteniusa",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Monadenium",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Mostuea",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Neoraimondia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes",
+      "Saroya y Singh"
+     ]
     },
     {
-     "nombre": "Nuez moscada de Calabar",
-     "cientifico": "Monodora spp."
+     "nombre": "Monodora",
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Osteophloeum",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Saroya y Singh"
+     ]
     },
     {
      "nombre": "Pandano",
-     "cientifico": "Pandanus spp."
+     "cientifico": "Pandanus spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Pedilanthus",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes"
+     ]
     },
     {
      "nombre": "Peperomia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Petunia",
-     "cientifico": "Petunia spp."
+     "cientifico": "Petunia spp.",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann",
+      "Schultes",
+      "Saroya y Singh"
+     ]
     },
     {
-     "nombre": "Peucedano",
-     "cientifico": "Peucedanum spp."
+     "nombre": "Peucédano",
+     "cientifico": "Peucedanum spp.",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann"
+     ]
     },
     {
      "nombre": "Pithecellobium",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Polipodio",
-     "cientifico": "Polypodium spp."
+     "cientifico": "Polypodium spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Pontederia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Pseuderanthemum",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Queule",
-     "cientifico": "Gomortega spp."
+     "cientifico": "Gomortega spp.",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes"
+     ]
     },
     {
      "nombre": "Rambután",
-     "cientifico": "Nephelium spp."
+     "cientifico": "Nephelium spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Ranúnculo",
-     "cientifico": "Ranunculus spp."
+     "cientifico": "Ranunculus spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Sanango",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Scoparia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Securidaca",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Senecio",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Sida",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann"
+     ]
     },
     {
      "nombre": "Siempreviva",
-     "cientifico": "Helichrysum spp."
+     "cientifico": "Helichrysum spp.",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann"
+     ]
     },
     {
      "nombre": "Siempreviva marina",
-     "cientifico": "Limonium spp."
+     "cientifico": "Limonium spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Sloanea",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Stephanomeria",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Sándalo",
-     "cientifico": "Santalum spp."
+     "cientifico": "Santalum spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
-     "nombre": "Teliostachys",
-     "cientifico": "género"
+     "nombre": "Teliostachya",
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Terminalia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Thamnosma",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Trichocline",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Trichodesma",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
-     "nombre": "Tríbulo",
-     "cientifico": "Tribulus spp."
+     "nombre": "Abrojo",
+     "cientifico": "Tribulus spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Urmenetea",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Utricularia",
-     "cientifico": "Utricularia spp."
+     "cientifico": "Utricularia spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Vanda",
-     "cientifico": "Vanda spp."
+     "cientifico": "Vanda spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Vellosilla",
-     "cientifico": "Hieracium spp."
+     "cientifico": "Hieracium spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Yarumo",
-     "cientifico": "Cecropia spp."
+     "cientifico": "Cecropia spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Yuca",
-     "cientifico": "Manihot spp."
+     "cientifico": "Manihot spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Zapatito de dama",
-     "cientifico": "Cypripedium spp."
+     "cientifico": "Cypripedium spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Ñame",
-     "cientifico": "Dioscorea spp."
+     "cientifico": "Dioscorea spp.",
+     "libros": [
+      "Rätsch"
+     ]
     }
-   ]
+   ],
+   "unidad": "géneros"
   },
   {
    "id": "legal",
@@ -570,196 +1627,1502 @@
    "items": [
     {
      "nombre": "Actinidia",
-     "cientifico": "Actinidia spp."
+     "cientifico": "Actinidia spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Arisaema",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
-     "nombre": "Banano",
-     "cientifico": "Musa spp."
+     "nombre": "Plátano",
+     "cientifico": "Musa spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Borraja",
-     "cientifico": "Borago spp."
+     "cientifico": "Borago spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Cineraria",
-     "cientifico": "Cineraria spp."
+     "cientifico": "Cineraria spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Cola de caballo",
-     "cientifico": "Equisetum spp."
+     "cientifico": "Equisetum spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Digital",
-     "cientifico": "Digitalis spp."
+     "cientifico": "Digitalis spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Dioon",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Eneldo",
-     "cientifico": "Anethum spp."
+     "cientifico": "Anethum spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Escutelaria",
-     "cientifico": "Scutellaria spp."
+     "cientifico": "Scutellaria spp.",
+     "libros": [
+      "Rätsch",
+      "Greenwell"
+     ]
     },
     {
      "nombre": "Evodia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Ginseng",
-     "cientifico": "Panax spp."
+     "cientifico": "Panax spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Hinojo",
-     "cientifico": "Foeniculum spp."
+     "cientifico": "Foeniculum spp.",
+     "libros": [
+      "Rätsch",
+      "69 plantas"
+     ]
     },
     {
      "nombre": "Hortensia",
-     "cientifico": "Hydrangea spp."
+     "cientifico": "Hydrangea spp.",
+     "libros": [
+      "Rätsch",
+      "69 plantas"
+     ]
     },
     {
      "nombre": "Laurel",
-     "cientifico": "Laurus spp."
+     "cientifico": "Laurus spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Liriosma",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Manzanilla",
-     "cientifico": "Matricaria spp."
+     "cientifico": "Matricaria spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Phrygilanthus",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Podófilo",
-     "cientifico": "Podophyllum spp."
+     "cientifico": "Podophyllum spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Poligala",
-     "cientifico": "Polygala spp."
+     "cientifico": "Polygala spp.",
+     "libros": [
+      "Rätsch",
+      "69 plantas"
+     ]
     },
     {
      "nombre": "Sebastiana",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Swainsonia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Ungernia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Vinca de Madagascar",
-     "cientifico": "Catharanthus spp."
+     "cientifico": "Catharanthus spp.",
+     "libros": [
+      "Rätsch",
+      "69 plantas"
+     ]
     },
     {
      "nombre": "Zanahoria",
-     "cientifico": "Daucus spp."
+     "cientifico": "Daucus spp.",
+     "libros": [
+      "Rätsch"
+     ]
+    }
+   ],
+   "unidad": "géneros"
+  },
+  {
+   "id": "enteogenas",
+   "titulo": "Otras plantas citadas como enteógenas",
+   "texto": "Sobre todo las «especies supuestamente enteogénicas» del apéndice de Pharmacotheon, y otras que recogen Gottlieb, Schultes, el catálogo de Saroya y Singh y otros libros. Muchas son dudosas.",
+   "unidad": "géneros",
+   "items": [
+    {
+     "nombre": "Angélica china",
+     "cientifico": "Angelica sinensis",
+     "libros": [
+      "Saroya y Singh"
+     ]
+    },
+    {
+     "nombre": "Apocynum",
+     "cientifico": "Apocynum venetum",
+     "libros": [
+      "Saroya y Singh"
+     ]
+    },
+    {
+     "nombre": "Arce plateado",
+     "cientifico": "Acer saccharinum",
+     "libros": [
+      "Saroya y Singh"
+     ]
+    },
+    {
+     "nombre": "Boschniakia",
+     "cientifico": "Boschniakia rossica",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Canavalia",
+     "cientifico": "Canavalia maritima",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Cistanche",
+     "cientifico": "Cistanche deserticola",
+     "libros": [
+      "Saroya y Singh"
+     ]
+    },
+    {
+     "nombre": "Cornejo",
+     "cientifico": "Cornus stolonifera",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Fitonia",
+     "cientifico": "Fittonia albivenis",
+     "libros": [
+      "Saroya y Singh"
+     ]
+    },
+    {
+     "nombre": "Gayuba",
+     "cientifico": "Arctostaphylos uva-ursi",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Genista",
+     "cientifico": "Genista canariensis",
+     "libros": [
+      "Ott",
+      "Schultes y Hofmann",
+      "Schultes",
+      "Gottlieb"
+     ]
+    },
+    {
+     "nombre": "Guanacaste",
+     "cientifico": "Enterolobium cyclocarpum",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Hierba gatera",
+     "cientifico": "Nepeta cataria",
+     "libros": [
+      "Ott",
+      "Schultes",
+      "69 plantas"
+     ]
+    },
+    {
+     "nombre": "Hyaenanche",
+     "cientifico": "Hyaenanche globosa",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Isotoma",
+     "cientifico": "Isotoma longiflora",
+     "libros": [
+      "Ott",
+      "Schultes"
+     ]
+    },
+    {
+     "nombre": "Limonia",
+     "cientifico": "Limonia acidissima",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Lluvia de oro",
+     "cientifico": "Laburnum anagyroides",
+     "libros": [
+      "Schultes y Hofmann"
+     ]
+    },
+    {
+     "nombre": "Maro",
+     "cientifico": "Teucrium marum",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Meconopsis",
+     "cientifico": "Meconopsis horridula",
+     "libros": [
+      "Saroya y Singh"
+     ]
+    },
+    {
+     "nombre": "Myoporum",
+     "cientifico": "Myoporum deserti",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Oncidium",
+     "cientifico": "Oncidium cebolleta",
+     "libros": [
+      "Ott",
+      "Schultes y Hofmann"
+     ]
+    },
+    {
+     "nombre": "Ortiga menor",
+     "cientifico": "Urtica urens",
+     "libros": [
+      "Saroya y Singh"
+     ]
+    },
+    {
+     "nombre": "Pagamea",
+     "cientifico": "Pagamea macrophylla",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Piscidia",
+     "cientifico": "Piscidia piscipula",
+     "libros": [
+      "Greenwell"
+     ]
+    },
+    {
+     "nombre": "Retama de olor",
+     "cientifico": "Spartium junceum",
+     "libros": [
+      "Gottlieb"
+     ]
+    },
+    {
+     "nombre": "Rosa de madera",
+     "cientifico": "Merremia tuberosa",
+     "libros": [
+      "Stafford",
+      "69 plantas"
+     ]
+    },
+    {
+     "nombre": "Siler",
+     "cientifico": "Siler divaricatum",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Stictocardia",
+     "cientifico": "Stictocardia tiliifolia",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ]
+    },
+    {
+     "nombre": "Tejo",
+     "cientifico": "Taxus brevifolia",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Testulea",
+     "cientifico": "Testulea gabonensis",
+     "libros": [
+      "Saroya y Singh"
+     ]
+    },
+    {
+     "nombre": "Trébol de agua",
+     "cientifico": "Menyanthes trifoliata",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Tronadora",
+     "cientifico": "Tecoma stans",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Zanthoxylum",
+     "cientifico": "Zanthoxylum arborescens",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Zapote blanco",
+     "cientifico": "Casimiroa edulis",
+     "libros": [
+      "Ott"
+     ]
     }
    ]
   },
   {
    "id": "hongos",
    "titulo": "Hongos poco estudiados",
-   "texto": "Géneros de hongos que el libro cita como psicoactivos o posiblemente psicoactivos, sin la tradición ni la química de los psilocibios o de la matamoscas.",
+   "texto": "Géneros de hongos que los libros citan como psicoactivos o posiblemente psicoactivos, sin la tradición ni la química de los psilocibios o de la matamoscas.",
    "items": [
     {
      "nombre": "Agrocybe",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Balansia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Boleto",
-     "cientifico": "Boletus spp."
+     "cientifico": "Boletus spp.",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Schultes y Hofmann"
+     ]
+    },
+    {
+     "nombre": "Dictyophora",
+     "cientifico": "Dictyophora phalloidea",
+     "libros": [
+      "Ott"
+     ]
     },
     {
      "nombre": "Galerina",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Stafford"
+     ]
     },
     {
      "nombre": "Gerronema",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Heimiella",
-     "cientifico": "género"
-    },
-    {
-     "nombre": "Higrocibe",
-     "cientifico": "Hygrocybe spp."
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Hongo de azufre",
-     "cientifico": "Laetiporus spp."
+     "cientifico": "Laetiporus spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Hongo del abedul",
-     "cientifico": "Piptoporus spp."
+     "cientifico": "Piptoporus spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Hongo oruga",
-     "cientifico": "Cordyceps spp."
+     "cientifico": "Cordyceps spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Hygrocybe",
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Hypomyces",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Micena",
-     "cientifico": "Mycena spp."
+     "cientifico": "Mycena spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Moho Aspergillus",
-     "cientifico": "Aspergillus spp."
+     "cientifico": "Aspergillus spp.",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Naematoloma",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Gartz"
+     ]
     },
     {
      "nombre": "Panaeolina",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Pholiotina",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Polyporus",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch"
+     ]
     },
     {
      "nombre": "Psathyrella",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Rúsula",
-     "cientifico": "Russula spp."
+     "cientifico": "Russula spp.",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Scleroderma",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
     },
     {
      "nombre": "Stropharia",
-     "cientifico": "género"
+     "cientifico": "género",
+     "libros": [
+      "Rätsch",
+      "Schultes",
+      "Stafford",
+      "Gartz"
+     ]
+    },
+    {
+     "nombre": "Tricholoma",
+     "cientifico": "Tricholoma muscarium",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Trufa de ciervo",
+     "cientifico": "Elaphomyces granulatus",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
+    }
+   ],
+   "unidad": "géneros"
+  },
+  {
+   "id": "animales",
+   "titulo": "Animales",
+   "texto": "Peces «del sueño», un coral, un insecto de la miel tóxica de Nueva Zelanda y una larva amazónica que Ott recoge como supuestamente enteógenos.",
+   "unidad": "nombres",
+   "items": [
+    {
+     "nombre": "Bicho de taquara",
+     "cientifico": "Myelobia smerintha",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Gorgonia",
+     "cientifico": "Paramuricea chamaeleon",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Kyphosus",
+     "cientifico": "Kyphosus fuscus",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ]
+    },
+    {
+     "nombre": "Mújol",
+     "cientifico": "Mugil cephalus",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Mulloidichthys",
+     "cientifico": "Mulloidichthys samoensis",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Neomyxus",
+     "cientifico": "Neomyxus chaptalii",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Scolypopa",
+     "cientifico": "Scolypopa australis",
+     "libros": [
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Upeneus",
+     "cientifico": "Upeneus arge",
+     "libros": [
+      "Ott"
+     ]
     }
    ]
+  },
+  {
+   "id": "preparados",
+   "titulo": "Preparados y bebidas",
+   "texto": "Mezclas, bebidas y formas de uso que Rätsch y Ott tratan como productos psicoactivos y que aún no tienen ficha.",
+   "unidad": "nombres",
+   "items": [
+    {
+     "nombre": "Alcohol destilado",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Análogos de ayahuasca y farmahuasca",
+     "cientifico": "",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Balché",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Cerveza",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Cimora",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Enemas rituales",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Esponja soporífera",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Han-shi",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Hierbas «éxtasis»",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Kinnikinnick",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Kykeon",
+     "cientifico": "",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ]
+    },
+    {
+     "nombre": "Mezclas para fumar",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Píldoras de la alegría orientales",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Pituri",
+     "cientifico": "",
+     "libros": [
+      "Rätsch",
+      "Schultes y Hofmann"
+     ]
+    },
+    {
+     "nombre": "Sake",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Teriaca",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Vino",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sin-identificar",
+   "titulo": "Plantas aún sin identificar",
+   "texto": "Nombres de plantas mágicas de los textos antiguos, la etnografía o la literatura que Rätsch reúne y que nadie ha podido identificar con certeza.",
+   "unidad": "nombres",
+   "items": [
+    {
+     "nombre": "Achaemenis",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Aglaophotis",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Amapola",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Árbol tobo",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Cabalonga negra",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Channa",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Dionysonymphas",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Dodecatheon",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Ephemeron",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Espingo",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Gelotophyllis",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Guanguára",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Halicacabon",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Haoma",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Hestiateris",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Hippophobos",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Jénen-joni-rau",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Keu",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Macha",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Marari",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Marmaritis",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Medeaka",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Moly",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Nepenthes",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Ophiussa",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Pipiltzintzintli",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Potamaugis",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Poyomatli",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Raíz del pie del diablo",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Sakaka",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Semnios",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Shahuan peco",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Silphion",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Strychnos manikos",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Suíja",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Thalassaigle",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Theangelis",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Theombrotion",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Tila",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Woi",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moleculas",
+   "titulo": "Moléculas que citan los libros",
+   "texto": "Principios activos que Rätsch describe en su apartado de sustancias y moléculas de las que tratan Stafford y Ott. Las que tienen página en Psiconáutica enlazan a ella.",
+   "unidad": "nombres",
+   "items": [
+    {
+     "nombre": "ALD-52",
+     "cientifico": "",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ],
+     "url": "psiconautica/ald-52/"
+    },
+    {
+     "nombre": "Atropina",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Cafeína",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ],
+     "url": "psiconautica/caffeine/"
+    },
+    {
+     "nombre": "Cannabidiol (CBD)",
+     "cientifico": "",
+     "libros": [
+      "Stafford"
+     ],
+     "url": "psiconautica/cannabidiol/"
+    },
+    {
+     "nombre": "Citisina",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ],
+     "url": "psiconautica/cytisine/"
+    },
+    {
+     "nombre": "Cocaína",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ],
+     "url": "psiconautica/cocaine/"
+    },
+    {
+     "nombre": "Codeína",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ],
+     "url": "psiconautica/codeine/"
+    },
+    {
+     "nombre": "DET",
+     "cientifico": "",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ],
+     "url": "psiconautica/det/"
+    },
+    {
+     "nombre": "Diazepam",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ],
+     "url": "psiconautica/diazepam/"
+    },
+    {
+     "nombre": "DOB",
+     "cientifico": "",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ],
+     "url": "psiconautica/dob/"
+    },
+    {
+     "nombre": "DOET",
+     "cientifico": "",
+     "libros": [
+      "Stafford"
+     ]
+    },
+    {
+     "nombre": "DOI",
+     "cientifico": "",
+     "libros": [
+      "Ott"
+     ],
+     "url": "psiconautica/doi/"
+    },
+    {
+     "nombre": "DOM (STP)",
+     "cientifico": "",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ],
+     "url": "psiconautica/dom/"
+    },
+    {
+     "nombre": "DPT",
+     "cientifico": "",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ],
+     "url": "psiconautica/dpt/"
+    },
+    {
+     "nombre": "Efedrina",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ],
+     "url": "psiconautica/ephedrine/"
+    },
+    {
+     "nombre": "Elemicina",
+     "cientifico": "",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ]
+    },
+    {
+     "nombre": "Ergonovina",
+     "cientifico": "",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ]
+    },
+    {
+     "nombre": "Escalina",
+     "cientifico": "",
+     "libros": [
+      "Stafford"
+     ],
+     "url": "psiconautica/escaline/"
+    },
+    {
+     "nombre": "Escopoletina",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Estricnina",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Eugenol",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "MDA",
+     "cientifico": "",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ],
+     "url": "psiconautica/mda/"
+    },
+    {
+     "nombre": "Miristicina",
+     "cientifico": "",
+     "libros": [
+      "Rätsch",
+      "Ott",
+      "Stafford"
+     ],
+     "url": "psiconautica/myristicin/"
+    },
+    {
+     "nombre": "MLD-41",
+     "cientifico": "",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ]
+    },
+    {
+     "nombre": "MMDA",
+     "cientifico": "",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ]
+    },
+    {
+     "nombre": "Morfina",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ],
+     "url": "psiconautica/morphine/"
+    },
+    {
+     "nombre": "Nicotina",
+     "cientifico": "",
+     "libros": [
+      "Rätsch",
+      "Ott"
+     ],
+     "url": "psiconautica/nicotine/"
+    },
+    {
+     "nombre": "Papaverina",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "PCP",
+     "cientifico": "",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ],
+     "url": "psiconautica/pcp/"
+    },
+    {
+     "nombre": "PMA",
+     "cientifico": "",
+     "libros": [
+      "Stafford"
+     ],
+     "url": "psiconautica/pma/"
+    },
+    {
+     "nombre": "Proscalina",
+     "cientifico": "",
+     "libros": [
+      "Stafford"
+     ],
+     "url": "psiconautica/proscaline/"
+    },
+    {
+     "nombre": "Safrol",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Tetrahidroharmina",
+     "cientifico": "",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ]
+    },
+    {
+     "nombre": "TMA",
+     "cientifico": "",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ]
+    },
+    {
+     "nombre": "TMA-2",
+     "cientifico": "",
+     "libros": [
+      "Ott",
+      "Stafford"
+     ],
+     "url": "psiconautica/tma-2/"
+    },
+    {
+     "nombre": "Tujona",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    },
+    {
+     "nombre": "Yohimbina",
+     "cientifico": "",
+     "libros": [
+      "Rätsch"
+     ]
+    }
+   ]
+  }
+ ],
+ "libros": [
+  {
+   "ref": "Christian Rätsch, <em>The Encyclopedia of Psychoactive Plants</em>. Los géneros de sus monografías mayores y menores, «legal highs», hongos, productos, plantas sin identificar y principios activos.",
+   "biblioteca": "enciclopedia-de-las-plantas-psicoactivas-561"
+  },
+  {
+   "ref": "Jonathan Ott, <em>Pharmacotheon: drogas enteógenas, sus fuentes vegetales y su historia</em> (edición española). Sus cuadros de plantas y hongos y el apéndice de especies supuestamente enteogénicas.",
+   "biblioteca": "pharmacotheon"
+  },
+  {
+   "ref": "Jonathan Ott, <em>Ayahuasca Analogues: Pangæan Entheogens</em>.",
+   "biblioteca": "ayahuasca-analogues-pangean-entheogens-599"
+  },
+  {
+   "ref": "Richard Evans Schultes y Albert Hofmann, <em>Plantas de los dioses</em>. Su léxico de plantas y el panorama de usos.",
+   "biblioteca": "plants-of-the-gods"
+  },
+  {
+   "ref": "Richard Evans Schultes, <em>Hallucinogenic Plants</em> (Golden Guide).",
+   "biblioteca": "hallucinogenic-plants"
+  },
+  {
+   "ref": "Peter Stafford, <em>Psychedelics Encyclopedia</em>.",
+   "biblioteca": "psychedelics-encyclopedia"
+  },
+  {
+   "ref": "Adam Gottlieb, <em>Legal Highs</em>.",
+   "biblioteca": "legal-highs"
+  },
+  {
+   "ref": "Adam Gottlieb, <em>Peyote and Other Psychoactive Cacti</em>.",
+   "biblioteca": "peyote-and-other-psychoactive-cacti"
+  },
+  {
+   "ref": "<em>Plantas psicoactivas: 69 plantas con efectos</em> (Castellarte, 1997).",
+   "biblioteca": "plantas-psicoactivas-69-plantas-con-efectos-estimulantes-euforicos-calma-565"
+  },
+  {
+   "ref": "Jim Meuninck, <em>Basic Illustrated Poisonous and Psychoactive Plants</em>. Su capítulo de plantas psicoactivas."
+  },
+  {
+   "ref": "Amritpal Singh Saroya y Jaswinder Singh, <em>Psychoactive Medicinal Plants and Fungal Neurotoxins</em>. Su catálogo de plantas."
+  },
+  {
+   "ref": "Ross Heaven, <em>Ayahuasca: The Vine of Souls</em>. Su apartado sobre las plantas de la dieta."
+  },
+  {
+   "ref": "Alan Shoemaker, <em>Ayahuasca Medicine</em>. Su glosario.",
+   "biblioteca": "ayahuasca-medicine"
+  },
+  {
+   "ref": "Jim DeKorne, <em>Psychedelic Shamanism</em>.",
+   "biblioteca": "psychedelic-shamanism"
+  },
+  {
+   "ref": "ICEERS, <em>Informe técnico sobre plantas psicoactivas</em>."
+  },
+  {
+   "ref": "Jochen Gartz, <em>Magic Mushrooms Around the World</em>.",
+   "biblioteca": "magic-mushrooms-around-the-world"
+  },
+  {
+   "ref": "Paul Stamets, <em>Psilocybin Mushrooms of the World</em>. No añade géneros: todos los que trata ya están en la enciclopedia.",
+   "biblioteca": "psilocybin-mushrooms-of-the-world"
+  },
+  {
+   "ref": "Dominic Milton Trott, <em>The Drug Users Bible</em>.",
+   "biblioteca": "the-drug-users-bible"
+  },
+  {
+   "ref": "Anthony Greenwell, <em>The Top Ten Psychoactive Herbal Remedies</em>."
+  },
+  {
+   "ref": "Paula Cartwright, <em>The Psychoactive Café</em>."
+  },
+  {
+   "ref": "Mar Rey Bueno, <em>Historia de las hierbas mágicas y medicinales</em>. Sus capítulos de plantas maestras, brujería y coca.",
+   "biblioteca": "historia-de-las-hierbas-magicas-y-medicinales-606"
   }
  ]
 }
