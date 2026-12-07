@@ -21,7 +21,7 @@ Regla de las 24 horas (para no traducir lo que aún no es definitivo)
   la versión que había en git hace 24 horas (quitar o reordenar texto no cuenta como cambio;
   añadir o reescribir, sí). El menú, el pie y los hilos («interfaz
   común») se miden aparte, para que un cambio en el menú no frene todas las páginas.
-- `--todo` se salta la regla (solo si Mannu lo pide).
+- `--todo` se salta la regla (solo si la dirección lo pide).
 
 Órdenes
   python3 scripts/ingles.py estado [--json]          qué falta y qué está listo

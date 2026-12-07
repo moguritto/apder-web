@@ -1085,7 +1085,7 @@ a.idioma-en:hover,a.idioma-en:focus-visible{background:var(--arena)}
 
 /* ==========================================================================
    Menú con la seña de cada puerta (30-11-2026) · lo que va dentro de los desplegables
-   Versión sobria (corrección de Mannu del mismo día: la primera, con láminas ilustradas, casillas de letras y
+   Versión sobria (corrección de la dirección del mismo día: la primera, con láminas ilustradas, casillas de letras y
    emblemas en la barra, se pasaba de visual). Equilibrio entre visual, funcional y serio.
    Cada desplegable es una hoja con dos partes: a la izquierda, la entradilla (.panel-intro: título, texto y,
    en Medicinas, los atajos bien a la vista y la ficha de la Enciclopedia); a la derecha, los enlaces (.panel-grupos).

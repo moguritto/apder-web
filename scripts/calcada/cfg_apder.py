@@ -1,4 +1,4 @@
-# APDER: copia calcada; sin tienda, biblioteca ni donaciones (decisión de Mannu)
+# APDER: copia calcada; sin tienda, biblioteca ni donaciones (decisión de la dirección)
 DOMAIN = "apder.org"
 PAGES = {"": "", "terapia-asistida-mdma/": "terapia-asistida-mdma/", "meditacion-corazon-2026/": "meditacion-corazon-2026/", "divulgation/": "divulgation/", "protocolo-meditacion-agosto-2024/": "protocolo-meditacion-agosto-2024/"}
 REDIRECTS = {"mdma/": "terapia-asistida-mdma/", "home2/": "", "inicio/": "", "about/": "", "education/": "", "research/": "",

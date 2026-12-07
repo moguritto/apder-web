@@ -19,7 +19,7 @@ import unicodedata
 AQUI = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.normpath(os.path.join(AQUI, "..", "docs"))
 SALIDA = os.path.join(DOCS, "enciclopedia")
-HOY = "2026-11-30"
+HOY = "2026-12-07"
 
 def leer(ruta):
     with open(ruta, encoding="utf-8") as f:
@@ -279,18 +279,29 @@ def ficha(d):
 # ------------------------------------------------------------------ PORTADA
 JS_PORTADA = '''<script>
 (function(){
-  var norm=function(s){return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();};
-  var fichas=document.querySelectorAll('.e-ficha'), b=document.getElementById('busca'), tipo='todas';
-  function pinta(){var q=b?norm(b.value.trim()):'';fichas.forEach(function(c){c.hidden=!((tipo==='todas'||c.getAttribute('data-tipo')===tipo)&&(!q||norm(c.textContent).indexOf(q)>=0));});}
-  document.querySelectorAll('.e-filtros button').forEach(function(x){x.addEventListener('click',function(){tipo=x.getAttribute('data-f');document.querySelectorAll('.e-filtros button').forEach(function(y){y.classList.toggle('on',y===x);});pinta();});});
-  if(b)b.addEventListener('input',pinta);
+  var norm=function(s){return (s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();};
+  var fichas=document.querySelectorAll('.e-ficha'), minis=document.querySelectorAll('.e-mini'), mas=document.getElementById('mas-fichas'), nada=document.getElementById('sin-fichas'), b=document.getElementById('busca'), tipo='todas';
+  function pinta(){
+    var q=b?norm(b.value.trim()):'', n=0, m=0;
+    fichas.forEach(function(c){var v=(tipo==='todas'||c.getAttribute('data-tipo')===tipo)&&(!q||norm(c.textContent).indexOf(q)>=0);c.hidden=!v;if(v)n++;});
+    minis.forEach(function(c){var v=(tipo==='todas'||c.getAttribute('data-tipo')===tipo)&&(q?norm(c.textContent+' '+c.getAttribute('data-q')).indexOf(q)>=0:tipo!=='todas');c.hidden=!v;if(v)m++;});
+    if(mas){mas.hidden=!m;mas.querySelector('[data-m="tipo"]').hidden=!!q||!n;mas.querySelector('[data-m="solo"]').hidden=!!q||!!n;mas.querySelector('[data-m="busca"]').hidden=!q;}
+    if(nada){nada.hidden=!(q&&!n&&!m);var a=nada.querySelector('a');if(a&&b)a.href='../buscar/?q='+encodeURIComponent(b.value.trim());}
+  }
+  function elige(f){tipo=f;document.querySelectorAll('.e-filtros button').forEach(function(y){var on=y.getAttribute('data-f')===f;y.classList.toggle('on',on);y.setAttribute('aria-pressed',on?'true':'false');});pinta();}
+  document.querySelectorAll('.e-filtros button').forEach(function(x){x.addEventListener('click',function(){elige(x.getAttribute('data-f'));});});
+  document.querySelectorAll('.e-tipo[data-f]').forEach(function(x){x.addEventListener('click',function(){elige(x.getAttribute('data-f'));});});
+  if(b){b.addEventListener('input',pinta);b.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();var s=document.getElementById('fichas');if(s)s.scrollIntoView({behavior:'smooth',block:'start'});}});}
+  function todas(){if(b)b.value='';elige('todas');}
+  window.addEventListener('pageshow',todas);
+  todas();
 })();
 </script>
 '''
 
 def portada(L):
     pre, img = "../", "img/"
-    cuenta = {t: sum(1 for x in L["az"] if x["tipo"] == t) for t, _, _ in L["tipos"]}
+    cuenta = {t: sum(1 for x in L["az"] if x["tipo"] == t and x["slug"]) for t, _, _ in L["tipos"]}
     total = sum(1 for x in L["az"] if x["slug"])
     n_otras = sum(len(g["items"]) for g in json.loads(leer(os.path.join(AQUI, "otras.json")))["grupos"])
     n_gen = sum(len(g["items"]) for g in json.loads(leer(os.path.join(AQUI, "generos.json")))["grupos"])
@@ -304,9 +315,9 @@ def portada(L):
 <p class="e-atajos">Lo más buscado {atajos}</p></div>
 <figure class="e-orbitas"><div class="orb orb-1"><img src="{img}ama-joven.jpg" alt="Matamoscas joven, de sombrero rojo cubierto de verrugas blancas."></div><div class="orb orb-2"><img src="{img}aya-flores.jpg" alt="Flores rosadas de la liana de la ayahuasca."></div><div class="orb orb-3"><img src="{img}idx-loto.jpg" alt="Flor de loto azul."></div><span class="chispa a" aria-hidden="true">✧</span><span class="chispa b" aria-hidden="true">✧</span><figcaption>Matamoscas · flor de ayahuasca · loto azul</figcaption></figure>
 </div></section>''')
-    tiles = "".join(f'<a class="e-tipo t-{t}" href="#fichas">{ico(t)}<b>{n}</b><span>{cuenta[t]} fichas · {txt}</span></a>' for t, n, txt in L["tipos"])
+    tiles = "".join(f'<a class="e-tipo t-{t}" href="#fichas" data-f="{t}">{ico(t)}<b>{n}</b><span>{cuenta[t]} fichas · {txt}</span></a>' for t, n, txt in L["tipos"])
     h.append(f'<section class="e-sec ancho"><div class="e-cab"><div><p class="etq">Entrar por</p><h2>Seis reinos de medicinas</h2></div><p class="nota">{total} fichas. Otras {n_otras} plantas, de efecto más leve o menos estudiado, van en <a href="otras/">una página aparte</a>.</p></div><div class="e-tipos">{tiles}</div></section>')
-    filtros = '<button type="button" class="on" data-f="todas">Todas</button>' + "".join(f'<button type="button" data-f="{t}">{n}</button>' for t, n, _ in L["tipos"])
+    filtros = '<button type="button" class="on" aria-pressed="true" data-f="todas">Todas</button>' + "".join(f'<button type="button" aria-pressed="false" data-f="{t}">{n}</button>' for t, n, _ in L["tipos"])
     cards = ""
     for c in L["tarjetas"]:
         alt = f'{c["nombre"]} ({c["cientifico"]})'
@@ -321,7 +332,17 @@ def portada(L):
             cards += f'{abre}<figure><img src="{img}{c["img"]}" alt="{alt}">{tipo}<div class="sobre"><h3>{c["nombre"]}</h3><p class="lat">{c["cientifico"]}</p><p class="linea">{c["linea"]}</p></div></figure>{cierra}'
         else:
             cards += f'{abre}<figure><img src="{img}{c["img"]}" alt="{alt}" loading="lazy">{tipo}{aviso}</figure><h3>{c["nombre"]}</h3><p class="lat">{c["cientifico"]}</p><p class="linea">{c["linea"]}</p><p class="meta">{meta}</p>{cierra}'
-    h.append(f'<section class="e-sec ancho" id="fichas"><div class="e-cab"><div><p class="etq">Las fichas</p><h2>Mirar de cerca</h2></div><div class="e-filtros" role="group" aria-label="Filtrar por tipo">{filtros}</div></div><div class="e-rejilla">{cards}</div><p class="e-mas"><a href="#az">Ver las {total} fichas en orden alfabético</a></p></section>')
+    destacadas = {c["slug"] for c in L["tarjetas"] if c["slug"]}
+    todas_fichas = [json.loads(leer(r)) for r in glob.glob(os.path.join(AQUI, "fichas", "*.json"))]
+    minis = ""
+    for d in sorted(todas_fichas, key=lambda d: unicodedata.normalize("NFD", d["nombre"]).encode("ascii", "ignore").decode().lower()):
+        if d["slug"] in destacadas:
+            continue
+        q = " ".join([d.get("otros") or ""] + [v[2] for v in d["vistazo"] if v[0] in ("territorio", "activos", "pueblos")])
+        q = limpio(q).replace('"', "&quot;")
+        minis += f'<a class="e-mini t-{d["tipo"]}" data-tipo="{d["tipo"]}" data-q="{q}" href="{d["slug"]}/" hidden><b>{d["nombre"]}</b><i>{d["cientifico"]}</i></a>'
+    mas = f'<div class="e-mas-tipo" id="mas-fichas" hidden><p class="etq"><span data-m="tipo">Más fichas de este tipo</span><span data-m="solo" hidden>Fichas de este tipo</span><span data-m="busca" hidden>Fichas que coinciden</span></p><div class="e-minis">{minis}</div></div><p class="e-nada" id="sin-fichas" hidden>Ninguna ficha coincide con esa búsqueda. Prueba en el <a href="{pre}buscar/">buscador de toda la web</a>.</p>'
+    h.append(f'<section class="e-sec ancho" id="fichas"><div class="e-cab"><div><p class="etq">Las fichas</p><h2>Mirar de cerca</h2></div><div class="e-filtros" role="group" aria-label="Filtrar por tipo">{filtros}</div></div><div class="e-rejilla">{cards}</div>{mas}<p class="e-mas"><a href="#az">Ver las {total} fichas en orden alfabético</a></p></section>')
     regs = "".join(f"<li>{r}</li>" for r in L["regiones"])
     h.append(f'''<section class="e-mapa" id="mapa"><div class="ancho e-mapa-in"><div><p class="etq">De dónde vienen</p><h2>Cada una, de su territorio</h2><p>Cada medicina pertenece a un lugar y a los pueblos que la cuidan. El mapa señala el origen de veinte de ellas.</p><ul class="e-regiones">{regs}</ul></div>
 <img src="{img}mapa-mundo.svg" alt="Mapa del mundo con el lugar de origen de veinte medicinas: ayahuasca en la Amazonía, peyote en el norte de México, iboga en Gabón, matamoscas en Siberia, kava en Oceanía y otras." loading="lazy"></div></section>''')

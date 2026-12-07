@@ -31,7 +31,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.normpath(os.path.join(AQUI, "..", "..", "docs"))
 SALIDA = os.path.join(DOCS, "psiconautica")
 VERSION = "20261127a"          # cambia al tocar psiconautica.css, wiki.css o psiconautica.js
-ASPECTO = "wiki"               # «wiki»: el aspecto de PsychonautWiki (decisión de Mannu, 26-11-2026); «apder»: el rediseño propio
+ASPECTO = "wiki"               # «wiki»: el aspecto de PsychonautWiki (decisión de la dirección, 26-11-2026); «apder»: el rediseño propio
 sys.path.insert(0, AQUI)
 import wiki as WK              # conversor del wikitexto (despliega las piezas compartidas de la wiki)
 import titulos_es              # títulos en español parecidos a los de la wiki
@@ -66,9 +66,9 @@ ELABORA_SIEMPRE = re.compile(r"cultiv|extracci[oó]n|s[ií]ntesis|elaboraci[oó]
                              r"calendarios? de reducci|reducci[oó]n de emergencia", re.I)
 # Cantidades sueltas («50 mg», «3,5 g», «100 µg»): se quita la frase entera.
 CANTIDAD = re.compile(r"\d(?:\s|&nbsp;|\u00a0)*(?:mg|µg|μg|mcg|ug|ml|miligramos?|microgramos?|mililitros?|gramos?|g)\b", re.I)
-CON_LEGALIDAD = True    # Mannu (25-11-2026) quiere la situación legal; solo se quitaría la referida a terapia. --sin-legalidad la quita
+CON_LEGALIDAD = True    # La dirección (25-11-2026) quiere la situación legal; solo se quitaría la referida a terapia. --sin-legalidad la quita
 LEGAL = re.compile(r"\b(legal|legalidad|ilegal|leyes|fiscalizaci[oó]n)\b|\blegal status\b", re.I)
-# Cifras de muertes (regla de Mannu: nada que asuste; basta con dejar clara la importancia de un riesgo, y el original
+# Cifras de muertes (regla de la dirección: nada que asuste; basta con dejar clara la importancia de un riesgo, y el original
 # en inglés sigue enlazado para quien quiera profundizar): se quita la frase entera, y los apartados de «muertes notables».
 MUERTES = re.compile(r"\b\d[\d.,\u00a0 ]*\s*(?:muertes|muertos|fallecimientos|fallecidos|casos mortales|v[ií]ctimas mortales)\b|"
                      r"\b(?:murieron|fallecieron)\s+(?:al menos\s+)?\d|\bmuertes\s*\(\s*\d", re.I)
