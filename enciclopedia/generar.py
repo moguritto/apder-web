@@ -19,7 +19,7 @@ import unicodedata
 AQUI = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.normpath(os.path.join(AQUI, "..", "docs"))
 SALIDA = os.path.join(DOCS, "enciclopedia")
-HOY = "2026-12-07"
+HOY = "2026-12-08"
 
 def leer(ruta):
     with open(ruta, encoding="utf-8") as f:
@@ -280,13 +280,11 @@ def ficha(d):
 JS_PORTADA = '''<script>
 (function(){
   var norm=function(s){return (s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();};
-  var fichas=document.querySelectorAll('.e-ficha'), minis=document.querySelectorAll('.e-mini'), mas=document.getElementById('mas-fichas'), nada=document.getElementById('sin-fichas'), b=document.getElementById('busca'), tipo='todas';
+  var fichas=document.querySelectorAll('.e-ficha'), nada=document.getElementById('sin-fichas'), b=document.getElementById('busca'), tipo='todas';
   function pinta(){
-    var q=b?norm(b.value.trim()):'', n=0, m=0;
-    fichas.forEach(function(c){var v=(tipo==='todas'||c.getAttribute('data-tipo')===tipo)&&(!q||norm(c.textContent).indexOf(q)>=0);c.hidden=!v;if(v)n++;});
-    minis.forEach(function(c){var v=(tipo==='todas'||c.getAttribute('data-tipo')===tipo)&&(q?norm(c.textContent+' '+c.getAttribute('data-q')).indexOf(q)>=0:tipo!=='todas');c.hidden=!v;if(v)m++;});
-    if(mas){mas.hidden=!m;mas.querySelector('[data-m="tipo"]').hidden=!!q||!n;mas.querySelector('[data-m="solo"]').hidden=!!q||!!n;mas.querySelector('[data-m="busca"]').hidden=!q;}
-    if(nada){nada.hidden=!(q&&!n&&!m);var a=nada.querySelector('a');if(a&&b)a.href='../buscar/?q='+encodeURIComponent(b.value.trim());}
+    var q=b?norm(b.value.trim()):'', n=0;
+    fichas.forEach(function(c){var extra=c.classList.contains('e-extra');var v=(tipo==='todas'||c.getAttribute('data-tipo')===tipo)&&(q?norm(c.textContent+' '+(c.getAttribute('data-q')||'')).indexOf(q)>=0:(!extra||tipo!=='todas'));c.hidden=!v;if(v)n++;});
+    if(nada){nada.hidden=!(q&&!n);var a=nada.querySelector('a');if(a&&b)a.href='../buscar/?q='+encodeURIComponent(b.value.trim());}
   }
   function elige(f){tipo=f;document.querySelectorAll('.e-filtros button').forEach(function(y){var on=y.getAttribute('data-f')===f;y.classList.toggle('on',on);y.setAttribute('aria-pressed',on?'true':'false');});pinta();}
   document.querySelectorAll('.e-filtros button').forEach(function(x){x.addEventListener('click',function(){elige(x.getAttribute('data-f'));});});
@@ -334,14 +332,17 @@ def portada(L):
             cards += f'{abre}<figure><img src="{img}{c["img"]}" alt="{alt}" loading="lazy">{tipo}{aviso}</figure><h3>{c["nombre"]}</h3><p class="lat">{c["cientifico"]}</p><p class="linea">{c["linea"]}</p><p class="meta">{meta}</p>{cierra}'
     destacadas = {c["slug"] for c in L["tarjetas"] if c["slug"]}
     todas_fichas = [json.loads(leer(r)) for r in glob.glob(os.path.join(AQUI, "fichas", "*.json"))]
-    minis = ""
+    # Las fichas sin tarjeta destacada: ocultas con «Todas», salen con su tipo o al buscar.
+    # Sin foto, llevan la apertura verde de su propia ficha (icono del tipo en oro).
     for d in sorted(todas_fichas, key=lambda d: unicodedata.normalize("NFD", d["nombre"]).encode("ascii", "ignore").decode().lower()):
         if d["slug"] in destacadas:
             continue
-        q = " ".join([d.get("otros") or ""] + [v[2] for v in d["vistazo"] if v[0] in ("territorio", "activos", "pueblos")])
-        q = limpio(q).replace('"', "&quot;")
-        minis += f'<a class="e-mini t-{d["tipo"]}" data-tipo="{d["tipo"]}" data-q="{q}" href="{d["slug"]}/" hidden><b>{d["nombre"]}</b><i>{d["cientifico"]}</i></a>'
-    mas = f'<div class="e-mas-tipo" id="mas-fichas" hidden><p class="etq"><span data-m="tipo">Más fichas de este tipo</span><span data-m="solo" hidden>Fichas de este tipo</span><span data-m="busca" hidden>Fichas que coinciden</span></p><div class="e-minis">{minis}</div></div><p class="e-nada" id="sin-fichas" hidden>Ninguna ficha coincide con esa búsqueda. Prueba en el <a href="{pre}buscar/">buscador de toda la web</a>.</p>'
+        v = {x[0]: x[2] for x in d["vistazo"]}
+        q = limpio(" ".join([d.get("otros") or "", v.get("territorio", ""), v.get("activos", ""), v.get("pueblos", "")])).replace('"', "&quot;")
+        cards += (f'<a class="e-ficha e-extra" data-tipo="{d["tipo"]}" data-q="{q}" href="{d["slug"]}/" hidden>'
+                  f'<figure class="e-sinfoto t-{d["tipo"]}"><span class="tipo t-{d["tipo"]}">{SING[d["tipo"]]}</span>{ico(d["tipo"], "e-sf-ico")}</figure>'
+                  f'<h3>{d["nombre"]}</h3><p class="lat">{d["cientifico"]}</p><p class="linea">{limpio(v.get("que", ""))}</p><p class="meta">{limpio(v.get("territorio", ""))}</p></a>')
+    mas = '<p class="e-nada" id="sin-fichas" hidden>Ninguna ficha coincide con esa búsqueda. Prueba en el <a href="{pre}buscar/">buscador de toda la web</a>.</p>'.replace("{pre}", pre)
     h.append(f'<section class="e-sec ancho" id="fichas"><div class="e-cab"><div><p class="etq">Las fichas</p><h2>Mirar de cerca</h2></div><div class="e-filtros" role="group" aria-label="Filtrar por tipo">{filtros}</div></div><div class="e-rejilla">{cards}</div>{mas}<p class="e-mas"><a href="#az">Ver las {total} fichas en orden alfabético</a></p></section>')
     regs = "".join(f"<li>{r}</li>" for r in L["regiones"])
     h.append(f'''<section class="e-mapa" id="mapa"><div class="ancho e-mapa-in"><div><p class="etq">De dónde vienen</p><h2>Cada una, de su territorio</h2><p>Cada medicina pertenece a un lugar y a los pueblos que la cuidan. El mapa señala el origen de veinte de ellas.</p><ul class="e-regiones">{regs}</ul></div>
