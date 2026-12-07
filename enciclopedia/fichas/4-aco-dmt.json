@@ -8,7 +8,12 @@
  "descripcion": "4-AcO-DMT o psilacetina: triptamina semisintética patentada por Hofmann y Troxler; en el cuerpo se convierte en psilocina, como la psilocibina.",
  "entrada": "El 4-AcO-DMT, o psilacetina, es una triptamina semisintética emparentada con la psilocibina. Albert Hofmann y Franz Troxler la patentaron a comienzos de los años sesenta. En 2024 un estudio en ratones confirmó que el cuerpo la transforma en psilocina, como ocurre con la psilocibina.[1][2]",
  "otros": "psilacetina · O-acetilpsilocina · 4-acetoxi-DMT · «setas sintéticas» (apodo)",
- "portada": null,
+ "portada": {
+  "img": "4-aco-dmt-hero.jpg",
+  "alt": "Dibujo de la estructura química de 4-AcO-DMT.",
+  "pie": "Estructura química de 4-AcO-DMT (4-acetoxi-N,N-dimetiltriptamina (psilacetina)).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

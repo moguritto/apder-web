@@ -8,7 +8,12 @@
  "descripcion": "Mescalina: protoalcaloide fenetilamínico del peyote y de cactus del género Trichocereus, aislado en 1897 y sintetizado por Späth; agonista serotoninérgico.",
  "entrada": "La mescalina es un protoalcaloide psicodélico de la familia de las fenetilaminas, presente en el peyote y en cactus columnares como el San Pedro. Heffter la aisló en 1897 y Späth la sintetizó en 1919. Sus efectos se comparan con los del LSD y la psilocibina y actúa sobre receptores serotoninérgicos 5-HT2A.[1][2][4][7]",
  "otros": "3,4,5-trimetoxifenetilamina · TMPEA · mescalina (mescalin)",
- "portada": null,
+ "portada": {
+  "img": "mescalina-hero.jpg",
+  "alt": "Dibujo de la estructura química de Mescalina.",
+  "pie": "Estructura química de Mescalina (3,4,5-trimetoxifenetilamina).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

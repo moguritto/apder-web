@@ -8,7 +8,12 @@
  "descripcion": "Cornezuelo (Claviceps purpurea): hongo parásito del centeno de cuyos alcaloides nació el LSD; historia de ergotismo medieval y de la hipótesis de Eleusis.",
  "entrada": "Un hongo parásito que infecta cereales, sobre todo el centeno, y forma unos espolones negros en lugar del grano. Sus alcaloides provocaron el ergotismo medieval, y de su ácido lisérgico partió Albert Hofmann hasta el LSD. Es también el centro de la hipótesis que lo une al kykeon de Eleusis.[1][2][3]",
  "otros": "cornezuelo · cornezuelo del centeno · ergot · ergot of rye · Claviceps purpurea · fuego de San Antonio (ergotismo)",
- "portada": null,
+ "portada": {
+  "img": "cornezuelo-hero.jpg",
+  "alt": "Fotografía: Cornezuelo (Claviceps purpurea).",
+  "pie": "Cornezuelo (<em>Claviceps purpurea</em>).",
+  "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

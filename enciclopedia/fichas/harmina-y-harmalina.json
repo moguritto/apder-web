@@ -8,7 +8,12 @@
  "descripcion": "Harmina y harmalina: β-carbolinas de la ruda siria y de la liana de la ayahuasca; inhibidores reversibles de la MAO-A que hacen activa la DMT por vía oral.",
  "entrada": "La harmina y la harmalina son alcaloides β-carbolínicos presentes en la ruda siria y en la liana <em>Banisteriopsis caapi</em>, base de la ayahuasca. Inhiben de forma reversible la monoaminooxidasa A, lo que permite que la DMT sea activa por vía oral en la ayahuasca.[1][2][3]",
  "otros": "harmina: telepatina · banisterina · yageína · harmalina · alcaloides harmala",
- "portada": null,
+ "portada": {
+  "img": "harmina-y-harmalina-hero.jpg",
+  "alt": "Dibujo de la estructura química de Harmina y harmalina.",
+  "pie": "Estructura química de Harmina y harmalina (β-carbolinas (7-metoxi-1-metil-β-carbolina)).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

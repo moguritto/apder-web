@@ -8,7 +8,12 @@
  "descripcion": "Psilocibe azulado (Psilocybe cyanescens): hongo de sombrero ondulado que crece en astillas de madera de Europa y América; con psilocibina y psilocina.",
  "entrada": "Un hongo cuyo sombrero se ondula al madurar, de ahí el nombre inglés «wavy cap». Crece sobre astillas de madera y mantillo en parques y jardines, y azulea al tocarlo porque la psilocina se oxida. Es conocido por su potencia y se considera una especie psicodélica.[1][2][3]",
  "otros": "psilocibe azulado · wavy cap · potent psilocybe · caramel-capped psilocybe · Psilocybe cyanescens",
- "portada": null,
+ "portada": {
+  "img": "psilocibe-azulado-hero.jpg",
+  "alt": "Fotografía: Psilocibe azulado (Psilocybe cyanescens).",
+  "pie": "Psilocibe azulado (<em>Psilocybe cyanescens</em>).",
+  "cred": "Alan Rockefeller · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

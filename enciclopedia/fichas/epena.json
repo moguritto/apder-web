@@ -8,7 +8,12 @@
  "descripcion": "Epená (Virola spp.): rapé alucinógeno de la resina de árboles amazónicos, de los waika y yanomami del Orinoco y el Río Negro. Historia y química.",
  "entrada": "Un rapé que pueblos del alto Orinoco y del Río Negro, como los waika o yanomami, preparan con la resina rojiza de la corteza de árboles del género Virola. Su identificación botánica y química es una historia de campo de varias décadas.[1][2][3][5]",
  "otros": "epená · epena · nyakwana · yakee · yato · parica (en parte) · Virola theiodora · Virola elongata · Virola calophylla",
- "portada": null,
+ "portada": {
+  "img": "epena-hero.jpg",
+  "alt": "Fotografía: Epená (Virola spp.).",
+  "pie": "Epená (<em>Virola spp.</em>).",
+  "cred": "Eduardo Chacón-Madrigal · CC BY 4.0"
+ },
  "vistazo": [
   [
    "que",

@@ -8,7 +8,12 @@
  "descripcion": "Acacias (Acacia spp.): un género con casi un millar de especies australianas, algunas con DMT. Qué se sabe, qué es dudoso y por qué hay que ir despacio.",
  "entrada": "Un género enorme del que algunas especies australianas contienen DMT y otros alcaloides. Es un terreno donde abundan las afirmaciones sin fuente: conviene separar lo confirmado de lo que solo se dice.[1][2]",
  "otros": "acacias · mimosas · wattle · Acacia maidenii · Acacia phlebophylla · Acacia obtusifolia",
- "portada": null,
+ "portada": {
+  "img": "acacias-hero.jpg",
+  "alt": "Fotografía: Acacia espinosa en la reserva de Makalali, Sudáfrica.",
+  "pie": "Acacia espinosa en la reserva de Makalali, Sudáfrica.",
+  "cred": "Dietmar Rabich · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

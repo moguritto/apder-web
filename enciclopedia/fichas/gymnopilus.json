@@ -8,7 +8,12 @@
  "descripcion": "Gymnopilus (Gymnopilus junonius): gran hongo anaranjado de troncos, el «waraitake» japonés; solo algunas poblaciones contienen psilocibina.",
  "entrada": "Un hongo grande de color naranja que crece en densos racimos sobre troncos y bases de árboles. Se le conoce como «laughing gym» y en Japón como waraitake, «hongo de la risa». Algunas poblaciones contienen psilocibina y otras no, y los trabajos anteriores a 2020 podrían referirse a varias especies distintas.[1][2][3]",
  "otros": "gymnopilus · laughing gym · laughing Jim · spectacular rustgill · Gymnopilus spectabilis · waraitake · ōwaraitake",
- "portada": null,
+ "portada": {
+  "img": "gymnopilus-hero.jpg",
+  "alt": "Fotografía: Gymnopilus (Gymnopilus junonius).",
+  "pie": "Gymnopilus (<em>Gymnopilus junonius</em>).",
+  "cred": "Tony Wills · CC BY 2.5"
+ },
  "vistazo": [
   [
    "que",

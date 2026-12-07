@@ -8,7 +8,12 @@
  "descripcion": "LSA o ergina: alcaloide del grupo de la ergolina presente en semillas de convolvuláceas como el ololiuqui; su actividad psicodélica se discute.",
  "entrada": "El LSA, o ergina, es un alcaloide ergolínico que aparece en semillas de convolvuláceas como el ololiuqui (<em>Rivea corymbosa</em>), la <em>Ipomoea tricolor</em> y la <em>Argyreia nervosa</em>, y en hongos del cornezuelo. Hofmann lo aisló en 1959. Se le atribuye la actividad de esas semillas, aunque su efecto psicodélico puro se discute.[1][4][5]",
  "otros": "LSA · ergina · amida del ácido d-lisérgico · LA-111",
- "portada": null,
+ "portada": {
+  "img": "lsa-hero.jpg",
+  "alt": "Dibujo de la estructura química de LSA.",
+  "pie": "Estructura química de LSA (amida del ácido lisérgico (ergina)).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

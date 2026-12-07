@@ -8,7 +8,12 @@
  "descripcion": "Copelandia (Panaeolus cyanescens): pequeño hongo coprófilo de pastos tropicales con psilocibina y psilocina; se describe como de los más potentes de su grupo.",
  "entrada": "Un hongo pequeño y esbelto que crece sobre estiércol en pastos tropicales y subtropicales de ambos hemisferios. Contiene psilocina, serotonina y urea en todas las colecciones analizadas, y se describe como psicoactivo y potente.[1][2][3]",
  "otros": "Copelandia · Panaeolus cyanescens · Copelandia cyanescens · blue meanie · pan cyan",
- "portada": null,
+ "portada": {
+  "img": "copelandia-hero.jpg",
+  "alt": "Fotografía: Panaeolus cyanescens en cultivo.",
+  "pie": "<em>Panaeolus cyanescens</em> en cultivo.",
+  "cred": "Prankster239 · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

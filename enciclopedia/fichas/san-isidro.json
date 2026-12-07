@@ -8,7 +8,12 @@
  "descripcion": "San Isidro (Psilocybe cubensis): el hongo psicodélico más conocido y cultivado del mundo; crece sobre estiércol en los trópicos y su uso indígena es raro.",
  "entrada": "Un hongo de pie blanquecino y sombrero pardo dorado, con un ligero azuleo al tocarlo. Se considera probablemente la especie psicodélica más conocida y más usada del mundo, y debe su nombre a Cuba, aunque allí no se usaba. En México se le conoce como San Isidro, y su uso tradicional indígena parece raro y reciente.[1][2][3]",
  "otros": "San Isidro · hongo de San Ysidro · gold cap · golden top · palenque · hongo azul (Brasil) · magic mushroom",
- "portada": null,
+ "portada": {
+  "img": "san-isidro-hero.jpg",
+  "alt": "Fotografía: San Isidro (Psilocybe cubensis).",
+  "pie": "San Isidro (<em>Psilocybe cubensis</em>).",
+  "cred": "Robert van der Horst · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

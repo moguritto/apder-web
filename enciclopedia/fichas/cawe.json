@@ -8,7 +8,12 @@
  "descripcion": "Cawé (Pachycereus pecten-aboriginum): cactus columnar del oeste de México, con uso narcótico atribuido a los tarahumaras. Psicoactividad no probada.",
  "entrada": "Un cactus columnar enorme del oeste de México, de frutos cubiertos de cerdas que se usaron como peines. Se le atribuye un uso sagrado entre los tarahumaras, pero la literatura admite que no se sabe con certeza si es alucinógeno.[1][2][3]",
  "otros": "cawé · hecho · cardón hecho · chawé · wichowaka · hairbrush cactus · Indian comb",
- "portada": null,
+ "portada": {
+  "img": "cawe-hero.jpg",
+  "alt": "Fotografía: Cawé (Pachycereus pecten-aboriginum).",
+  "pie": "Cawé (<em>Pachycereus pecten-aboriginum</em>).",
+  "cred": "Sergio Niebla · CC BY-SA 2.0"
+ },
  "vistazo": [
   [
    "que",

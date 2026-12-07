@@ -8,7 +8,12 @@
  "descripcion": "Rapé (hapé): rapé de tabaco rústico y ceniza de árboles que soplan en la nariz pueblos amazónicos como los yawanawá y huni kuin; medicina y oración.",
  "entrada": "Un polvo fino de tabaco, con ceniza de árboles específicos y a veces otras plantas, que se sopla en las fosas nasales. Lo usan desde hace siglos pueblos amazónicos como los yawanawá, huni kuin y katukina. Su uso está ligado a la sanación física, a la conexión espiritual y a la limpieza energética, según esas comunidades.[1][2]",
  "otros": "rapé · hapé · rapeh · rume reshke (huni kuin) · rume poto (yawanawá) · snuff amazónico",
- "portada": null,
+ "portada": {
+  "img": "rape-hero.jpg",
+  "alt": "Fotografía: Nicotiana rustica, el tabaco de muchos rapés.",
+  "pie": "<em>Nicotiana rustica</em>, el tabaco de muchos rapés.",
+  "cred": "Kostka Martin · CC0"
+ },
  "vistazo": [
   [
    "que",

@@ -8,7 +8,12 @@
  "descripcion": "Psilocibina: triptamina de los hongos Psilocybe aislada por Hofmann en 1958; profármaco de la psilocina, agonista 5-HT2A, en ensayos clínicos avanzados.",
  "entrada": "La psilocibina es una triptamina presente en hongos del género <em>Psilocybe</em> y en otros. Hofmann la aisló en 1958. En el cuerpo se convierte en psilocina, que activa receptores serotoninérgicos 5-HT2A. Tras décadas de pausa, se estudia en depresión, ansiedad y adicciones, con ensayos de fase 3.[1][3][4][4]",
  "otros": "psilocibina · psilocina (metabolito activo) · Indocybin (nombre comercial histórico de Sandoz)",
- "portada": null,
+ "portada": {
+  "img": "psilocibina-hero.jpg",
+  "alt": "Dibujo de la estructura química de Psilocibina.",
+  "pie": "Estructura química de Psilocibina (fosfato de 4-hidroxi-N,N-dimetiltriptamina).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

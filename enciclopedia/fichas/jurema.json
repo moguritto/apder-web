@@ -8,7 +8,12 @@
  "descripcion": "Jurema (Mimosa tenuiflora): árbol del Nordeste de Brasil, sagrado en el culto de la Jurema, cuya corteza contiene DMT. Historia, rituales y química.",
  "entrada": "Un árbol o arbusto del semiárido del Nordeste de Brasil, sagrado para pueblos indígenas y religiones afroindígenas sincréticas. Sus infusiones y «vinos» rituales se asocian con experiencias místicas, y su corteza contiene DMT.[1][2][3]",
  "otros": "jurema preta · jurema · calumbí · tepezcohuite (México) · Mimosa hostilis · Acacia jurema",
- "portada": null,
+ "portada": {
+  "img": "jurema-hero.jpg",
+  "alt": "Fotografía: Jurema (Mimosa tenuiflora).",
+  "pie": "Jurema (<em>Mimosa tenuiflora</em>).",
+  "cred": "Drewpiter · CC BY 2.0"
+ },
  "vistazo": [
   [
    "que",

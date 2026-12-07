@@ -8,7 +8,12 @@
  "descripcion": "Salema (Sarpa salpa): besugo del Mediterráneo y el Atlántico, el «pez que hace soñar»; comerlo ha provocado alucinaciones de días. Su causa no está clara.",
  "entrada": "Un pez costero de rayas doradas, común en el Mediterráneo y en el Atlántico oriental, conocido también como «pez de los sueños». Algunas personas que lo han comido han sufrido alucinaciones visuales y auditivas que duraron días. Las fuentes coinciden en que su origen y los agentes responsables no están claros.[1][2][3]",
  "otros": "salema · salpa · dreamfish · salema porgy · cow bream · saupe · pez que hace soñar",
- "portada": null,
+ "portada": {
+  "img": "salema-hero.jpg",
+  "alt": "Fotografía: Salema (Sarpa salpa) en el mar, Sicilia.",
+  "pie": "Salema (<em>Sarpa salpa</em>) en el mar, Sicilia.",
+  "cred": "Diego Delso · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

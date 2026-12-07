@@ -8,7 +8,12 @@
  "descripcion": "Escopolamina: alcaloide tropánico de solanáceas que bloquea los receptores muscarínicos; fármaco contra el mareo y causa del delirio de la Datura.",
  "entrada": "La escopolamina, o hioscina, es un alcaloide tropánico de plantas solanáceas como el beleño, el estramonio o la mandrágora. Es antagonista de los receptores muscarínicos y se usa como fármaco contra el mareo y las náuseas. A dosis altas provoca delirio, no un efecto psicodélico clásico.[1][2][4]",
  "otros": "hioscina · escopolamina · «aliento del diablo» (apodo mediático)",
- "portada": null,
+ "portada": {
+  "img": "escopolamina-hero.jpg",
+  "alt": "Dibujo de la estructura química de Escopolamina.",
+  "pie": "Estructura química de Escopolamina ((–)-hioscina).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

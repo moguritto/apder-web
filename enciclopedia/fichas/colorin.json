@@ -8,7 +8,12 @@
  "descripcion": "Colorín o zompantle (Erythrina americana): árbol mexicano de flores rojas y semillas rojas, planta de mil usos, de semillas tóxicas por sus alcaloides.",
  "entrada": "Un árbol mexicano de flores rojo encendido y semillas rojas, de uso muy variado: alimento, adorno, medicina y amuleto. Sus semillas son tóxicas por sus alcaloides, y la idea de un uso visionario entre los mexicas se apoya sobre todo en divulgación.[1][4][5]",
  "otros": "colorín · zompantle · pemoche · tzompāmitl · árbol del coral · frijolillo rojo · Erythrina americana",
- "portada": null,
+ "portada": {
+  "img": "colorin-hero.jpg",
+  "alt": "Fotografía: Colorín (Erythrina americana).",
+  "pie": "Colorín (<em>Erythrina americana</em>).",
+  "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

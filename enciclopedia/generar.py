@@ -339,8 +339,11 @@ def portada(L):
             continue
         v = {x[0]: x[2] for x in d["vistazo"]}
         q = limpio(" ".join([d.get("otros") or "", v.get("territorio", ""), v.get("activos", ""), v.get("pueblos", "")])).replace('"', "&quot;")
+        tiene_t = os.path.exists(os.path.join(AQUI, "..", "docs", "enciclopedia", "img", d["slug"] + "-t.jpg"))
+        fig = (f'<figure><img src="{img}{d["slug"]}-t.jpg" alt="{d["nombre"]} ({d["cientifico"]})" loading="lazy"><span class="tipo t-{d["tipo"]}">{SING[d["tipo"]]}</span></figure>' if tiene_t
+               else f'<figure class="e-sinfoto t-{d["tipo"]}"><span class="tipo t-{d["tipo"]}">{SING[d["tipo"]]}</span>{ico(d["tipo"], "e-sf-ico")}</figure>')
         cards += (f'<a class="e-ficha e-extra" data-tipo="{d["tipo"]}" data-q="{q}" href="{d["slug"]}/" hidden>'
-                  f'<figure class="e-sinfoto t-{d["tipo"]}"><span class="tipo t-{d["tipo"]}">{SING[d["tipo"]]}</span>{ico(d["tipo"], "e-sf-ico")}</figure>'
+                  + fig +
                   f'<h3>{d["nombre"]}</h3><p class="lat">{d["cientifico"]}</p><p class="linea">{limpio(v.get("que", ""))}</p><p class="meta">{limpio(v.get("territorio", ""))}</p></a>')
     mas = '<p class="e-nada" id="sin-fichas" hidden>Ninguna ficha coincide con esa búsqueda. Prueba en el <a href="{pre}buscar/">buscador de toda la web</a>.</p>'.replace("{pre}", pre)
     h.append(f'<section class="e-sec ancho" id="fichas"><div class="e-cab"><div><p class="etq">Las fichas</p><h2>Mirar de cerca</h2></div><div class="e-filtros" role="group" aria-label="Filtrar por tipo">{filtros}</div></div><div class="e-rejilla">{cards}</div>{mas}<p class="e-mas"><a href="#az">Ver las {total} fichas en orden alfabético</a></p></section>')

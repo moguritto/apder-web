@@ -8,7 +8,12 @@
  "descripcion": "Marihuanilla (Leonurus sibiricus): labiada de Asia con nombre de «pequeña marihuana», usada en medicina china y como hierba de fumar. Historia y química.",
  "entrada": "Una hierba de la familia de la menta, nativa de China, Mongolia y Siberia y naturalizada en muchas regiones del mundo, incluida América. En América se le llama «marihuanilla» o «pequeña marihuana»; en China tiene una larga tradición medicinal.[1][2][3]",
  "otros": "marihuanilla · agripalma siberiana · honeyweed · Siberian motherwort · little marijuana · yi mu cao · Leonurus sibiricus",
- "portada": null,
+ "portada": {
+  "img": "marihuanilla-hero.jpg",
+  "alt": "Fotografía: Marihuanilla (Leonurus sibiricus).",
+  "pie": "Marihuanilla (<em>Leonurus sibiricus</em>).",
+  "cred": "Tauʻolunga · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

@@ -8,7 +8,12 @@
  "descripcion": "Ketamina: anestésico disociativo sintetizado en 1962 y reposicionado como antidepresivo de acción rápida; su isómero esketamina se aprobó en 2019.",
  "entrada": "La ketamina es un anestésico disociativo sintetizado en 1962 que bloquea los receptores NMDA del glutamato. Aprobada como anestésico en 1970, se estudia desde 2000 como antidepresivo de acción rápida; su isómero esketamina está aprobado desde 2019 para la depresión resistente.[1][2][6]",
  "otros": "ketamina · esketamina (isómero S) · arketamina (isómero R) · Spravato (nombre comercial de la esketamina)",
- "portada": null,
+ "portada": {
+  "img": "ketamina-hero.jpg",
+  "alt": "Dibujo de la estructura química de Ketamina.",
+  "pie": "Estructura química de Ketamina ((RS)-2-(2-clorofenil)-2-(metilamino)ciclohexanona).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

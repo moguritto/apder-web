@@ -8,7 +8,12 @@
  "descripcion": "Sinicuichi (Heimia salicifolia): arbusto de México a Argentina, «abridor del sol», de uso chamánico, con alcaloides quinolizidínicos. Historia y química.",
  "entrada": "Un arbusto de flores amarillas que crece desde el sur de Estados Unidos y México hasta Argentina. Pueblos de México y Centroamérica lo han usado con fines chamánicos, y se le atribuyen efectos alucinógenos y medicinales, con alcaloides propios de la familia de las litráceas.[1][2][3]",
  "otros": "sinicuichi · sini · abridor del sol · sun opener · shrubby yellowcrest · willow-leaf heimia · Heimia salicifolia",
- "portada": null,
+ "portada": {
+  "img": "sinicuichi-hero.jpg",
+  "alt": "Fotografía: Sinicuichi (Heimia salicifolia).",
+  "pie": "Sinicuichi (<em>Heimia salicifolia</em>).",
+  "cred": "Juan Carlos Fonseca Mata · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

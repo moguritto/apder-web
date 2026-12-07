@@ -8,7 +8,12 @@
  "descripcion": "Amanita pantera (Amanita pantherina): hongo de Eurasia emparentado con la muscaria, con ácido iboténico y muscimol; potencia variable y mal acotada.",
  "entrada": "Un hongo de Eurasia de la misma sección que la amanita muscaria, con la que comparte ácido iboténico y muscimol. Se le llama «panther cap» y «false blusher» por su parecido con otro hongo comestible, la amanita rojiza. Se le considera venenoso y psicoactivo a la vez.[1][2][3]",
  "otros": "amanita pantera · panther cap · panther amanita · false blusher",
- "portada": null,
+ "portada": {
+  "img": "amanita-pantera-hero.jpg",
+  "alt": "Fotografía: Amanita pantera (Amanita pantherina).",
+  "pie": "Amanita pantera (<em>Amanita pantherina</em>).",
+  "cred": "Dominio público"
+ },
  "vistazo": [
   [
    "que",

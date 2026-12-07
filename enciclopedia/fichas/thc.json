@@ -8,7 +8,12 @@
  "descripcion": "THC: principal componente psicoactivo del cannabis, aislado por Mechoulam en 1964; actúa sobre los receptores CB1 del sistema endocannabinoide.",
  "entrada": "El Δ9-tetrahidrocannabinol (THC) es el principal componente psicoactivo del cannabis. Raphael Mechoulam y su equipo lo aislaron y determinaron su estructura en 1964. Actúa sobre el receptor cannabinoide CB1, parte del sistema endocannabinoide que el propio cuerpo produce.[1][3][5][7]",
  "otros": "Δ9-THC · delta-9-tetrahidrocannabinol · dronabinol (uso farmacéutico)",
- "portada": null,
+ "portada": {
+  "img": "thc-hero.jpg",
+  "alt": "Dibujo de la estructura química de THC.",
+  "pie": "Estructura química de THC (Δ9-tetrahidrocannabinol).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

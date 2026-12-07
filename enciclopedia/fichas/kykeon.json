@@ -8,7 +8,12 @@
  "descripcion": "Kykeon: bebida griega de cebada y menta con la que culminaban los Misterios de Eleusis; la hipótesis del cornezuelo psicoactivo sigue abierta y debatida.",
  "entrada": "El kykeon («mezclar, remover» en griego) fue una bebida de la antigua Grecia de composición variable: unas versiones eran de agua y cebada, otras de vino y queso rallado. La que se tomaba en Eleusis para romper el ayuno sagrado dio pie a una hipótesis célebre: que la cebada tuviera cornezuelo y la bebida fuera psicoactiva. Es una hipótesis, no un hecho cerrado.[1][2][3]",
  "otros": "kykeon · kykeón · ciceón · la bebida de Eleusis",
- "portada": null,
+ "portada": {
+  "img": "kykeon-hero.jpg",
+  "alt": "Fotografía: Relieve votivo con tema eleusino.",
+  "pie": "Relieve votivo con tema eleusino.",
+  "cred": "Dorieo · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

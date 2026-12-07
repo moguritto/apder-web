@@ -8,7 +8,12 @@
  "descripcion": "Ibogaína: alcaloide indólico de la raíz de iboga, ligado al rito bwiti y a su uso en adicciones desde 1962; exige vigilancia cardiaca por su efecto en el QT.",
  "entrada": "La ibogaína es un alcaloide indólico de la corteza de la raíz de <em>Tabernanthe iboga</em>, arbusto de África central y occidental, usado en rituales de iniciación como el bwiti. Desde 1962 se explora para la adicción a opioides; su principal riesgo documentado es cardiaco, por alargar el intervalo QT.[1][2][3]",
  "otros": "12-metoxiibogamina · alcaloide de iboga",
- "portada": null,
+ "portada": {
+  "img": "ibogaina-hero.jpg",
+  "alt": "Dibujo de la estructura química de Ibogaína.",
+  "pie": "Estructura química de Ibogaína (12-metoxiibogamina).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

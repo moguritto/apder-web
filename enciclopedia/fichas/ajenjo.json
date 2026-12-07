@@ -8,7 +8,12 @@
  "descripcion": "Ajenjo (Artemisia absinthium): amarga hierba medicinal de Europa, base del licor absenta. Historia, tuyona, el «absentismo» y lo que se sabe hoy.",
  "entrada": "Una hierba perenne amarga, usada como medicina desde el Papiro de Ebers y famosa por dar nombre a la absenta. Su reputación de producir efectos únicos se atribuye a la tuyona, aunque la ciencia lo discute.[1][3]",
  "otros": "ajenjo · ajenjo común · wormwood · absinthe · hierba santa · artemisa amarga",
- "portada": null,
+ "portada": {
+  "img": "ajenjo-hero.jpg",
+  "alt": "Fotografía: Ajenjo (Artemisia absinthium).",
+  "pie": "Ajenjo (<em>Artemisia absinthium</em>).",
+  "cred": "Tournasol7 · CC BY 4.0"
+ },
  "vistazo": [
   [
    "que",

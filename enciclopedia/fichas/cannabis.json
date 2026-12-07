@@ -8,7 +8,12 @@
  "descripcion": "Cannabis (Cannabis sativa): hierba cultivada hace 12.000 años como fibra, alimento y medicina. Botánica, historia, THC y CBD, investigación y cuidados.",
  "entrada": "Una hierba que la humanidad cultiva desde hace unos 12.000 años, primero como fibra y alimento. Sus flores y resina contienen THC, que da el efecto psicoactivo, y CBD, que no lo da; no es un psicodélico clásico.[1][2][6]",
  "otros": "marihuana · hierba · maría · cáñamo · hachís · kifi",
- "portada": null,
+ "portada": {
+  "img": "cannabis-hero.jpg",
+  "alt": "Fotografía: Cannabis (Cannabis sativa).",
+  "pie": "Cannabis (<em>Cannabis sativa</em>).",
+  "cred": "Chmee2 · CC BY 3.0"
+ },
  "vistazo": [
   [
    "que",

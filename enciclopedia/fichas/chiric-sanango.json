@@ -8,7 +8,12 @@
  "descripcion": "Chiric sanango o chiricaspi (Brunfelsia grandiflora): pequeño árbol amazónico, aditivo del yagé y medicina de los pueblos kichwa y de otros.",
  "entrada": "Un arbusto o árbol pequeño de la selva alta, usado por pueblos amazónicos como aditivo de la ayahuasca y como medicina para la fiebre, el reumatismo y la artritis. Es una planta de la que se habla más en la etnobotánica que en la clínica.[1]",
  "otros": "chiric sanango · chiricaspi · chiri caspi · Brunfelsia grandiflora · Brunfelsia chiricaspi",
- "portada": null,
+ "portada": {
+  "img": "chiric-sanango-hero.jpg",
+  "alt": "Fotografía: Chiric sanango (Brunfelsia grandiflora).",
+  "pie": "Chiric sanango (<em>Brunfelsia grandiflora</em>).",
+  "cred": "mauroguanandi · CC BY 2.0"
+ },
  "vistazo": [
   [
    "que",

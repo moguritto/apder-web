@@ -8,7 +8,12 @@
  "descripcion": "Peyotillo (Pelecyphora aselliformis): diminuto cactus de San Luis Potosí con alcaloides de tipo peyote, entre ellos mescalina según un estudio de 1972.",
  "entrada": "Un cactus diminuto del norte de San Luis Potosí cuyos tubérculos se disponen como las escamas de una piña. En 1972 se identificaron en él alcaloides de tipo peyote, incluida la mescalina, algo que no se había descrito antes en un cactus norteamericano distinto de la <em>Lophophora</em>.[1][2]",
  "otros": "peyotillo · peyote hachón · Pelecyphora aselliformis · hatchet peyote",
- "portada": null,
+ "portada": {
+  "img": "peyotillo-hero.jpg",
+  "alt": "Fotografía: Peyotillo (Pelecyphora aselliformis).",
+  "pie": "Peyotillo (<em>Pelecyphora aselliformis</em>).",
+  "cred": "Massimo Causapruno · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

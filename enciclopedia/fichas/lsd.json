@@ -8,7 +8,12 @@
  "descripcion": "LSD: derivado semisintético del cornezuelo creado por Hofmann en 1938; potente psicodélico agonista 5-HT2A, de nuevo en investigación clínica.",
  "entrada": "El LSD es una dietilamida del ácido lisérgico sintetizada en 1938 por Albert Hofmann a partir de alcaloides del cornezuelo. Su efecto psicoactivo se descubrió en 1943. Es un potente psicodélico que actúa sobre receptores serotoninérgicos, y se investigó en psicoterapia en los años cincuenta y sesenta; hoy vuelve a estudiarse.[1][2][4]",
  "otros": "LSD-25 · ácido · Delysid (nombre comercial histórico de Sandoz)",
- "portada": null,
+ "portada": {
+  "img": "lsd-hero.jpg",
+  "alt": "Dibujo de la estructura química de LSD.",
+  "pie": "Estructura química de LSD (dietilamida del ácido lisérgico).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

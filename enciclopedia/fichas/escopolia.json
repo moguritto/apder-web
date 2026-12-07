@@ -8,7 +8,12 @@
  "descripcion": "Escopolia (Scopolia carniolica): solanácea europea de raíz rica en alcaloides tropánicos, una de las «hierbas de las brujas». Historia y química.",
  "entrada": "Una solanácea de los hayedos húmedos del sureste de Europa, venenosa por sus alcaloides tropánicos. Pertenece al grupo de las «hierbas de las brujas» europeas, junto a belladona, beleño, mandrágora y estramonio.[2][4]",
  "otros": "escopolia · belladona de Carniola · Scopolia carniolica · henbane bell · European scopolia",
- "portada": null,
+ "portada": {
+  "img": "escopolia-hero.jpg",
+  "alt": "Fotografía: Escopolia (Scopolia carniolica).",
+  "pie": "Escopolia (<em>Scopolia carniolica</em>).",
+  "cred": "Jan Eckstein · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

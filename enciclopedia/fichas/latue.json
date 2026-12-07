@@ -8,7 +8,12 @@
  "descripcion": "Latué (Latua pubiflora): «árbol de los brujos» del sur de Chile, solanácea de los machi mapuche con alcaloides tropánicos. Historia y química.",
  "entrada": "Un arbusto del sur de Chile, el único de su género, que los pueblos mapuche y huilliche emplean desde tiempos prehispánicos en rituales de medicina y religión. Es una solanácea con alcaloides tropánicos, muy tóxica.[1][2][3]",
  "otros": "latué · palo brujo · árbol de los brujos · latue-hue · Latua pubiflora · Lycioplesium pubiflorum",
- "portada": null,
+ "portada": {
+  "img": "latue-hero.jpg",
+  "alt": "Fotografía: Latué (Latua pubiflora).",
+  "pie": "Latué (<em>Latua pubiflora</em>).",
+  "cred": "Flobbadob · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

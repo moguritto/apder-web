@@ -8,7 +8,12 @@
  "descripcion": "Pituri (Duboisia hopwoodii): mezcla de hojas y ceniza que los aborígenes de Australia mascaban como estimulante, rica en nicotina. Historia.",
  "entrada": "Una mezcla de hojas y ceniza de madera que los aborígenes australianos mascaban como estimulante en gran parte del continente. Las hojas procedían de una población del arbusto <em>Duboisia hopwoodii</em> y de varias especies de tabaco nativo.[1][2]",
  "otros": "pituri · mingkulpa · pitchuri · pedgery · bedgery · Duboisia hopwoodii · tabaco nativo",
- "portada": null,
+ "portada": {
+  "img": "pituri-hero.jpg",
+  "alt": "Fotografía: Duboisia hopwoodii, la planta del pituri.",
+  "pie": "<em>Duboisia hopwoodii</em>, la planta del pituri.",
+  "cred": "Mark Marathon · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

@@ -8,7 +8,12 @@
  "descripcion": "Floripondio (Brugmansia): arbusto andino de flores en campana con alcaloides tropánicos, usado por curanderos y en limpias. Historia y química.",
  "entrada": "Arbustos de grandes flores colgantes en forma de campana, de los Andes y regiones vecinas. Contienen alcaloides tropánicos y los curanderos del Perú y del Ecuador los usan en rituales y limpias.[1][2][4]",
  "otros": "floripondio · toé · borrachero · campana · misha · maricahua · trompeta de ángel · Brugmansia suaveolens · Brugmansia aurea · Brugmansia sanguinea",
- "portada": null,
+ "portada": {
+  "img": "floripondio-hero.jpg",
+  "alt": "Fotografía: Floripondio (Brugmansia spp.).",
+  "pie": "Floripondio (<em>Brugmansia spp.</em>).",
+  "cred": "Hazem zein alabdin · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

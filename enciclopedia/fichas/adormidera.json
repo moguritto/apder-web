@@ -8,7 +8,12 @@
  "descripcion": "Adormidera: Papaver somniferum, planta del opio, domesticada en el Neolítico europeo y ligada al sueño y a lo sagrado; fuente de la morfina y la codeína.",
  "entrada": "La adormidera es la planta del opio, el látex seco de sus cápsulas. Acompaña a los pueblos de Europa desde el Neolítico y fue símbolo sagrado en el Egeo de la Edad del Bronce. De ella proceden la morfina y la codeína, todavía hoy medicamentos contra el dolor.[1][2][9]",
  "otros": "amapola del opio · opio (el látex) · Papaver somniferum · «la que trae el sueño»",
- "portada": null,
+ "portada": {
+  "img": "adormidera-hero.jpg",
+  "alt": "Fotografía: Adormidera (Papaver somniferum).",
+  "pie": "Adormidera (<em>Papaver somniferum</em>).",
+  "cred": "Louise Joly · CC BY-SA 1.0"
+ },
  "vistazo": [
   [
    "que",

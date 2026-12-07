@@ -8,7 +8,12 @@
  "descripcion": "Betel (Piper betle): la hoja trepadora en la que se envuelve la nuez de areca. Botánica, memoria ritual del paan, hidroxichavicol y cuidados.",
  "entrada": "Una enredadera perenne de hojas brillantes en forma de corazón, central en la cultura hindú y en las ceremonias sociales y religiosas de Asia. Es la hoja del paan, donde se envuelve la nuez de areca.[1][2][4]",
  "otros": "betel · hoja de betel · paan · sirih · betle · Piper betle · Piper betel",
- "portada": null,
+ "portada": {
+  "img": "betel-hero.jpg",
+  "alt": "Fotografía: Betel (Piper betle).",
+  "pie": "Betel (<em>Piper betle</em>).",
+  "cred": "Dominio público"
+ },
  "vistazo": [
   [
    "que",

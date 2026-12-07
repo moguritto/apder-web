@@ -8,7 +8,12 @@
  "descripcion": "Ashwagandha (Withania somnifera): la raíz rasayana del Ayurveda, «el olor del caballo». Botánica, memoria tradicional, withanólidos y lo que no se sabe.",
  "entrada": "Una planta medicinal clave del Ayurveda, nativa de la India y hoy usada en todo el mundo. No es un psicodélico: se incluye aquí por su lugar entre las plantas de la consciencia, el sueño y la vitalidad en la medicina tradicional india.[1][2]",
  "otros": "ashwagandha · ginseng indio · cereza de invierno · Withania somnifera · bufera",
- "portada": null,
+ "portada": {
+  "img": "ashwagandha-hero.jpg",
+  "alt": "Fotografía: Cálices secos y frutos de ashwagandha (Withania somnifera).",
+  "pie": "Cálices secos y frutos de ashwagandha (<em>Withania somnifera</em>).",
+  "cred": "Roger Culos · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

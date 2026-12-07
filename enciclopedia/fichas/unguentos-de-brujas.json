@@ -8,7 +8,12 @@
  "descripcion": "Ungüento de brujas: salvas de solanáceas atribuidas a la brujería europea; los relatos hablan de sueños de vuelo, y hay poca evidencia documental fiable.",
  "entrada": "Los «ungüentos voladores» son salvas que, según las crónicas y los procesos por brujería de la Europa moderna temprana, se frotaban en la piel para viajar al aquelarre. Los textos citan solanáceas muy tóxicas, y la evidencia documental directa es escasa. Esta ficha es histórica y descriptiva.[1][2][3]",
  "otros": "ungüento volador · ungüento verde · Hexensalbe · Flugsalbe · ungüento licantrópico",
- "portada": null,
+ "portada": {
+  "img": "unguentos-de-brujas-hero.jpg",
+  "alt": "Fotografía: «El aquelarre de las brujas», grabado de Hans Baldung Grien (1510).",
+  "pie": "«El aquelarre de las brujas», grabado de Hans Baldung Grien (1510).",
+  "cred": "Hans Baldung Grien · dominio público"
+ },
  "vistazo": [
   [
    "que",

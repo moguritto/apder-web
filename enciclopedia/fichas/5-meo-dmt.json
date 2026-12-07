@@ -8,7 +8,12 @@
  "descripcion": "5-MeO-DMT: triptamina de acción muy breve presente en el sapo del desierto de Sonora, plantas y hongos; en estudio por sus experiencias de tipo místico.",
  "entrada": "5-MeO-DMT es una triptamina psicoactiva natural de acción corta, presente en la secreción del sapo del desierto de Sonora, en varias plantas y en algunos hongos. Se investiga por experiencias de tipo místico intensas, aunque los ensayos clínicos son aún escasos.[1][2][3]",
  "otros": "5-metoxi-DMT · «Bufo» · «la molécula de Dios» · «el sapo»",
- "portada": null,
+ "portada": {
+  "img": "5-meo-dmt-hero.jpg",
+  "alt": "Dibujo de la estructura química de 5-MeO-DMT.",
+  "pie": "Estructura química de 5-MeO-DMT (5-metoxi-N,N-dimetiltriptamina).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

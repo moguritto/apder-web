@@ -8,7 +8,12 @@
  "descripcion": "Rosa lisérgica (Argyreia nervosa): enredadera india cuyas semillas contienen alcaloides ergolínicos como el LSA. Historia, botánica y química.",
  "entrada": "Una enredadera trepadora del subcontinente indio, llamada también rosa de madera hawaiana, cuyas semillas contienen alcaloides ergolínicos. Su uso psicoactivo es reciente, mientras que sus raíces y hojas tienen larga historia en la medicina ayurvédica.[1][2][3][5]",
  "otros": "rosa lisérgica · rosa de madera hawaiana · Hawaiian baby woodrose · elephant creeper · woolly morning glory · bidhara · Argyreia speciosa",
- "portada": null,
+ "portada": {
+  "img": "rosa-lisergica-hero.jpg",
+  "alt": "Fotografía: Rosa lisérgica (Argyreia nervosa).",
+  "pie": "Rosa lisérgica (<em>Argyreia nervosa</em>).",
+  "cred": "Forest y Kim Starr · CC BY 3.0"
+ },
  "vistazo": [
   [
    "que",

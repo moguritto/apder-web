@@ -8,7 +8,12 @@
  "descripcion": "Kava (Piper methysticum): raíz sagrada del Pacífico, bebida ceremonial de Vanuatu, Fiji, Tonga y Hawái, con kavalactonas. Historia y química.",
  "entrada": "Un arbusto perenne de las islas del Pacífico, de cuya raíz se prepara una bebida que se considera sagrada y que se sirve en ceremonias de bienvenida, nacimientos, bodas y funerales. Sus principios activos son las kavalactonas.[1][3][4]",
  "otros": "kava · kava kava · ʻawa (Hawái) · ʻava · yaqona (Fiji) · sakau (Pohnpei) · Piper methysticum",
- "portada": null,
+ "portada": {
+  "img": "kava-hero.jpg",
+  "alt": "Fotografía: Kava (Piper methysticum).",
+  "pie": "Kava (<em>Piper methysticum</em>).",
+  "cred": "Forest y Kim Starr · CC BY 3.0"
+ },
  "vistazo": [
   [
    "que",

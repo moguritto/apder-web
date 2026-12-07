@@ -8,7 +8,12 @@
  "descripcion": "Soma: bebida sagrada de los himnos védicos, prensada de una planta cuya identidad se ignora; Wasson propuso la amanita muscaria, y no hay consenso.",
  "entrada": "Soma es una bebida ritual prensada de una planta del mismo nombre, que según los himnos védicos confería poder, inspiración, inmortalidad y acceso a estados alterados. A pesar de la abundante descripción textual de su mito y su rito, no hay consenso académico sobre qué sustancia era. Hay más de cien candidatas.[1][2][3]",
  "otros": "soma · sauma · haoma (avéstico) · Soma Pavamana",
- "portada": null,
+ "portada": {
+  "img": "soma-hero.jpg",
+  "alt": "Fotografía: Ephedra sinica, una de las candidatas propuestas para el soma; no está probado.",
+  "pie": "<em>Ephedra sinica</em>, una de las candidatas propuestas para el soma; no está probado.",
+  "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

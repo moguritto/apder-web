@@ -8,7 +8,12 @@
  "descripcion": "Chaliponga (Diplopterys cabrerana): liana amazónica usada como aditivo del yagé por los siona, los secoya y otros pueblos, rica en DMT y 5-MeO-DMT.",
  "entrada": "Una liana de la cuenca amazónica que se añade al yagé o ayahuasca como fuente de DMT, usada por los pueblos siona y secoya del Ecuador y por los mocoa de Colombia. A veces se la llama chacruna, nombre que en otros lugares designa a otra planta distinta.[1][2][3]",
  "otros": "chaliponga · chagropanga · chacruna (en partes de Ecuador) · oco-yagé · Banisteriopsis cabrerana · Diplopterys cabrerana",
- "portada": null,
+ "portada": {
+  "img": "chaliponga-hero.jpg",
+  "alt": "Fotografía: Hojas secas de chaliponga (Diplopterys cabrerana).",
+  "pie": "Hojas secas de chaliponga (<em>Diplopterys cabrerana</em>).",
+  "cred": "DMTrott · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

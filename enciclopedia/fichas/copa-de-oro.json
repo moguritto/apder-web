@@ -8,7 +8,12 @@
  "descripcion": "Copa de oro (Solandra spp.): trepadora de grandes flores doradas, el «kieri» de los huicholes, con alcaloides tropánicos y larga ligazón con la hechicería.",
  "entrada": "Una trepadora de flores amarillas enormes, conocida en México como copa de oro y entre los huicholes como kieli o kieri. Contiene alcaloides tropánicos y, según algunos autores, su uso ritual es anterior al del peyote.[1][2]",
  "otros": "copa de oro · kieli · kieri · árbol del viento · bolsa de Judas · tecomaxóchitl · chalice vine · Solandra",
- "portada": null,
+ "portada": {
+  "img": "copa-de-oro-hero.jpg",
+  "alt": "Fotografía: Copa de oro (Solandra spp.).",
+  "pie": "Copa de oro (<em>Solandra spp.</em>).",
+  "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

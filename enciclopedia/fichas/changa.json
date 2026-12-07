@@ -8,7 +8,12 @@
  "descripcion": "Changa: mezcla moderna para fumar que combina DMT con plantas inhibidoras de la MAO, creada en Australia hacia 2003–2004; no es una tradición indígena.",
  "entrada": "Una mezcla de hierbas para fumar que combina DMT con una planta con inhibidores de la monoaminooxidasa (IMAO), casi siempre la liana del ayahuasca o la ruda siria. La creó el australiano Julian Palmer en 2003–2004 y la difundió después por festivales de varios continentes. Es una invención moderna inspirada en el saber amazónico, no una tradición indígena.[1][2]",
  "otros": "changa · xanga · fumable de ayahuasca · smokeable ayahuasca",
- "portada": null,
+ "portada": {
+  "img": "changa-hero.jpg",
+  "alt": "Fotografía: Hojas de Banisteriopsis caapi, una de las plantas que se mezclan en la changa.",
+  "pie": "Hojas de <em>Banisteriopsis caapi</em>, una de las plantas que se mezclan en la changa.",
+  "cred": "Forest y Kim Starr · CC BY 3.0"
+ },
  "vistazo": [
   [
    "que",

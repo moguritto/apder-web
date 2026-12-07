@@ -8,7 +8,12 @@
  "descripcion": "Estramonio (Datura stramonium): hierba de las solanáceas, venenosa y cosmopolita. Botánica, historia, tropanos, investigación y cuidados.",
  "entrada": "Una hierba de caminos y escombreras, con flores en trompeta y cápsulas espinosas, que hoy crece por medio mundo. Es un delirante, no un psicodélico, y su historia mezcla medicina, brujería y accidentes.[4][5][6]",
  "otros": "estramonio · hierba del diablo · manzana espinosa · datura · jimsonweed · hierba de Jamestown",
- "portada": null,
+ "portada": {
+  "img": "estramonio-hero.jpg",
+  "alt": "Fotografía: Estramonio (Datura stramonium) en un campo del norte de Francia.",
+  "pie": "Estramonio (<em>Datura stramonium</em>) en un campo del norte de Francia.",
+  "cred": "Velvet · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

@@ -8,7 +8,12 @@
  "descripcion": "Kratom (Mitragyna speciosa): árbol del café del sudeste asiático cuyas hojas estimulan o sedan. Botánica, historia, mitraginina, investigación y cuidados.",
  "entrada": "Un árbol tropical del sudeste asiático, pariente del café, cuyas hojas mascan los trabajadores para aguantar el cansancio. No es un psicodélico: estimula con poco y seda con mucho, porque sus alcaloides actúan sobre receptores opioides.[1][2][5][7]",
  "otros": "kratom · ketum · biak-biak · thom · kakuam",
- "portada": null,
+ "portada": {
+  "img": "kratom-hero.jpg",
+  "alt": "Fotografía: Kratom (Mitragyna speciosa).",
+  "pie": "Kratom (<em>Mitragyna speciosa</em>).",
+  "cred": "Uomo vitruviano · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

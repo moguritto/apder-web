@@ -8,7 +8,12 @@
  "descripcion": "2C-B: fenetilamina sintetizada por Shulgin en 1974, emparentada con la mescalina; psicodélico con matiz empatógeno y duración más corta que el LSD.",
  "entrada": "2C-B es una fenetilamina sintética creada por Alexander Shulgin en 1974, cercana estructuralmente a la mescalina. Se la describe como psicodélico con un leve componente entactógeno. Es poco estudiada clínicamente.[1][2][3]",
  "otros": "2C-B · Nexus · Venus · Erox (nombre comercial histórico)",
- "portada": null,
+ "portada": {
+  "img": "2c-b-hero.jpg",
+  "alt": "Dibujo de la estructura química de 2C-B.",
+  "pie": "Estructura química de 2C-B (4-bromo-2,5-dimetoxifenetilamina).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

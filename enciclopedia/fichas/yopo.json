@@ -8,7 +8,12 @@
  "descripcion": "Yopo (Anadenanthera peregrina): árbol de cuyas semillas tostadas y molidas se hace un rapé visionario usado en la cuenca del Orinoco desde hace milenios.",
  "entrada": "Un árbol espinoso de las sabanas y riberas del Orinoco cuyas semillas, tostadas y molidas, se convierten en un polvo que se sopla por la nariz. Es uno de los rapés visionarios más conocidos de América y su uso ritual sigue vivo en comunidades del Orinoco y la Amazonía.[1][2]",
  "otros": "yopo · jopo · cohoba · cojoba · parica · niopo · mopo · nopo · árbol del calcio",
- "portada": null,
+ "portada": {
+  "img": "yopo-hero.jpg",
+  "alt": "Fotografía: Árbol de yopo (Anadenanthera peregrina).",
+  "pie": "Árbol de yopo (<em>Anadenanthera peregrina</em>).",
+  "cred": "Maria Gabriela Yejo · CC0"
+ },
  "vistazo": [
   [
    "que",

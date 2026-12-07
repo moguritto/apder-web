@@ -8,7 +8,12 @@
  "descripcion": "MDMA: entactógeno sintetizado en 1912 y redescubierto por Shulgin; estudiado en terapia asistida para el TEPT, con la aprobación de la FDA pendiente.",
  "entrada": "La MDMA es una fenetilamina sintética creada por Merck en 1912 y redescubierta en 1976 por Alexander Shulgin. Produce efectos prosociales de confianza y autocompasión con lucidez cognitiva. Se ha estudiado en terapia asistida para el TEPT, y en 2024 la FDA rechazó la solicitud inicial y pidió otro ensayo de fase 3.[1][2][3][4]",
  "otros": "éxtasis · MDMA · molly (apodos) · entactógeno",
- "portada": null,
+ "portada": {
+  "img": "mdma-hero.jpg",
+  "alt": "Dibujo de la estructura química de MDMA.",
+  "pie": "Estructura química de MDMA (3,4-metilendioximetanfetamina).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

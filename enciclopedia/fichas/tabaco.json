@@ -8,7 +8,12 @@
  "descripcion": "Tabaco (Nicotiana tabacum): planta sagrada de América y cultivo mundial. Botánica, historia, nicotina, investigación y cuidados.",
  "entrada": "Una hierba de grandes hojas, sagrada durante milenios para muchos pueblos de América, que Colón llevó a Europa y hoy es uno de los cultivos más extendidos. La nicotina que contiene crea una dependencia muy fuerte.[1][3][10]",
  "otros": "tabaco · tabaco de hoja · nicotina · tabaco comercial",
- "portada": null,
+ "portada": {
+  "img": "tabaco-hero.jpg",
+  "alt": "Fotografía: Tabaco (Nicotiana tabacum).",
+  "pie": "Tabaco (<em>Nicotiana tabacum</em>).",
+  "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

@@ -8,7 +8,12 @@
  "descripcion": "Antorcha peruana (Echinopsis peruviana): cactus columnar de los Andes occidentales de Perú, pariente del San Pedro, con mescalina en algunas poblaciones.",
  "entrada": "Un cactus columnar de crecimiento rápido de la vertiente occidental de los Andes peruanos. Se le conoce en inglés como «Peruvian torch» y se agrupa con el San Pedro entre los cactus de mescalina de los Andes, aunque su contenido varía mucho y los datos son contradictorios.[1][2][3]",
  "otros": "antorcha peruana · Peruvian torch · Trichocereus peruvianus · Echinopsis peruviana",
- "portada": null,
+ "portada": {
+  "img": "antorcha-peruana-hero.jpg",
+  "alt": "Fotografía: Antorcha peruana (Echinopsis peruviana).",
+  "pie": "Antorcha peruana (<em>Echinopsis peruviana</em>).",
+  "cred": "Carlo Brescia · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",
