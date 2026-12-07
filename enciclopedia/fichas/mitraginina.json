@@ -8,7 +8,12 @@
  "descripcion": "Mitraginina: alcaloide principal del kratom (Mitragyna speciosa); actúa en receptores opioides y adrenérgicos, y se transforma en 7-hidroximitraginina.",
  "entrada": "La mitraginina es el alcaloide principal del kratom, árbol del sudeste asiático. Interactúa con receptores opioides, adrenérgicos y serotoninérgicos. En el hígado se convierte en 7-hidroximitraginina, agonista opioide mucho más potente. Se estudia por su perfil distinto al de los opioides clásicos.[1][2][4][4]",
  "otros": "mitragynine · alcaloide del kratom",
- "portada": null,
+ "portada": {
+  "img": "mitraginina-hero.jpg",
+  "alt": "Dibujo de la estructura química de Mitraginina.",
+  "pie": "Estructura química de Mitraginina (alcaloide indólico del kratom).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

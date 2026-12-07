@@ -8,7 +8,12 @@
  "descripcion": "Efedra (Ephedra spp.): el «ma huang» de la medicina china, arbusto de desierto con efedrina, de uso tradicional milenario. Historia, química y cuidados.",
  "entrada": "Un arbusto de zonas áridas conocido en China como «ma huang», usado en medicina tradicional durante milenios. Su alcaloide principal, la efedrina, se aisló en el siglo XIX y fue clave en la historia de la farmacología.[1][2]",
  "otros": "efedra · ma huang · mahuang · Ephedra sinica · Ephedra equisetina · Ephedra intermedia · Ephedrae herba",
- "portada": null,
+ "portada": {
+  "img": "efedra-hero.jpg",
+  "alt": "Fotografía: Efedra (Ephedra spp.).",
+  "pie": "Efedra (<em>Ephedra spp.</em>).",
+  "cred": "Frank Vincentz · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

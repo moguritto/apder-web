@@ -8,7 +8,12 @@
  "descripcion": "Bufotenina: triptamina emparentada con la serotonina, hallada en sapos, hongos y plantas como Anadenanthera; su psicoactividad humana es discutida.",
  "entrada": "La bufotenina es una triptamina derivada de la serotonina que aparece en la piel de algunos sapos, en ciertos hongos y en plantas como las Anadenanthera, con larga historia de uso enteógeno en Sudamérica. Su psicoactividad en humanos se discute, y el sapo del Colorado es otra cosa: su secreción es rica sobre todo en 5-MeO-DMT.[1][3][4]",
  "otros": "5-HO-DMT · dimetilserotonina · cebilcina · mapina",
- "portada": null,
+ "portada": {
+  "img": "bufotenina-hero.jpg",
+  "alt": "Dibujo de la estructura química de Bufotenina.",
+  "pie": "Estructura química de Bufotenina (5-hidroxi-N,N-dimetiltriptamina (5-HO-DMT)).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

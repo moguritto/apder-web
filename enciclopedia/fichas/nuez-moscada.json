@@ -8,7 +8,12 @@
  "descripcion": "Nuez moscada (Myristica fragrans): especia de las islas Banda con miristicina y elemicina, usada en medicina y por su efecto psicoactivo. Historia.",
  "entrada": "El árbol que da dos especias, la nuez moscada y la macis, originario de las islas Banda, en Indonesia. Se ha usado durante siglos como medicina y especia, y en cantidades superiores a las culinarias se le atribuyen efectos psicoactivos.[1][2][3][4]",
  "otros": "nuez moscada · macis · nutmeg · nux moschata · Myristica fragrans",
- "portada": null,
+ "portada": {
+  "img": "nuez-moscada-hero.jpg",
+  "alt": "Fotografía: Nuez moscada (Myristica fragrans).",
+  "pie": "Nuez moscada (<em>Myristica fragrans</em>).",
+  "cred": "Jeevan Jose, Kerala, India · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

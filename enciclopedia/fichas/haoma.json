@@ -8,7 +8,12 @@
  "descripcion": "Haoma: bebida y deidad sagrada del Avesta zoroástrico, hermana del soma védico; su planta sigue en debate, con la efedra como candidata más citada.",
  "entrada": "Haoma es a la vez una bebida ritual de gran importancia en la cultura indoiraní y una deidad. En el Avesta, tres capítulos del Yasna y algunos fragmentos de los Yashts tratan de ella. Los estudiosos no están seguros de cuál era la planta, ni de si era la misma que el soma védico: se han propuesto varias candidatas, entre ellas la efedra.[1][2][3]",
  "otros": "haoma · hōm · hom · parahaoma · sauma · soma (védico)",
- "portada": null,
+ "portada": {
+  "img": "haoma-hero.jpg",
+  "alt": "Fotografía: Una efedra (Ephedra) en el campo. Es una de las plantas propuestas para el haoma; no está probado.",
+  "pie": "Una efedra (<em>Ephedra</em>) en el campo. Es una de las plantas propuestas para el haoma; no está probado.",
+  "cred": "Володимир Дзюбак · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

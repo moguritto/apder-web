@@ -8,7 +8,12 @@
  "descripcion": "Frijolillo (Dermatophyllum secundiflorum): arbusto del norte de México y sur de EE. UU. cuyas semillas rojas contienen citisina. Historia y química.",
  "entrada": "Un arbusto del suroeste de Norteamérica cuyas semillas, llamadas frijoles de mescal, se usaron en ceremonias de pueblos nativos. Su análisis químico no encontró triptaminas, sino alcaloides de otra familia, entre ellos la citisina.[1][3][4]",
  "otros": "frijolillo · frijolito · frijol de mescal · mescalbean · Texas mountain laurel · Sophora secundiflora · Calia secundiflora",
- "portada": null,
+ "portada": {
+  "img": "frijolillo-hero.jpg",
+  "alt": "Fotografía: Frijolillo (Dermatophyllum secundiflorum).",
+  "pie": "Frijolillo (<em>Dermatophyllum secundiflorum</em>).",
+  "cred": "Kretyen at Flickr · CC BY 2.0"
+ },
  "vistazo": [
   [
    "que",

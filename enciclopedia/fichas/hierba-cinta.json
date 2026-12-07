@@ -8,7 +8,12 @@
  "descripcion": "Hierba cinta (Phalaris arundinacea): gramínea común de orillas con triptaminas en algunos ejemplares, sin tradición ritual. Botánica y química.",
  "entrada": "Una gramínea alta y perenne de orillas de lagos y arroyos, muy extendida por Europa, Asia, el norte de África y Norteamérica. No tiene una tradición ritual documentada, pero algunos ejemplares contienen triptaminas y hoy figura en la literatura sobre análogos de ayahuasca.[1][3][4]",
  "otros": "hierba cinta · pasto cinto · alpiste roseau · reed canary grass · ribbon grass · gardener's-garters · Phalaris arundinacea",
- "portada": null,
+ "portada": {
+  "img": "hierba-cinta-hero.jpg",
+  "alt": "Fotografía: Hierba cinta (Phalaris arundinacea).",
+  "pie": "Hierba cinta (<em>Phalaris arundinacea</em>).",
+  "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

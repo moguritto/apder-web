@@ -8,7 +8,12 @@
  "descripcion": "Cebil o vilca (Anadenanthera colubrina var. cebil): árbol de los Andes del sur cuyas semillas dan un rapé ritual con 4000 años de huellas arqueológicas.",
  "entrada": "Un árbol de bosques secos estacionales, conocido como vilca en Perú, Bolivia y Chile y como cebil en Argentina. Sus semillas se usaron para un rapé ritual del que hay huellas arqueológicas de unos 4000 años.[1][2][3]",
  "otros": "cebil · vilca · willka · wilca · huilca · huilco · wilco · curupay · curupau · angico · Anadenanthera colubrina var. cebil",
- "portada": null,
+ "portada": {
+  "img": "cebil-hero.jpg",
+  "alt": "Fotografía: Cebil (Anadenanthera colubrina) en las cataratas del Iguazú, Argentina.",
+  "pie": "Cebil (<em>Anadenanthera colubrina</em>) en las cataratas del Iguazú, Argentina.",
+  "cred": "Lars Curfs (Grashoofd) · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

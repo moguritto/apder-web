@@ -8,7 +8,12 @@
  "descripcion": "Falso peyote (Ariocarpus fissuratus): pequeño cactus «roca viva» del norte de México y Texas, el sunami tarahumara; contiene hordenina, no mescalina.",
  "entrada": "Un cactus pequeño que apenas asoma del suelo y parece una piedra agrietada, de ahí su nombre de «roca viva». Los tarahumaras lo llamaban sunami y lo tenían por más poderoso que el peyote. No contiene mescalina, sino hordenina y otras fenetilaminas en pequeñas cantidades.[1][2][3]",
  "otros": "falso peyote · roca viva · living rock · sunami · peyote cimarrón · chautle · dry whiskey · star cactus",
- "portada": null,
+ "portada": {
+  "img": "falso-peyote-hero.jpg",
+  "alt": "Fotografía: Falso peyote (Ariocarpus fissuratus).",
+  "pie": "Falso peyote (<em>Ariocarpus fissuratus</em>).",
+  "cred": "C T Johansson · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

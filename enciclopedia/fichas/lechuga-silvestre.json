@@ -8,7 +8,12 @@
  "descripcion": "Lechuga silvestre (Lactuca virosa): la «lechuga opio» europea, cuyo látex, el lactucario, se usó como calmante suave. Historia, usos y química.",
  "entrada": "Una lechuga silvestre de Europa, emparentada con la cultivada, que desprende un látex lechoso llamado lactucario, conocido como «opio de lechuga». Se empleó como calmante y analgésico suave, sobre todo en el siglo XIX.[1][2][4]",
  "otros": "lechuga silvestre · lechuga venenosa · lechuga amarga · opio de lechuga · laitue vireuse · wild lettuce · Lactuca virosa",
- "portada": null,
+ "portada": {
+  "img": "lechuga-silvestre-hero.jpg",
+  "alt": "Fotografía: Lechuga silvestre (Lactuca virosa).",
+  "pie": "Lechuga silvestre (<em>Lactuca virosa</em>).",
+  "cred": "Steffen Bauer (www.saatpilot.de) · CC BY 4.0"
+ },
  "vistazo": [
   [
    "que",

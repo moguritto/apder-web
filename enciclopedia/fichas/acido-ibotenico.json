@@ -8,7 +8,12 @@
  "descripcion": "Ácido iboténico: aminoácido de la amanita muscaria, agonista del glutamato que actúa como profármaco del muscimol; se usa en neurociencia como lesionante.",
  "entrada": "El ácido iboténico es un aminoácido natural de la amanita muscaria y especies cercanas. Es agonista del receptor de glutamato y, al descarboxilarse, da muscimol. En laboratorio se usa como agente lesionante del cerebro; en el hongo, su papel psicoactivo y su toxicidad se debaten.[1][2][4]",
  "otros": "ibotenato · premuscimol",
- "portada": null,
+ "portada": {
+  "img": "acido-ibotenico-hero.jpg",
+  "alt": "Dibujo de la estructura química de Ácido iboténico.",
+  "pie": "Estructura química de Ácido iboténico (ácido (S)-2-amino-2-(3-hidroxiisoxazol-5-il)acético).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

@@ -8,7 +8,12 @@
  "descripcion": "Beleño negro (Hyoscyamus niger): hierba de las brujas de Europa con hiosciamina y escopolamina. Historia, botánica, tradición medieval y cuidados.",
  "entrada": "Una solanácea venenosa de flores amarillas con venas moradas, que la historia europea sitúa entre la medicina, el veneno y la imaginación de las brujas. Es una planta de mucho riesgo que no debe manipularse a la ligera.[1][2][3]",
  "otros": "beleño negro · beleño · henbane · black henbane · hierba loca · Hyoscyamus niger",
- "portada": null,
+ "portada": {
+  "img": "beleno-negro-hero.jpg",
+  "alt": "Fotografía: Beleño negro (Hyoscyamus niger) junto a una acequia.",
+  "pie": "Beleño negro (<em>Hyoscyamus niger</em>) junto a una acequia.",
+  "cred": "Amirh. absnd · CC0"
+ },
  "vistazo": [
   [
    "que",

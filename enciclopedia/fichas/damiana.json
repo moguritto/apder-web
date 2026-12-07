@@ -8,7 +8,12 @@
  "descripcion": "Damiana (Turnera diffusa): arbusto aromático de zonas semiáridas, planta afrodisíaca tradicional de México. Historia, química y lo poco que se sabe.",
  "entrada": "Un arbusto aromático de zonas semiáridas de México, Centroamérica, el Caribe y Sudamérica, entre los afrodisíacos vegetales más apreciados. La mayoría de sus efectos se han estudiado solo en laboratorio o en animales.[1][2]",
  "otros": "damiana · oreganillo · bourrique · damiane · Turnera diffusa",
- "portada": null,
+ "portada": {
+  "img": "damiana-hero.jpg",
+  "alt": "Fotografía: Damiana (Turnera diffusa).",
+  "pie": "Damiana (<em>Turnera diffusa</em>).",
+  "cred": "H. Zell · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

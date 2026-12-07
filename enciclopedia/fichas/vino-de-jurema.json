@@ -8,7 +8,12 @@
  "descripcion": "Vino de jurema: bebida ritual del nordeste de Brasil, ligada a la jurema preta (Mimosa tenuiflora), a pueblos indígenas y al catimbó, con DMT en la planta.",
  "entrada": "El vino de jurema (<em>vinho da jurema</em>, <em>ajucá</em>) es una bebida ritual del nordeste de Brasil, preparada con la jurema preta, árbol nativo del semiárido. Se asocia a pueblos indígenas, al catimbó y a religiones juremeiras, y se prepara de forma reservada, solo conocida por quien pasó el bautismo.[1][2][3]",
  "otros": "vinho da jurema · ajucá · jurema sagrada (religión) · juremahuasca (variante con ayahuasca)",
- "portada": null,
+ "portada": {
+  "img": "vino-de-jurema-hero.jpg",
+  "alt": "Fotografía: Hojas de jurema (Mimosa tenuiflora).",
+  "pie": "Hojas de jurema (<em>Mimosa tenuiflora</em>).",
+  "cred": "Drewpiter · CC BY 2.0"
+ },
  "vistazo": [
   [
    "que",

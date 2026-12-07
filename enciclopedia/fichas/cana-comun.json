@@ -8,7 +8,12 @@
  "descripcion": "Caña común (Arundo donax): gramínea gigante de cañaverales y de la flauta nay. Contiene triptaminas en cantidades variables y poco estudiadas.",
  "entrada": "Una gramínea alta de aspecto de bambú que da las cañas de flautas, oboes y clarinetes. Se ha descrito que contiene triptaminas, pero los datos son escasos y variables, y casi todo viene de fuentes no académicas.[1][2][3]",
  "otros": "caña común · caña · carrizo · giant reed · giant river reed · Colorado River reed · Arundo donax",
- "portada": null,
+ "portada": {
+  "img": "cana-comun-hero.jpg",
+  "alt": "Fotografía: Penacho de caña común (Arundo donax) junto a un río.",
+  "pie": "Penacho de caña común (<em>Arundo donax</em>) junto a un río.",
+  "cred": "Basile Morin · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

@@ -8,7 +8,12 @@
  "descripcion": "Derrumbe (Psilocybe caerulescens): hongo sagrado de Oaxaca y Veracruz, el «teotlaquilnanácatl» náhuatl; endémico de México y en peligro según la UICN.",
  "entrada": "Un hongo que brota en suelos removidos, en laderas y derrumbes del bosque nuboso mexicano, de ahí su nombre. Los nahuas lo llaman teotlaquilnanácatl, «hongo sagrado que pinta o describe», y se ha propuesto que es el teonanácatl que cita Sahagún en el siglo XVI.[1][2][3]",
  "otros": "derrumbe · hongo de derrumbe · derrumbe negro · derrumbe de agua · cañadas · teotlaquilnanácatl · hongo de desbarrancadero",
- "portada": null,
+ "portada": {
+  "img": "derrumbe-hero.jpg",
+  "alt": "Fotografía: Derrumbe (Psilocybe caerulescens).",
+  "pie": "Derrumbe (<em>Psilocybe caerulescens</em>).",
+  "cred": "Alan Rockefeller · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

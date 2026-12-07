@@ -8,7 +8,12 @@
  "descripcion": "Kanna (Mesembryanthemum tortuosum, antes Sceletium): suculenta sudafricana que san y khoikhoi mascan. Botánica, historia, mesembrina, investigación y cuidados.",
  "entrada": "Una pequeña suculenta de las tierras secas de Sudáfrica que los pueblos san y khoikhoi mascan, fermentada, desde hace siglos. Su efecto es suave y relajante, sin alucinaciones, y lo poco que se sabe de ella aún está por confirmar.[1][9][10]",
  "otros": "kanna · kougoed · channa · Sceletium tortuosum · higo esqueleto",
- "portada": null,
+ "portada": {
+  "img": "kanna-hero.jpg",
+  "alt": "Fotografía: Kanna (Mesembryanthemum tortuosum).",
+  "pie": "Kanna (<em>Mesembryanthemum tortuosum</em>).",
+  "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

@@ -8,7 +8,12 @@
  "descripcion": "Muscimol: principal compuesto psicoactivo de la amanita muscaria, agonista GABA-A con efectos sedantes y alucinógenos; derivado del ácido iboténico.",
  "entrada": "El muscimol es uno de los principales compuestos psicoactivos de la amanita muscaria y de la amanita pantera. Es un agonista del receptor GABA-A con efectos sedantes y alucinógenos. Se origina por descarboxilación del ácido iboténico, y su uso recreativo y de «microdosis» ha crecido en los años recientes.[1][2][3]",
  "otros": "agarina · pantherina · ácido piroiboténico",
- "portada": null,
+ "portada": {
+  "img": "muscimol-hero.jpg",
+  "alt": "Dibujo de la estructura química de Muscimol.",
+  "pie": "Estructura química de Muscimol (5-aminometil-isoxazol-3-ol).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

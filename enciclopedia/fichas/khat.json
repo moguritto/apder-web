@@ -8,7 +8,12 @@
  "descripcion": "Khat (Catha edulis): arbusto de Etiopía y Yemen cuyas hojas tiernas se mascan en reuniones sociales por su catinona estimulante. Historia y química.",
  "entrada": "Un arbusto o árbol de África oriental y del sur de la península arábiga, cuyas hojas y brotes tiernos se mascan desde hace siglos por su efecto estimulante suave. Su uso es sobre todo social y se concentra en Yemen, Somalia, Etiopía y Kenia.[1][2][3]",
  "otros": "khat · qat · chat · miraa · jimaa · qaad · té de Abisinia · Catha edulis",
- "portada": null,
+ "portada": {
+  "img": "khat-hero.jpg",
+  "alt": "Fotografía: Khat (Catha edulis).",
+  "pie": "Khat (<em>Catha edulis</em>).",
+  "cred": "Dralkamel · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

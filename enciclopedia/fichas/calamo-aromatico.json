@@ -8,7 +8,12 @@
  "descripcion": "Cálamo aromático (Acorus calamus): hierba de pantano de rizoma aromático, medicina tradicional de India y China, con asarona. Historia y cuidados.",
  "entrada": "Una hierba perenne y aromática de humedales, de larga historia en la medicina tradicional de la India, China y otros lugares. Sus rizomas contienen alfa y beta asarona, a las que se atribuyen la mayoría de sus efectos y también sus límites de seguridad.[1][2][4]",
  "otros": "cálamo aromático · cálamo · acoro · sweet flag · calamus · vasambu · shi chang pu · Acorus calamus",
- "portada": null,
+ "portada": {
+  "img": "calamo-aromatico-hero.jpg",
+  "alt": "Fotografía: Cálamo aromático (Acorus calamus).",
+  "pie": "Cálamo aromático (<em>Acorus calamus</em>).",
+  "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

@@ -8,7 +8,12 @@
  "descripcion": "DMT: triptamina presente en muchas plantas y animales, también en el cuerpo humano; núcleo de la ayahuasca y de la jurema, con efectos muy breves si se fuma.",
  "entrada": "La DMT es una triptamina que existe en muchas plantas y animales, y también en el cuerpo humano, aunque su función biológica no está clara. Es el componente central de la ayahuasca y del vino de jurema. Se sintetizó en 1931 y sus efectos psicodélicos se describieron en los años cincuenta.[1][2][3]",
  "otros": "N,N-DMT · dimetiltriptamina · «la molécula del espíritu»",
- "portada": null,
+ "portada": {
+  "img": "dmt-hero.jpg",
+  "alt": "Dibujo de la estructura química de DMT.",
+  "pie": "Estructura química de DMT (N,N-dimetiltriptamina).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

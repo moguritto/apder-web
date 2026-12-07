@@ -8,7 +8,12 @@
  "descripcion": "Guayusa (Ilex guayusa): acebo de la Amazonia alta cuya infusión toman antes del amanecer los kichwa, rica en cafeína; sueños, ritual e historia.",
  "entrada": "Un acebo de la Amazonia alta de Colombia, Ecuador y Perú. Los pueblos indígenas y mestizos de la región beben una infusión de sus hojas, rica en cafeína, y entre los kichwa y los shuar es una bebida cotidiana con valor ritual y onírico.[1][2][3]",
  "otros": "guayusa · waisa (kichwa) · wayus, wais (shuar) · Ilex guayusa · Ilex utilis",
- "portada": null,
+ "portada": {
+  "img": "guayusa-hero.jpg",
+  "alt": "Fotografía: Guayusa (Ilex guayusa).",
+  "pie": "Guayusa (<em>Ilex guayusa</em>).",
+  "cred": "I $ore9515 · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

@@ -8,7 +8,12 @@
  "descripcion": "Sananga (Tabernaemontana undulata): colirio amazónico de raíz y corteza que usan matsés, kaxinawá y otros pueblos para ver mejor y cazar. Historia.",
  "entrada": "Un preparado en gotas que pueblos amazónicos como los matsés, matis, ticuna y kaxinawá aplican en los ojos, hecho con la raíz y la corteza de arbustos de <em>Tabernaemontana</em>. Se emplea para cazar, antes de ceremonias de ayahuasca y en dolencias de la vista.[1][2]",
  "otros": "sananga · becchete · bëcchëte · Tabernaemontana undulata · Tabernaemontana sananho",
- "portada": null,
+ "portada": {
+  "img": "sananga-hero.jpg",
+  "alt": "Fotografía: Sananga (Tabernaemontana undulata y T. sananho).",
+  "pie": "Sananga (<em>Tabernaemontana undulata y T. sananho</em>).",
+  "cred": "Eduardo Chacón-Madrigal · CC BY 4.0"
+ },
  "vistazo": [
   [
    "que",

@@ -8,7 +8,12 @@
  "descripcion": "Ololiuqui (Ipomoea corymbosa, antes Rivea corymbosa): la «semilla de la Virgen» de los mexicas y los mazatecos. Historia, botánica, ergina y cuidados.",
  "entrada": "Una trepadora leñosa de México y Centroamérica cuyas semillas, el ololiuqui, usaron los mexicas con fines medicinales y adivinatorios. Su identificación botánica, en 1939 y 1941, y el aislamiento de su ergina por Albert Hofmann en 1960 forman una de las historias más conocidas de la etnobotánica.[1][2][4]",
  "otros": "ololiuqui · ololiuhqui · coatl xoxouhqui · semilla de la Virgen · piule · Rivea corymbosa · Turbina corymbosa",
- "portada": null,
+ "portada": {
+  "img": "ololiuqui-hero.jpg",
+  "alt": "Fotografía: Ololiuqui (Ipomoea corymbosa).",
+  "pie": "Ololiuqui (<em>Ipomoea corymbosa</em>).",
+  "cred": "Niko Hoekzema · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

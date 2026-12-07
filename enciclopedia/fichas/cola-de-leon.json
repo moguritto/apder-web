@@ -8,7 +8,12 @@
  "descripcion": "Cola de león (Leonotis leonurus): la «dagga silvestre» del sur de África, de flores naranjas y fama de cannabis suave. Qué dice la ciencia y qué la tradición.",
  "entrada": "Un arbusto de flores naranjas del sur de África, conocido como «dagga silvestre» por un parecido de nombre con el cannabis. La ciencia no ha confirmado que contenga leonurina, el alcaloide al que se atribuye su efecto, y el nombre quizá sea engañoso.[1][2]",
  "otros": "cola de león · dagga silvestre · wild dagga · lion's tail · lion's ear · wildedagga · imvovo · Leonotis leonurus",
- "portada": null,
+ "portada": {
+  "img": "cola-de-leon-hero.jpg",
+  "alt": "Fotografía: Cola de león (Leonotis leonurus).",
+  "pie": "Cola de león (<em>Leonotis leonurus</em>).",
+  "cred": "Jeff Turner · CC BY 2.0"
+ },
  "vistazo": [
   [
    "que",

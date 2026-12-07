@@ -8,7 +8,12 @@
  "descripcion": "Nuez de betel (Areca catechu): semilla de palma que se mastica desde hace miles de años en Asia y el Pacífico. Botánica, tradición, arecolina y cuidados.",
  "entrada": "La semilla de una palma que se mastica desde hace milenios, sobre todo envuelta en hoja de betel con cal apagada. Su alcaloide principal, la arecolina, es a la vez su principio psicoactivo y su compuesto más tóxico.[1][3][4]",
  "otros": "nuez de betel · nuez de areca · areca · betel nut · areca nut · supari · Areca catechu",
- "portada": null,
+ "portada": {
+  "img": "nuez-de-betel-hero.jpg",
+  "alt": "Fotografía: Nuez de betel (Areca catechu).",
+  "pie": "Nuez de betel (<em>Areca catechu</em>).",
+  "cred": "Timothy A. Gonsalves · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

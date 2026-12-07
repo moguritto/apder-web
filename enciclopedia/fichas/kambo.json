@@ -8,7 +8,12 @@
  "descripcion": "Kambó (Phyllomedusa bicolor): secreción cutánea de una rana amazónica, rica en péptidos, usada en rituales de purificación de pueblos pano.",
  "entrada": "El kambó es el nombre popular de la secreción cutánea de una rana arborícola amazónica, la rana mono gigante. Pueblos de lengua pano, como los matsés, la usan desde hace siglos en rituales de purificación y de cura. No es una sustancia psicoactiva: sus efectos se atribuyen a la riqueza de péptidos activos de la secreción.[1][2][3]",
  "otros": "kambó · kampô · kapum · sapo · vacina do sapo · rana mono gigante · giant monkey frog · giant leaf frog",
- "portada": null,
+ "portada": {
+  "img": "kambo-hero.jpg",
+  "alt": "Fotografía: Rana gigante de hoja (Phyllomedusa bicolor), la «rana del kambó».",
+  "pie": "Rana gigante de hoja (<em>Phyllomedusa bicolor</em>), la «rana del kambó».",
+  "cred": "Bernard Dupont · CC BY-SA 2.0"
+ },
  "vistazo": [
   [
    "que",

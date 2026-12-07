@@ -8,7 +8,12 @@
  "descripcion": "Pericón (Tagetes lucida): hierba aromática de México y Centroamérica, incienso azteca (yauhtli) y tabaco ritual huichol. Historia y química.",
  "entrada": "Una hierba aromática perenne de México y Centroamérica. Los aztecas la usaron en un incienso ritual llamado yauhtli, los mayas la añadieron a mezclas de tabaco y hoy se bebe como té y se emplea como tranquilizante tradicional.[1][2]",
  "otros": "pericón · yerbaniz · hierbanís · tzitziqui · yauhtli · sweet marigold · Mexican tarragon · Tagetes lucida",
- "portada": null,
+ "portada": {
+  "img": "pericon-hero.jpg",
+  "alt": "Fotografía: Pericón (Tagetes lucida).",
+  "pie": "Pericón (<em>Tagetes lucida</em>).",
+  "cred": "Basile Morin · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

@@ -8,7 +8,12 @@
  "descripcion": "Voacanga (Voacanga africana): árbol del África tropical de medicina tradicional y ritual, con alcaloides afines a la ibogaína. Historia y química.",
  "entrada": "Un árbol pequeño de África tropical, de la misma familia que la iboga, muy usado en la medicina tradicional africana y en rituales de curación del sureste de Nigeria. Sus semillas contienen alcaloides emparentados con la ibogaína.[1][2][3]",
  "otros": "voacanga · Voacanga africana · «árbol de las semillas»",
- "portada": null,
+ "portada": {
+  "img": "voacanga-hero.jpg",
+  "alt": "Fotografía: Voacanga (Voacanga africana).",
+  "pie": "Voacanga (<em>Voacanga africana</em>).",
+  "cred": "Yercaud-elango · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

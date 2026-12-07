@@ -8,7 +8,12 @@
  "descripcion": "Balché: bebida ritual fermentada de los mayas, hecha con corteza de Lonchocarpus y miel; la arqueología la detecta ya hacia 800–850 d. C. y aún se usa.",
  "entrada": "Una bebida ceremonial maya, ligeramente fermentada, de corteza del árbol balché y miel. Está presente en códices, fuentes históricas y etnografía; se prohibió y persiguió en la Colonia, pero los especialistas rituales mayas nunca dejaron de prepararla, y hoy se usa en ceremonias antiguas y nuevas.[1][2][1]",
  "otros": "balché · balche · bebida ritual maya · xtabentún (bebida emparentada)",
- "portada": null,
+ "portada": {
+  "img": "balche-hero.jpg",
+  "alt": "Fotografía: Flores de Lonchocarpus guatemalensis, del mismo género que el árbol del balché.",
+  "pie": "Flores de <em>Lonchocarpus guatemalensis</em>, del mismo género que el árbol del balché.",
+  "cred": "Alexis López Hernández · CC BY 4.0"
+ },
  "vistazo": [
   [
    "que",

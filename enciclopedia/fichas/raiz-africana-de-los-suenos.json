@@ -8,7 +8,12 @@
  "descripcion": "Raíz africana de los sueños (Silene capensis): planta sagrada de los xhosa de Sudáfrica para soñar con los ancestros, la iniciación y la adivinación.",
  "entrada": "Una hierba pegajosa del Cabo Oriental, en Sudáfrica, que el pueblo xhosa considera sagrada. Su raíz, el ubulawu, se usa en la iniciación de los sanadores tradicionales para provocar sueños vívidos y, según los xhosa, proféticos.[1][2][3]",
  "otros": "raíz africana de los sueños · ubulawu · undlela zimhlophe · «caminos blancos» · unozitholana · African dream root · Silene undulata · Silene capensis",
- "portada": null,
+ "portada": {
+  "img": "raiz-africana-de-los-suenos-hero.jpg",
+  "alt": "Fotografía: Raíz africana de los sueños (Silene capensis).",
+  "pie": "Raíz africana de los sueños (<em>Silene capensis</em>).",
+  "cred": "SAplants · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

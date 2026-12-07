@@ -8,7 +8,12 @@
  "descripcion": "Hierba de los sueños (Calea ternifolia): arbusto mexicano que los chontales de Oaxaca usan para soñar y adivinar. Historia, usos y química.",
  "entrada": "Un arbusto de México y Centroamérica que los chontales de Oaxaca usan para obtener mensajes adivinatorios en sueños. En la medicina tradicional mexicana sirve también para la disentería, la fiebre y otras dolencias.[1][2][3]",
  "otros": "hierba de los sueños · zacatechichi · «hierba amarga» · thle-pela-kano · «hoja de Dios» · Calea zacatechichi · Mexican dream herb",
- "portada": null,
+ "portada": {
+  "img": "hierba-de-los-suenos-hero.jpg",
+  "alt": "Fotografía: Hierba de los sueños (Calea ternifolia) en una maceta de jardín botánico.",
+  "pie": "Hierba de los sueños (<em>Calea ternifolia</em>) en una maceta de jardín botánico.",
+  "cred": "Casey.hofford · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

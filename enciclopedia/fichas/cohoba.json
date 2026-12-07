@@ -8,7 +8,12 @@
  "descripcion": "Cohoba: rapé ceremonial de los taínos del Caribe, que aspiraban los especialistas rituales para comunicarse con los zemís; la tradición vinculada al yopo.",
  "entrada": "El polvo que los taínos de La Española aspiraban en ceremonias para comunicarse con sus deidades, los zemís. Fray Ramón Pané lo describió hacia 1498 en la primera cita escrita, y la arqueología ha confirmado, en Puerto Rico, restos de almidón compatibles con semillas de cojoba.[1][2][3]",
  "otros": "cohoba · cojoba · cojóbana · kohobba · rapé taíno · Anadenanthera peregrina",
- "portada": null,
+ "portada": {
+  "img": "cohoba-hero.jpg",
+  "alt": "Fotografía: Copa de un árbol de Anadenanthera peregrina, cuyas semillas dan la cohoba.",
+  "pie": "Copa de un árbol de <em>Anadenanthera peregrina</em>, cuyas semillas dan la cohoba.",
+  "cred": "Leovigildo Santos · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

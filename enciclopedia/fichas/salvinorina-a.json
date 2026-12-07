@@ -8,7 +8,12 @@
  "descripcion": "Salvinorina A: diterpeno no nitrogenado de la salvia de los adivinos; agonista selectivo del receptor opioide kappa y no serotoninérgico.",
  "entrada": "La salvinorina A es el principio activo de <em>Salvia divinorum</em>, la «salvia de los adivinos», usada por los mazatecos de Oaxaca. Es un diterpeno sin nitrógeno que actúa como agonista potente y selectivo del receptor opioide kappa, no sobre el 5-HT2A de los psicodélicos clásicos. Se aisló en 1982.[1][2][5][6]",
  "otros": "salvinorina · divinorina (nombre inicial de Valdés)",
- "portada": null,
+ "portada": {
+  "img": "salvinorina-a-hero.jpg",
+  "alt": "Dibujo de la estructura química de Salvinorina A.",
+  "pie": "Estructura química de Salvinorina A (diterpenoide neoclerodano).",
+  "cred": "Dibujo de APDER"
+ },
  "vistazo": [
   [
    "que",

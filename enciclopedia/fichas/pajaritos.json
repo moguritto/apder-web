@@ -8,7 +8,12 @@
  "descripcion": "Pajaritos (Psilocybe mexicana): el hongo con que la ciencia conoció los hongos sagrados mexicanos; forma esclerocios y se vincula a la tradición mazateca.",
  "entrada": "Un hongo de prados húmedos del sur de México, descrito por Roger Heim en 1957. Forma esclerocios, masas endurecidas de micelio. La tradición mazateca de Oaxaca lo conoce desde mucho antes de que lo describiera la ciencia.[1][2][3]",
  "otros": "pajaritos · hongos mexicanos · teotlaquilnanácatl · she-to · to-ska · Psilocybe mexicana · Psilocybe galindoi",
- "portada": null,
+ "portada": {
+  "img": "pajaritos-hero.jpg",
+  "alt": "Fotografía: Pajaritos (Psilocybe mexicana).",
+  "pie": "Pajaritos (<em>Psilocybe mexicana</em>).",
+  "cred": "Alan Rockefeller · CC BY-SA 4.0"
+ },
  "vistazo": [
   [
    "que",

@@ -8,7 +8,12 @@
  "descripcion": "Ruda siria (Peganum harmala): planta del desierto de Oriente Medio y Asia central, esfand ritual y medicinal, con β-carbolinas IMAO. Historia y química.",
  "entrada": "Una hierba perenne de suelos salinos y desérticos, del Mediterráneo oriental a la India, usada desde hace siglos en Oriente Medio, el norte de África y Asia central como planta ritual, protectora y medicinal. Sus semillas contienen β-carbolinas que inhiben la monoaminooxidasa.[1][2][3][4]",
  "otros": "ruda siria · harmal · esfand · espand · harmel · ruda silvestre · ruda africana · Syrian rue · wild rue · Peganum harmala",
- "portada": null,
+ "portada": {
+  "img": "ruda-siria-hero.jpg",
+  "alt": "Fotografía: Flor de ruda siria (Peganum harmala).",
+  "pie": "Flor de ruda siria (<em>Peganum harmala</em>).",
+  "cred": "Yuriy75 · CC BY-SA 3.0"
+ },
  "vistazo": [
   [
    "que",

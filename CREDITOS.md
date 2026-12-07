@@ -123,3 +123,86 @@ Qué consta en este repositorio sobre el origen y la licencia de cada imagen de 
 
 - Las imágenes de `docs/wp-content/uploads/` (páginas de WordPress todavía no rehechas) no se han revisado aquí. `AUDITORIA.md` (punto 1 de prioridad alta) señala unas 20 que proceden de medios u otras organizaciones y propone sustituirlas por fotos propias o con licencia libre. Cuando se rehagan esas páginas, cada imagen que se conserve debe añadirse a esta tabla con su origen y su licencia.
 - Regla de `AUDITORIA.md` (punto 4): imágenes solo propias, con licencia libre (con fuente y licencia anotadas aquí) o generadas por APDER.
+
+## Enciclopedia · fotos de portada (7 de diciembre de 2026)
+
+Todas de Wikimedia Commons, con licencia libre (CC0, dominio público, CC BY o CC BY-SA). Cada una conserva la licencia de su original; la miniatura de la tarjeta es un recorte de la misma foto. Las 19 moléculas llevan un dibujo propio de APDER, hecho con RDKit a partir de la fórmula, sin foto de terceros.
+
+| Archivo | Ficha | Autoría y licencia | Origen | Nota |
+|---|---|---|---|---|
+| `docs/enciclopedia/img/acacias-hero.jpg` (y `acacias-t.jpg`) | Acacias | Dietmar Rabich · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/adormidera-hero.jpg` (y `adormidera-t.jpg`) | Adormidera | Louise Joly · CC BY-SA 1.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/ajenjo-hero.jpg` (y `ajenjo-t.jpg`) | Ajenjo | Tournasol7 · CC BY 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/ama-hero.jpg` (y `amanita-muscaria-t.jpg`) | Matamoscas | Holger Krisp · CC BY 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/amanita-pantera-hero.jpg` (y `amanita-pantera-t.jpg`) | Amanita pantera | Dominio público | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/antorcha-peruana-hero.jpg` (y `antorcha-peruana-t.jpg`) | Antorcha peruana | Carlo Brescia · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/ashwagandha-hero.jpg` (y `ashwagandha-t.jpg`) | Ashwagandha | Roger Culos · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/aya-hero.jpg` (y `ayahuasca-t.jpg`) | Ayahuasca | Apollo · CC BY 2.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/balche-hero.jpg` (y `balche-t.jpg`) | Balché | Alexis López Hernández · CC BY 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/beleno-negro-hero.jpg` (y `beleno-negro-t.jpg`) | Beleño negro | Amirh. absnd · CC0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/belladona-hero.jpg` (y `belladona-t.jpg`) | Belladona | Robert Flogaus-Faust · CC BY 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/betel-hero.jpg` (y `betel-t.jpg`) | Betel | Dominio público | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/calamo-aromatico-hero.jpg` (y `calamo-aromatico-t.jpg`) | Cálamo aromático | Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/cana-comun-hero.jpg` (y `cana-comun-t.jpg`) | Caña común | Basile Morin · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/cannabis-hero.jpg` (y `cannabis-t.jpg`) | Cannabis | Chmee2 · CC BY 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/cawe-hero.jpg` (y `cawe-t.jpg`) | Cawé | Sergio Niebla · CC BY-SA 2.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/cebil-hero.jpg` (y `cebil-t.jpg`) | Cebil | Lars Curfs (Grashoofd) · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/chaliponga-hero.jpg` (y `chaliponga-t.jpg`) | Chaliponga | DMTrott · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/changa-hero.jpg` (y `changa-t.jpg`) | Changa | Forest y Kim Starr · CC BY 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/chiric-sanango-hero.jpg` (y `chiric-sanango-t.jpg`) | Chiric sanango | mauroguanandi · CC BY 2.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/coca-hero.jpg` (y `coca-t.jpg`) | Coca | Danna Guevara · CC BY 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/cohoba-hero.jpg` (y `cohoba-t.jpg`) | Cohoba | Leovigildo Santos · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/cola-de-leon-hero.jpg` (y `cola-de-leon-t.jpg`) | Cola de león | Jeff Turner · CC BY 2.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/colorin-hero.jpg` (y `colorin-t.jpg`) | Colorín | Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/copa-de-oro-hero.jpg` (y `copa-de-oro-t.jpg`) | Copa de oro | Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/copelandia-hero.jpg` (y `copelandia-t.jpg`) | Copelandia | Prankster239 · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/cornezuelo-hero.jpg` (y `cornezuelo-t.jpg`) | Cornezuelo | Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/damiana-hero.jpg` (y `damiana-t.jpg`) | Damiana | H. Zell · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/derrumbe-hero.jpg` (y `derrumbe-t.jpg`) | Derrumbe | Alan Rockefeller · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/efedra-hero.jpg` (y `efedra-t.jpg`) | Efedra | Frank Vincentz · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/epena-hero.jpg` (y `epena-t.jpg`) | Epená | Eduardo Chacón-Madrigal · CC BY 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/escopolia-hero.jpg` (y `escopolia-t.jpg`) | Escopolia | Jan Eckstein · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/estramonio-hero.jpg` (y `estramonio-t.jpg`) | Estramonio | Velvet · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/falso-peyote-hero.jpg` (y `falso-peyote-t.jpg`) | Falso peyote | C T Johansson · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/floripondio-hero.jpg` (y `floripondio-t.jpg`) | Floripondio | Hazem zein alabdin · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/frijolillo-hero.jpg` (y `frijolillo-t.jpg`) | Frijolillo | Kretyen at Flickr · CC BY 2.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/guayusa-hero.jpg` (y `guayusa-t.jpg`) | Guayusa | I $ore9515 · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/gymnopilus-hero.jpg` (y `gymnopilus-t.jpg`) | Gymnopilus | Tony Wills · CC BY 2.5 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/haoma-hero.jpg` (y `haoma-t.jpg`) | Haoma | Володимир Дзюбак · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/hierba-cinta-hero.jpg` (y `hierba-cinta-t.jpg`) | Hierba cinta | Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/sal-hero.jpg` (y `hierba-de-la-pastora-t.jpg`) | Hierba de la pastora | Eric Hunt · CC BY 2.5 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/hierba-de-los-suenos-hero.jpg` (y `hierba-de-los-suenos-t.jpg`) | Hierba de los sueños | Casey.hofford · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/jurema-hero.jpg` (y `jurema-t.jpg`) | Jurema | Drewpiter · CC BY 2.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/kambo-hero.jpg` (y `kambo-t.jpg`) | Kambó | Bernard Dupont · CC BY-SA 2.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/kanna-hero.jpg` (y `kanna-t.jpg`) | Kanna | Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/kava-hero.jpg` (y `kava-t.jpg`) | Kava | Forest y Kim Starr · CC BY 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/khat-hero.jpg` (y `khat-t.jpg`) | Khat | Dralkamel · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/kratom-hero.jpg` (y `kratom-t.jpg`) | Kratom | Uomo vitruviano · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/kykeon-hero.jpg` (y `kykeon-t.jpg`) | Kykeon | Dorieo · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/latue-hero.jpg` (y `latue-t.jpg`) | Latué | Flobbadob · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/lechuga-silvestre-hero.jpg` (y `lechuga-silvestre-t.jpg`) | Lechuga silvestre | Steffen Bauer (www.saatpilot.de) · CC BY 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/marihuanilla-hero.jpg` (y `marihuanilla-t.jpg`) | Marihuanilla | Tauʻolunga · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/nuez-de-betel-hero.jpg` (y `nuez-de-betel-t.jpg`) | Nuez de betel | Timothy A. Gonsalves · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/nuez-moscada-hero.jpg` (y `nuez-moscada-t.jpg`) | Nuez moscada | Jeevan Jose, Kerala, India · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/ololiuqui-hero.jpg` (y `ololiuqui-t.jpg`) | Ololiuqui | Niko Hoekzema · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/pajaritos-hero.jpg` (y `pajaritos-t.jpg`) | Pajaritos | Alan Rockefeller · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/pericon-hero.jpg` (y `pericon-t.jpg`) | Pericón | Basile Morin · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/pey-hero.jpg` (y `peyote-t.jpg`) | Peyote | YubKooka · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/peyotillo-hero.jpg` (y `peyotillo-t.jpg`) | Peyotillo | Massimo Causapruno · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/pituri-hero.jpg` (y `pituri-t.jpg`) | Pituri | Mark Marathon · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/psilocibe-azulado-hero.jpg` (y `psilocibe-azulado-t.jpg`) | Psilocibe azulado | Alan Rockefeller · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/raiz-africana-de-los-suenos-hero.jpg` (y `raiz-africana-de-los-suenos-t.jpg`) | Raíz africana de los sueños | SAplants · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/rape-hero.jpg` (y `rape-t.jpg`) | Rapé | Kostka Martin · CC0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/rosa-lisergica-hero.jpg` (y `rosa-lisergica-t.jpg`) | Rosa lisérgica | Forest y Kim Starr · CC BY 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/ruda-siria-hero.jpg` (y `ruda-siria-t.jpg`) | Ruda siria | Yuriy75 · CC BY-SA 3.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/salema-hero.jpg` (y `salema-t.jpg`) | Salema | Diego Delso · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/san-isidro-hero.jpg` (y `san-isidro-t.jpg`) | San Isidro | Robert van der Horst · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/sananga-hero.jpg` (y `sananga-t.jpg`) | Sananga | Eduardo Chacón-Madrigal · CC BY 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/sinicuichi-hero.jpg` (y `sinicuichi-t.jpg`) | Sinicuichi | Juan Carlos Fonseca Mata · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/soma-hero.jpg` (y `soma-t.jpg`) | Soma | Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/tabaco-hero.jpg` (y `tabaco-t.jpg`) | Tabaco | Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/taique-hero.jpg` (y `taique-t.jpg`) | Taique | Jason Hollinger · CC BY 2.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/unguentos-de-brujas-hero.jpg` (y `unguentos-de-brujas-t.jpg`) | Ungüentos de brujas | Hans Baldung Grien · dominio público | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/vino-de-jurema-hero.jpg` (y `vino-de-jurema-t.jpg`) | Vino de jurema | Drewpiter · CC BY 2.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/voacanga-hero.jpg` (y `voacanga-t.jpg`) | Voacanga | Yercaud-elango · CC BY-SA 4.0 | Wikimedia Commons | Reducida a 1800 px o menos |
+| `docs/enciclopedia/img/yopo-hero.jpg` (y `yopo-t.jpg`) | Yopo | Maria Gabriela Yejo · CC0 | Wikimedia Commons | Reducida a 1800 px o menos |
