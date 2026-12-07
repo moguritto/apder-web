@@ -411,7 +411,7 @@ def main():
 <li><a href="../terapia/"><b>Guías de terapia</b><span>Cómo se trabaja con cada medicina en un proceso terapéutico.</span></a></li>
 <li><a href="../formaciones/"><b>Dónde formarse</b><span>Formaciones en terapia con psicodélicos de todo el mundo.</span></a></li>
 <li><a href="../medicinas/"><b>Medicinas por familias</b><span>Un mapa de las plantas, hongos y moléculas, por su química y por cómo actúan.</span></a></li>
-<li><a href="../biblioteca/"><b>Biblioteca</b><span>Más de 800 libros para leer a fondo.</span></a></li>
+<li><a href="../biblioteca/"><b>Biblioteca</b><span>Más de 1.300 libros para leer a fondo.</span></a></li>
 </ul>
 </section>""")
         bloques.append(f'<section class="iv-sec{cierre}">\n<h2 id="{ancla}">{titulo}</h2>\n{dentro}\n</section>')

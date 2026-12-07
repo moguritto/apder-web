@@ -39,7 +39,7 @@ SECCION = {"guia": "Guía", "micro": "Microdosis", "terapia": "Terapia", "encicl
            "biblioteca": "Biblioteca", "persona": "Quién es quién"}
 LICENCIA = "https://creativecommons.org/licenses/by-sa/4.0/deed.es"
 
-# Los datos de la captura que mandó Mannu (2C-B, vía oral). Sirve de muestra del formato.
+# Los datos de la captura que mandó la dirección (2C-B, vía oral). Sirve de muestra del formato.
 EJEMPLO = {
     "nombre": "2C-B",
     "imagen": "",                                   # ruta de la imagen de la molécula, o vacío

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Piezas compartidas de PsychonautWiki que las páginas llaman por nombre y cuyo texto no viene en las traducciones.
 
-Se sacaron de la wiki el 25-11-2026 (API «expandtemplates», desde el navegador de Mannu) y las tradujo Claude.
+Se sacaron de la wiki el 25-11-2026 (API «expandtemplates», desde el navegador de la dirección) y las tradujo Claude.
 Mismas reglas que el resto: sin cantidades de dosis, sin métodos de dosificación ni de administración.
 Donde la pieza original daba una cifra o un método, se ha dejado fuera y se dice aquí, junto a la pieza.
 {pagina} se sustituye por el nombre de la página que la llama.

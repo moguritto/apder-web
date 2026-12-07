@@ -1,27 +1,33 @@
 # Web de apder.org
 
-Copia **calcada** de apder.org (26/10/2026): la web original de WordPress guardada tal cual con el plugin Simply Static, solo con las páginas elegidas. Se ve igual que la original en ordenador y en móvil.
+Web estática de APDER (Association for Psychedelic Divulgation, Education and Research), servida con GitHub Pages desde la carpeta **`docs/`** (rama `main`). Empezó el 26-10-2026 como copia de la antigua web de WordPress; hoy todas las secciones están rehechas y ya no queda nada de WordPress.
 
-- Dirección de prueba: https://moguritto.github.io/apder-web/
-- La web está en **`docs/`**. Cada página es un `index.html` dentro de una carpeta con el nombre de su dirección (`docs/index.html` es la portada).
-- Estilos, letras, fotos y vídeos están en `docs/wp-content/` y `docs/wp-includes/`, como en WordPress. No hace falta tocarlos.
+- Cada página es un `index.html` dentro de una carpeta con el nombre de su dirección (`docs/index.html` es la portada). La versión inglesa está en `docs/en/` y la monta `scripts/ingles.py`: no se edita a mano.
+- Estilos comunes: `docs/tierra.css` (paleta Tierra, cabecera, pie) y `docs/menu.js`. Cada sección tiene además su hoja propia.
+- Cabecera, menú y pie: `python3 scripts/cabecera.py` los escribe en todas las páginas. Se lanza después de cualquier generador.
+- Antes de publicar: `python3 scripts/comprobar_web.py` (0 errores) y, si cambió texto, `python3 scripts/construir_indice.py` (buscador).
 
-## Cambiar un texto
+## Qué genera cada sección
 
-1. Entra en https://github.com/moguritto/apder-web y abre `docs/`.
-2. Abre la página (por ejemplo `docs/index.html`) y pulsa el lápiz (**Edit this file**).
-3. Busca el texto (Ctrl+F) y cámbialo. Toca solo el texto entre `>` y `<`.
-4. Pulsa **Commit changes…** y otra vez **Commit changes**. En uno o dos minutos está en la web.
+| Sección | Generador o fuente |
+|---|---|
+| Enciclopedia (`docs/enciclopedia/`) | `enciclopedia/generar.py` con `enciclopedia/fichas/*.json` |
+| Psiconáutica (`docs/psiconautica/`) | `scripts/psiconautica/generar.py` |
+| Biblioteca (`docs/biblioteca/`) | `scripts/biblioteca/` |
+| Quién es quién | `scripts/quien_es_quien/generar.py` |
+| Investigación terapéutica | `scripts/investigacion/generar.py` |
+| Formaciones | `scripts/formaciones/` |
+| Créditos | `scripts/creditos.py` |
+| Portada, guías de medicinas, guías de terapia, La experiencia, El camino acompañado, Aviso legal, Privacidad | HTML escrito a mano en `docs/` |
 
-## Para quien mantenga la web
-
-- `scripts/calcada/build.py` + `cfg_*.py`: generan `docs/` desde el ZIP de Simply Static (direcciones relativas, sin rastreadores, formularios y widgets que necesitan servidor cambiados por WhatsApp/correo, redirecciones desde direcciones antiguas).
-- `scripts/calcada/test.cjs` y `extra.txt`: comprobación con Playwright y archivos que Elementor carga a demanda.
-- El resto de `scripts/` y `contenido/` es de la primera copia (reconstruida), ya sustituida.
+`scripts/calcada/` y `contenido/` son de la primera copia de WordPress y ya no se usan.
 
 ## Regla de contenido: sin temas de legalidad
 
-Decisión de Mannu (21-11-2026), para toda la web:
+Precisión del 25-11-2026: lo que no se trata es la legalidad referida a la terapia (dónde es legal, requisitos legales de un tratamiento). La situación legal de cada sustancia sí puede aparecer en Psiconáutica, como en el original de PsychonautWiki. Lo de abajo sigue valiendo para el resto de la web.
+
+
+Decisión de la dirección (21-11-2026), para toda la web:
 
 - No se tratan temas de legalidad: ni la situación legal de las sustancias, ni leyes, sanciones o listas de fiscalización, ni «dónde es legal», ni avisos de «no es asesoramiento jurídico».
 - Sí se habla de investigación y de uso clínico, en lenguaje clínico: ensayos clínicos, medicamentos aprobados y dónde la ofrecen psiquiatras acreditados o equipos sanitarios.
@@ -31,7 +37,7 @@ Decisión de Mannu (21-11-2026), para toda la web:
 
 ## Nombre de APDER: siempre en inglés
 
-Decisión de Mannu (21-11-2026): el nombre completo va **siempre en inglés y nunca en español**: **Association for Psychedelic Divulgation, Education and Research** (de ahí la sigla APDER).
+Decisión de la dirección (21-11-2026): el nombre completo va **siempre en inglés y nunca en español**: **Association for Psychedelic Divulgation, Education and Research** (de ahí la sigla APDER).
 
 - Aparece bajo el logo de la cabecera (pantallas de 1240 px o más), sobre el titular de la portada con las iniciales marcadas, en el pie de todas las páginas, en el aviso legal y en el texto alternativo de las tarjetas para compartir.
 - En el HTML va dentro de `lang="en"`. Estilos al final de `docs/tierra.css` (`.marca-txt`, `.portada-sigla`).
@@ -51,13 +57,13 @@ Decisión de Mannu (21-11-2026): el nombre completo va **siempre en inglés y nu
 
 ## Menú con la seña de cada puerta (30-11-2026)
 
-Mannu pidió un menú más visual y bonito. La primera versión (láminas ilustradas, casillas con letras en lugar de moléculas y emblemas en la barra) se pasaba de visual y parecía menos profesional; el mismo día se rehízo en **versión sobria**: equilibrio entre visual, funcional y serio (referencias de Mannu: ICEERS y MAPS). Lo que sigue describe la versión que queda.
+La dirección pidió un menú más visual y bonito. La primera versión (láminas ilustradas, casillas con letras en lugar de moléculas y emblemas en la barra) se pasaba de visual y parecía menos profesional; el mismo día se rehízo en **versión sobria**: equilibrio entre visual, funcional y serio (referencias de la dirección: ICEERS y MAPS). Lo que sigue describe la versión que queda.
 
 - **Desplegables:** hoja flotante con dos partes: a la izquierda, la entradilla (`.panel-intro`: título, texto y, en Medicinas, los atajos y la ficha de la Enciclopedia); a la derecha, los enlaces (`.panel-grupos`).
-  - **Medicinas:** cada guía con el **dibujo de su molécula** (Mannu las prefiere a las letras); los atajos (Todas las guías, Medicinas por familias, Microdosis) van como botones bien a la vista; la Enciclopedia, en verde pino con tres fotos (`.pd-fotos`).
+  - **Medicinas:** cada guía con el **dibujo de su molécula** (la dirección las prefiere a las letras); los atajos (Todas las guías, Medicinas por familias, Microdosis) van como botones bien a la vista; la Enciclopedia, en verde pino con tres fotos (`.pd-fotos`).
   - **La experiencia:** solo dos enlaces grandes (la página y Psiconáutica). Sin desglose por apartados: es una sola página.
   - **Terapia y Biblioteca:** tres columnas, cada una con su icono (`pg-<seña>`).
-- **«Quiénes somos» ya no está en el menú** (decisión de Mannu): sigue en el pie y en la portada (`#about`), donde el apartado se amplió (ver «Portada»).
+- **«Quiénes somos» ya no está en el menú** (decisión de la dirección): sigue en el pie y en la portada (`#about`), donde el apartado se amplió (ver «Portada»).
 - **Barra:** texto y flecha, sin emblemas. **Móvil y tableta:** la lista de siempre; el panel abierto va en una ficha clara. Con la página bajada, las entradas ya no salen apretadas.
 - **Dónde se toca:** marcado en `scripts/cabecera.py` (la seña de cada grupo es el segundo dato de cada grupo en `TERAPIA` y `BIBLIOTECA`; `FOTOS_ENCICLOPEDIA`; `SIMBOLOS` vive ahí pero el menú no lo usa: lo leen `scripts/guias/generar.py` y `plantilla.py`). Estilos: bloque «Menú con la seña de cada puerta», al final de `docs/tierra.css`. La mecánica sigue en el bloque «Cabecera y menú» y en `docs/menu.js`, que no cambia. Fotos: `docs/img/inicio/menu-*.webp` (`scripts/fotos_portada.py`, con su fila en `CREDITOS.md`).
 - **Regla para no romper la versión inglesa: el menú no gana texto.** `scripts/ingles.py` traduce el menú por tramos (cada enlace, con sus etiquetas dentro) y los busca en `traduccion/memoria.json`; si a un tramo se le añade o se le quita una etiqueta, deja de encontrarse y sale en español. Lo que es solo adorno va por CSS o en un elemento con `translate="no"`. Tras tocar el menú: `python3 scripts/ingles.py estado` no debe sacar la línea «Menú, pie e hilos: … segmentos».
@@ -77,7 +83,7 @@ Mannu pidió un menú más visual y bonito. La primera versión (láminas ilustr
 ## Versión inglesa (docs/en/, desde el 28-11-2026)
 
 - **Las páginas españolas mandan.** `docs/en/` no se edita a mano ni la toca ningún otro generador: la monta `python3 scripts/ingles.py montar` a partir de cada página española (misma estructura, imágenes y estilos) y de la memoria de traducción `traduccion/memoria.json`. Si una página española cambia, basta con volver a montar: lo ya traducido se reutiliza y solo queda pendiente lo nuevo, que mientras tanto sale en español (con `lang="es"`).
-- **Regla de las 24 horas (decisión de Mannu).** No se traduce lo que aún no es definitivo: un texto entra en traducción cuando lleva 24 horas sin cambiar (`python3 scripts/ingles.py estado` lo compara con la versión de git de hace 24 horas; quitar o reordenar texto no cuenta como cambio). El menú, el pie y los hilos se miden aparte. Una tarea programada diaria mira el estado y, si hay algo listo, pregunta a Mannu antes de traducir.
+- **Regla de las 24 horas (decisión de la dirección).** No se traduce lo que aún no es definitivo: un texto entra en traducción cuando lleva 24 horas sin cambiar (`python3 scripts/ingles.py estado` lo compara con la versión de git de hace 24 horas; quitar o reordenar texto no cuenta como cambio). El menú, el pie y los hilos se miden aparte. Una tarea programada diaria mira el estado y, si hay algo listo, pregunta a la dirección antes de traducir.
 - **Psiconáutica no se traduce:** ya existe el original en inglés. En inglés, sus enlaces van a PsychonautWiki y, en las páginas españolas de Psiconáutica, el EN del selector lleva a su original. Tampoco tienen versión inglesa las redirecciones ni `404.html`.
 - **Selector ES | EN y hreflang:** `scripts/cabecera.py` activa el EN (y pone los `<link rel="alternate" hreflang>`) en cada página española que ya tiene copia en `docs/en/`; en las que no, sigue el EN apagado. El guion se salta `docs/en/`. Estilo del EN como enlace: final de `docs/tierra.css`.
 - **Qué no se traduce** (`NO_TRADUCIR` en el guion): títulos, subtítulos, autoría y cubiertas de los libros de la Biblioteca, y todo lo que lleve `lang` de otro idioma, `translate="no"` o `class="notranslate"`. Términos fijos: `traduccion/glosario.md` (inglés británico).
@@ -85,9 +91,9 @@ Mannu pidió un menú más visual y bonito. La primera versión (láminas ilustr
 - **Buscador inglés:** `montar` genera `docs/en/buscar/indice.json` con `scripts/construir_indice.py`. Los mensajes del buscador y los filtros de la Biblioteca (JS) siguen en español; `menu.js` y `tierra.js` ya hablan inglés cuando la página es `lang="en-GB"`.
 - **Comprobador:** en `docs/en/` exige `lang="en"` y `og:locale` `en_GB`, la longitud de la descripción solo avisa y no mira el «inglés residual en el pie».
 
-## Una seña por puerta del menú (25-11-2026, decisión de Mannu)
+## Una seña por puerta del menú (25-11-2026, decisión de la dirección)
 
-Mannu pidió que las secciones no se parezcan tanto entre sí. La cabecera, el pie, las letras y la paleta son comunes; cada puerta tiene su seña:
+La dirección pidió que las secciones no se parezcan tanto entre sí. La cabecera, el pie, las letras y la paleta son comunes; cada puerta tiene su seña:
 
 - **Guías de medicinas** (y «Medicinas por familias»): papel cuadriculado, claro, con la molécula y el **símbolo** de cada guía (Ps, LSD, K…) y un color por familia (teja, azul, verde). **Sin fotos**: en las tarjetas mezclar fotos y moléculas no quedaba bien.
 - **Enciclopedia**: verde pino y fotos. Las fotos son cosa suya.
@@ -108,9 +114,9 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 - Si se tocan los estilos o el guion de la página, subir `VERSION` en su `generar.py` (va en el `?v=`).
 - En el móvil, el título de cada entrada de Medicinas **no** es `flex` a propósito: en `flex`, cada cursiva del título (*Ipomoea*, *Argyreia*) pasa a ser una pieza suelta y el título se rompe.
 
-## Fotos, créditos y pie (25-11-2026, decisiones de Mannu)
+## Fotos, créditos y pie (25-11-2026, decisiones de la dirección)
 
-- **Fotos, de cuando en cuando.** Mannu quiere que haya fotos repartidas por la web, sin saturar. Dónde van hoy fuera de la Enciclopedia: la portada; una franja en «Todas las guías» («Las plantas, de cerca»); una foto dentro del texto de 11 guías, tras el primer párrafo de «Qué es»; seis figuras en «Medicinas por familias», como láminas de cuaderno entre el texto (desde el 27/11/2026); el fondo de «Buscar» y el de la página no encontrada. Dónde no: en las tarjetas de las guías (ahí, solo molécula) ni en Quién es quién (sin fotos de personas).
+- **Fotos, de cuando en cuando.** La dirección quiere que haya fotos repartidas por la web, sin saturar. Dónde van hoy fuera de la Enciclopedia: la portada; una franja en «Todas las guías» («Las plantas, de cerca»); una foto dentro del texto de 11 guías, tras el primer párrafo de «Qué es»; seis figuras en «Medicinas por familias», como láminas de cuaderno entre el texto (desde el 27/11/2026); el fondo de «Buscar» y el de la página no encontrada. Dónde no: en las tarjetas de las guías (ahí, solo molécula) ni en Quién es quién (sin fotos de personas).
 - **Créditos en una sola página.** El párrafo de créditos de la portada saturaba. Ahora todos están en `docs/creditos/` (`python3 scripts/creditos.py`, que los lee de `CREDITOS.md`) y el pie de todas las páginas enlaza a ella («Créditos de las fotos»). Las licencias piden citar al autor: la página de créditos y la fila en `CREDITOS.md` no son opcionales. Al añadir una foto: su fila en `CREDITOS.md` y relanzar el guion. Las fichas de la Enciclopedia siguen llevando además sus créditos propios.
 - **Pie rehecho:** oscuro, con el lema en grande, el contacto a la derecha, el mapa de la web en cinco columnas y una línea final con los enlaces legales y los créditos. Sale de `scripts/cabecera.py`; estilos al final de `docs/tierra.css` (`footer.pie.pie-2`). El logo del pie es el mismo archivo, aclarado con un filtro.
 - **Buscar y página no encontrada:** apertura con foto de fondo y el buscador encima (`docs/buscar/buscar.css`, que también carga `docs/404.html`). Los recortes salen de `scripts/fotos_portada.py`.
@@ -170,11 +176,11 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 
 ## Psiconáutica (aspecto wiki desde el 26-11-2026)
 
-- `docs/psiconautica/`: PsychonautWiki en español, aparte de la Enciclopedia de medicinas y enlazada en el menú. **Aspecto de la wiki original** (decisión de Mannu, 26-11-2026): panel lateral, pestañas, ficha a la derecha, índice «Contenido» y avisos arriba, sin el logo ni el nombre de PsychonautWiki. El rediseño propio sigue en `psiconautica.css` y sale con `--aspecto apder`.
+- `docs/psiconautica/`: PsychonautWiki en español, aparte de la Enciclopedia de medicinas y enlazada en el menú. **Aspecto de la wiki original** (decisión de la dirección, 26-11-2026): panel lateral, pestañas, ficha a la derecha, índice «Contenido» y avisos arriba, sin el logo ni el nombre de PsychonautWiki. El rediseño propio sigue en `psiconautica.css` y sale con `--aspecto apder`.
 - No se edita el HTML a mano. Todo sale de `scripts/psiconautica/generar.py` (solo biblioteca estándar):
   - `--wiki CARPETA`: lee el wikitexto traducido (la carpeta del Mac `Documentos/psychonautwiki-es`, con `traducido/` y `original/indice.json`) y lo convierte con `wiki.py`, que despliega las piezas compartidas de la wiki (listas de efectos, interacciones peligrosas, avisos; las 64 traducidas están en `plantillas_es.py`). Las direcciones salen de `generar_web_psiconautica.py` de esa carpeta, para no cambiar ninguna URL.
   - Sin argumentos rehace todo desde lo publicado (para cambiar la plantilla sin las traducciones). Regenerar dos veces da lo mismo.
-  - `--excluidas ARCHIVO`: títulos que no se publican. `--sin-legalidad`: quita la situación legal (por defecto se publica: decisión de Mannu, 25-11-2026).
+  - `--excluidas ARCHIVO`: títulos que no se publican. `--sin-legalidad`: quita la situación legal (por defecto se publica: decisión de la dirección, 25-11-2026).
   - Títulos en español: `titulos_es.py`.
 - Reglas que aplica siempre: fuera los apartados de dosis y administración; fuera cultivo, extracción, síntesis, recetas y calendarios de reducción; fuera las frases con cantidades («50 mg»); fuera los apartados vacíos; enlaces internos cuando la página existe. Informa de las piezas de la wiki que aún no sabe convertir.
 - Orden completo: `python3 scripts/psiconautica/generar.py --wiki CARPETA --excluidas CARPETA/excluidas_web.txt`, después `python3 scripts/construir_indice.py` y `python3 scripts/comprobar_web.py`.
@@ -230,9 +236,9 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 - `docs/terapia/index.html` se rehízo a mano (diseño y texto) con la seña de la puerta Terapia: fondo claro, manchas e ilustración. No carga `terapia.js` ni ningún guion propio.
 - Orden: portada con un dibujo (el camino entre colinas hacia el sol, con los tres tiempos: preparar, la sesión e integrar) y tres datos; aviso; tira «En esta página»; **las ocho guías** (una mancha y un emblema dibujado por medicina, lema y duración en palabras, sin cajas); **De un vistazo** (los arcos de «Cuánto dura la experiencia» y la tabla «Cómo se vive y cómo se acompaña», de la más breve a la más larga); **Lo que tienen en común** (`#en-comun`, al que enlaza el menú: tres tiempos, disposición y contexto, acompañar sin dirigir y «Lo que cuida un buen acompañamiento»); **De dónde vienen** (cuatro fotos en forma de piedra que llevan a la Enciclopedia y una línea del tiempo); mirada humanista y transpersonal; «Lo que han visto los estudios» (un párrafo, en pequeño); siete preguntas frecuentes; «Para seguir leyendo»; referencias y descargo.
 - Estilos: `docs/terapia/terapia.css` (las piezas comunes `tg-…`, sin tocar) y `docs/terapia/portada.css` (solo lo de la portada, con prefijo `tgp-`). Al cambiar `portada.css`, sube su versión en el `<link>` de la página.
-- Dibujos: SVG escritos a mano dentro de la página, con la paleta Tierra. Los ocho emblemas llevan `id="e-<slug>"` y la tabla los reutiliza con `<use>`; sirven tal cual para rehacer las siete guías. No hay moléculas ni fotos en las tarjetas (regla de Mannu del 25-11: no mezclar).
+- Dibujos: SVG escritos a mano dentro de la página, con la paleta Tierra. Los ocho emblemas llevan `id="e-<slug>"` y la tabla los reutiliza con `<use>`; sirven tal cual para rehacer las siete guías. No hay moléculas ni fotos en las tarjetas (regla de la dirección del 25-11: no mezclar).
 - Fotos: cuatro recortes en `docs/terapia/img/portada-*.webp` (hongos, peyote, liana de ayahuasca e iboga), de fotos con licencia de la Enciclopedia, con su fila en `CREDITOS.md`.
-- Enfoque del texto (decisiones de Mannu del 25 y 26-11-2026): desde la experiencia y las raíces; la ciencia es una voz más, en pequeño, y el detalle está en Investigación terapéutica. Fuera lo que había de requisitos y de marco médico-legal: «Lo que da seguridad» (evaluación médica, profesionales, calidad farmacéutica), «Antes de dar el paso», las fases de investigación en tarjetas y tabla, la pregunta sobre España y «dónde se ofrece». La duración va en palabras, sin horas ni número de sesiones. Se mantiene, con calma, lo que protege: «Lo que cuida un buen acompañamiento» y la pregunta «¿Son para todo el mundo?».
+- Enfoque del texto (decisiones de la dirección del 25 y 26-11-2026): desde la experiencia y las raíces; la ciencia es una voz más, en pequeño, y el detalle está en Investigación terapéutica. Fuera lo que había de requisitos y de marco médico-legal: «Lo que da seguridad» (evaluación médica, profesionales, calidad farmacéutica), «Antes de dar el paso», las fases de investigación en tarjetas y tabla, la pregunta sobre España y «dónde se ofrece». La duración va en palabras, sin horas ni número de sesiones. Se mantiene, con calma, lo que protege: «Lo que cuida un buen acompañamiento» y la pregunta «¿Son para todo el mundo?».
 - Datos estructurados: `CollectionPage` con la lista de las ocho guías, migas y `FAQPage` con las siete preguntas (el mismo texto que se ve).
 - De las siete guías de `docs/terapia/<slug>/`, la de psilocibina ya está pasada al diseño editorial (30-11-2026). Las otras seis siguen con la plantilla `art-*` y el enfoque anterior: están pendientes.
 
@@ -280,7 +286,7 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 
 ## La experiencia (página propia, 27-11-2026)
 
-- Por qué: el desplegable «La experiencia» llevaba a tres sitios con aspectos distintos (cuatro páginas de Psiconáutica, un apartado de Medicinas por familias y la guía de Microdosis). Mannu eligió una página propia: ahora los seis enlaces del menú van a los apartados de `/experiencia/` y desde ahí a Psiconáutica, la Biblioteca, Terapia y las guías.
+- Por qué: el desplegable «La experiencia» llevaba a tres sitios con aspectos distintos (cuatro páginas de Psiconáutica, un apartado de Medicinas por familias y la guía de Microdosis). La dirección eligió una página propia: ahora los seis enlaces del menú van a los apartados de `/experiencia/` y desde ahí a Psiconáutica, la Biblioteca, Terapia y las guías.
 - `docs/experiencia/index.html` está hecha a mano (diseño y texto); estilos en `docs/experiencia/experiencia.css` (todo bajo `.ex`, prefijo `ex-`). Sin JavaScript propio. Si cambia la hoja, sube su `?v=`.
 - Seña de la puerta: la noche y el alba. La portada es un arco punteado (de la noche al alba, con la luna en lo alto y el arco de «quien acompaña» debajo) y sus seis paradas son el índice de la página; en el móvil pasan a una lista vertical. Cada apartado repite el arco pequeño con su punto marcado.
 - Apartados y anclas (las que usa el menú): Preparar `#preparar`, Cuidarse `#cuidarse`, Acompañar `#acompanar`, Experiencias difíciles `#atravesar` (banda de noche), Integrar `#integrar` y Profundizar `#profundizar`. Después: Para leer despacio (estante de diez libros de la Biblioteca; en el móvil, una pila), Preguntas frecuentes, Sigue por aquí y Referencias.
@@ -295,7 +301,7 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 - Apartados y anclas: Qué es `#que-es` (cuatro maneras de llegar), Por dentro `#por-dentro` (tres tiempos, el relato «Un día así» y «Contado desde dentro», tres libros de la Biblioteca con tapa tipográfica), Qué mirar `#que-mirar` (señales y ocho preguntas), Ejemplos `#ejemplo` (tres), Para quién `#para-quien`, La mirada `#mirada` (foto del río y banda honda) y Toda la web `#mapa` (seis paradas con enlaces a todas las secciones). Después, Preguntas frecuentes (4) y Referencias (8).
 - Reglas que respeta: informa, no ofrece (sin llamadas a la acción; lleva el descargo «APDER divulga: no ofrece sesiones ni terapias»); sin legalidad, sin dosis y sin tono alarmista; dice en lenguaje clínico que no es un ensayo clínico ni un tratamiento aprobado.
 - Los tres ejemplos (Mokxa, en Barcelona; el programa público de Oregón; El Faro de ICEERS) van sin enlace y recogen solo lo que cada uno cuenta en su web, consultadas el 30-11-2026; si esas webs cambian, hay que revisarlo. No son recomendaciones y la página lo dice. Oregón se cuenta en lenguaje clínico (centros y facilitadores acreditados), sin entrar en legalidad.
-- Entradas: no está en el menú (lo decide Mannu). Se llega desde «Para seguir» de Acompañar en `/experiencia/`, desde `sitemap.xml` y desde el buscador. Sin versión inglesa todavía.
+- Entradas: no está en el menú (lo decide la dirección). Se llega desde «Para seguir» de Acompañar en `/experiencia/`, desde `sitemap.xml` y desde el buscador. Sin versión inglesa todavía.
 - Foto: reutiliza `docs/terapia/img/mdma-rio.webp` (ya tiene su fila en `CREDITOS.md`). Tarjeta para compartir: `docs/img/og/camino-acompanado.png`, dibujo `docs/img/camino-acompanado.svg`.
 - Las preguntas frecuentes están también en los datos estructurados del `<head>`: si cambian, hay que cambiar los dos.
 

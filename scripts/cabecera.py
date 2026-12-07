@@ -12,7 +12,7 @@ BIBLIOTECA, PIE_COLUMNAS) y se vuelve a lanzar. Los generadores de la
 Enciclopedia y de Quién es quién copian la cabecera de una página publicada,
 así que basta con lanzar este guion después de ellos.
 
-Menú del 30-11-2026 (versión sobria, tras la corrección de Mannu): cada guía con el dibujo
+Menú del 30-11-2026 (versión sobria, tras la corrección de la dirección): cada guía con el dibujo
 de su molécula, tres fotos en la ficha de la Enciclopedia, La experiencia con solo dos
 enlaces y una clase por grupo (`pg-…`) con la que docs/tierra.css pone su icono. «Quiénes
 somos» ya no va en el menú (sigue en el pie y en la portada). Lo que es solo adorno va por
