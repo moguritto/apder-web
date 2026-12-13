@@ -850,13 +850,13 @@
    "nombre": "Acónito",
    "detalle": "Aconitum napellus",
    "tipo": "planta",
-   "slug": null
+   "slug": "aconito"
   },
   {
    "nombre": "Coca de Levante",
    "detalle": "Anamirta cocculus",
    "tipo": "planta",
-   "slug": null
+   "slug": "coca-de-levante"
   },
   {
    "nombre": "Cardo santo",
@@ -880,7 +880,7 @@
    "nombre": "Manacá",
    "detalle": "Brunfelsia uniflora",
    "tipo": "planta",
-   "slug": null
+   "slug": "manaca"
   },
   {
    "nombre": "Rosita de cacao",
@@ -898,13 +898,13 @@
    "nombre": "Cicuta",
    "detalle": "Conium maculatum",
    "tipo": "planta",
-   "slug": null
+   "slug": "cicuta"
   },
   {
    "nombre": "Donana",
    "detalle": "Coryphantha macromeris",
    "tipo": "cactus",
-   "slug": null
+   "slug": "donana"
   },
   {
    "nombre": "Desmanto",
@@ -916,25 +916,25 @@
    "nombre": "Corcho australiano",
    "detalle": "Duboisia myoporoides",
    "tipo": "planta",
-   "slug": null
+   "slug": "corcho-australiano"
   },
   {
    "nombre": "Achuma",
    "detalle": "Echinopsis lageniformis",
    "tipo": "cactus",
-   "slug": null
+   "slug": "achuma"
   },
   {
    "nombre": "Cardón grande",
    "detalle": "Echinopsis terscheckii",
    "tipo": "cactus",
-   "slug": null
+   "slug": "cardon-grande"
   },
   {
    "nombre": "Cactus peruano",
    "detalle": "Echinopsis macrogona",
    "tipo": "cactus",
-   "slug": null
+   "slug": "cactus-peruano"
   },
   {
    "nombre": "Agara",
@@ -946,13 +946,13 @@
    "nombre": "Beleño blanco",
    "detalle": "Hyoscyamus albus",
    "tipo": "planta",
-   "slug": null
+   "slug": "beleno-blanco"
   },
   {
    "nombre": "Beleño egipcio",
    "detalle": "Hyoscyamus muticus",
    "tipo": "planta",
-   "slug": null
+   "slug": "beleno-egipcio"
   },
   {
    "nombre": "Hierba de San Juan",
@@ -964,13 +964,13 @@
    "nombre": "Yaupón",
    "detalle": "Ilex vomitoria",
    "tipo": "planta",
-   "slug": null
+   "slug": "yaupon"
   },
   {
    "nombre": "Carpintero",
    "detalle": "Justicia pectoralis",
    "tipo": "planta",
-   "slug": null
+   "slug": "carpintero"
   },
   {
    "nombre": "Lobelia",
@@ -988,13 +988,13 @@
    "nombre": "Cizaña",
    "detalle": "Lolium temulentum",
    "tipo": "planta",
-   "slug": null
+   "slug": "cizana"
   },
   {
    "nombre": "Peyote queretano",
    "detalle": "Lophophora diffusa",
    "tipo": "cactus",
-   "slug": null
+   "slug": "peyote-queretano"
   },
   {
    "nombre": "Loto sagrado",
@@ -1012,13 +1012,13 @@
    "nombre": "Maquira",
    "detalle": "Maquira sclerophylla",
    "tipo": "planta",
-   "slug": null
+   "slug": "maquira"
   },
   {
    "nombre": "Mascagnia",
    "detalle": "Mascagnia psilophylla",
    "tipo": "planta",
-   "slug": null
+   "slug": "mascagnia"
   },
   {
    "nombre": "Mucuna",
@@ -1030,7 +1030,7 @@
    "nombre": "Muira puama",
    "detalle": "Ptychopetalum olacoides",
    "tipo": "planta",
-   "slug": null
+   "slug": "muira-puama"
   },
   {
    "nombre": "Mirra",
@@ -1048,7 +1048,7 @@
    "nombre": "Chacruna amazónica",
    "detalle": "Psychotria carthagenensis",
    "tipo": "planta",
-   "slug": null
+   "slug": "chacruna-amazonica"
   },
   {
    "nombre": "Rauvolfia",
@@ -1066,19 +1066,19 @@
    "nombre": "Nuez vómica",
    "detalle": "Strychnos nux-vomica",
    "tipo": "planta",
-   "slug": null
+   "slug": "nuez-vomica"
   },
   {
    "nombre": "Koribo",
    "detalle": "Tanaecium nocturnum",
    "tipo": "planta",
-   "slug": null
+   "slug": "koribo"
   },
   {
    "nombre": "Tetrapteris",
    "detalle": "Tetrapteris methystica",
    "tipo": "planta",
-   "slug": null
+   "slug": "tetrapteris"
   },
   {
    "nombre": "Maconha brava",
@@ -1114,13 +1114,13 @@
    "nombre": "Chautle",
    "detalle": "Ariocarpus retusus",
    "tipo": "cactus",
-   "slug": null
+   "slug": "chautle"
   },
   {
    "nombre": "Pezuña de venado",
    "detalle": "Ariocarpus kotschoubeyanus",
    "tipo": "cactus",
-   "slug": null
+   "slug": "pezuna-de-venado"
   },
   {
    "nombre": "Hierba loca",
@@ -1198,43 +1198,43 @@
    "nombre": "Chicha",
    "detalle": "Bebida de maíz fermentado",
    "tipo": "preparado",
-   "slug": null
+   "slug": "chicha"
   },
   {
    "nombre": "Bebida negra",
    "detalle": "Infusión de yaupón de los pueblos del sureste de Norteamérica",
    "tipo": "preparado",
-   "slug": null
+   "slug": "bebida-negra"
   },
   {
    "nombre": "Hachís",
    "detalle": "Resina de cannabis",
    "tipo": "preparado",
-   "slug": null
+   "slug": "hachis"
   },
   {
    "nombre": "Bhang",
    "detalle": "Cannabis con leche y especias",
    "tipo": "preparado",
-   "slug": null
+   "slug": "bhang"
   },
   {
    "nombre": "Opio",
    "detalle": "Látex de la adormidera",
    "tipo": "preparado",
-   "slug": null
+   "slug": "opio"
   },
   {
    "nombre": "Hidromiel",
    "detalle": "Bebida de miel fermentada",
    "tipo": "preparado",
-   "slug": null
+   "slug": "hidromiel"
   },
   {
    "nombre": "Vino de palma",
    "detalle": "Savia de palma fermentada",
    "tipo": "preparado",
-   "slug": null
+   "slug": "vino-de-palma"
   },
   {
    "nombre": "Copal",

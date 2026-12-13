@@ -1,0 +1,305 @@
+{
+ "slug": "tetrapteris",
+ "tipo": "planta",
+ "migas": "Planta · Malpigiáceas · De Panamá a la Amazonía andina",
+ "nombre": "Tetrapteris",
+ "cientifico": "Tetrapteris methystica",
+ "autoridad": "R.E.Schult.",
+ "descripcion": "Tetrapteris (Tetrapteris methystica): la liana del caapi amarillo de los makú del Vaupés. Cómo es, dónde vive, su bebida y lo poco que se sabe.",
+ "entrada": "Es una planta trepadora de la familia de la ayahuasca. En el noroeste de la Amazonía, los makú del río Tiquié preparan con su corteza, sin ninguna otra planta, una bebida amarga y amarillenta que llaman caapi.[1][2]",
+ "otros": "caapi · caapi-pinima · Tetrapterys styloptera · Glicophyllum stylopterum · grey ayahuasca",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Arbusto trepador o liana de selva húmeda"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "De Panamá y Venezuela a Bolivia, y el Vaupés"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "La corteza del tallo, en agua fría"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Química sin estudiar; se suponen alcaloides como los del caapi"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Los makú del río Tiquié y otros pueblos del Vaupés"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una pariente con cuatro alas",
+  "parrafos": [
+   "Su género, <em>Tetrapterys</em>, reúne unas noventa especies de lianas y arbolitos de los trópicos húmedos de América.[2] El nombre alude a los frutos con cuatro alas.",
+   "Esta especie es un arbusto trepador o un arbolito de selva húmeda.[4] Adrien de Jussieu la describió en 1840 como <em>Tetrapterys styloptera</em>.[4]",
+   "Schultes la creyó nueva y la llamó <em>Tetrapteris methystica</em> en 1954: «la que embriaga».[5] Hoy es un sinónimo, y Kew acepta desde 2021 el nombre <em>Glicophyllum stylopterum</em>.[4]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Malpighiaceae"
+   ],
+   [
+    "Forma de vida",
+    "Arbusto trepador o arbolito"
+   ],
+   [
+    "Parte usada",
+    "Corteza del tallo"
+   ],
+   [
+    "Nombre aceptado",
+    "<em>Glicophyllum stylopterum</em>"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "El caapi amarillo del Tiquié",
+  "parrafos": [
+   "Schultes la encontró entre los makú del río Tiquié, en el noroeste de la Amazonía brasileña. Con la corteza del tallo, y sin añadir nada más, preparan su caapi.[1] Makú es el nombre que les dan sus vecinos; cada pueblo tiene el suyo propio.",
+   "La bebida se hace en agua fría y tiene un color amarillo poco habitual. Es muy amarga.[2] Se ha propuesto que sea el «segundo caapi» del que hablaban los viajeros, el caapi-pinima o «caapi pintado».[2]",
+   "Los karapana del río Kananarí, en Colombia, también la usan para preparar yajé. Los tanimuka del Miritiparaná la toman contra la fiebre y para cortar hemorragias, y los makuna la tienen por una planta medicinal importante.[1]"
+  ],
+  "cronologia": [
+   [
+    "1840",
+    "Adrien de Jussieu la describe como <em>Tetrapterys styloptera</em>.[4]"
+   ],
+   [
+    "1948",
+    "Schultes la prueba y la encuentra un alucinógeno potente.[1]"
+   ],
+   [
+    "1954",
+    "Schultes la publica como especie nueva, <em>Tetrapteris methystica</em>.[5]"
+   ],
+   [
+    "1986",
+    "Schultes recoge su uso para el yajé entre los karapana del Kananarí.[1]"
+   ],
+   [
+    "2021",
+    "Almeida la traslada al género <em>Glicophyllum</em>.[4]"
+   ]
+  ],
+  "nombres": [
+   [
+    "caapi",
+    "makú del río Tiquié"
+   ],
+   [
+    "caapi-pinima",
+    "lengua general amazónica, «caapi pintado»"
+   ],
+   [
+    "yajé",
+    "karapana del río Kananarí"
+   ],
+   [
+    "grey ayahuasca",
+    "inglés, en el comercio"
+   ],
+   [
+    "<em>Tetrapteris methystica</em>",
+    "nombre de Schultes, 1954"
+   ],
+   [
+    "<em>Glicophyllum stylopterum</em>",
+    "nombre aceptado hoy"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Entre el istmo y el Vaupés",
+  "parrafos": [
+   "Kew la da como nativa de Panamá, Colombia, Venezuela, Perú y Bolivia, en selva tropical húmeda.[4] Su uso como caapi se documentó en el noroeste de la Amazonía brasileña, cerca de la frontera con Colombia.[1]",
+   "Desde Perú se exporta su liana con el nombre comercial de <em>grey ayahuasca</em>.[3]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Reconocer que este caapi es saber de los pueblos del Vaupés.",
+   "No comprar lianas silvestres de origen desconocido.",
+   "Citarla con su nombre aceptado para no sumar confusión."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-tetrapteris.svg",
+   "alt": "Mapa del noroeste de Sudamérica y Panamá: en color oscuro, el área aproximada de la tetrapteris, de Panamá y el noroeste de Venezuela a Bolivia; un punto marca el río Tiquié.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la tetrapteris"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Una química por escribir",
+  "parrafos": [
+   "Nadie ha publicado un análisis químico fiable de esta especie.[2][3] Por su parentesco con <em>Banisteriopsis</em>, se supone que contiene alcaloides iguales o parecidos a los del caapi, es decir, β-carbolinas como la harmina.[2][3]",
+   "Es una hipótesis, no un dato. Ningún compendio da cifras ni moléculas comprobadas.[1]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Harmina (supuesta)",
+    "clase": "β-carbolina",
+    "img": "ayahuasca.svg",
+    "texto": "Es el alcaloide principal del caapi. En esta especie no se ha comprobado.[2][3]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Como el caapi, dicen",
+  "parrafos": [
+   "Schultes la probó en 1948 y la encontró un alucinógeno potente.[1] Las fuentes describen sus efectos como iguales a los de <em>Banisteriopsis caapi</em>.[2]",
+   "No hay relatos detallados ni datos fiables sobre cuándo empieza ni cuánto dura."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 1,
+  "parrafos": [
+   "Todo lo que se sabe viene del trabajo de campo de Schultes y de su propia prueba en 1948.[1]",
+   "No hay análisis químicos publicados ni estudios en animales o personas.[2][3]"
+  ],
+  "alcance": "Su efecto y su química siguen sin comprobar en el laboratorio."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Su química es desconocida.[3] Si contiene harmina, como se supone, comparte las precauciones de la ayahuasca."
+   ],
+   [
+    "Lo que no se mezcla",
+    "Antidepresivos y otros fármacos que actúan sobre la serotonina, como con cualquier caapi."
+   ],
+   [
+    "La «ayahuasca gris»",
+    "Se vende liana con ese nombre.[3] Lo que llega en un paquete no siempre es lo que dice la etiqueta."
+   ],
+   [
+    "Una bebida con dueños",
+    "El caapi del Tiquié pertenece a la vida ritual de sus pueblos, no a un catálogo.[1]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Ayahuasca Analogues",
+   "autor": "Jonathan Ott · 1994",
+   "img": "biblioteca/portadas/libro-369.jpg",
+   "url": "biblioteca/ayahuasca-analogues/"
+  },
+  {
+   "titulo": "Vine of the Soul",
+   "autor": "Richard Evans Schultes y Robert F. Raffauf · 1992",
+   "img": "biblioteca/portadas/apder-adicional-080.jpg",
+   "url": "biblioteca/vine-of-the-soul/"
+  },
+  {
+   "titulo": "Plants of the Gods",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1979",
+   "img": null,
+   "url": "biblioteca/plants-of-the-gods/"
+  }
+ ],
+ "parientes": [
+  [
+   "preparado",
+   "Ayahuasca",
+   "Banisteriopsis caapi",
+   "El caapi más conocido, con el que se compara.",
+   "enciclopedia/ayahuasca/"
+  ],
+  [
+   "planta",
+   "Mascagnia",
+   "Callaeum antifebrile",
+   "Otra malpigiácea citada como fuente dudosa de la ayahuasca.",
+   "enciclopedia/mascagnia/"
+  ],
+  [
+   "planta",
+   "Chaliponga",
+   "Diplopterys cabrerana",
+   "Una malpigiácea que aporta DMT al yajé.",
+   "enciclopedia/chaliponga/"
+  ],
+  [
+   "molecula",
+   "Harmina y harmalina",
+   "β-carbolinas",
+   "Los alcaloides que se le suponen.",
+   "enciclopedia/harmina-y-harmalina/"
+  ]
+ ],
+ "fuentes": [
+  "Keeper of the Trout. Ayahuasca: alkaloids, plants &amp; analogs. «Malpighiaceous source plants». Erowid. 2015. erowid.org/books_online/ayahuasca_apa/aya_sec2_malpighiaceoussource.shtml",
+  "Plants for a better Earth. «Hallucinogenic plants (part 27)»: <em>Tetrapteris methystica</em>. 2010. soilandplants.blogspot.com/2010/08/hallucinogenic-plants-part-27.html",
+  "Wikipedia. «Tetrapterys styloptera». en.wikipedia.org/wiki/Tetrapterys_methystica (consultada el 13-12-2026).",
+  "Royal Botanic Gardens, Kew. <em>Glicophyllum stylopterum</em> (A.Juss.) R.F.Almeida. Plants of the World Online. powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77216558-1",
+  "World Flora Online. <em>Tetrapterys methystica</em> R.E.Schult., Bot. Mus. Leafl. 16: 202 (1954). 2023. wfoplantlist.org/taxon/wfo-0000455926-2023-06"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Taique",
+  "taique"
+ ],
+ "siguiente": [
+  "THC",
+  "thc"
+ ]
+}

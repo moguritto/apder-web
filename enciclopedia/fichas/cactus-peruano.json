@@ -1,0 +1,313 @@
+{
+ "slug": "cactus-peruano",
+ "tipo": "cactus",
+ "migas": "Cactus · Cactáceas · Valles altos del Perú y Bolivia",
+ "nombre": "Cactus peruano",
+ "cientifico": "Echinopsis macrogona",
+ "autoridad": "(Salm-Dyck) H.Friedrich & G.D.Rowley",
+ "descripcion": "Cactus peruano (Echinopsis macrogona, Trichocereus macrogonus): la especie que hoy reúne a varios San Pedro. Cómo es, su historia y su química.",
+ "entrada": "Un cactus columnar de los valles altos del Perú, descrito en 1850. En 2012 la botánica le sumó la antorcha peruana y, para algunos, el propio San Pedro. Contiene mescalina en cantidad muy variable.[1][3]",
+ "otros": "Trichocereus macrogonus · Cereus macrogonus · San Pedro · achuma · huachuma · antorcha peruana",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Cactus columnar de costillas anchas y flores grandes"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Valles altos del Perú y quizá del noroeste de Bolivia"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El tallo"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Mescalina, en cantidad muy variable o nula"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos propios fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Curanderos andinos del Perú, dentro del mundo del San Pedro"
+  ]
+ ],
+ "guia": {
+  "titulo": "Guía completa de la mescalina",
+  "texto": "Interacciones, quién no debería tomarla y qué hacer si algo va mal.",
+  "url": "sustancias/mescalina/"
+ },
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Un nombre antiguo que vuelve",
+  "parrafos": [
+   "Tiene tallos erguidos de dos metros y medio a cinco, de 6 a 15 centímetros de grosor, con seis a ocho costillas. Las areolas llevan hasta veinte espinas, con tres o cuatro centrales de hasta cinco centímetros.[1]",
+   "Las flores, de hasta 21 centímetros, salen cerca de la punta de los tallos, con pétalos blancos o verdosos, rara vez rosados.[1]",
+   "Salm-Dyck la describió en 1850 como <em>Cereus macrogonus</em>, «de ángulos grandes», por sus costillas. Se cultiva tanto que es difícil saber dónde era nativa.[1]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Cactaceae"
+   ],
+   [
+    "Altura",
+    "De 2,5 a 5 m"
+   ],
+   [
+    "Costillas",
+    "De 6 a 8, anchas"
+   ],
+   [
+    "Flor",
+    "Hasta 21 cm, cerca de la punta"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Muchos nombres para un mismo linaje",
+  "parrafos": [
+   "En los Andes, San Pedro, achuma y huachuma nombran a varios cactus columnares a la vez.[1] En el Perú, la <em>wachuma</em> agrupa a media docena de especies, con el San Pedro como la clásica, y su rito es la mesada nocturna del curandero.[4]",
+   "Los curanderos no siguen la botánica: en Huancabamba distinguen formas con nombre propio, como «la curandera» o «la huachuma misha», según su fuerza.[5] La forma que se llamó <em>Trichocereus peruvianus</em>, hoy incluida en esta especie, la usan también curanderos peruanos.[2][3]",
+   "Su historia es la del grupo. En la cueva del Guitarrero, en Áncash, el polen de las capas más antiguas sugiere que alguien llevó el cactus allí, y la cerámica peruana muestra su uso ritual desde hacia el 1300 a. C.[1]"
+  ],
+  "cronologia": [
+   [
+    "h. 8600 a. C.",
+    "Empieza la ocupación de la cueva del Guitarrero, con polen de cactus en sus capas más antiguas.[1]"
+   ],
+   [
+    "h. 1300 a. C.",
+    "Cerámica peruana con escenas de uso ritual del cactus.[1]"
+   ],
+   [
+    "1850",
+    "Salm-Dyck describe <em>Cereus macrogonus</em>.[1]"
+   ],
+   [
+    "1920",
+    "Britton y Rose describen <em>Trichocereus peruvianus</em>.[2]"
+   ],
+   [
+    "1974",
+    "Friedrich y Rowley la pasan a <em>Echinopsis</em>.[1]"
+   ],
+   [
+    "2012",
+    "Albesiano y Kiesling unen en ella la antorcha peruana y el San Pedro.[1]"
+   ]
+  ],
+  "nombres": [
+   [
+    "San Pedro",
+    "castellano andino"
+   ],
+   [
+    "achuma",
+    "Andes"
+   ],
+   [
+    "huachuma, wachuma",
+    "norte del Perú"
+   ],
+   [
+    "antorcha peruana, Peruvian torch",
+    "castellano e inglés, para la forma <em>peruvianus</em>"
+   ]
+  ],
+  "nota_nombres": "Kew acepta <em>Echinopsis macrogona</em> y trata la antorcha peruana como sinónimo, pero mantiene el San Pedro como especie aparte.[1][2]",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Valles altos y huertos",
+  "parrafos": [
+   "Kew la da como nativa del Perú y Bolivia. Como se cultiva tanto, su área original es dudosa: quizá solo los valles altos del Perú y el noroeste de Bolivia. Se ha introducido en Colombia, Canarias, Baleares y la península ibérica.[1]",
+   "Según Wikipedia, que cita la evaluación de la UICN de 2011, es de preocupación menor.[1]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "No arrancar ni cortar cactus silvestres.",
+   "Preferir esquejes de cultivo con origen claro.",
+   "Respetar el sentido de la wachuma para los curanderos que la usan."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-cactus-peruano.svg",
+   "alt": "Mapa del Perú y el oeste de Bolivia con el área aproximada del cactus peruano en los valles altos andinos.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada del cactus peruano"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Mescalina, a veces nada",
+  "parrafos": [
+   "Contiene mescalina, la misma fenetilamina del peyote, y también tiramina, 3-metoxitiramina y 3,4-dimetoxifenetilamina.[6]",
+   "Las cifras varían muchísimo. Un ejemplar de la forma <em>peruvianus</em> dio un 0,24 % del peso seco, y algunos estudios no hallaron mescalina en plantas silvestres del Perú ni en cultivos europeos. La confusión entre especies complica aún más los datos.[1][3]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Mescalina",
+    "clase": "Fenetilamina · alcaloide principal",
+    "img": "mescalina.svg",
+    "texto": "Activa el receptor de serotonina 5-HT2A, como la psilocibina y el LSD.[7]"
+   },
+   {
+    "nombre": "Tiramina",
+    "clase": "Fenetilamina · alcaloide menor",
+    "img": "tiramina.svg",
+    "texto": "Frecuente en cactus y en muchos alimentos; no es visionaria.[6]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Una experiencia que depende de la planta",
+  "parrafos": [
+   "No hay descripciones fiables con esta especie en concreto. Como su mescalina va de nada a bastante, el efecto es imprevisible.[1][3]",
+   "Cuando la hay, los tiempos son los de esa molécula: empieza entre los 45 y los 90 minutos y dura de ocho a doce horas, a veces catorce. Con los cactus son frecuentes las náuseas y los vómitos.[7]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos propios"
+    ],
+    [
+     "Dura",
+     "Sin datos propios"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Se ha estudiado sobre todo su química y su taxonomía. En 2010 se analizó la mescalina de catorce cactus del grupo, y la conclusión fue que los curanderos peruanos usan sobre todo las plantas más ricas en ella.[3]",
+   "Los ensayos modernos en personas usan mescalina pura, no este cactus.[7]"
+  ],
+  "alcance": "Análisis químicos y botánicos. Ningún estudio clínico con esta especie."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Qué especie es",
+    "Cactus peruano, antorcha peruana y San Pedro se confunden a simple vista y en los mercados. El nombre no asegura la especie.[1][3]"
+   ],
+   [
+    "Cuánto lleva",
+    "Hay ejemplares sin mescalina y otros con bastante. No se puede saber a simple vista.[1][3]"
+   ],
+   [
+    "El corazón",
+    "La mescalina sube la tensión y el pulso durante horas. Con problemas cardíacos, no conviene.[7]"
+   ],
+   [
+    "La mente",
+    "Con antecedentes propios o familiares de psicosis o trastorno bipolar, la mescalina no es para tomar.[7]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Trout's Notes on San Pedro & Related Trichocereus Species",
+   "autor": "K. Trout · 2005",
+   "img": null,
+   "url": "biblioteca/trout-s-notes-on-san-pedro-related-trichocereus-species/"
+  },
+  {
+   "titulo": "Cactus of Mystery",
+   "autor": "Ross Heaven · 2012",
+   "img": "biblioteca/portadas/libro-120.jpg",
+   "url": "biblioteca/cactus-of-mystery/"
+  },
+  {
+   "titulo": "Mescaline",
+   "autor": "Mike Jay · 2019",
+   "img": "biblioteca/portadas/libro-271.jpg",
+   "url": "biblioteca/mescaline/"
+  }
+ ],
+ "parientes": [
+  [
+   "cactus",
+   "Antorcha peruana",
+   "Echinopsis peruviana",
+   "Para Kew, la misma especie con otro nombre.",
+   "enciclopedia/antorcha-peruana/"
+  ],
+  [
+   "cactus",
+   "San Pedro",
+   "Echinopsis pachanoi",
+   "Para algunos botánicos, una variedad de esta especie.",
+   "enciclopedia/san-pedro/"
+  ],
+  [
+   "cactus",
+   "Achuma",
+   "Echinopsis lageniformis",
+   "La wachuma de los valles de Bolivia.",
+   "enciclopedia/achuma/"
+  ],
+  [
+   "molecula",
+   "Mescalina",
+   "3,4,5-trimetoxifenetilamina",
+   "Su principio activo, con guía propia.",
+   "sustancias/mescalina/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. «<em>Echinopsis macrogona</em>» (descripción, taxonomía, distribución según Kew, arqueología, química y estado en la Lista Roja de la UICN). en.wikipedia.org/wiki/Echinopsis_macrogona.",
+  "Royal Botanic Gardens, Kew. Plants of the World Online: <em>Trichocereus peruvianus</em> Britton & Rose, sinónimo de <em>Echinopsis macrogona</em>. powo.science.kew.org/taxon/257118-2.",
+  "Ogunbodede O, McCombs D, Trout K, Daley P, Terry M. New mescaline concentrations from 14 taxa/cultivars of <em>Echinopsis</em> spp. (Cactaceae) («San Pedro») and their relevance to shamanic practice. J Ethnopharmacol. 2010;131(2):356-362. doi:10.1016/j.jep.2010.07.021.",
+  "Feldman Gracia L. Coca y wachuma: sus prácticas y significados en la cultura andina y en Lima. Tesis doctoral. Universidad Nacional Mayor de San Marcos, Lima; 2011. core.ac.uk/download/323341539.pdf.",
+  "Davis EW. Sacred plants of the San Pedro cult. Botanical Museum Leaflets, Harvard University. 1983;29(4):367-386. bibliography.maps.org/resources/download/13373.",
+  "Erowid. Visionary Cactus Guide: <em>Trichocereus</em>. erowid.org/plants/cacti/cacti_guide/cacti_guide_trichoce.shtml.",
+  "APDER. Mescalina: guía (tiempos, efectos y riesgos; cita a Ley et al. 2023 y Klaiber et al. 2024). apder.org/sustancias/mescalina/."
+ ],
+ "tipo_txt": "Cactus",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Cacao",
+  "cacao"
+ ],
+ "siguiente": [
+  "Cálamo aromático",
+  "calamo-aromatico"
+ ]
+}

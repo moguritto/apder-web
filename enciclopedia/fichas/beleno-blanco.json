@@ -1,0 +1,326 @@
+{
+ "slug": "beleno-blanco",
+ "tipo": "planta",
+ "migas": "Planta · Solanáceas · Cuenca mediterránea y Canarias",
+ "nombre": "Beleño blanco",
+ "cientifico": "Hyoscyamus albus",
+ "autoridad": "L.",
+ "descripcion": "Beleño blanco (Hyoscyamus albus): la solanácea de los muros del Mediterráneo. Cómo es, su historia griega, qué contiene y sus riesgos.",
+ "entrada": "Una hierba pegajosa de flores color crema que crece en muros, ruinas y cunetas de todo el Mediterráneo. Los griegos la unieron a Apolo y la usaron contra el dolor. Todas sus partes son venenosas.[1][2][3]",
+ "otros": "beleño · white henbane · giusquiamo bianco · jusquiame blanche · Weißes Bilsenkraut · mammażejża",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hierba venenosa de la familia de las solanáceas"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Cuenca mediterránea, Canarias y Oriente Próximo"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Semillas y hojas, en la medicina antigua"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Hiosciamina, atropina y escopolamina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Médicos griegos y herbolarios del Mediterráneo"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una flor pálida entre las piedras",
+  "parrafos": [
+   "Es una hierba erguida y pegajosa, cubierta de pelos glandulares y lanosos. Suele medir entre veinte y ochenta centímetros, y las hojas, todas con rabillo, tienen el borde ondulado y dentado.[1]",
+   "Las flores salen en espigas densas, casi todas vueltas hacia el mismo lado. Son campanas de color blanco amarillento con la garganta verde o morada, y aparecen desde la primavera hasta el final del verano.[1]",
+   "El fruto es una cápsula que se abre levantando una tapa, como un pequeño cofre, y guarda muchas semillas pardas en forma de riñón. El nombre del género viene del griego y significa «haba de cerdo».[2]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Solanaceae"
+   ],
+   [
+    "Forma de vida",
+    "Hierba anual o perenne"
+   ],
+   [
+    "Flor",
+    "Blanco crema, garganta verde o morada"
+   ],
+   [
+    "Hábitat",
+    "Muros, ruinas y cunetas"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "La hierba de Apolo",
+  "parrafos": [
+   "En la Grecia antigua se tenía por planta sagrada de Apolo. Se mezclaba con otras hierbas en ritos que buscaban la «locura» que acerca a lo divino, y era a la vez uno de los grandes calmantes del dolor de su tiempo.[3] Un artículo clásico de botánica la llamó «hierba de Hércules y de Apolo».[8]",
+   "Los médicos hipocráticos daban sus semillas en vino contra la fiebre y el tétanos. Dioscórides prefería el beleño blanco a otras especies porque enloquecía y adormecía menos.[1] Siglos después, la medicina de los humores la clasificó como planta muy fría.[6]",
+   "Delfos pide cautela. Algunas fuentes repiten que la pitia respiraba el humo de sus semillas antes de profetizar.[6] No hay pruebas arqueológicas ni textos antiguos que lo sostengan,[4] y otros autores han propuesto la adelfa o los gases del subsuelo.[4][5]",
+   "En la Edad Media, los beleños entraron en el imaginario de las brujas y de los ungüentos para volar.[3] Que esos ungüentos se usaran de verdad, y cómo, sigue sin probarse.[7]"
+  ],
+  "cronologia": [
+   [
+    "Mito",
+    "La tradición griega atribuye a Heracles el hallazgo de sus efectos.[1]"
+   ],
+   [
+    "Época hipocrática",
+    "Sus semillas, en vino, se dan contra la fiebre y el tétanos.[1]"
+   ],
+   [
+    "Siglo I",
+    "Dioscórides la prefiere para calmar el dolor; Plinio también la cita.[1][2]"
+   ],
+   [
+    "Edad Media",
+    "Los beleños se asocian a las brujas y a sus ungüentos.[3]"
+   ],
+   [
+    "1947",
+    "George M. Hocking titula su estudio «Henbane: healing herb of Hercules and of Apollo».[8]"
+   ],
+   [
+    "2014",
+    "Harissis propone que el «laurel» de la pitia era en realidad adelfa.[5]"
+   ],
+   [
+    "2025",
+    "Cassandra Quave recuerda que nada une el beleño a los ritos de Delfos.[4]"
+   ]
+  ],
+  "nombres": [
+   [
+    "beleño blanco",
+    "castellano"
+   ],
+   [
+    "white henbane",
+    "inglés"
+   ],
+   [
+    "giusquiamo bianco",
+    "italiano"
+   ],
+   [
+    "jusquiame blanche",
+    "francés"
+   ],
+   [
+    "Weißes Bilsenkraut",
+    "alemán"
+   ],
+   [
+    "mammażejża",
+    "maltés"
+   ],
+   [
+    "hyoskyamos, «haba de cerdo»",
+    "griego antiguo"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Hija de los muros viejos",
+  "parrafos": [
+   "Es nativa del sur de Europa, el norte de África, Asia occidental y la Macaronesia: de Canarias y la península ibérica hasta el sur de Rusia e Irak.[1] Prefiere los suelos removidos, las cunetas y los muros de caliza erosionados, muchas veces dentro de los pueblos y junto a yacimientos antiguos.[1][2]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Dejarla en su sitio: en muros y ruinas forma parte del paisaje.",
+   "No tocarla y luego llevarse las manos a la boca o a los ojos.",
+   "Enseñar a niños y niñas a reconocerla como planta que no se come."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-beleno-blanco.svg",
+   "alt": "Mapa de la cuenca mediterránea: en color oscuro, el área aproximada del beleño blanco, de Canarias y la península ibérica a Oriente Próximo e Irak. Un punto marca Delfos.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada del beleño blanco"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Los alcaloides que secan y aceleran",
+  "parrafos": [
+   "Contiene los mismos alcaloides tropánicos que la belladona y el estramonio: hiosciamina, atropina y escopolamina. Frenan una de las señales del sistema nervioso, y por eso el cuerpo entero lo nota: piel seca, pupilas dilatadas y pulso rápido.[2]",
+   "Un detalle importa: el calor no destruye estos tóxicos. Hervir, secar o tostar la planta no la vuelve inofensiva.[2]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Hiosciamina",
+    "clase": "Alcaloide tropánico",
+    "img": "atropina.svg",
+    "texto": "El alcaloide principal. Al cambiar su forma da la atropina: dilata las pupilas, seca la boca y acelera el corazón.[2]"
+   },
+   {
+    "nombre": "Escopolamina",
+    "clase": "Alcaloide tropánico",
+    "img": "datura.svg",
+    "texto": "También llamada hioscina, por el propio beleño. Confunde y borra la memoria de lo vivido.[2][3]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Un delirio, no una visión",
+  "parrafos": [
+   "Las fuentes describen una intoxicación más que una experiencia buscada: confusión, alucinaciones y, en los casos graves, convulsiones.[2] Quien la atraviesa a menudo no recuerda nada al día siguiente.[3]",
+   "No hay datos fiables de cuándo empieza ni de cuánto dura con esta especie. Por su química se parece a la belladona y al estramonio, no a los psicodélicos clásicos."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "El beleño fue un fármaco corriente hasta bien entrado el siglo XX. En 1947 se importaba de Europa, la India y Sudán, y seguía en uso médico.[8] Del beleño blanco en particular apenas hay estudios.",
+   "Su papel en Delfos no se ha estudiado con datos: es una hipótesis entre varias, sin pruebas arqueológicas.[4]"
+  ],
+  "alcance": "Química conocida e historia larga; ningún uso actual demostrado de la planta entera."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Todas las partes son venenosas y el calor no destruye sus tóxicos.[2]"
+   ],
+   [
+    "Atención médica",
+    "Ante una ingestión hace falta atención médica inmediata.[2]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Alcohol, otras solanáceas y fármacos que también frenan la acetilcolina: sus efectos se suman."
+   ],
+   [
+    "Mitos",
+    "La pitia de Delfos y los ungüentos de brujas son relatos o hipótesis, no usos comprobados.[4][7]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Hexenmedizin",
+   "autor": "Claudia Müller-Ebeling, Christian Rätsch y Wolf-Dieter Storl · 1998",
+   "img": "biblioteca/portadas/apder-adicional-096.jpg",
+   "url": "biblioteca/hexenmedizin/"
+  },
+  {
+   "titulo": "The Witches' Ointment",
+   "autor": "Thomas Hatsis · 2015",
+   "img": "biblioteca/portadas/libro-262.jpg",
+   "url": "biblioteca/the-witches-ointment/"
+  },
+  {
+   "titulo": "The Chemical Muse",
+   "autor": "D. C. A. Hillman · 2008",
+   "img": null,
+   "url": "biblioteca/the-chemical-muse/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Beleño negro",
+   "Hyoscyamus niger",
+   "El beleño del norte de Europa, de flores con venas moradas.",
+   "enciclopedia/beleno-negro/"
+  ],
+  [
+   "planta",
+   "Mandrágora",
+   "Mandragora officinarum",
+   "Otra solanácea mediterránea de la magia antigua.",
+   "enciclopedia/mandragora/"
+  ],
+  [
+   "preparado",
+   "Ungüentos de brujas",
+   "Preparados de la Europa moderna",
+   "Donde la leyenda juntó beleños y belladonas.",
+   "enciclopedia/unguentos-de-brujas/"
+  ],
+  [
+   "molecula",
+   "Escopolamina",
+   "Hioscina",
+   "El alcaloide que debe su otro nombre al beleño.",
+   "enciclopedia/escopolamina/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. «Hyoscyamus albus». en.wikipedia.org/wiki/Hyoscyamus_albus (consultada el 13-12-2026). Cita a Baumann H. <em>Greek Wild Flowers and Plant Lore in Ancient Greece</em>. 1993.",
+  "Mifsud S. <em>Hyoscyamus albus</em>. Online Flora of the Maltese Islands. maltawildplants.com/SOLN/Hyoscyamus_albus_detailed.php.",
+  "USDA Forest Service. Henbane (<em>Hyoscyamus</em> spp.). Celebrating Wildflowers. fs.usda.gov/wildflowers/ethnobotany/Mind_and_Spirit/henbane.shtml.",
+  "Quave C. The oracle at the center of the world. Nature's Pharmacy. 2025. naturespharmacy.substack.com/p/the-oracle-at-the-center-of-the-world.",
+  "Harissis HV. A bittersweet story: the true nature of the laurel of the Oracle of Delphi. Perspect Biol Med. 2014;57(3):351-360. muse.jhu.edu/article/581067.",
+  "Alchemy Works. <em>Hyoscyamus albus</em>, white henbane. alchemy-works.com/hyoscyamus_albus.html.",
+  "Fatur K, Kreft S. Nixing the nightshades: traditional knowledge of intoxicating members of the Solanaceae among hallucinogenic plant and mushroom users in Slovenia. PLoS One. 2021;16(2):e0247688. pmc.ncbi.nlm.nih.gov/articles/PMC7899348.",
+  "Hocking GM. Henbane: healing herb of Hercules and of Apollo. Econ Bot. 1947;1(3):306. link.springer.com/doi/10.1007/BF02858575."
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Bebida negra",
+  "bebida-negra"
+ ],
+ "siguiente": [
+  "Beleño egipcio",
+  "beleno-egipcio"
+ ]
+}

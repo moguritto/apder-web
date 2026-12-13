@@ -1,0 +1,314 @@
+{
+ "slug": "cardon-grande",
+ "tipo": "cactus",
+ "migas": "Cactus · Cactáceas · Noroeste argentino",
+ "nombre": "Cardón grande",
+ "cientifico": "Echinopsis terscheckii",
+ "autoridad": "(J.Parm. ex Pfeiff.) H.Friedrich & G.D.Rowley",
+ "descripcion": "Cardón grande (Echinopsis terscheckii): el cactus gigante de los valles del noroeste argentino. Cómo es, sus nombres, sus usos y su poca mescalina.",
+ "entrada": "Un cactus con forma de candelabro que supera los diez metros en los valles del noroeste argentino. Allí se le llama cardón o San Pedro. Fue el primer cactus, después del peyote, en el que se halló mescalina, aunque tiene poca.[3][4]",
+ "otros": "Trichocereus terscheckii · Leucostele terscheckii · cardón · cardón de los valles · pocoto · Argentine saguaro",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Cactus columnar gigante, ramificado como un candelabro"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Valles del noroeste argentino y sur de Bolivia"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El tallo; la madera y los frutos, en la vida diaria"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Tricocereína y algo de mescalina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Kollas y campesinos de los valles del noroeste argentino"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Un candelabro de diez metros",
+  "parrafos": [
+   "Es un cactus arborescente de diez a doce metros, con un tronco de hasta 45 centímetros y ramas de 10 a 20, de ocho a catorce costillas y espinas amarillentas.[3]",
+   "Sus flores son blancas, de hasta veinte centímetros, y se abren de noche, sobre todo en la estación de lluvias; parecen polinizarlas los murciélagos. Los frutos, verdes o azulados, son comestibles.[3][4]",
+   "Pfeiffer lo describió en 1837 como <em>Cereus terscheckii</em>, en honor de un jardinero de Dresde. Ha pasado por <em>Trichocereus</em> y <em>Echinopsis</em>, y Kew acepta hoy <em>Leucostele terscheckii</em>.[1][2]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Cactaceae"
+   ],
+   [
+    "Altura",
+    "De 10 a 12 m"
+   ],
+   [
+    "Flor",
+    "Blanca y nocturna"
+   ],
+   [
+    "Costillas",
+    "De 8 a 14"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "El cardón de los valles",
+  "parrafos": [
+   "En el noroeste argentino, «cardón» nombra a varios cactus columnares. Entre los kollas de Tilcara, en Jujuy, el cardón por excelencia es la pasacana, a la que también llaman «cardón grande». Esta especie es para ellos el «cardón de los valles» o «pocoto», más ramificado y propio del pie de las yungas.[6]",
+   "Los cardones forman parte de la vida de los valles. Los kollas cuentan historias de personas convertidas en cardón y ven en ellos a guardianes de los <em>antigales</em>, los lugares de los antepasados.[6] De esta especie se ha usado la madera para construir y para artesanía, aunque se pudre pronto; las ramas, para muebles rústicos, y los tallos, como forraje para las cabras.[3]",
+   "En Argentina se le llama a menudo San Pedro.[4] Las fuentes consultadas no documentan un uso ritual del tallo; el uso por su mescalina es hoy sobre todo recreativo, y se cuenta ya entre sus amenazas.[4]"
+  ],
+  "cronologia": [
+   [
+    "1837",
+    "Pfeiffer publica <em>Cereus terscheckii</em>, dedicado a Carl Adolph Terscheck, jardinero de la corte de Dresde.[1][2]"
+   ],
+   [
+    "1951",
+    "Reti y Castrillón hallan mescalina y tricocereína en sus tallos.[4][5]"
+   ],
+   [
+    "1974",
+    "Friedrich y Rowley lo incluyen en <em>Echinopsis</em>.[1]"
+   ],
+   [
+    "2012",
+    "Schlumpberger lo pasa a <em>Leucostele</em>, el nombre que hoy acepta Kew.[1][2]"
+   ],
+   [
+    "2013",
+    "La evaluación de la UICN señala que sus poblaciones disminuyen.[3]"
+   ],
+   [
+    "2018",
+    "Un estudio recoge sus nombres entre los kollas de Tilcara.[6]"
+   ]
+  ],
+  "nombres": [
+   [
+    "cardón",
+    "castellano del noroeste argentino"
+   ],
+   [
+    "cardón de los valles, pocoto",
+    "kollas de Tilcara (Jujuy)"
+   ],
+   [
+    "cardón santo",
+    "castellano"
+   ],
+   [
+    "San Pedro",
+    "Argentina"
+   ],
+   [
+    "Argentine saguaro",
+    "inglés"
+   ]
+  ],
+  "nota_nombres": "En la quebrada de Humahuaca, «cardón grande» es también la pasacana (<em>Trichocereus atacamensis</em>), otro cactus gigante sin la misma química.[6]",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Laderas secas entre la puna y el chaco",
+  "parrafos": [
+   "Vive en los valles del noroeste argentino, de Jujuy y Salta a Tucumán, Catamarca, La Rioja y San Juan, y en Tarija, en Bolivia. Crece entre los 800 y los 2000 metros, en laderas, pastizales, matorrales y bosque chaqueño serrano, con densos bosquecillos donde los ríos forman pequeños oasis.[3][4]",
+   "Según Wikipedia, que cita la evaluación de la UICN, es vulnerable. Sus poblaciones disminuyen por la agricultura, las ciudades, la tala para madera y el ganado, y crece muy despacio.[1][3][4]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "No cortar tallos ni ramas de cardones silvestres.",
+   "No comprar madera ni artesanía de cardón de origen dudoso.",
+   "Respetar los cardones como parte del paisaje y de la memoria kolla."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-cardon-grande.svg",
+   "alt": "Mapa del noroeste de Argentina y el sur de Bolivia con el área del cardón grande en los valles andinos, de Tarija a San Juan.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada del cardón grande"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Más tricocereína que mescalina",
+  "parrafos": [
+   "Sus tallos tienen bastantes alcaloides, entre un 0,25 y un 1,5 % del peso seco. El principal es la tricocereína, una mescalina con dos metilos de más que no parece alucinógena; la mescalina va en menor cantidad.[1][4][7]",
+   "Reti y Castrillón midieron un 0,29 % de alcaloides en la piel verde y un 0,45 % en el interior.[5] Las cifras de mescalina que circulan van del 0,01 al 2,4 % del peso seco, de fuentes poco fiables.[1]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Tricocereína",
+    "clase": "Fenetilamina · alcaloide principal",
+    "img": null,
+    "texto": "Es N,N-dimetilmescalina. Se ha descrito sin efecto alucinógeno aparente.[4]"
+   },
+   {
+    "nombre": "Mescalina",
+    "clase": "Fenetilamina · en menor cantidad",
+    "img": "mescalina.svg",
+    "texto": "Activa el receptor de serotonina 5-HT2A, como en el peyote y el San Pedro.[8]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Una experiencia sin describir",
+  "parrafos": [
+   "No hay descripciones fiables de una experiencia con este cactus ni tiempos medidos. Con más tricocereína que mescalina y cantidades tan variables, su efecto es imprevisible.[1][4]",
+   "Si actúa por su mescalina, los tiempos serían los de esa molécula: empieza entre los 45 y los 90 minutos y dura de ocho a doce horas, a veces catorce.[8]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos propios"
+    ],
+    [
+     "Dura",
+     "Sin datos propios"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Se han estudiado su química, desde 1951, y su ecología: polinizadores, daños del ganado y efecto de los burros asilvestrados.[4][5] Un trabajo de 2013 analizó el valor nutritivo de sus tallos, casi todo agua y fibra.[4]",
+   "No hay estudios en personas."
+  ],
+  "alcance": "Química, nutrición y ecología. Ningún estudio clínico."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Un cactus que mengua",
+    "Sus poblaciones disminuyen y crece muy despacio. Cortar tallos silvestres agrava el problema.[3][4]"
+   ],
+   [
+    "Química imprevisible",
+    "Lleva más tricocereína que mescalina, en cantidades muy variables. No hay forma de saber qué efecto tendrá.[1][4]"
+   ],
+   [
+    "El corazón",
+    "La mescalina sube la tensión y el pulso durante horas. Con problemas cardíacos, no conviene.[8]"
+   ],
+   [
+    "La mente",
+    "Con antecedentes propios o familiares de psicosis o trastorno bipolar, la mescalina no es para tomar.[8]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Trout's Notes on San Pedro & Related Trichocereus Species",
+   "autor": "K. Trout · 2005",
+   "img": null,
+   "url": "biblioteca/trout-s-notes-on-san-pedro-related-trichocereus-species/"
+  },
+  {
+   "titulo": "Mescaline",
+   "autor": "Mike Jay · 2019",
+   "img": "biblioteca/portadas/libro-271.jpg",
+   "url": "biblioteca/mescaline/"
+  },
+  {
+   "titulo": "Peyote and Other Psychoactive Cacti",
+   "autor": "Adam Gottlieb · 1977",
+   "img": "biblioteca/portadas/libro-365.jpg",
+   "url": "biblioteca/peyote-and-other-psychoactive-cacti/"
+  }
+ ],
+ "parientes": [
+  [
+   "cactus",
+   "Achuma",
+   "Echinopsis lageniformis",
+   "Su pariente boliviano, con más mescalina.",
+   "enciclopedia/achuma/"
+  ],
+  [
+   "cactus",
+   "San Pedro",
+   "Echinopsis pachanoi",
+   "El cactus andino del que toma uno de sus nombres.",
+   "enciclopedia/san-pedro/"
+  ],
+  [
+   "cactus",
+   "Cawé",
+   "Pachycereus pecten-aboriginum",
+   "Otro cactus columnar gigante, en el oeste de México.",
+   "enciclopedia/cawe/"
+  ],
+  [
+   "molecula",
+   "Mescalina",
+   "3,4,5-trimetoxifenetilamina",
+   "La molécula que se halló en él en 1951.",
+   "sustancias/mescalina/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. «<em>Leucostele terscheckii</em>» (descripción, taxonomía, alcaloides y estado en la Lista Roja de la UICN). en.wikipedia.org/wiki/Leucostele_terscheckii.",
+  "Royal Botanic Gardens, Kew. Plants of the World Online: <em>Cereus terscheckii</em> J.Parm. ex Pfeiff., sinónimo de <em>Leucostele terscheckii</em>. powo.science.kew.org.",
+  "LLIFLE, Encyclopedia of Living Forms. <em>Echinopsis terscheckii</em> (nombres, distribución, usos y conservación; cita a Ortega-Baes y Lowry, UICN 2013). llifle.com/Encyclopedia/CACTI/Family/Cactaceae/8745/Cereus_terscheckii.",
+  "Padró J, Soto IM. Exploration of the nutritional profile of <em>Trichocereus terscheckii</em> (Parmentier) Britton & Rose stems. J Prof Assoc Cactus Dev. 2013;15:1-12. core.ac.uk/download/159287694.pdf.",
+  "Reti L. Cactus alkaloids (cita a Reti L, Castrillón JA. J Am Chem Soc. 1951;73(4):1767-1769). bibliography.maps.org/resources/download/16283.",
+  "Barbarich MF, Suárez ME. Los guardianes silenciosos de la Quebrada de Humahuaca: etnobotánica del «cardón» (<em>Trichocereus atacamensis</em>, Cactaceae) entre pobladores originarios en el departamento Tilcara, Jujuy, Argentina. Bonplandia. 2018;27(1):59-80. doi:10.30972/bon.2712985.",
+  "Erowid. Visionary Cactus Guide: <em>Trichocereus</em>. erowid.org/plants/cacti/cacti_guide/cacti_guide_trichoce.shtml.",
+  "APDER. Mescalina: guía (tiempos, efectos y riesgos; cita a Ley et al. 2023 y Klaiber et al. 2024). apder.org/sustancias/mescalina/."
+ ],
+ "tipo_txt": "Cactus",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Cannabis",
+  "cannabis"
+ ],
+ "siguiente": [
+  "Carpintero",
+  "carpintero"
+ ]
+}

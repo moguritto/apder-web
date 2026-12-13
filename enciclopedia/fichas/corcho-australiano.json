@@ -1,0 +1,312 @@
+{
+ "slug": "corcho-australiano",
+ "tipo": "planta",
+ "migas": "Planta · Solanáceas · Este de Australia y Nueva Caledonia",
+ "nombre": "Corcho australiano",
+ "cientifico": "Duboisia myoporoides",
+ "autoridad": "R.Br.",
+ "descripcion": "Corcho australiano (Duboisia myoporoides): el árbol de corteza de corcho que abastece de escopolamina al mundo. Su historia, química y riesgos.",
+ "entrada": "Un arbolito de corteza gruesa y blanda que crece al borde de las selvas lluviosas del este de Australia. Fue medicina aborigen, colirio del siglo XIX y, desde la Segunda Guerra Mundial, la principal fuente de escopolamina del mundo.[1][2]",
+ "otros": "corkwood · poison corkwood · eye opening tree · yellow basswood · arbre de liège · Korkholz",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Arbusto o árbol pequeño, venenoso, de las solanáceas"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Este de Australia y Nueva Caledonia"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Las hojas"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Escopolamina, hiosciamina y atropina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Pueblos aborígenes del este de Australia"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Corteza de corcho al borde de la selva",
+  "parrafos": [
+   "Robert Brown dio al género el nombre de Louis Dubois.[3] Es un arbusto o árbol pequeño de corteza gruesa y acorchada, que le da el nombre. Las hojas son ovaladas, más anchas hacia la punta.[1]",
+   "Las flores, pequeñas y blancas, salen en ramilletes. Después vienen unas bayas redondas de color negro morado, que no se comen.[1] Todas las partes de la planta son venenosas.[1]",
+   "Vive donde llueve mucho, en los bordes de la selva húmeda.[1] Es la prima oriental de <em>Duboisia hopwoodii</em>, el arbusto del desierto con cuyas hojas se hace el pituri.[3]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Solanaceae"
+   ],
+   [
+    "Forma de vida",
+    "Arbusto o árbol pequeño"
+   ],
+   [
+    "Corteza",
+    "Gruesa y acorchada"
+   ],
+   [
+    "Fruto",
+    "Baya negra morada, no comestible"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Del monte a la farmacia del mundo",
+  "parrafos": [
+   "Los pueblos aborígenes del este de Australia lo usaban como medicina del monte.[1] Los catálogos etnobotánicos recogen su uso en Australia como calmante, como embriagante y para aturdir peces en el agua.[5] No hemos encontrado en fuentes fiables los nombres que le daban en sus lenguas.",
+   "En la década de 1870 se aisló la «duboisina», un alcaloide parecido a la atropina. Se usó en los ojos en Australia, Europa y Estados Unidos, y después como sedante en psiquiatría y contra el párkinson.[2] Uno de sus nombres ingleses es, precisamente, «el árbol que abre los ojos».[4]",
+   "La Segunda Guerra Mundial lo cambió todo. Hacía falta escopolamina para la cirugía y el mareo en el mar, y Australia montó plantaciones en Queensland.[2] Se cuenta que las tropas aliadas la tomaron para cruzar a Normandía.[1] Una empresa farmacéutica alemana invirtió a mediados de los cincuenta, y desde entonces el cultivo sigue, discreto y estable.[2]",
+   "Su hermano del desierto, <em>Duboisia hopwoodii</em>, tiene otra química: nicotina. Con sus hojas y ceniza de madera, los aborígenes del centro preparan el pituri, que se masca como estimulante.[3]"
+  ],
+  "cronologia": [
+   [
+    "Década de 1870",
+    "Se aísla la duboisina y se usa como colirio.[2]"
+   ],
+   [
+    "Segunda Guerra Mundial",
+    "Plantaciones en Queensland para obtener escopolamina.[2]"
+   ],
+   [
+    "1953",
+    "Un periódico de Australia Occidental anuncia que el país será el gran proveedor mundial de atropina.[6]"
+   ],
+   [
+    "Mediados de los cincuenta",
+    "Boehringer Ingelheim invierte en el cultivo australiano.[2]"
+   ],
+   [
+    "Hoy",
+    "Las plantaciones de Queensland dan la mayor parte de la escopolamina en bruto del mundo.[2]"
+   ]
+  ],
+  "nombres": [
+   [
+    "corcho australiano",
+    "castellano"
+   ],
+   [
+    "corkwood, poison corkwood",
+    "inglés de Australia"
+   ],
+   [
+    "eye opening tree",
+    "inglés"
+   ],
+   [
+    "yellow basswood",
+    "inglés"
+   ],
+   [
+    "arbre de liège",
+    "francés"
+   ],
+   [
+    "Korkholz",
+    "alemán"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Donde la selva lluviosa se abre",
+  "parrafos": [
+   "Es nativo de la costa y las mesetas del este de Australia, de Nueva Gales del Sur a Queensland, y también de Nueva Caledonia.[4] Prefiere los lugares de mucha lluvia, al borde de la selva.[1] Hoy se cultiva en grandes plantaciones en la costa este australiana, y la hoja seca viaja a Alemania para extraer sus alcaloides.[6]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Cuidar los bordes de selva donde crece, que son también su casa silvestre.",
+   "Recordar que el saber sobre esta planta empezó en los pueblos aborígenes.",
+   "No tocar hojas ni bayas y luego llevarse las manos a la boca o a los ojos."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-corcho-australiano.svg",
+   "alt": "Mapa del este de Australia y el Pacífico suroccidental: en color oscuro, la franja costera donde el corcho australiano es nativo y Nueva Caledonia.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada del corcho australiano"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "La escopolamina de las farmacias",
+  "parrafos": [
+   "Las hojas son una fuente comercial de alcaloides tropánicos. Los principales son la escopolamina, llamada también hioscina, y la atropina, junto con la hiosciamina y otros menores.[1]",
+   "De la escopolamina se obtiene la butilescopolamina, un antiespasmódico que actúa fuera del cerebro.[3] La escopolamina se usa contra el mareo de los viajes, y la atropina y la hiosciamina, en cirugía ocular.[1]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Escopolamina",
+    "clase": "Alcaloide tropánico",
+    "img": "datura.svg",
+    "texto": "El alcaloide que hizo famoso al árbol. Contra el mareo, y en la planta, un tóxico que confunde.[1]"
+   },
+   {
+    "nombre": "Hiosciamina y atropina",
+    "clase": "Alcaloides tropánicos",
+    "img": "atropina.svg",
+    "texto": "Dilatan la pupila y aceleran el corazón; por eso el árbol fue primero un colirio.[1][2]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Una planta de botica, no de visiones",
+  "parrafos": [
+   "No hay relatos fiables de su uso para alterar la conciencia ni datos de cuándo empieza o cuánto dura. Solo consta que se usó como embriagante en Australia, sin más detalle.[5]",
+   "Por su química, una intoxicación se parecería a la de la belladona o el estramonio: confusión y delirio, no visiones claras. Todas sus partes son venenosas.[1]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "La planta entera no se usa como medicina. Lo que se ha estudiado durante más de un siglo son sus alcaloides y la manera de cultivarla mejor; en los años cuarenta y cincuenta, la agencia científica australiana trabajó en ello.[2][6]",
+   "Sus alcaloides purificados sí son fármacos de uso diario, pero eso no convierte a la hoja en un remedio.[1][3]"
+  ],
+  "alcance": "Química y cultivo bien estudiados; ningún uso de la planta entera demostrado en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Todas las partes son venenosas, también las bayas.[1]"
+   ],
+   [
+    "Atención médica",
+    "Pupilas dilatadas, boca seca y confusión tras contacto con la planta piden atención médica."
+   ],
+   [
+    "No es pituri",
+    "El pituri se hace con otra especie, <em>Duboisia hopwoodii</em>, y su química es distinta.[3]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Alcohol, otras solanáceas y fármacos anticolinérgicos: sus efectos se suman."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "The Garden of Eden",
+   "autor": "Snu Voogelbreinder · 2009",
+   "img": null,
+   "url": "biblioteca/the-garden-of-eden/"
+  },
+  {
+   "titulo": "Plants of the Gods",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1979",
+   "img": null,
+   "url": "biblioteca/plants-of-the-gods/"
+  },
+  {
+   "titulo": "Enzyklopädie der psychoaktiven Pflanzen",
+   "autor": "Christian Rätsch · 1998",
+   "img": null,
+   "url": "biblioteca/enzyklopadie-der-psychoaktiven-pflanzen/"
+  }
+ ],
+ "parientes": [
+  [
+   "preparado",
+   "Pituri",
+   "Duboisia hopwoodii y ceniza",
+   "La mezcla de su hermana del desierto, con nicotina.",
+   "enciclopedia/pituri/"
+  ],
+  [
+   "molecula",
+   "Escopolamina",
+   "Hioscina",
+   "El alcaloide por el que se cultiva.",
+   "enciclopedia/escopolamina/"
+  ],
+  [
+   "planta",
+   "Beleño egipcio",
+   "Hyoscyamus muticus",
+   "Otra fuente de alcaloides tropánicos, del desierto.",
+   "enciclopedia/beleno-egipcio/"
+  ],
+  [
+   "planta",
+   "Belladona",
+   "Atropa belladonna",
+   "La solanácea europea de la atropina.",
+   "enciclopedia/belladona/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. «Duboisia myoporoides». en.wikipedia.org/wiki/Duboisia_myoporoides (consultada el 13-12-2026). Cita a Low T. <em>Bush Medicine</em>. 1990.",
+  "Foley P. <em>Duboisia myoporoides</em>: the medical career of a native Australian plant. Hist Rec Aust Sci. 2006;17(1):31-69. doi:10.1071/HR06001. publish.csiro.au/HR/HR06001.",
+  "Wikipedia. «Duboisia». en.wikipedia.org/wiki/Duboisia (consultada el 13-12-2026). Cita a Don G. <em>A General History of the Dichlamydeous Plants</em>. 1838.",
+  "Royal Botanic Garden Sydney. Garden Explorer: <em>Duboisia myoporoides</em>. rbgsydney.gardenexplorer.org/taxon-81.aspx.",
+  "USDA ARS. Dr. Duke's Phytochemical and Ethnobotanical Databases: <em>Duboisia myoporoides</em> (Uphof 1968; Steinmetz 1957). phytochem.nal.usda.gov/ethnobotanical-plant-duboisia-myoporoides.",
+  "Yuncken E. Leichhardt y <em>Duboisia leichhardtii</em>. Blog de CSIRO. blog.csiro.au/?p=10468."
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Copelandia",
+  "copelandia"
+ ],
+ "siguiente": [
+  "Cornezuelo",
+  "cornezuelo"
+ ]
+}

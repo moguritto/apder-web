@@ -1,0 +1,309 @@
+{
+ "slug": "koribo",
+ "tipo": "planta",
+ "migas": "Planta · Bignoniáceas · Selvas de Panamá a la Amazonía",
+ "nombre": "Koribo",
+ "cientifico": "Tanaecium nocturnum",
+ "autoridad": "(Barb.Rodr.) Bureau & K.Schum.",
+ "descripcion": "Koribo (Tanaecium nocturnum): la liana de olor a almendra del rapé paumarí. Cómo es, dónde vive, su rito, su química cianógena y sus riesgos.",
+ "entrada": "Es una liana de flores blancas y largas, polinizadas por una mariposa nocturna, y de hojas que huelen a almendra. Los paumarí del río Purús tuestan esas hojas y las mezclan con tabaco para hacer el rapé koribo.[2][6]",
+ "otros": "koribo · Bignonia nocturna · Osmhydrophora nocturna",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Liana de selva húmeda, de flores blancas y largas"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "De Panamá a la Amazonía de Bolivia y Brasil"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Las hojas tostadas, mezcladas con rapé de tabaco"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Ácido cianhídrico en la hoja fresca; lo demás, sin estudiar"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Los paumarí del río Purús, en Brasil"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una flor larga para una lengua larga",
+  "parrafos": [
+   "Es una liana de la selva tropical húmeda.[5] Sus flores son blancas, en forma de tubo y de unos diecisiete centímetros. Las poliniza una mariposa nocturna, una esfinge cuya lengua tiene esa misma longitud.[6]",
+   "Las hojas huelen a almendra.[2] Ese olor delata su química: la hoja fresca libera mucho ácido cianhídrico.[2]",
+   "Barbosa Rodrigues la describió en 1891 y en 1896 pasó al género <em>Tanaecium</em>. Desde 2008, Lúcia Lohmann la incluye en <em>Bignonia</em>, y Kew acepta hoy el nombre <em>Bignonia nocturna</em>.[5]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Bignoniaceae"
+   ],
+   [
+    "Forma de vida",
+    "Liana de selva húmeda"
+   ],
+   [
+    "Flor",
+    "Blanca y tubular, para esfinges"
+   ],
+   [
+    "Hoja",
+    "Con olor a almendra"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Un rapé para proteger a los niños",
+  "parrafos": [
+   "Los paumarí viven a orillas del río Purús, en la Amazonía brasileña. Son parientes cercanos de los deni, los jamamadi y los jarawara, que toman rapé de tabaco. Los paumarí usan además un rapé de <em>Virola</em> y uno propio, hecho con esta liana.[1]",
+   "Para el koribo, cortan las hojas, las tuestan, las muelen, las ciernen y las mezclan con rapé de tabaco.[2][4] Lo toman en ceremonias para proteger a los niños, sobre todo en los ritos de la primera menstruación de las muchachas.[2]",
+   "Las mujeres no toman el rapé. Beben en su lugar una infusión de la corteza de la raíz, que da somnolencia y dificultad para concentrarse.[2]",
+   "Según Schultes, solo los paumarí la usan para cambiar la mente. Los karitiana del río Madeira hacen con sus hojas una infusión contra la diarrea, y en el Chocó colombiano la tienen por afrodisiaca.[2]"
+  ],
+  "cronologia": [
+   [
+    "1891",
+    "Barbosa Rodrigues la describe como <em>Osmhydrophora nocturna</em>.[5]"
+   ],
+   [
+    "1896",
+    "Bureau y Schumann la llevan al género <em>Tanaecium</em>.[5]"
+   ],
+   [
+    "1977",
+    "Prance, Campbell y Nelson publican la etnobotánica de los paumarí y su rapé.[1]"
+   ],
+   [
+    "1984",
+    "Schultes recoge el koribo y pide que se estudie su química.[2]"
+   ],
+   [
+    "1985",
+    "De Smet lo sitúa entre los rapés de uso ritual seguro y química sin aclarar.[3]"
+   ],
+   [
+    "2008",
+    "Lohmann la incluye en el género <em>Bignonia</em>.[5]"
+   ]
+  ],
+  "nombres": [
+   [
+    "koribo",
+    "paumarí"
+   ],
+   [
+    "<em>Tanaecium nocturnum</em>",
+    "nombre botánico clásico"
+   ],
+   [
+    "<em>Bignonia nocturna</em>",
+    "nombre aceptado hoy por Kew"
+   ],
+   [
+    "<em>Osmhydrophora nocturna</em>",
+    "nombre original, 1891"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del istmo a los ríos del sur",
+  "parrafos": [
+   "Es nativa de Panamá, Colombia, Venezuela, Surinam, la Guayana Francesa, Perú, Bolivia y el norte y centro-oeste de Brasil, siempre en selva húmeda.[5]",
+   "Su uso como rapé está situado en un solo pueblo y un solo río: los paumarí del Purús.[2] En otros lugares se ha usado, según se cuenta, para calmar a las abejas al recoger la miel.[6]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Respetar que el koribo es parte de los ritos de un pueblo concreto.",
+   "Dejar la liana en pie: sus flores alimentan a las esfinges que la polinizan.",
+   "No vender como «rapé ancestral» una mezcla que nadie ha estudiado."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-koribo.svg",
+   "alt": "Mapa del norte de Sudamérica y Panamá: en color oscuro, el área aproximada del koribo, de Panamá a la Amazonía de Bolivia y Brasil; un punto marca a los paumarí del río Purús.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada del koribo"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "El aroma que avisa",
+  "parrafos": [
+   "La química del koribo apenas se ha estudiado. Un primer examen encontró mucho ácido cianhídrico en las hojas frescas. El tostado parece eliminarlo o destruirlo, pero deja otros compuestos tóxicos que nadie ha identificado.[2]",
+   "Una gran revisión de 1985 concluyó que su uso ritual es seguro o muy probable, pero que no se conocen sus principios psicoactivos.[3] El tabaco de la mezcla aporta nicotina.[4]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Ácido cianhídrico",
+    "clase": "Tóxico de origen cianógeno",
+    "img": null,
+    "texto": "Abunda en la hoja fresca y explica el olor a almendra. El tostado parece eliminarlo.[2]"
+   },
+   {
+    "nombre": "Nicotina",
+    "clase": "Alcaloide del tabaco",
+    "img": "tabaco.svg",
+    "texto": "No viene de la liana sino del rapé de tabaco con el que se mezcla.[4]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Lo que contaron los que la tocaron",
+  "parrafos": [
+   "No hay relatos publicados de cómo es tomar el koribo. Un detalle llama la atención: quienes la estudiaron en el campo notaron efectos psicoactivos solo con manipular la planta.[2]",
+   "La infusión de la raíz que beben las mujeres da somnolencia y dificultad para concentrarse.[2] No hay datos fiables sobre cuándo empieza ni cuánto dura ninguno de los dos preparados."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 1,
+  "parrafos": [
+   "Lo que se sabe viene de la etnobotánica de campo y de un examen químico preliminar de la hoja.[1][2]",
+   "Schultes pidió en 1984 un estudio químico completo, y la revisión de De Smet lo dejó entre los rapés sin principios activos conocidos.[2][3]"
+  ],
+  "alcance": "No hay estudios en animales ni en personas. Su efecto no está explicado."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "La hoja fresca contiene mucho ácido cianhídrico, un tóxico potente. Tostarla no elimina otros compuestos tóxicos.[2]"
+   ],
+   [
+    "La mezcla",
+    "Se toma con rapé de tabaco: a lo que haga la liana se suma la nicotina.[4]"
+   ],
+   [
+    "Basta con tocarla",
+    "En el campo se notaron efectos solo al manipularla.[2] Conviene no frotarse los ojos ni la cara."
+   ],
+   [
+    "Lo que no es",
+    "No es un producto: es parte de los ritos de protección de un pueblo concreto.[2]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Shamanic Snuffs or Entheogenic Errhines",
+   "autor": "Jonathan Ott",
+   "img": null,
+   "url": "biblioteca/shamanic-snuffs-or-entheogenic-errhines-600/"
+  },
+  {
+   "titulo": "Pharmacotheon",
+   "autor": "Jonathan Ott · 1993",
+   "img": "biblioteca/portadas/libro-368.jpg",
+   "url": "biblioteca/pharmacotheon/"
+  },
+  {
+   "titulo": "Plants of the Gods",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1979",
+   "img": null,
+   "url": "biblioteca/plants-of-the-gods/"
+  }
+ ],
+ "parientes": [
+  [
+   "preparado",
+   "Rapé",
+   "Nicotiana rustica con ceniza",
+   "El rapé de tabaco con el que se mezcla el koribo.",
+   "enciclopedia/rape/"
+  ],
+  [
+   "planta",
+   "Epená",
+   "Virola spp.",
+   "El otro rapé que usan los paumarí.",
+   "enciclopedia/epena/"
+  ],
+  [
+   "planta",
+   "Maquira",
+   "Maquira sclerophylla",
+   "Otro rapé de la Amazonía brasileña, casi olvidado.",
+   "enciclopedia/maquira/"
+  ],
+  [
+   "planta",
+   "Ajo sacha",
+   "Mansoa alliacea",
+   "Otra liana de su familia, con olor a ajo, de la dieta amazónica.",
+   "enciclopedia/otras/#ajo-sacha"
+  ]
+ ],
+ "fuentes": [
+  "Prance GT, Campbell DG, Nelson BW. The ethnobotany of the Paumarí Indians. Econ Bot. 1977;31(2):129-139. doi.org/10.1007/BF02866582",
+  "Schultes RE. Fifteen years of study of psychoactive snuffs of South America: 1967–1982, a review. J Ethnopharmacol. 1984;11(1):17-32.",
+  "De Smet PAGM. A multidisciplinary overview of intoxicating snuff rituals in the western hemisphere. J Ethnopharmacol. 1985;13(1):3-49. doi.org/10.1016/0378-8741(85)90060-1",
+  "De Smet PAGM, Rivier L. Intoxicating snuffs of the Venezuelan Piaroa Indians. J Psychoactive Drugs. 1985;17(2):93-103.",
+  "Royal Botanic Gardens, Kew. <em>Bignonia nocturna</em> (Barb.Rodr.) L.G.Lohmann. Plants of the World Online. powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77100460-1",
+  "Wikipedia. «Tanaecium nocturnum». en.wikipedia.org/wiki/Tanaecium_nocturnum (consultada el 13-12-2026)."
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Khat",
+  "khat"
+ ],
+ "siguiente": [
+  "Kratom",
+  "kratom"
+ ]
+}

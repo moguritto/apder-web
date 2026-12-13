@@ -1,0 +1,327 @@
+{
+ "slug": "hachis",
+ "tipo": "preparado",
+ "migas": "Preparado · Resina de cannabis · Del Magreb al Himalaya",
+ "nombre": "Hachís",
+ "cientifico": "Resina de Cannabis sativa",
+ "autoridad": "",
+ "descripcion": "Hachís: la resina prensada del cannabis. Qué es, su historia del Egipto medieval al Rif y el Himalaya, qué contiene, qué se sabe y sus riesgos.",
+ "entrada": "Es la resina del cannabis, separada de la planta y prensada. Lo tomaban los sufíes del Egipto medieval, lo frotan a mano los campesinos del Himalaya y hoy sale sobre todo del Rif, cada vez más concentrado.[2][3][8]",
+ "otros": "ḥašīš · charas · hash · dawamesk · Malana cream · resina de cannabis",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Resina de las flores del cannabis, separada y prensada"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Magreb, Oriente Próximo, Afganistán, India y Nepal"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Tricomas de las flores de la planta hembra"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "THC y CBD, más concentrados que en la flor"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Campesinos del Rif y del Himalaya; sadhus shivaístas"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Qué es",
+  "titulo": "Polvo de glándulas, apretado",
+  "parrafos": [
+   "Las flores de la planta hembra del cannabis están cubiertas de tricomas, unas glándulas diminutas llenas de resina. El hachís es esa resina, separada de la planta y prensada.[1]",
+   "Hay dos grandes caminos tradicionales. En el Himalaya se frotan entre las palmas las flores de la planta viva, y lo que queda en las manos es el <em>charas</em>. El hachís propiamente dicho se separa de la planta ya seca.[2]",
+   "Suele ser una pasta o un bloque, de quebradizo a blando, pardo claro u oscuro, aunque puede ser amarillo, negro o rojizo. Se fuma o se come.[1]"
+  ],
+  "rasgos": [
+   [
+    "Base",
+    "Resina de las flores del cannabis"
+   ],
+   [
+    "Elaboración",
+    "Frotado a mano o separado en seco, y prensado"
+   ],
+   [
+    "Quién lo hace",
+    "Campesinos del Rif, la Bekaa y el Himalaya"
+   ],
+   [
+    "Aspecto",
+    "Pasta o bloque pardo, de blando a duro"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "La hierba de los sufíes, la pasta de los poetas",
+  "parrafos": [
+   "En el mundo árabe medieval el cannabis se llamaba «la hierba». Unos cronistas atribuían su llegada a los nizaríes, a quienes llamaban <em>hashishin</em>; otros, a los místicos sufíes. En el Egipto del siglo XIII se vendía en los mercados y se tomaba comido: en pasta, en píldoras o tostado con azúcar y sésamo.[3]",
+   "Los sabios discutían. Al-Ukbari, en el siglo XIII, describió sus efectos con simpatía, y había quien decía que con él se gozaba más de la música; az-Zarkashi, en el XIV, enumeró sus daños.[3]",
+   "En la India, el <em>charas</em> forma parte de ciertas corrientes shivaístas, y hay quien lo venera como un aspecto de Shiva. Los sadhus naga y los aghoris lo fuman en pipas de barro, los <em>chillum</em>, cantando los nombres del dios antes de encenderlo.[2]",
+   "Europa lo conoció por los viajeros. El psiquiatra Moreau de Tours lo trajo de Egipto y Siria, y entre 1844 y 1849 lo tomó con Gautier, Baudelaire, Nerval o Delacroix en el Club des Hashischins de París, como <em>dawamesk</em>: una pasta verdosa de resina, grasa, miel y pistachos.[6]"
+  ],
+  "cronologia": [
+   [
+    "Siglo XIII",
+    "En Egipto se cultiva y se vende en los mercados.[3]"
+   ],
+   [
+    "1837–1840",
+    "Moreau de Tours viaja por Egipto, Siria y Asia Menor.[6]"
+   ],
+   [
+    "1844–1849",
+    "Veladas del Club des Hashischins en el Hôtel Pimodan, en París.[6]"
+   ],
+   [
+    "1845",
+    "Moreau publica <em>Du hachisch et de l'aliénation mentale</em>.[6]"
+   ],
+   [
+    "1893–1894",
+    "La Comisión de las Drogas del Cáñamo de la India estudia su uso.[2]"
+   ],
+   [
+    "Años 60 y 70",
+    "El Rif y el valle de la Bekaa se vuelven grandes exportadores.[4]"
+   ],
+   [
+    "2006–2016",
+    "El THC medio del hachís en Europa pasa del 8 % al 17 %.[8]"
+   ]
+  ],
+  "nombres": [
+   [
+    "hachís",
+    "castellano"
+   ],
+   [
+    "ḥašīš",
+    "árabe"
+   ],
+   [
+    "charas",
+    "hindi: el frotado a mano"
+   ],
+   [
+    "kif",
+    "árabe magrebí: flor con tabaco"
+   ],
+   [
+    "dawamesk",
+    "pasta dulce, París del XIX"
+   ],
+   [
+    "Malana cream",
+    "charas del valle de Parvati"
+   ],
+   [
+    "hash",
+    "inglés"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del Rif al Himalaya",
+  "parrafos": [
+   "Tiene una historia larga en Afganistán, Marruecos, Egipto, Pakistán, India, Nepal, Irán y Líbano.[1] El charas viene sobre todo del Himalaya indio: Himachal Pradesh, el valle de Parvati con la aldea de Malana, y Cachemira.[2] En el Rif, antes de los años sesenta, se fumaba <em>kif</em>, flores con tabaco negro en una pipa fina, la <em>sebsi</em>.[5]",
+   "Hoy los híbridos sustituyen al kif tradicional: dan de tres a cinco veces más hachís.[7] La variedad local, la <em>beldiya</em>, necesita menos agua.[5]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Valorar las variedades locales, que piden menos agua y guardan la historia de su tierra.",
+   "Recordar que detrás del hachís hay comunidades campesinas, a menudo marginadas.",
+   "No convertir el charas devocional de los sadhus en un reclamo turístico."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-hachis.svg",
+   "alt": "Mapa del norte de África y Asia occidental y meridional: en color, las zonas del hachís y el charas, del Rif marroquí al Himalaya; con puntos, Ketama, la Bekaa y Malana.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Zonas tradicionales del hachís y el charas"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Más resina, más THC",
+  "parrafos": [
+   "Contiene los cannabinoides de la planta: THC, CBD, CBN y THCV, con el THC más concentrado que en la flor sin procesar.[1] El hachís europeo ha llevado bastante CBD, algo que la hierba suele no tener.[8]",
+   "La potencia ha subido mucho. Las pastillas marroquíes de antes rondaban el 8 % de THC; el hachís marroquí incautado en Francia en 2014 llegaba de media al 20,7 %.[7] En toda Europa, el THC medio de la resina se duplicó entre 2006 y 2016, mientras el CBD se mantenía.[8]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "THC",
+    "clase": "Cannabinoide",
+    "img": "cannabis.svg",
+    "texto": "El principal responsable del efecto psicoactivo. En el hachís suele estar más concentrado que en la flor.[1]"
+   },
+   {
+    "nombre": "CBD",
+    "clase": "Cannabinoide",
+    "img": "cbd.svg",
+    "texto": "No embriaga. Algunos estudios indican que podría atenuar parte de los efectos del THC sobre la memoria y los síntomas de tipo psicótico.[8]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Un cannabis más denso",
+  "parrafos": [
+   "Sus efectos son los del cannabis, a menudo más intensos por la concentración.[1] En el siglo XIII había quien decía que con él la música se gozaba más.[3] Moreau de Tours lo comparó con el sueño y la alucinación.[6]",
+   "Las fuentes consultadas no dan tiempos fiables de inicio ni de duración para el hachís en particular. Sobre el efecto general del cannabis, véase su ficha."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 3,
+  "parrafos": [
+   "El libro de Moreau de Tours, de 1845, se considera el primero escrito por un científico sobre una droga.[6] Hoy se vigila sobre todo su potencia: un estudio europeo de 2018 midió cómo el THC del hachís subió de forma marcada desde 2011.[8]",
+   "Ese mismo trabajo recuerda que más THC se asocia a más dependencia, a más problemas de salud mental y a síntomas de tipo psicótico.[8]"
+  ],
+  "alcance": "Hay estudios en personas sobre el THC y el CBD, no sobre el hachís como tal. Los medicamentos con cannabinoides no son hachís."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Más fuerte que antes",
+    "El THC medio del hachís europeo se duplicó entre 2006 y 2016.[8] Lo que se recuerda de hace años no sirve de referencia."
+   ],
+   [
+    "Salud mental",
+    "Más THC se asocia a más dependencia y a síntomas de tipo psicótico.[8] Con antecedentes de psicosis, mejor no."
+   ],
+   [
+    "Lo que se mezcla",
+    "Con tabaco, como el kif, suma la nicotina.[5] Con alcohol u otros sedantes, los efectos se suman."
+   ],
+   [
+    "Origen incierto",
+    "Parte del hachís «marroquí» se hace en Europa; su origen y su potencia son difíciles de saber.[7]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Hashish!",
+   "autor": "Robert Connell Clarke · 1998",
+   "img": null,
+   "url": "biblioteca/hashish/"
+  },
+  {
+   "titulo": "Cannabis",
+   "autor": "Robert C. Clarke y Mark D. Merlin · 2013",
+   "img": "biblioteca/portadas/libro-036.jpg",
+   "url": "biblioteca/cannabis/"
+  },
+  {
+   "titulo": "Du hachisch et de l'aliénation mentale",
+   "autor": "Jacques-Joseph Moreau de Tours · 1845",
+   "img": null,
+   "url": "biblioteca/du-hachisch-et-de-l-alienation-mentale/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Cannabis",
+   "Cannabis sativa",
+   "La planta de cuya resina se hace.",
+   "enciclopedia/cannabis/"
+  ],
+  [
+   "molecula",
+   "THC",
+   "Δ9-tetrahidrocannabinol",
+   "El cannabinoide que da su efecto.",
+   "enciclopedia/thc/"
+  ],
+  [
+   "preparado",
+   "Bhang",
+   "Cannabis con leche y especias",
+   "La otra forma tradicional del cannabis en la India, bebida.",
+   "enciclopedia/bhang/"
+  ],
+  [
+   "planta",
+   "Tabaco",
+   "Nicotiana tabacum",
+   "Su compañero en el kif y en tantos porros.",
+   "enciclopedia/tabaco/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Hashish</em>. Wikipedia en inglés (vía Wikiwand). 2026. en.wikipedia.org/wiki/Hashish",
+  "Wikipedia. <em>Charas</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Charas",
+  "Medievalists.net. Drug use in medieval Egypt. 2024. Sobre Rosenthal F. The Herb: Hashish versus Medieval Muslim Society. Leiden: Brill; 1971. medievalists.net/2024/04/drug-use-medieval-egypt/",
+  "Afsahi K, Darwich S. Hashish in Morocco and Lebanon: a comparative study. International Journal of Drug Policy. 2016;31:190-198. doi.org/10.1016/j.drugpo.2016.02.024",
+  "Wikipedia. <em>Cannabis in Morocco</em>. Wikipedia en inglés (vía Wikiwand). 2026. en.wikipedia.org/wiki/Cannabis_in_Morocco",
+  "Wikipedia. <em>Club des Hashischins</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Club_des_Hashischins",
+  "EMCDDA (hoy EUDA). Changes in Europe's cannabis resin market. 2017. euda.europa.eu/topics/pods/cannabis-resin-market-europe",
+  "Freeman TP, Groshkova T, Cunningham A, Sedefov R, Griffiths P, Lynskey MT. Increasing potency and price of cannabis in Europe, 2006-2016. Addiction. 2018. doi.org/10.1111/add.14525"
+ ],
+ "tipo_txt": "Preparado",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Gymnopilus",
+  "gymnopilus"
+ ],
+ "siguiente": [
+  "Haoma",
+  "haoma"
+ ]
+}

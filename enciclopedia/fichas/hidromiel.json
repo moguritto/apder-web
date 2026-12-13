@@ -1,0 +1,329 @@
+{
+ "slug": "hidromiel",
+ "tipo": "preparado",
+ "migas": "Preparado · Bebida fermentada · Europa, África, Asia y América",
+ "nombre": "Hidromiel",
+ "cientifico": "Miel y agua fermentadas",
+ "autoridad": "",
+ "descripcion": "Hidromiel: la bebida de miel fermentada, quizá la más antigua. Qué es, de China a los mitos nórdicos y Etiopía, qué contiene y qué saber.",
+ "entrada": "Es miel disuelta en agua y fermentada. Unas jarras chinas de hace nueve mil años ya guardaban una bebida con miel, los mitos nórdicos la hicieron fuente de la poesía y en Etiopía sigue viva como <em>tej</em>.[2][3][4]",
+ "otros": "mead · tej · sima · midus · medovukha · melitites",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Bebida alcohólica de miel y agua fermentadas"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "De Europa a Etiopía, China y la América maya"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Miel; a veces fruta, especias, cereal o lúpulo"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Alcohol, en graduación muy variable"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Apicultores, monasterios y casas de medio mundo"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Qué es",
+  "titulo": "Miel, agua y paciencia",
+  "parrafos": [
+   "Es una bebida alcohólica que nace al fermentar miel diluida en agua. A veces lleva fruta, especias, cereal o lúpulo, pero casi todo su azúcar viene de la miel.[1]",
+   "Fermentar la miel no es fácil. Tiene mucho azúcar y poco nitrógeno, y las levaduras crecen despacio: el proceso dura semanas o meses.[5]",
+   "Según lo que se añade, cambia de nombre: con hierbas o especias es <em>metheglin</em>; con fruta, <em>melomel</em>; con uva, <em>pyment</em>; con manzana, <em>cyser</em>; con malta, <em>braggot</em>.[1]"
+  ],
+  "rasgos": [
+   [
+    "Base",
+    "Miel y agua"
+   ],
+   [
+    "Elaboración",
+    "Fermentación lenta, de semanas a meses"
+   ],
+   [
+    "Alcohol",
+    "Del 3,5 % a más del 20 %[1]"
+   ],
+   [
+    "Quién lo hace",
+    "Casas, monasterios y cientos de bodegas"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "La sangre de Kvasir",
+  "parrafos": [
+   "En Jiahu, en el centro de China, unas vasijas de hacia 7000–6600 a. C. guardaban una bebida fermentada de arroz, miel y fruta, probablemente espino. La miel se dedujo de compuestos de la cera, que también podrían venir de ceras vegetales.[2] Hay quien la considera la bebida fermentada más antigua del mundo.[5]",
+   "El soma del Rigveda, de hacia 1700–1100 a. C., quizá sea su primera mención escrita. Aristóteles habló del hidromiel de Iliria, y Columela dejó una receta hacia el año 60.[1]",
+   "En el norte de Europa entró en el mito. Los dioses sellaron una paz escupiendo en una vasija y de su saliva nació Kvasir, el más sabio. Dos enanos lo mataron y mezclaron su sangre con miel: quien bebía aquel hidromiel se volvía poeta o sabio. Odín lo robó convertido en águila, y unas gotas que se le cayeron son la parte de los malos poetas.[3]",
+   "En la Edad Media los monasterios lo mantuvieron junto a sus colmenas. Después otras bebidas, con azúcares más baratos, lo desplazaron, y desde el año 2000 vive un renacer.[1] En Etiopía nunca se fue: el <em>tej</em> se fermenta en vasijas ahumadas con olivo y <em>gesho</em>.[4]"
+  ],
+  "cronologia": [
+   [
+    "7000–6600 a. C.",
+    "Las jarras de Jiahu guardan una bebida de arroz, miel y fruta.[2]"
+   ],
+   [
+    "1700–1100 a. C.",
+    "El soma del Rigveda, quizá su primera mención escrita.[1]"
+   ],
+   [
+    "Siglo IV a. C.",
+    "Aristóteles describe el hidromiel de Iliria.[1]"
+   ],
+   [
+    "Hacia el año 60",
+    "Columela deja una receta en su tratado de agricultura.[1]"
+   ],
+   [
+    "Edad Media",
+    "Los monasterios lo mantienen junto a sus colmenas.[1]"
+   ],
+   [
+    "2025",
+    "Más de 850 bodegas lo elaboran en el mundo.[1]"
+   ]
+  ],
+  "nombres": [
+   [
+    "hidromiel",
+    "castellano"
+   ],
+   [
+    "mead",
+    "inglés"
+   ],
+   [
+    "tej",
+    "Etiopía"
+   ],
+   [
+    "sima",
+    "finés"
+   ],
+   [
+    "midus",
+    "lituano"
+   ],
+   [
+    "medovukha",
+    "eslavo oriental"
+   ],
+   [
+    "muratina",
+    "Kenia"
+   ],
+   [
+    "melitites",
+    "latín: con uva"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Donde hay abejas",
+  "parrafos": [
+   "Hay hidromiel donde hay miel: el <em>tej</em> de Etiopía, la <em>muratina</em> de Kenia, que lleva fruto de <em>Kigelia</em>, la <em>sima</em> finlandesa de la fiesta de mayo, la <em>medovukha</em> eslava, el <em>midus</em> lituano, el <em>bais</em> filipino y el balché maya.[1] Las mieles tropicales, más líquidas, fermentan antes.[5]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Comprar miel e hidromiel a apicultores cercanos, que cuidan las abejas.",
+   "Cuidar las flores y los campos sin venenos de los que dependen las abejas.",
+   "Valorar las variantes locales, del <em>tej</em> etíope a la <em>sima</em> finlandesa."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-hidromiel.svg",
+   "alt": "Mapa del mundo: en color, el norte y el este de Europa, Etiopía y Kenia, con tradiciones vivas de hidromiel; un punto marca Jiahu, en China.",
+   "mundo": true,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Algunas tradiciones vivas de hidromiel"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Azúcar de flores, alcohol de levadura",
+  "parrafos": [
+   "Las levaduras convierten los azúcares de la miel, sobre todo fructosa y glucosa, en alcohol. Una revisión de 2014 sitúa el hidromiel entre el 8 y el 18 % de etanol.[5]",
+   "Si la fermentación va mal, aparecen aromas desagradables, como el acetato de etilo, o el vino vuelve a fermentar en la botella.[5] En el <em>tej</em> trabajan levaduras como <em>Saccharomyces cerevisiae</em> junto a bacterias lácticas.[4]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Etanol",
+    "clase": "Alcohol",
+    "img": null,
+    "texto": "Lo producen las levaduras a partir del azúcar de la miel. Es su principio activo.[5]"
+   },
+   {
+    "nombre": "Fructosa",
+    "clase": "Azúcar",
+    "img": null,
+    "texto": "El azúcar simple más abundante de la miel.[5]"
+   },
+   {
+    "nombre": "Acetaldehído",
+    "clase": "Subproducto de la fermentación",
+    "img": null,
+    "texto": "Aparece al fermentar; se sospecha que tiene efectos adversos a largo plazo.[5]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "La embriaguez de los poetas",
+  "parrafos": [
+   "Su efecto es el del alcohol, con una graduación que va del 3,5 % a más del 20 %.[1] En el mito nórdico, beberlo daba la inspiración poética: una manera antigua de unir embriaguez y palabra.[3]",
+   "Las fuentes consultadas no dan tiempos fiables de inicio ni de duración del efecto."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 1,
+  "parrafos": [
+   "La arqueología química ha encontrado sus huellas en vasijas neolíticas.[2] La ciencia de los alimentos estudia cómo mejorar su fermentación, lenta y difícil.[5]",
+   "Los microbiólogos han descrito las levaduras y bacterias del <em>tej</em> etíope.[4]"
+  ],
+  "alcance": "Arqueología, microbiología y ciencia de los alimentos. Las fuentes consultadas no recogen estudios de efectos en la salud."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Es alcohol",
+    "Aunque sepa a miel, puede ser más fuerte que un vino: a veces supera el 20 %.[1]"
+   ],
+   [
+    "Hecho en casa",
+    "Una fermentación mal llevada da aromas extraños y puede volver a fermentar en la botella.[5]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Tranquilizantes, opioides y otros sedantes: con el alcohol, sus efectos se suman."
+   ],
+   [
+    "No siempre es solo miel",
+    "El balché maya o el <em>tej</em> etíope llevan corteza u hojas añadidas.[1][4]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Uncorking the Past",
+   "autor": "Patrick E. McGovern · 2009",
+   "img": null,
+   "url": "biblioteca/uncorking-the-past/"
+  },
+  {
+   "titulo": "Sacred and Herbal Healing Beers",
+   "autor": "Stephen Harrod Buhner · 1998",
+   "img": null,
+   "url": "biblioteca/sacred-and-herbal-healing-beers/"
+  },
+  {
+   "titulo": "Drunk",
+   "autor": "Edward Slingerland · 2021",
+   "img": null,
+   "url": "biblioteca/drunk/"
+  }
+ ],
+ "parientes": [
+  [
+   "preparado",
+   "Balché",
+   "Corteza de Lonchocarpus y miel",
+   "El hidromiel ritual de los mayas.",
+   "enciclopedia/balche/"
+  ],
+  [
+   "preparado",
+   "Soma",
+   "Bebida de los himnos védicos",
+   "Quizá la primera mención escrita del hidromiel.",
+   "enciclopedia/soma/"
+  ],
+  [
+   "preparado",
+   "Chicha",
+   "Bebida de maíz fermentado",
+   "La cerveza de maíz de los Andes.",
+   "enciclopedia/chicha/"
+  ],
+  [
+   "preparado",
+   "Vino de palma",
+   "Savia de palma fermentada",
+   "Otra bebida que fermenta casi sola, en los trópicos.",
+   "enciclopedia/vino-de-palma/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Mead</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Mead",
+  "McGovern PE, Zhang J, Tang J, et al. Fermented beverages of pre- and proto-historic China. PNAS. 2004;101(51):17593-17598. pmc.ncbi.nlm.nih.gov/articles/PMC539767/",
+  "Wikipedia. <em>Mead of poetry</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Mead_of_poetry",
+  "Lemi BW. Microbiology of Ethiopian traditionally fermented beverages and condiments. International Journal of Microbiology. 2020. doi.org/10.1155/2020/1478536",
+  "Iglesias A, Pascoal A, Choupina AB, Carvalho CA, Feás X, Estevinho LM. Developments in the fermentation process and quality improvement strategies for mead production. Molecules. 2014;19(8):12577-12590. doi.org/10.3390/molecules190812577"
+ ],
+ "tipo_txt": "Preparado",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Harmina y harmalina",
+  "harmina-y-harmalina"
+ ],
+ "siguiente": [
+  "Hierba cinta",
+  "hierba-cinta"
+ ]
+}

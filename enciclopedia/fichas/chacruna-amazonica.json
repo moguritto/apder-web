@@ -1,0 +1,314 @@
+{
+ "slug": "chacruna-amazonica",
+ "tipo": "planta",
+ "migas": "Planta · Rubiáceas · De México al norte de Argentina",
+ "nombre": "Chacruna amazónica",
+ "cientifico": "Psychotria carthagenensis",
+ "autoridad": "Jacq.",
+ "descripcion": "Chacruna amazónica (Psychotria carthagenensis): la prima de la chacruna en la ayahuasca. Cómo es, dónde vive y por qué su DMT sigue en discusión.",
+ "entrada": "Es un arbusto del sotobosque, prima de la chacruna, que algunos pueblos añaden a la ayahuasca. Lo llamativo es la discusión: unas muestras tenían mucha DMT y otras ninguna.[4]",
+ "otros": "amyruca · sameruca · yagé-chacruna · <em>Psychotria alba</em>",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Arbusto o arbolito del sotobosque, de la familia del café"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Del sur de México y el Caribe al norte de Argentina"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Las hojas, como aditivo de la ayahuasca"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "DMT en algunas muestras; en otras, ningún alcaloide"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables por separado de la ayahuasca"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Los culina (madija) del Purús y vegetalistas peruanos"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Un arbusto de sombra con dos caras",
+  "parrafos": [
+   "Es un arbusto o un arbolito del sotobosque de la selva, de la misma familia que el café.[5][6] Jacquin la describió en 1760; el nombre alude a Cartagena de Indias.[5]",
+   "Se parece mucho a la chacruna, <em>Psychotria viridis</em>, y las dos se han confundido a menudo.[4]",
+   "Algunos botánicos tratan <em>Psychotria alba</em> como la misma especie y otros como una distinta. Ese desacuerdo puede explicar parte de los resultados contradictorios de los análisis.[4]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Rubiaceae"
+   ],
+   [
+    "Forma de vida",
+    "Arbusto o arbolito"
+   ],
+   [
+    "Hábitat",
+    "Sotobosque de selva húmeda"
+   ],
+   [
+    "Parte usada",
+    "Las hojas"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "La hoja que acompaña a la liana",
+  "parrafos": [
+   "Como la chacruna, se añade a la liana de la ayahuasca para que la bebida dé visiones.[1][6] Rivier y Lindgren recogieron en 1968 hojas que usaban los culina, que se llaman a sí mismos madija, en la cuenca del Purús.[1][4]",
+   "En Tarapoto, en el Perú, se conoce una planta llamada yagé-chacruna que se ha identificado con esta especie, aunque la identificación quedó como provisional.[2][4]",
+   "Entre vegetalistas se dice que la buena chacruna lleva unas pequeñas «espinas» en el envés de la hoja. Algunas muestras de «falsa chacruna» no las tienen.[4]",
+   "Se cuenta que las visiones son menos intensas que con <em>Psychotria viridis</em>.[4] En Colombia, Schultes consideraba tóxicos sus frutos.[4]"
+  ],
+  "cronologia": [
+   [
+    "1760",
+    "Jacquin la describe en su catálogo de plantas del Caribe.[5]"
+   ],
+   [
+    "1968",
+    "Se recogen hojas usadas por los culina en la ayahuasca.[4]"
+   ],
+   [
+    "1972",
+    "Rivier y Lindgren encuentran en ellas DMT casi pura como único alcaloide importante.[1]"
+   ],
+   [
+    "1984",
+    "McKenna y sus colegas no hallan DMT en una muestra de Tarapoto.[2][4]"
+   ],
+   [
+    "1996",
+    "Leal y Elisabetsky no encuentran alcaloides en plantas de Brasil.[3]"
+   ],
+   [
+    "2021",
+    "Un estudio brasileño describe alcaloides en sus infusiones y una toxicidad baja.[7]"
+   ]
+  ],
+  "nombres": [
+   [
+    "amyruca",
+    "nombre común"
+   ],
+   [
+    "sameruca",
+    "nombre vernáculo recogido en la literatura"
+   ],
+   [
+    "yagé-chacruna",
+    "castellano amazónico, Tarapoto"
+   ],
+   [
+    "chacruna",
+    "quechua amazónico, nombre compartido con <em>P. viridis</em>"
+   ],
+   [
+    "<em>Psychotria alba</em>",
+    "sinónimo discutido"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del Caribe al Río de la Plata",
+  "parrafos": [
+   "Tiene una de las áreas más amplias de su género. Es nativa del sur de México, de toda Centroamérica, de Cuba y Trinidad, y de casi toda Sudamérica hasta el noreste de Argentina y Uruguay.[5]",
+   "Vive en selvas húmedas tropicales.[5] Su uso en la ayahuasca se ha documentado sobre todo en la Amazonía del Perú.[1][4]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Si se cultiva, que sea de esquejes o semillas de origen conocido.",
+   "No arrancar arbustos silvestres para probarlos.",
+   "Dar crédito a los pueblos que la conocían antes que la ciencia."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-chacruna-amazonica.svg",
+   "alt": "Mapa de América tropical: en color oscuro, el área aproximada de la chacruna amazónica, del sur de México y el Caribe al norte de Argentina y Uruguay; dos puntos marcan Tarapoto y el alto Purús.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la chacruna amazónica"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Mucha DMT, poca o ninguna",
+  "parrafos": [
+   "El primer análisis, de 1972, encontró en hojas de los culina un contenido de alcaloides alto, compuesto casi todo por DMT, con trazas de MMT y de una tetrahidro-β-carbolina. Tenía más alcaloide que la chacruna analizada junto a ella.[1][4]",
+   "Después llegaron los resultados negativos: sin DMT en una muestra de Tarapoto en 1984 y sin alcaloides en plantas de Brasil en 1996.[2][3] Un estudio de 2021 volvió a describir alcaloides en infusiones de la hoja.[7] El contenido de DMT sigue en discusión.[4]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "DMT",
+    "clase": "Triptamina",
+    "img": "dmt.svg",
+    "texto": "Hallada casi pura en las hojas de los culina y ausente en otras muestras.[1][2][3]"
+   },
+   {
+    "nombre": "MMT (N-metiltriptamina)",
+    "clase": "Triptamina",
+    "img": "mmt.svg",
+    "texto": "Aparece en trazas junto a la DMT.[1][6]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Una hoja que no viaja sola",
+  "parrafos": [
+   "Se toma dentro de la ayahuasca: la harmina de la liana es la que permite que la DMT de la hoja actúe por boca.[2] Por eso no hay datos fiables de su efecto por separado.",
+   "Se cuenta que con ella las visiones son menos intensas que con la chacruna.[4] En ratones, un extracto de la hoja sin alcaloides redujo el movimiento espontáneo, por una sustancia aún sin identificar.[4]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables por separado"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables por separado"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Hay análisis químicos de laboratorio, con resultados contradictorios, y algún estudio en animales.[1][2][3][4]",
+   "En 2021, un estudio brasileño describió en sus infusiones capacidad de inhibir la acetilcolinesterasa y una toxicidad baja.[7]"
+  ],
+  "alcance": "Son pruebas de laboratorio. No hay estudios en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Dentro de la ayahuasca comparte todas sus precauciones: medicamentos, salud mental y salud del corazón."
+   ],
+   [
+    "Lo que no se mezcla",
+    "Antidepresivos y otros fármacos que actúan sobre la serotonina, como con toda ayahuasca."
+   ],
+   [
+    "Los frutos",
+    "Schultes los consideraba tóxicos en Colombia.[4] No son la parte que se usa."
+   ],
+   [
+    "Una identidad incierta",
+    "Muestras con el mismo nombre dieron resultados opuestos.[4] La planta no garantiza lo que contiene."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Ayahuasca Analogues",
+   "autor": "Jonathan Ott · 1994",
+   "img": "biblioteca/portadas/libro-369.jpg",
+   "url": "biblioteca/ayahuasca-analogues/"
+  },
+  {
+   "titulo": "Ayahuasca",
+   "autor": "K. Trout · 2007",
+   "img": null,
+   "url": "biblioteca/ayahuasca-3/"
+  },
+  {
+   "titulo": "Ayahuasca",
+   "autor": "Ralph Metzner (eds.) · 1999",
+   "img": "biblioteca/portadas/libro-097.jpg",
+   "url": "biblioteca/ayahuasca/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Chacruna",
+   "Psychotria viridis",
+   "La hoja más usada de la ayahuasca, con la que se confunde.",
+   "enciclopedia/chacruna/"
+  ],
+  [
+   "planta",
+   "Chaliponga",
+   "Diplopterys cabrerana",
+   "La otra gran hoja con DMT del yagé.",
+   "enciclopedia/chaliponga/"
+  ],
+  [
+   "preparado",
+   "Ayahuasca",
+   "Banisteriopsis caapi",
+   "La liana a la que se añade.",
+   "enciclopedia/ayahuasca/"
+  ],
+  [
+   "molecula",
+   "DMT",
+   "N,N-dimetiltriptamina",
+   "La molécula que unas muestras tienen y otras no.",
+   "enciclopedia/dmt/"
+  ]
+ ],
+ "fuentes": [
+  "Rivier L, Lindgren JE. «Ayahuasca», the South American hallucinogenic drink: an ethnobotanical and chemical investigation. Econ Bot. 1972;26(2):101-129.",
+  "McKenna DJ, Towers GHN, Abbott F. Monoamine oxidase inhibitors in South American hallucinogenic plants: tryptamine and β-carboline constituents of ayahuasca. J Ethnopharmacol. 1984;10(2):195-223. pubmed.ncbi.nlm.nih.gov/6587171",
+  "Leal MB, Elisabetsky E. Absence of alkaloids in <em>Psychotria carthagenensis</em> Jacq. (Rubiaceae). J Ethnopharmacol. 1996;54(1):37-40.",
+  "Keeper of the Trout. Ayahuasca: alkaloids, plants &amp; analogs. «<em>Psychotria</em>». Erowid. 2015. erowid.org/books_online/ayahuasca_apa/aya_sec3_part1_psychotria.shtml",
+  "Royal Botanic Gardens, Kew. <em>Psychotria carthagenensis</em> Jacq. Plants of the World Online. powo.science.kew.org/taxon/761655-1",
+  "Wikipedia. «Psychotria carthagenensis». en.wikipedia.org/wiki/Psychotria_carthagenensis (consultada el 13-12-2026).",
+  "Nascimento GCZ, et al. Acetylcholinesterase inhibitory potential and lack of toxicity of <em>Psychotria carthagenensis</em> infusions. Res Soc Dev. 2021;10(4)."
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Chacruna",
+  "chacruna"
+ ],
+ "siguiente": [
+  "Chaliponga",
+  "chaliponga"
+ ]
+}

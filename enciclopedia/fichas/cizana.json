@@ -1,0 +1,325 @@
+{
+ "slug": "cizana",
+ "tipo": "planta",
+ "migas": "Planta · Poáceas (gramíneas) · Mediterráneo, Europa y Asia; hoy en todo el mundo",
+ "nombre": "Cizaña",
+ "cientifico": "Lolium temulentum",
+ "autoridad": "L.",
+ "descripcion": "Cizaña (Lolium temulentum): la gramínea que imita al trigo y emborracha con su hongo. La parábola, el pan que marea, su química y riesgos.",
+ "entrada": "Una gramínea que crece entre el trigo y se le parece tanto que solo se distingue al espigar. Un hongo que vive dentro de ella vuelve su grano mareante. Es la cizaña de la parábola, y casi ha desaparecido de los campos de Europa.[1][2]",
+ "otros": "joyo · xoio · jull · ivraie · darnel · tares · Taumel-Lolch · zizánion",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hierba anual que imita al trigo en los sembrados"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Mediterráneo, Europa y Asia; asilvestrada en todo el mundo"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El grano, mezclado con el del cereal"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Alcaloides de su hongo endófito: temulina y lolinas"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Campesinos del Viejo Mundo, la Biblia y la Misná"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "La gemela falsa del trigo",
+  "parrafos": [
+   "Linneo la describió en 1753.[6] Es una gramínea anual que llega a un metro, con espigas de grano morado. Antes de espigar es casi igual que el trigo; al madurar, sus granos se vuelven negros y los del trigo, pardos.[2]",
+   "Es una «mala hierba imitadora». A fuerza de crecer entre el cereal y de cosecharse con él, se ha hecho parecida al trigo y depende de las personas para sembrar sus semillas.[1][3]",
+   "En la Antigüedad se creía que el trigo, en un mal año, podía convertirse en cizaña. Ya lo afirmaba Teofrasto.[1][2]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Poaceae"
+   ],
+   [
+    "Forma de vida",
+    "Hierba anual"
+   ],
+   [
+    "Espiga",
+    "Fina, de grano morado"
+   ],
+   [
+    "Grano maduro",
+    "Negro, el del trigo es pardo"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "El enemigo sembró cizaña",
+  "parrafos": [
+   "En la parábola del Evangelio de Mateo, un enemigo siembra cizaña entre el trigo y el dueño espera a la siega para separarlas. La palabra griega del texto, <em>zizánion</em>, es la que dio «cizaña» en castellano.[1][2] La Misná judía también la nombra, como <em>zunin</em>.[2]",
+   "Su grano está en yacimientos del Neolítico precerámico, junto a los primeros cereales.[1] Se le atribuyen usos embriagantes en Mesopotamia, en un banquete egipcio y en ritos de Deméter y Perséfone, pero el vínculo con Eleusis sigue siendo una hipótesis.[1][3]",
+   "Aristóteles la incluyó entre lo que da sueño, y formaba parte del mitridato, el antídoto atribuido a Mitrídates.[2] En Europa se coció en un «pan que atonta» y se echó a la cerveza; en 1597, el herbolario Gerard escribía que ambos emborrachaban.[3][4] El francés <em>ivraie</em> viene de <em>ivre</em>, «borracho».[4]",
+   "El historiador Piero Camporesi sostuvo que el pan adulterado pudo tener a los campesinos europeos en un estado de alucinación casi constante.[3] Es una tesis difícil de probar."
+  ],
+  "cronologia": [
+   [
+    "Neolítico",
+    "Granos de cizaña junto a los primeros cereales cultivados.[1]"
+   ],
+   [
+    "Antigüedad",
+    "Teofrasto cree que el trigo puede volverse cizaña.[2]"
+   ],
+   [
+    "1597",
+    "Gerard escribe que el pan o la cerveza con cizaña emborrachan.[4]"
+   ],
+   [
+    "1898 y 1904",
+    "Primeras observaciones del hongo que vive dentro de la planta.[1]"
+   ],
+   [
+    "2016",
+    "En las islas británicas apenas se ha visto media docena de veces desde 2000.[3]"
+   ]
+  ],
+  "nombres": [
+   [
+    "cizaña, joyo",
+    "castellano"
+   ],
+   [
+    "xoio",
+    "gallego"
+   ],
+   [
+    "jull",
+    "catalán"
+   ],
+   [
+    "ivraie",
+    "francés"
+   ],
+   [
+    "darnel, tares",
+    "inglés"
+   ],
+   [
+    "Taumel-Lolch",
+    "alemán"
+   ],
+   [
+    "zizánion",
+    "griego del Evangelio"
+   ],
+   [
+    "zunin",
+    "hebreo de la Misná"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Donde hay trigo",
+  "parrafos": [
+   "Es nativa de un territorio enorme: el Mediterráneo, Europa central y oriental, Oriente Próximo, Asia central, la India y parte de China.[6] Viajó con el grano a América, Australia, Sudáfrica y el norte de Europa.[6]",
+   "La limpieza moderna de la semilla la ha borrado de los campos de los países industrializados; en el Reino Unido se da por extinguida.[1][5] Sigue creciendo en el norte de África y en partes de Asia, y en un estudio casi una décima parte de una cosecha etíope de trigo era cizaña.[3]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Valorarla como memoria de la agricultura antigua.",
+   "Donde aún crece entre el cereal, limpiar el grano antes de molerlo.",
+   "No dar por probados los usos rituales: son hipótesis."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-cizana.svg",
+   "alt": "Mapa del mundo: en color oscuro, Europa, el norte de África, Oriente Próximo y Asia, donde la cizaña es nativa; en color claro, los países donde llegó con el grano.",
+   "mundo": true,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Nativa"
+    ],
+    [
+     "#e3a98b",
+     "Llegada con el grano"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "El hongo que vive dentro",
+  "parrafos": [
+   "La cizaña aloja en su interior un hongo endófito del grupo <em>Epichloë</em>, pariente cercano del cornezuelo del centeno, y los tóxicos vienen de esa unión.[5] Las lolinas, alcaloides que matan insectos, se aislaron por primera vez de esta planta.[2]",
+   "Los toxicólogos antiguos hablaron de la temulina, un alcaloide del grano que se tuvo por veneno nervioso. Ya entonces se discutía si el grano sin hongo era inofensivo, y no se llegó a comprobar.[4]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Temulina",
+    "clase": "Alcaloide",
+    "img": null,
+    "texto": "El «principio narcótico» que los toxicólogos antiguos atribuyeron al grano de cizaña.[4]"
+   },
+   {
+    "nombre": "Lolinas",
+    "clase": "Alcaloides",
+    "img": null,
+    "texto": "Las fabrica la unión de planta y hongo. Protegen a la planta de los insectos.[2]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Un mareo de borracho",
+  "parrafos": [
+   "Comer su grano produce mareo, pérdida del equilibrio y náuseas, como una borrachera.[3] Ovidio la llamó «la que nubla los ojos».[3] En un asilo de Sheffield, ochenta personas vomitaron tras comer pan con harina de cizaña, y todas se recuperaron.[4]",
+   "No hay datos fiables de cuándo empieza ni de cuánto dura. Los relatos antiguos hablan de embriaguez, no de visiones."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "La cizaña es sobre todo un objeto de estudio para la botánica y la arqueología: una planta que evolucionó para imitar al cereal. Su hongo endófito se observó por primera vez en esta especie.[1]",
+   "No hay estudios en personas sobre sus efectos."
+  ],
+  "alcance": "Botánica, química e historia bien documentadas; ningún uso medicinal estudiado."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "El grano con hongo intoxica: mareo, vómitos y tambaleo.[3][4]"
+   ],
+   [
+    "Dentro del cereal",
+    "Donde aún crece entre el trigo, puede llegar mezclada a la harina.[3]"
+   ],
+   [
+    "Animales",
+    "Caballos y cerdos se intoxican con ella: temblores, tambaleo y convulsiones.[4]"
+   ],
+   [
+    "Mitos",
+    "Eleusis o el «pan de los sueños» son hipótesis atractivas, no hechos probados.[1][3]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Enzyklopädie der psychoaktiven Pflanzen",
+   "autor": "Christian Rätsch · 1998",
+   "img": null,
+   "url": "biblioteca/enzyklopadie-der-psychoaktiven-pflanzen/"
+  },
+  {
+   "titulo": "Sacred and Herbal Healing Beers",
+   "autor": "Stephen Harrod Buhner · 1998",
+   "img": null,
+   "url": "biblioteca/sacred-and-herbal-healing-beers/"
+  },
+  {
+   "titulo": "Poisons of the Past",
+   "autor": "Mary Kilbourne Matossian · 1989",
+   "img": null,
+   "url": "biblioteca/poisons-of-the-past/"
+  }
+ ],
+ "parientes": [
+  [
+   "hongo",
+   "Cornezuelo",
+   "Claviceps purpurea",
+   "Pariente cercano del hongo que vive en la cizaña.",
+   "enciclopedia/cornezuelo/"
+  ],
+  [
+   "preparado",
+   "Kykeon",
+   "La bebida de Eleusis",
+   "El misterio al que algunos han querido unirla.",
+   "enciclopedia/kykeon/"
+  ],
+  [
+   "planta",
+   "Coca de Levante",
+   "Anamirta cocculus",
+   "Otra planta que se echó a la cerveza para embriagar.",
+   "enciclopedia/coca-de-levante/"
+  ],
+  [
+   "planta",
+   "Beleño negro",
+   "Hyoscyamus niger",
+   "Otro ingrediente de las cervezas antiguas.",
+   "enciclopedia/beleno-negro/"
+  ]
+ ],
+ "fuentes": [
+  "Thomas H. Grass blindness. Plants People Planet. 2019. doi:10.1002/ppp3.28. core.ac.uk/download/326674491.pdf.",
+  "Wikipedia. «Lolium temulentum». en.wikipedia.org/wiki/Lolium_temulentum (consultada el 13-12-2026). Cita a Schardl CL et al. Loline alkaloids. Phytochemistry. 2007.",
+  "Laskow S. Wheat's evil twin has been intoxicating humans for centuries. Atlas Obscura. 2016. atlasobscura.com/articles/wheats-evil-twin-has-been-intoxicating-humans-for-centuries.",
+  "Fyles F. <em>Principal Poisonous Plants of Canada</em>. Darnel, <em>Lolium temulentum</em> L. chestofbooks.com/flora-plants/weeds/Poisonous-Plants-Canada.",
+  "Thomas H. A new chapter in the darnel story. Weedblog. 2015. sidthomas.net/weedblog/?m=201509.",
+  "Plants of the World Online (Kew). <em>Lolium temulentum</em> L., Sp. Pl.: 83 (1753). powo.science.kew.org/taxon/407516-1."
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Cicuta",
+  "cicuta"
+ ],
+ "siguiente": [
+  "Coca",
+  "coca"
+ ]
+}

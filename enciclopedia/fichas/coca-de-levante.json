@@ -1,0 +1,319 @@
+{
+ "slug": "coca-de-levante",
+ "tipo": "planta",
+ "migas": "Planta · Menispermáceas · India, sudeste asiático y Nueva Guinea",
+ "nombre": "Coca de Levante",
+ "cientifico": "Anamirta cocculus",
+ "autoridad": "(L.) Wight & Arn.",
+ "descripcion": "Coca de Levante (Anamirta cocculus): la liana asiática de la picrotoxina. Veneno de pesca, cerveza adulterada, química y por qué es tan tóxica.",
+ "entrada": "Una gran liana de los bosques de la India y el sudeste asiático. Sus bayas aturden a los peces y matan los piojos, y en la Inglaterra del siglo XIX se echaban a la cerveza para que embriagara más. Contienen picrotoxina, un tóxico convulsivo.[1][2]",
+ "otros": "fishberry · Levant nut · Indian berry · tuba biji · lagtang · cocculus indicus",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Liana trepadora de frutos muy venenosos"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "De la India y Sri Lanka a Nueva Guinea"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El fruto seco; raíz y hojas en medicina local"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Picrotoxina (picrotoxinina y picrotina)"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "No es una planta psicoactiva: solo hay datos de intoxicación"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Pescadores y curanderos de Filipinas, Indonesia, Laos y la India"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una liana que perfuma a cincuenta metros",
+  "parrafos": [
+   "Wight y Arnott le dieron su nombre actual en 1834.[1] Es la única especie de su género: una liana enorme, de hasta quince metros, con un tallo que se enrosca hacia la izquierda y una savia blanca y lechosa.[2]",
+   "Las hojas son anchas y ovaladas. Hay plantas macho y plantas hembra, y sus flores, pequeñas y sin pétalos, huelen tanto que se notan desde unos cincuenta metros.[2]",
+   "El fruto es una drupa casi redonda que pasa del blanco al rojo y al morado oscuro. Seca, queda como una baya arrugada de un centímetro.[1][2]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Menispermaceae"
+   ],
+   [
+    "Forma de vida",
+    "Liana leñosa"
+   ],
+   [
+    "Sexos",
+    "Plantas macho y plantas hembra"
+   ],
+   [
+    "Fruto",
+    "Drupa blanca, roja y luego morada"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Peces que suben a flote",
+  "parrafos": [
+   "Su uso principal en el sudeste asiático es la pesca. Se muele el fruto y se mezcla con gambas o cangrejos para hacer cebos; los peces que los comen quedan aturdidos y suben a la superficie. En Filipinas basta con echar el polvo tostado al agua.[2]",
+   "También es medicina. En Filipinas se toma la raíz en infusión para la fiebre, la mala digestión y los problemas menstruales, y en Laos el fruto, en cantidades muy pequeñas, para fiebres con erupción. En la India se aplica sobre la piel para la sarna, las úlceras y los piojos.[2] La homeopatía la recoge en muchos de sus manuales.[1]",
+   "En la Inglaterra del siglo XIX, algunos cerveceros añadían un preparado de sus bayas a la cerveza para hacerla más amarga y más embriagante.[1] Un médico estadounidense de 1854 ya lo llamaba una práctica impropia y peligrosa.[3]",
+   "Más tarde, su tóxico se usó como antídoto contra las intoxicaciones por barbitúricos, aunque con un margen de seguridad muy estrecho.[2][5]"
+  ],
+  "cronologia": [
+   [
+    "1812",
+    "Pierre Boullay aísla la picrotoxina; el nombre significa «veneno amargo».[4]"
+   ],
+   [
+    "1834",
+    "Wight y Arnott la llaman <em>Anamirta cocculus</em>.[1]"
+   ],
+   [
+    "1854",
+    "El dispensario de John King advierte contra su uso en la cerveza.[3]"
+   ],
+   [
+    "Siglo XIX",
+    "En Inglaterra se añade a la cerveza para que embriague más.[1]"
+   ],
+   [
+    "Década de 1970",
+    "La picrotoxina sigue figurando como antídoto de los barbitúricos.[5]"
+   ],
+   [
+    "2001",
+    "El manual PROSEA recoge sus usos en todo el sudeste asiático.[2]"
+   ]
+  ],
+  "nombres": [
+   [
+    "coca de Levante",
+    "castellano"
+   ],
+   [
+    "fishberry, Levant nut, Indian berry",
+    "inglés"
+   ],
+   [
+    "tuba biji",
+    "indonesio"
+   ],
+   [
+    "oyod peron",
+    "javanés"
+   ],
+   [
+    "lagtang, ligtang",
+    "tagalo y bisaya"
+   ],
+   [
+    "khamin khruea",
+    "tailandés del norte"
+   ],
+   [
+    "kākmārī (काकमारी)",
+    "maratí"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Bosques del monzón",
+  "parrafos": [
+   "Vive desde la India y Sri Lanka, por las islas Andamán y Nicobar, Tailandia e Indochina, hasta Sumatra, Java, las islas menores de la Sonda, las Molucas, Filipinas y Nueva Guinea.[2] Crece en bosques y sus bordes, matorrales, orillas de ríos y sabanas, en zonas bajas de clima estacional. Se recoge silvestre y no se cultiva.[2]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Pescar con veneno vacía los ríos: dejar que el agua y sus peces se recuperen.",
+   "Recoger sin arrancar la liana, que no se cultiva y depende del bosque.",
+   "No manipular el fruto seco ni su polvo cerca de la comida."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-coca-de-levante.svg",
+   "alt": "Mapa del sur y el sudeste de Asia: en color oscuro, el área de la coca de Levante, de la India y Sri Lanka a Filipinas y Nueva Guinea.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la coca de Levante"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Un freno que se desconecta",
+  "parrafos": [
+   "El fruto contiene picrotoxina, una mezcla a partes iguales de dos compuestos amargos: la picrotoxinina, que es la activa, y la picrotina.[2][4] El tallo y las raíces llevan además alcaloides como la berberina.[1]",
+   "La picrotoxinina bloquea el receptor GABA-A, el principal freno del cerebro. Sin freno, el sistema nervioso se desboca: de ahí las convulsiones.[2][5] Es justo lo contrario del muscimol, que activa ese receptor."
+  ],
+  "moleculas": [
+   {
+    "nombre": "Picrotoxinina",
+    "clase": "Sesquiterpeno (dilactona)",
+    "img": null,
+    "texto": "La parte activa de la picrotoxina. Cierra el canal del receptor GABA-A y provoca convulsiones.[2][5]"
+   },
+   {
+    "nombre": "Picrotina",
+    "clase": "Sesquiterpeno (dilactona)",
+    "img": null,
+    "texto": "La otra mitad de la mezcla, mucho menos activa.[4]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Un estimulante que convulsiona",
+  "parrafos": [
+   "La coca de Levante no se ha usado para buscar visiones. Lo que se describe es una intoxicación: dolor de cabeza, mareo, confusión, náuseas y vómitos, sudor, cambios del pulso y la tensión y, en los casos graves, convulsiones y dificultad para respirar.[2][4]",
+   "De su uso en la cerveza inglesa no quedan descripciones fiables del efecto. No hay datos de tiempos."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Hoy la picrotoxina es, sobre todo, una herramienta de laboratorio para estudiar el receptor GABA-A.[4][5] De ella nacieron también insecticidas que actúan en el mismo lugar.[5]",
+   "Sus alcaloides han mostrado efectos antibacterianos en el laboratorio, pero no hay estudios en personas de la planta.[2]"
+  ],
+  "alcance": "Herramienta de laboratorio bien conocida; ningún uso terapéutico vigente."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Semillas y frutos son muy tóxicos para todos los vertebrados, también las personas.[2]"
+   ],
+   [
+    "Margen estrecho",
+    "Incluso como antídoto, la distancia entre la cantidad útil y la tóxica era mínima.[2]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Bebidas adulteradas o de origen dudoso: así llegó a la cerveza inglesa.[1][3]"
+   ],
+   [
+    "Atención médica",
+    "Temblores, vómitos o convulsiones tras contacto con el fruto piden urgencias de inmediato.[2][3]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Sacred and Herbal Healing Beers",
+   "autor": "Stephen Harrod Buhner · 1998",
+   "img": null,
+   "url": "biblioteca/sacred-and-herbal-healing-beers/"
+  },
+  {
+   "titulo": "The Garden of Eden",
+   "autor": "Snu Voogelbreinder · 2009",
+   "img": null,
+   "url": "biblioteca/the-garden-of-eden/"
+  },
+  {
+   "titulo": "Enzyklopädie der psychoaktiven Pflanzen",
+   "autor": "Christian Rätsch · 1998",
+   "img": null,
+   "url": "biblioteca/enzyklopadie-der-psychoaktiven-pflanzen/"
+  }
+ ],
+ "parientes": [
+  [
+   "molecula",
+   "Muscimol",
+   "Amanita muscaria",
+   "Activa el receptor que la picrotoxina bloquea.",
+   "enciclopedia/muscimol/"
+  ],
+  [
+   "planta",
+   "Nuez vómica",
+   "Strychnos nux-vomica",
+   "Otra semilla asiática que provoca convulsiones.",
+   "enciclopedia/nuez-vomica/"
+  ],
+  [
+   "planta",
+   "Beleño negro",
+   "Hyoscyamus niger",
+   "Otra planta que se echó a la cerveza.",
+   "enciclopedia/beleno-negro/"
+  ],
+  [
+   "planta",
+   "Cizaña",
+   "Lolium temulentum",
+   "La hierba que embriagaba el pan y la cerveza.",
+   null
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. «Anamirta cocculus». en.wikipedia.org/wiki/Anamirta_cocculus (consultada el 13-12-2026). Cita a Dickens C. Household Words. 1852; y Allen AH. <em>Commercial Organic Analysis</em>. 1896.",
+  "Wulijarni-Soetjipto N, van Valkenburg JLCH. <em>Anamirta cocculus</em> (L.) Wight & Arn. En: PROSEA 12(2), Medicinal and poisonous plants 2. 2001. prosea.prota4u.org/view.aspx?id=920.",
+  "King J. <em>The American Eclectic Dispensatory</em>. 1854. Entrada «Anamirta». henriettes-herb.com/eclectic/king1854/anamirta.html.",
+  "Wikipedia (vía Wikiwand). «Picrotoxin». wikiwand.com/en/articles/Picrotoxin (consultada el 13-12-2026).",
+  "Olsen RW. Picrotoxin-like channel blockers of GABA<sub>A</sub> receptors. Proc Natl Acad Sci USA. 2006;103(16):6081-6082. pmc.ncbi.nlm.nih.gov/articles/PMC1458832."
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Coca",
+  "coca"
+ ],
+ "siguiente": [
+  "Cohoba",
+  "cohoba"
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "slug": "mascagnia",
+ "tipo": "planta",
+ "migas": "Planta · Malpigiáceas · Alta Amazonía",
+ "nombre": "Mascagnia",
+ "cientifico": "Mascagnia psilophylla var. antifebrilis",
+ "autoridad": "(Ruiz ex Griseb.) Nied.",
+ "descripcion": "Mascagnia (Mascagnia psilophylla, hoy Callaeum antifebrile): la liana pariente del caapi. Su nombre enredado, su uso en la ayahuasca y su química.",
+ "entrada": "Es una liana amazónica de la misma familia que la ayahuasca. Algunos autores la citan como planta de la bebida, pero su papel es dudoso: aparece a veces como añadido y casi nunca como base.[1][2]",
+ "otros": "shillinto · supay-huasca · Callaeum antifebrile · Cabi paraensis · Banisteria antifebrilis",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Liana leñosa, pariente del caapi de la ayahuasca"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Alta Amazonía, de Colombia y Venezuela a Bolivia y Brasil"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Tallos y hojas"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Harmina, descrita en los años cincuenta"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Vegetalistas del Perú y curanderos populares del Pará"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una liana con tres nombres",
+  "parrafos": [
+   "Es una liana leñosa o un arbusto trepador de tres a quince metros, de tallos verde oliva o pardos. Las hojas grandes miden de nueve a dieciséis centímetros, y el fruto se parte en tres piezas corchosas, a veces con pequeñas alas.[2]",
+   "Su nombre ha cambiado mucho. Grisebach la llamó <em>Banisteria antifebrilis</em> en 1849, Niedenzu la hizo variedad de <em>Mascagnia psilophylla</em> en 1928 y Ducke la describió de nuevo como <em>Cabi paraensis</em> en 1943.[3]",
+   "Desde 1986 su nombre aceptado es <em>Callaeum antifebrile</em>.[3][4] En la literatura sobre la ayahuasca se sigue citando como mascagnia.[1]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Malpighiaceae"
+   ],
+   [
+    "Forma de vida",
+    "Liana leñosa"
+   ],
+   [
+    "Fruto",
+    "Corchoso, en tres piezas"
+   ],
+   [
+    "Nombre aceptado",
+    "<em>Callaeum antifebrile</em>"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Una sombra junto al caapi",
+  "parrafos": [
+   "La primera noticia es antigua. En un libro publicado en Génova en 1854, Castrucci describió su uso para adivinar, con visiones, cerca de la desembocadura del río Napo, y la llamó supay-huasca.[2]",
+   "Schultes la incluyó en 1957 entre las plantas fuente de la ayahuasca, y Siqueira-Jaccoud la citó en 1959 cerca de la boca del Amazonas.[1][5] Pero Ducke, el botánico que la había descrito, negó que allí tuviera uso narcótico: la conocía como remedio popular y planta de hechicería.[1][2]",
+   "En el Perú, el pintor y vegetalista Pablo Amaringo la llamaba shillinto y la describía como un añadido ocasional de la ayahuasca, nunca como la liana principal.[2]",
+   "En el Pará, en Brasil, se usa sobre todo contra la fiebre. También en baños contra el mal de ojo y la mala suerte.[2][6]"
+  ],
+  "cronologia": [
+   [
+    "1849",
+    "Grisebach la describe como <em>Banisteria antifebrilis</em>.[3]"
+   ],
+   [
+    "1854",
+    "Castrucci cuenta su uso adivinatorio junto al río Napo.[2]"
+   ],
+   [
+    "1928",
+    "Niedenzu la nombra <em>Mascagnia psilophylla</em> var. <em>antifebrilis</em>.[3]"
+   ],
+   [
+    "1943",
+    "Ducke la describe como <em>Cabi paraensis</em> y duda de su uso narcótico.[2][3]"
+   ],
+   [
+    "1957",
+    "Schultes la cita entre las fuentes de la ayahuasca.[1][5]"
+   ],
+   [
+    "1986",
+    "D. M. Johnson la lleva al género <em>Callaeum</em>.[3][4]"
+   ]
+  ],
+  "nombres": [
+   [
+    "shillinto",
+    "vegetalismo peruano, según Pablo Amaringo"
+   ],
+   [
+    "supay-huasca",
+    "quechua: <em>supay</em>, «espíritu»; <em>huasca</em>, «soga»"
+   ],
+   [
+    "<em>Callaeum antifebrile</em>",
+    "nombre aceptado hoy"
+   ],
+   [
+    "<em>Cabi paraensis</em>",
+    "nombre de Ducke, 1943"
+   ],
+   [
+    "<em>Banisteria antifebrilis</em>",
+    "nombre original, 1849"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Sobre todo en la Amazonía alta",
+  "parrafos": [
+   "Es nativa de Colombia, Ecuador, Perú, Bolivia, Venezuela y el norte y centro-oeste de Brasil, en selva tropical húmeda.[3] Es más frecuente en la alta Amazonía que en la baja.[2]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Citarla con su nombre aceptado, <em>Callaeum antifebrile</em>, para no sumar confusión.",
+   "No arrancar lianas silvestres para probar si sirven como caapi.",
+   "Reconocer el saber de los vegetalistas y curanderos que la conocen."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-mascagnia.svg",
+   "alt": "Mapa del norte de Sudamérica: en color oscuro, el área aproximada de la mascagnia en la cuenca amazónica y el noroeste de Venezuela; un punto marca la desembocadura del río Napo.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la mascagnia"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "La misma molécula que el caapi",
+  "parrafos": [
+   "En 1954 Mors y Zaltzman encontraron harmina en sus tallos y hojas, y Siqueira-Jaccoud también la citó en 1959. No se ha descrito ningún otro alcaloide.[2]",
+   "Desde entonces nadie ha repetido el análisis: llevamos más de medio siglo sin datos químicos nuevos.[2] Los compendios no dan cifras de contenido y la siguen tratando como fuente dudosa.[1]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Harmina",
+    "clase": "β-carbolina",
+    "img": "ayahuasca.svg",
+    "texto": "Es el alcaloide principal del caapi. En esta liana se describió en tallos y hojas.[2]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Visiones contadas de lejos",
+  "parrafos": [
+   "El relato de Castrucci habla de adivinación y visiones, pero es de 1854 y no detalla nada más.[2] Amaringo la conocía como añadido, no como la fuente de la experiencia.[2]",
+   "No hay descripciones fiables de su efecto por separado, ni de cuándo empieza ni de cuánto dura."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Todo lo que hay es botánica, etnografía antigua y dos análisis químicos de los años cincuenta.[2]",
+   "Varios compendios la mantienen como planta fuente «sospechosa» y mal definida.[1]"
+  ],
+  "alcance": "No hay estudios farmacológicos ni en personas. Su papel en la ayahuasca sigue sin aclarar."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Si contiene harmina, como se describió,[2] comparte las precauciones de la ayahuasca con medicamentos y algunos alimentos."
+   ],
+   [
+    "Lo que no se mezcla",
+    "Antidepresivos y otros fármacos que actúan sobre la serotonina, como con cualquier preparado con harmina."
+   ],
+   [
+    "Una identidad resbaladiza",
+    "Hasta un paquete de herbario mezcló sus hojas con frutos de otra especie.[2] Fácil de confundir."
+   ],
+   [
+    "Un remedio popular",
+    "En el Pará se toma contra la fiebre.[6] Eso no la hace inocua ni prueba que funcione."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Ayahuasca Analogues",
+   "autor": "Jonathan Ott · 1994",
+   "img": "biblioteca/portadas/libro-369.jpg",
+   "url": "biblioteca/ayahuasca-analogues/"
+  },
+  {
+   "titulo": "Ayahuasca",
+   "autor": "K. Trout · 2007",
+   "img": null,
+   "url": "biblioteca/ayahuasca-3/"
+  },
+  {
+   "titulo": "Ayahuasca Visions",
+   "autor": "Luis Eduardo Luna y Pablo Amaringo · 1991",
+   "img": null,
+   "url": "biblioteca/ayahuasca-visions/"
+  }
+ ],
+ "parientes": [
+  [
+   "preparado",
+   "Ayahuasca",
+   "Banisteriopsis caapi",
+   "La liana de su familia que sí es la base de la bebida.",
+   "enciclopedia/ayahuasca/"
+  ],
+  [
+   "planta",
+   "Tetrapteris",
+   "Tetrapteris methystica",
+   "Otra malpigiácea que algunos pueblos usan como caapi.",
+   "enciclopedia/tetrapteris/"
+  ],
+  [
+   "planta",
+   "Chaliponga",
+   "Diplopterys cabrerana",
+   "Una malpigiácea que no aporta harmina sino DMT.",
+   "enciclopedia/chaliponga/"
+  ],
+  [
+   "molecula",
+   "Harmina y harmalina",
+   "β-carbolinas",
+   "La química que comparte con el caapi.",
+   "enciclopedia/harmina-y-harmalina/"
+  ]
+ ],
+ "fuentes": [
+  "Keeper of the Trout. Ayahuasca: alkaloids, plants &amp; analogs. «Malpighiaceous source plants». Erowid. 2015. erowid.org/books_online/ayahuasca_apa/aya_sec2_malpighiaceoussource.shtml",
+  "Wikipedia. «Callaeum antifebrile». en.wikipedia.org/wiki/Callaeum_antifebrile (consultada el 13-12-2026).",
+  "Royal Botanic Gardens, Kew. <em>Callaeum antifebrile</em> (Ruiz ex Griseb.) D.M.Johnson. Plants of the World Online. powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273852-2",
+  "Johnson DM. Revision of the neotropical genus <em>Callaeum</em> (Malpighiaceae). Syst Bot. 1986;11(2).",
+  "Schultes RE. The identity of the malpighiaceous narcotics of South America. Bot Mus Leafl Harv Univ. 1957;18(1).",
+  "Coelho-Ferreira M. Medicinal knowledge and plant utilization in an Amazonian coastal community of Marudá, Pará State (Brazil). J Ethnopharmacol. 2009;126(1)."
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Marihuanilla",
+  "marihuanilla"
+ ],
+ "siguiente": [
+  "Matamoscas",
+  "amanita-muscaria"
+ ]
+}

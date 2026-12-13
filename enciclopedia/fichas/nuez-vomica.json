@@ -1,0 +1,324 @@
+{
+ "slug": "nuez-vomica",
+ "tipo": "planta",
+ "migas": "Planta · Loganiáceas · India y sudeste asiático",
+ "nombre": "Nuez vómica",
+ "cientifico": "Strychnos nux-vomica",
+ "autoridad": "L.",
+ "descripcion": "Nuez vómica (Strychnos nux-vomica): el árbol asiático de la estricnina. Ayurveda, unani y homeopatía, química, historia y por qué es tan peligrosa.",
+ "entrada": "Un árbol de la India y el sudeste asiático cuyas semillas, planas como botones, contienen estricnina. Es muy venenoso; el ayurveda y la medicina unani solo lo usan tras largos procesos de purificación, y la homeopatía lo convirtió en uno de sus remedios más conocidos.[1][2][3]",
+ "otros": "kupīlu · azraqi · poison nut · strychnine tree · noix vomique · noz vômica · Brechnuss",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Árbol tropical de semillas muy venenosas"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "India, Indochina y Tailandia"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Las semillas, siempre procesadas en las medicinas tradicionales"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Estricnina y brucina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "No es una planta psicoactiva: solo hay datos de intoxicación"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Ayurveda, medicina unani y homeopatía"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Botones amargos dentro de una naranja",
+  "parrafos": [
+   "Es un árbol de hoja caduca que puede superar los veinte metros, de tronco corto y grueso y corteza lisa y cenicienta. Las hojas, ovaladas, salen por pares, y las flores, pequeñas y verdosas, se abren en la estación fría.[1]",
+   "El fruto, del tamaño de una manzana grande, madura de color anaranjado. Dentro, en una pulpa blanda, guarda unas cinco semillas: discos planos, muy duros y amargos, cubiertos de pelillos que salen del centro.[1]",
+   "Crece en bordes de bosque, orillas de ríos y costas, donde llueve mucho.[3]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Loganiaceae"
+   ],
+   [
+    "Forma de vida",
+    "Árbol de hoja caduca"
+   ],
+   [
+    "Fruto",
+    "Baya anaranjada, del tamaño de una manzana"
+   ],
+   [
+    "Semilla",
+    "Disco plano, duro y amargo"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Un veneno que se purifica",
+  "parrafos": [
+   "En el ayurveda, la <em>kupīlu</em> pertenece a los <em>upavisha</em>, los venenos menores. Los textos clásicos dicen que la semilla solo puede usarse tras el <em>shodhana</em>, la purificación: días o semanas en remojo en gacha agria, jugo de jengibre fresco, leche, orina de vaca o ghi.[2]",
+   "La medicina unani la remoja y la hierve en agua y leche,[1] y en China se calientan las semillas en aceite; ambos procesos bajan su contenido de alcaloides.[3] En la India se usa como tónico, aperitivo y contra la fiebre.[3]",
+   "Europa la conoce como medicina desde 1540.[3] Los alemanes la tomaban contra las lombrices, la rabia, el reúma o la peste.[4] En 1818, dos químicos franceses aislaron la estricnina,[5] que el siglo XIX empleó como estimulante.[4]",
+   "La homeopatía hizo de <em>Nux vomica</em> uno de sus remedios más conocidos: semilla molida, diluida y sacudida, que se indica para resacas, digestiones pesadas, insomnio y estrés en personas agotadas por el exceso.[4]"
+  ],
+  "cronologia": [
+   [
+    "1540",
+    "Primer uso medicinal documentado en Europa.[3]"
+   ],
+   [
+    "Mediados del siglo XVI",
+    "Valerius Cordus escribe sobre ella.[4]"
+   ],
+   [
+    "1818",
+    "Pelletier y Caventou aíslan la estricnina, de un pariente cercano, el haba de San Ignacio.[5]"
+   ],
+   [
+    "1904",
+    "Thomas Hicks gana el maratón olímpico de San Luis tras tomar estricnina y brandi.[6]"
+   ],
+   [
+    "1954",
+    "El grupo de Robert Woodward anuncia la síntesis completa de la estricnina.[5]"
+   ],
+   [
+    "2011",
+    "Un estudio mide cuánto baja la estricnina con el <em>shodhana</em> ayurvédico.[2]"
+   ]
+  ],
+  "nombres": [
+   [
+    "nuez vómica",
+    "castellano"
+   ],
+   [
+    "kupīlu",
+    "sánscrito (ayurveda)"
+   ],
+   [
+    "azraqi",
+    "medicina unani"
+   ],
+   [
+    "poison nut, strychnine tree",
+    "inglés"
+   ],
+   [
+    "noix vomique, vomiquier",
+    "francés"
+   ],
+   [
+    "noz vômica",
+    "portugués"
+   ],
+   [
+    "Brechnuss",
+    "alemán"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Bosques húmedos del sur de Asia",
+  "parrafos": [
+   "Es nativa de la India y el sudeste asiático: la India, Indochina y Tailandia. En África tropical se introdujo y se ha asilvestrado en algunos lugares; en Ghana y Sudán se cultiva.[3] Su madera resiste a las termitas y se usa en muebles y aperos.[3]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Valorar el árbol entero: madera, abono verde y sombra, no solo la semilla.",
+   "Respetar el saber del ayurveda y la unani sin convertirlo en receta casera.",
+   "No manipular semillas ni polvo sin protección."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-nuez-vomica.svg",
+   "alt": "Mapa del sur y el sudeste de Asia: en color oscuro, la India e Indochina, donde la nuez vómica es nativa; en color claro, Ghana y Sudán, donde se cultiva.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Nativa"
+    ],
+    [
+     "#e3a98b",
+     "Cultivada o asilvestrada"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "La médula en alerta",
+  "parrafos": [
+   "Las semillas tienen entre el 1 y el 3 % de alcaloides, sobre todo estricnina y brucina.[3] La estricnina actúa en la médula espinal y deja los nervios hipersensibles a cualquier estímulo.[5]",
+   "La purificación tradicional tiene una base medible: en un estudio, el remojo en jugo de jengibre redujo la estricnina en torno a dos tercios. Los autores creen que los alcaloides salen de la semilla y en parte se transforman en derivados menos tóxicos, aunque esto último no está probado.[2]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Estricnina",
+    "clase": "Alcaloide indólico",
+    "img": "estricnina.svg",
+    "texto": "Muy tóxica. Vuelve la médula hipersensible: espasmos y convulsiones.[5]"
+   },
+   {
+    "nombre": "Brucina",
+    "clase": "Alcaloide indólico",
+    "img": null,
+    "texto": "Su pariente, mucho menos tóxica. Se estudia por su posible efecto contra el dolor y la inflamación.[2][3]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Espasmos, no visiones",
+  "parrafos": [
+   "La nuez vómica no se busca para alterar la conciencia. Lo que se describe es una intoxicación: convulsiones cada vez más fuertes y frecuentes, con la espalda arqueada hacia atrás, que pueden impedir respirar.[5]",
+   "Es una urgencia médica. No hay datos fiables de tiempos que convenga dar. Se ha usado como dopaje, y en 1904 ya se vio que era inútil y muy arriesgado.[6]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Hay estudios de laboratorio sobre la brucina y las semillas procesadas, con efectos analgésicos y antiinflamatorios en animales, y sobre cómo cambian los alcaloides con la purificación.[2]",
+   "No hay pruebas de que sirva contra el cáncer o las enfermedades del corazón, y la Comisión E alemana no la aprobó como planta medicinal.[1] La estricnina se retiró de los remedios digestivos por ineficaz.[5]"
+  ],
+  "alcance": "Química y procesado bien estudiados; ningún uso seguro de la semilla cruda."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Las semillas son muy venenosas, también por el polvo inhalado o en contacto con la piel.[1]"
+   ],
+   [
+    "Hígado",
+    "Tomarla durante tiempo puede dañar el hígado.[3]"
+   ],
+   [
+    "Productos de herbolario",
+    "Hay intoxicaciones por preparados de herbolario que no son homeopáticos.[4]"
+   ],
+   [
+    "Atención médica",
+    "Rigidez, sacudidas o espasmos tras contacto con la semilla piden urgencias de inmediato.[5]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Murder, Magic, and Medicine",
+   "autor": "John Mann · 1992",
+   "img": null,
+   "url": "biblioteca/murder-magic-and-medicine/"
+  },
+  {
+   "titulo": "El libro de los venenos",
+   "autor": "Antonio Escohotado",
+   "img": null,
+   "url": "biblioteca/el-libro-de-los-venenos-752/"
+  },
+  {
+   "titulo": "Veneficium",
+   "autor": "Daniel A. Schulke · 2012",
+   "img": null,
+   "url": "biblioteca/veneficium/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Acónito",
+   "Aconitum napellus",
+   "Otro veneno que Asia aprendió a procesar.",
+   "enciclopedia/aconito/"
+  ],
+  [
+   "planta",
+   "Cicuta",
+   "Conium maculatum",
+   "Otro veneno clásico, de efecto contrario: paraliza.",
+   "enciclopedia/cicuta/"
+  ],
+  [
+   "planta",
+   "Haba de San Ignacio",
+   "Strychnos ignatii",
+   "La pariente de la que se aisló la estricnina.",
+   null
+  ],
+  [
+   "planta",
+   "Coca de Levante",
+   "Anamirta cocculus",
+   "Otra semilla que provoca convulsiones.",
+   null
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. «Strychnos nux-vomica». en.wikipedia.org/wiki/Strychnos_nux-vomica (consultada el 13-12-2026). Cita a Akbar S et al. Afr J Tradit Complement Altern Med. 2010; y Ades TB, ed. American Cancer Society. 2009.",
+  "Mitra S, Shukla VJ, Acharya R. Effect of <em>Shodhana</em> (processing) on <em>Kupeelu</em> (<em>Strychnos nux-vomica</em> Linn.) with special reference to strychnine and brucine content. Ayu. 2011;32(3):402-407. pmc.ncbi.nlm.nih.gov/articles/PMC3326892.",
+  "Oudhia P. <em>Strychnos nux-vomica</em> L. PROTA (Plant Resources of Tropical Africa). 2008. uses.plantnet-project.org/en/Strychnos_nux-vomica_(PROTA).",
+  "Wurges J, Frey RJ. Nux vomica. Gale Encyclopedia of Alternative Medicine. encyclopedia.com/medicine/drugs/pharmacology/nux-vomica.",
+  "Burnham PM. Strychnine. Molecule of the Month, University of Bristol. 2009. chm.bris.ac.uk/motm/strychnine/strychnineh.html.",
+  "Roth K. Strychnine and brandy in a marathon. Serie «Strychnine: from isolation to total synthesis». ChemistryViews. chemistryviews.org/?p=34968."
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Nuez moscada",
+  "nuez-moscada"
+ ],
+ "siguiente": [
+  "Ololiuqui",
+  "ololiuqui"
+ ]
+}
