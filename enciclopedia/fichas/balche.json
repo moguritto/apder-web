@@ -76,7 +76,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "balche-lamina.jpg",
+   "alt": "Lámina antigua: Descourtilz, Flore médicale des Antilles, tomo 7, 1829: «robinier à fleurs violettes».",
+   "titulo": "Lonchocarpus violaceus",
+   "pie": "Descourtilz, <em>Flore médicale des Antilles</em>, tomo 7, 1829: «robinier à fleurs violettes».",
+   "cred": "Dominio público"
+  },
   "aviso": "Ficha descriptiva e histórica; no incluye indicaciones de preparación."
  },
  "tradicion": {
@@ -230,7 +236,22 @@
   "Wikipedia. <em>Entheogenics and the Maya</em>. en.wikipedia.com/wiki/Entheogenics_and_the_Maya."
  ],
  "tipo_txt": "Preparado",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "balche-g1.jpg",
+   "cls": "g5",
+   "alt": "Una abeja melipona (Melipona beecheii) en una flor, en Cuba.",
+   "pie": "Una abeja melipona (<em>Melipona beecheii</em>) en una flor, en Cuba.",
+   "cred": "gailhampshire · CC BY 2.0"
+  },
+  {
+   "img": "balche-g2.jpg",
+   "cls": "g7",
+   "alt": "Vasijas de barro para criar abejas meliponas, en Puebla (México).",
+   "pie": "Vasijas de barro para criar abejas meliponas, en Puebla (México).",
+   "cred": "EOnti · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
   "Azurescens",

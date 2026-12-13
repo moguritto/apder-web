@@ -134,7 +134,7 @@ def ficha(d):
         return "".join(f'<p class="lead">{fmt(p)}</p>' if (lead and i == 0) else f"<p>{fmt(p)}</p>" for i, p in enumerate(ps))
 
     sin_galeria = not d["galeria"]
-    indice = [(d["planta"]["id"], "El hongo" if d["tipo"] == "hongo" else "La planta"), ("memoria", "Memoria y tradición"), ("territorio", "Territorio y cuidado"),
+    indice = [(d["planta"]["id"], {"hongo": "El hongo", "molecula": "La molécula", "animal": "El animal", "preparado": "El preparado"}.get(d["tipo"], "La planta")), ("memoria", "Memoria y tradición"), ("territorio", "Territorio y cuidado"),
               ("quimica", "Qué contiene"), ("experiencia", "La experiencia"), ("investigacion", "Investigación"), ("cuidado", "Con cuidado"),
               ("galeria", "Galería"), ("seguir", "Para seguir"), ("fuentes", "Fuentes")]
     if sin_galeria:

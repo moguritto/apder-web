@@ -75,7 +75,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "beleno-negro-lamina.jpg",
+   "alt": "Lámina antigua: Köhler's Medizinal-Pflanzen. Gera, siglo XIX.",
+   "titulo": "Hyoscyamus niger",
+   "pie": "<em>Köhler's Medizinal-Pflanzen</em>. Gera, siglo XIX.",
+   "cred": "Dominio público"
+  },
   "aviso": "Toda la planta contiene alcaloides tropánicos y es venenosa. No es para manipular, probar ni identificar por cuenta propia."
  },
  "tradicion": {
@@ -257,7 +263,36 @@
   "USDA Forest Service. Witchcraft and psychoactive plants. fs.usda.gov/wildflowers/ethnobotany/Mind_and_Spirit/witchcraft.shtml."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "beleno-negro-g1.jpg",
+   "cls": "g5",
+   "alt": "Flores de un amarillo pálido con venas violáceas.",
+   "pie": "Flores de un amarillo pálido con venas violáceas.",
+   "cred": "Syrio · CC BY-SA 4.0"
+  },
+  {
+   "img": "beleno-negro-g2.jpg",
+   "cls": "g7",
+   "alt": "Planta en flor en el Trentino (Italia).",
+   "pie": "Planta en flor en el Trentino (Italia).",
+   "cred": "Syrio · CC BY-SA 4.0"
+  },
+  {
+   "img": "beleno-negro-g3.jpg",
+   "cls": "g7",
+   "alt": "Cápsulas secas de la variedad pallidus, con sus semillas.",
+   "pie": "Cápsulas secas de la variedad <em>pallidus</em>, con sus semillas.",
+   "cred": "Agnieszka Kwiecień, Nova · CC BY-SA 4.0"
+  },
+  {
+   "img": "beleno-negro-g4.jpg",
+   "cls": "g5",
+   "alt": "Planta en flor al borde de un camino.",
+   "pie": "Planta en flor al borde de un camino.",
+   "cred": "Amirh · CC0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
   "Beleño egipcio",

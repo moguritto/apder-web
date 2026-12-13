@@ -32,7 +32,7 @@
   [
    "tiempo",
    "Empieza y dura",
-   "Segundos fumada · 5–15 min; 1 h mascada"
+   "Segundos fumada · 5–15 min; 1–2 h mascada"
   ],
   [
    "pueblos",
@@ -47,7 +47,7 @@
  },
  "planta": {
   "id": "la-planta",
-  "etq": "Botánica",
+  "etq": "Química",
   "titulo": "Un alucinógeno sin nitrógeno",
   "parrafos": [
    "Casi todas las sustancias psicoactivas son alcaloides, con nitrógeno en la molécula. La salvinorina A no: es un diterpeno neoclerodano, y fue el primer compuesto de ese tipo que se vio actuar sobre un receptor opioide.[1][2]",
@@ -223,11 +223,11 @@
    "res": [
     [
      "Empieza",
-     "segundos fumada; 10–15 min mascada"
+     "segundos fumada; 10–20 min mascada"
     ],
     [
      "Dura",
-     "5–15 min fumada; alrededor de 1 h mascada"
+     "5–15 min fumada; 1–2 h mascada"
     ]
    ],
    "unidad": "min"

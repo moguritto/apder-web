@@ -152,16 +152,12 @@
   "foto": null,
   "mapa": {
    "img": "mapa-hierba-de-san-juan.svg",
-   "alt": "Mapa: en oscuro, Europa, Oriente Próximo y el norte de África, donde es nativa; en claro, zonas de Norteamérica y Australia donde se ha introducido.",
+   "alt": "Mapa: en oscuro, Europa, Oriente Próximo y el norte de África, donde es nativa; un punto marca Galicia.",
    "mundo": false,
    "leyenda": [
     [
      "#9c4a26",
      "Nativa"
-    ],
-    [
-     "#e3a98b",
-     "Introducida, a menudo como mala hierba"
     ]
    ]
   }
