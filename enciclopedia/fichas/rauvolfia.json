@@ -1,0 +1,328 @@
+{
+ "slug": "rauvolfia",
+ "tipo": "planta",
+ "migas": "Planta · Apocináceas · Subcontinente indio, Indochina y Java",
+ "nombre": "Rauvolfia",
+ "cientifico": "Rauvolfia serpentina",
+ "autoridad": "(L.) Benth. ex Kurz",
+ "descripcion": "Rauvolfia (Rauvolfia serpentina): la sarpagandha india de la que salió la reserpina. Cómo es, su historia, su química y sus riesgos.",
+ "entrada": "Es un arbusto pequeño del sur de Asia cuya raíz, la sarpagandha, se usaba en la India para calmar la locura y curar mordeduras. De ella salió la reserpina, uno de los primeros fármacos modernos para la psicosis y la tensión alta.[1][2]",
+ "otros": "sarpagandha · chandrika · pagla-ka-dawa · Indian snakeroot · devil pepper · serpentwood",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Arbusto pequeño de raíz sedante y que baja la tensión"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Del subcontinente indio al sur de China y Java"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "La raíz"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Reserpina, ajmalina, ajmalicina y serpentina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Medicina ayurvédica y tradiciones populares de la India"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una raíz con olor a serpiente",
+  "parrafos": [
+   "Es un arbusto pequeño y perenne, de savia lechosa, que apenas pasa de medio metro. Las hojas, elípticas, verde oscuro por encima y más pálidas por debajo, salen en grupos de tres o cuatro.[7]",
+   "Las flores, pequeñas, de blancas a rosadas, se agrupan en la punta de los tallos y se abren en julio y agosto. El fruto es una drupa diminuta que madura a un negro violáceo brillante.[7][8]",
+   "Vive en sitios de sombra de los bosques húmedos y en la India abunda al pie del Himalaya, hasta unos 1000 metros.[5][8] El género honra al botánico alemán del siglo XVI Leonhart Rauwolf.[2]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Apocynaceae"
+   ],
+   [
+    "Forma de vida",
+    "Arbusto pequeño, de savia lechosa"
+   ],
+   [
+    "Flor",
+    "Blanca a rosada"
+   ],
+   [
+    "Parte usada",
+    "La raíz"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "La medicina de la locura",
+  "parrafos": [
+   "Su nombre sánscrito, <em>sarpagandha</em>, une «serpiente» y «olor». Sushruta elogia la raíz como antídoto contra la mordedura de reptiles venenosos y la picadura de insectos.[2] Un manuscrito hindú de hacia el 1000 a. C. ya la menciona.[1]",
+   "Su uso más extendido fue el de sedante. En Bihar se daba para dormir a los niños, y en el norte de la India la llamaban <em>pagla-ka-dawa</em>, «la medicina de la locura».[1][2] También se empleó para la fiebre, los cólicos y para avivar las contracciones del parto.[2][5]",
+   "Se cuenta que hombres santos de la India, entre ellos Mahatma Gandhi, mascaban la raíz para ayudarse a meditar con desapego.[7] Las fuentes médicas consultadas no lo documentan."
+  ],
+  "cronologia": [
+   [
+    "Hacia 1000 a. C.",
+    "Un manuscrito hindú la menciona.[1]"
+   ],
+   [
+    "1755",
+    "Rumphius publica el primer grabado de la planta en su <em>Herbarium Amboinense</em>.[2]"
+   ],
+   [
+    "1931",
+    "Sen y Bose la presentan como medicina india para la locura y la tensión alta.[1]"
+   ],
+   [
+    "1949",
+    "Rustom Jal Vakil publica en Bombay su ensayo en 50 pacientes con hipertensión.[3][4]"
+   ],
+   [
+    "1952",
+    "Los laboratorios Ciba publican el aislamiento de la reserpina y la lanzan como Serpasil.[1]"
+   ],
+   [
+    "1954",
+    "Nathan Kline describe su efecto calmante en 411 pacientes psiquiátricos.[1]"
+   ],
+   [
+    "1957",
+    "Vakil recibe el premio Lasker por sus estudios sobre la reserpina y la hipertensión.[3]"
+   ]
+  ],
+  "nombres": [
+   [
+    "sarpagandha",
+    "sánscrito"
+   ],
+   [
+    "chandrika, «la de la luna»",
+    "sánscrito"
+   ],
+   [
+    "pagla-ka-dawa",
+    "hindustaní"
+   ],
+   [
+    "Indian snakeroot, devil pepper",
+    "inglés"
+   ],
+   [
+    "rauvolfia",
+    "castellano"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Bosques de sombra del sur de Asia",
+  "parrafos": [
+   "Es nativa del subcontinente indio, del centro y el sur de China y del oeste de Malesia, hasta Java y las islas menores de la Sonda. Se ha introducido en el sureste de China, en Hainan y en las Marianas.[6]",
+   "Figura en el Apéndice II de la CITES, que vigila el comercio internacional de especies amenazadas; la UICN no le asigna categoría.[5]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Preferir raíz cultivada a la arrancada del monte.",
+   "Comprar solo a quien declare el origen de la planta.",
+   "Reconocer el saber indio que la llevó a la medicina moderna."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-rauvolfia.svg",
+   "alt": "Mapa: en oscuro, el área aproximada de la rauvolfia en el sur y el sureste de Asia; en claro, donde se ha introducido.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la rauvolfia"
+    ],
+    [
+     "#e3a98b",
+     "Introducida"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Una raíz que vacía los almacenes",
+  "parrafos": [
+   "La raíz contiene hasta un 1,3 % de alcaloides, decenas de ellos del grupo de los indoles. Los más conocidos son la reserpina, la ajmalina, la ajmalicina y la serpentina.[5][8]",
+   "La reserpina vacía las neuronas de sus reservas de monoaminas, como la serotonina, la noradrenalina y la dopamina. De ahí su efecto calmante y sobre la tensión, y también su efecto secundario más serio: la depresión.[1]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Reserpina",
+    "clase": "Alcaloide indólico",
+    "img": null,
+    "texto": "Agota las monoaminas del cerebro. Uno de los primeros fármacos modernos para la psicosis y la tensión alta.[1][3]"
+   },
+   {
+    "nombre": "Ajmalina",
+    "clase": "Alcaloide indólico",
+    "img": null,
+    "texto": "En ratas no mostró efecto sedante, a diferencia de la reserpina.[1]"
+   },
+   {
+    "nombre": "Serpentina",
+    "clase": "Alcaloide indólico",
+    "img": null,
+    "texto": "Se le atribuye un efecto hipotensor; tampoco sedó a las ratas.[1][8]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Una calma pesada, sin visiones",
+  "parrafos": [
+   "No es una planta visionaria. Su efecto es sedante: la tradición la usó para dormir y para calmar la agitación y la locura.[1][2]",
+   "La reserpina, además, baja la tensión y enlentece el corazón.[1] No hay datos fiables de cuándo empieza ni de cuánto dura el efecto de la raíz."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 5,
+  "parrafos": [
+   "En 1949, Vakil publicó un ensayo en 50 pacientes con hipertensión: la tensión bajó en la gran mayoría, y 46 de 50 médicos indios encuestados la tenían por el mejor remedio que habían usado.[1][4]",
+   "La reserpina abrió una nueva forma de estudiar la mente: su efecto depresor ayudó a formular la hipótesis de las monoaminas en la depresión.[1][3] Una revisión Cochrane de 2016 confirma que baja la tensión frente al placebo, pero hoy, por sus efectos secundarios y por fármacos más nuevos, ya no es de primera elección.[4][5]"
+  ],
+  "alcance": "La reserpina es un fármaco estudiado y aprobado; la raíz entera, con su mezcla de alcaloides, no se ha estudiado igual."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "La reserpina puede causar depresión, en algunos casos grave. Con antecedentes de depresión, evitarla.[1]"
+   ],
+   [
+    "Tensión y corazón",
+    "Baja la tensión y el pulso: se suma a los fármacos para la tensión o el corazón.[1]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Puede interactuar con medicamentos de receta; la reserpina se asocia además a vómitos, diarrea, mareo y ansiedad.[5]"
+   ],
+   [
+    "Embarazo",
+    "La tradición la usó para estimular el útero en el parto: en el embarazo, no tomarla.[2][5]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Blue Dreams",
+   "autor": "Lauren Slater · 2018",
+   "img": "biblioteca/portadas/libro-148.jpg",
+   "url": "biblioteca/blue-dreams/"
+  },
+  {
+   "titulo": "Historia general de las drogas",
+   "autor": "Antonio Escohotado · 1989",
+   "img": "biblioteca/portadas/libro-234.jpg",
+   "url": "biblioteca/historia-general-de-las-drogas/"
+  },
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Iboga",
+   "Tabernanthe iboga",
+   "Otra apocinácea de alcaloides indólicos, de África central.",
+   "enciclopedia/iboga/"
+  ],
+  [
+   "planta",
+   "Voacanga",
+   "Voacanga africana",
+   "Otra apocinácea africana rica en alcaloides indólicos.",
+   "enciclopedia/voacanga/"
+  ],
+  [
+   "planta",
+   "Yohimbe",
+   "Pausinystalia johimbe",
+   "Su yohimbina es pariente química de la reserpina.",
+   "enciclopedia/otras/#yohimbe"
+  ],
+  [
+   "planta",
+   "Brahmi",
+   "Bacopa monnieri",
+   "Otra planta de la India usada para la mente.",
+   "enciclopedia/brahmi/"
+  ]
+ ],
+ "fuentes": [
+  "Tandon PN. Indian <em>Rauwolfia</em> research led to the evolution of neuropsychopharmacology &amp; the 2000 Nobel Prize (Part I). Indian J Med Res. 2021;154(1):163-168. pmc.ncbi.nlm.nih.gov/articles/PMC8715679",
+  "Somers K. Notes on <em>Rauwolfia</em> and ancient medical writings of India. Cambridge University Press. doi.org/10.1017/S0025727300023498",
+  "Lasker Foundation. 1957 Albert Lasker Clinical Medical Research Award: treatment of hypertension (Rustom Jal Vakil). laskerfoundation.org/?p=1136",
+  "Krishna A. In 1949, this Bombay doctor showed how an Indian plant could lower high BP. The Better India. 2026. thebetterindia.com/health-care/rustom-jal-vakil-high-blood-pressure-12805674",
+  "Wikipedia. «Rauvolfia serpentina». en.wikipedia.org/wiki/Rauvolfia_serpentina (consultada el 13-12-2026).",
+  "Royal Botanic Gardens, Kew. <em>Rauvolfia serpentina</em> (L.) Benth. ex Kurz. Plants of the World Online. powo.science.kew.org/taxon/urn:lsid:ipni.org:names:81648-1",
+  "National Tropical Botanical Garden. <em>Rauvolfia serpentina</em>. Tropical Plant Database. ntbg.org/database/plants/detail/Rauvolfia-serpentina",
+  "Royal College of Physicians, Medicinal Garden. <em>Rauvolfia serpentina</em>. garden.rcplondon.ac.uk/Plant/Details/2001 (consultada el 13-12-2026)."
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Rapé",
+  "rape"
+ ],
+ "siguiente": [
+  "Rododendro del Ponto (miel loca)",
+  "rododendro-del-ponto"
+ ]
+}

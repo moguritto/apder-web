@@ -1,49 +1,43 @@
 {
  "slug": "salvinorina-a",
  "tipo": "molecula",
- "migas": "Molécula · Psicoactivo",
+ "migas": "Molécula · Diterpenos · Hojas de la hierba de la pastora, en Oaxaca",
  "nombre": "Salvinorina A",
- "cientifico": "diterpenoide neoclerodano",
+ "cientifico": "diterpeno neoclerodano de Salvia divinorum",
  "autoridad": "",
- "descripcion": "Salvinorina A: diterpeno no nitrogenado de la salvia de los adivinos; agonista selectivo del receptor opioide kappa y no serotoninérgico.",
- "entrada": "La salvinorina A es el principio activo de <em>Salvia divinorum</em>, la «salvia de los adivinos», usada por los mazatecos de Oaxaca. Es un diterpeno sin nitrógeno que actúa como agonista potente y selectivo del receptor opioide kappa, no sobre el 5-HT2A de los psicodélicos clásicos. Se aisló en 1982.[1][2][5][6]",
- "otros": "salvinorina · divinorina (nombre inicial de Valdés)",
- "portada": {
-  "img": "salvinorina-a-hero.jpg",
-  "alt": "Dibujo de la estructura química de Salvinorina A.",
-  "pie": "Estructura química de Salvinorina A (diterpenoide neoclerodano).",
-  "cred": "Dibujo de APDER"
- },
+ "descripcion": "Salvinorina A: el principio activo de la hierba de la pastora mazateca. Qué es, su historia, cómo actúa, qué se ha estudiado y sus riesgos.",
+ "entrada": "Es el principio activo de la hierba de la pastora, la salvia que usan los mazatecos de Oaxaca. No lleva nitrógeno y no toca la serotonina: actúa sobre el receptor opioide kappa, y es uno de los alucinógenos naturales más potentes.[1][2]",
+ "otros": "salvinorina A · salvinorin A · divinorina A (nombre inicial) · ska María Pastora (la planta)",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Diterpeno alucinógeno no alcaloide"
+   "Diterpeno alucinógeno, sin nitrógeno"
   ],
   [
    "territorio",
    "Territorio",
-   "Sierra Mazateca, Oaxaca, México"
+   "Sierra Mazateca, en Oaxaca, México"
   ],
   [
    "parte",
-   "Fuente",
-   "Hojas de Salvia divinorum"
+   "Parte usada",
+   "Hojas de Salvia divinorum, mascadas o fumadas"
   ],
   [
    "activos",
-   "Mecanismo",
-   "Agonista selectivo del receptor opioide kappa"
+   "Principios activos",
+   "Salvinorina A, con salvinorinas B a J y otros diterpenos"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Muy breve: unos quince a treinta minutos"
+   "Segundos fumada · 5–15 min; 1 h mascada"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Pueblo mazateco"
+   "Pueblo mazateco de la sierra de Oaxaca"
   ]
  ],
  "guia": {
@@ -53,72 +47,112 @@
  },
  "planta": {
   "id": "la-planta",
-  "etq": "La sustancia",
-  "titulo": "Un diterpeno sin nitrógeno",
+  "etq": "Botánica",
+  "titulo": "Un alucinógeno sin nitrógeno",
   "parrafos": [
-   "Es un diterpenoide trans-neoclerodano, el primer compuesto que actúa sobre el receptor opioide kappa sin ser un alcaloide.[8][7]",
-   "Se halla junto con salvinorinas B a I, divinorinas A a F y otros compuestos relacionados.[4]",
-   "<em>Salvia divinorum</em> es una menta de la familia de las lamiáceas, con tradición de uso mazateca.[9]"
+   "Casi todas las sustancias psicoactivas son alcaloides, con nitrógeno en la molécula. La salvinorina A no: es un diterpeno neoclerodano, y fue el primer compuesto de ese tipo que se vio actuar sobre un receptor opioide.[1][2]",
+   "La fabrica una sola planta, <em>Salvia divinorum</em>, en los pelos glandulares de sus hojas. Junto a ella aparecen al menos veintidós diterpenos emparentados: salvinorinas A a J, divinatorinas, salvidivinas y salvinicinas.[3]",
+   "La planta es endémica de las barrancas húmedas de la sierra de Oaxaca y casi no da semillas viables, así que se propaga sobre todo por esqueje.[2] Botánicamente se reconoció como especie propia en 1962.[3]"
   ],
   "rasgos": [
    [
-    "Clase",
-    "Diterpenoide"
+    "Familia química",
+    "Diterpeno neoclerodano"
    ],
    [
-    "Fuente",
-    "Salvia divinorum"
+    "Fórmula",
+    "C₂₃H₂₈O₈"
    ],
    [
-    "Receptor",
-    "Opioide kappa"
+    "Origen",
+    "Hojas de Salvia divinorum"
    ],
    [
-    "Aislamiento",
-    "1982"
+    "Descubierta",
+    "Aislada en 1982"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha descriptiva: sin dosis ni preparación."
+  "aviso": null
  },
  "tradicion": {
   "id": "memoria",
-  "etq": "Memoria e historia",
-  "titulo": "La salvia de los adivinos",
+  "etq": "Memoria y tradición",
+  "titulo": "La pastora de la sierra mazateca",
   "parrafos": [
-   "El pueblo mazateco de Oaxaca la usa desde hace siglos en prácticas espirituales y de adivinación.[7][3]",
-   "Los mazatecos la llaman «ska Maria Pastora» por la creencia de que es la encarnación de la Virgen María.[2]",
-   "Tradicionalmente se masca como bolo o se bebe en extracto de hojas frescas.[9]",
-   "Alfredo Ortega y colegas la aislaron y describieron en 1982 en México, y Leander Valdés la estudió en una tesis publicada en 1983 como «divinorina»; el nombre se corrigió a salvinorina A y B en 1984.[8]",
-   "La planta fue recolectada por Hofmann y Wasson, y la describió como nueva especie Epling.[3][9]"
+   "Los curanderos mazatecos usan la hierba de la pastora para adivinar y para curar, y también para dolencias corrientes como el reuma, el dolor de cabeza, la diarrea o la hinchazón del vientre.[3] La asocian a la Virgen María, y de ahí vienen sus nombres: ska María Pastora, hojas de la Pastora.[2][3]",
+   "La vía tradicional no es el fuego, sino la boca: se mascan las hojas frescas en un bolo o se bebe su jugo, que se mantiene un rato antes de tragarlo.[2] No es casualidad: tragada sin más no hace nada, porque el aparato digestivo la inactiva.[2]",
+   "La ciencia llegó tarde. La planta se describió como especie en 1962, la salvinorina A se aisló de las hojas en 1982, y en 1994 se comprobó que era la responsable del efecto y que por vía digestiva se pierde.[2][3][5]",
+   "El hallazgo que lo cambió todo es de 2002: Roth y sus colegas vieron que actúa de forma potente y selectiva sobre el receptor opioide kappa, sin ser un alcaloide.[1]"
   ],
   "cronologia": [
    [
+    "Tradición mazateca",
+    "Curanderos de la sierra de Oaxaca la usan para adivinar y curar.[3]"
+   ],
+   [
+    "1962",
+    "Epling y Játiva describen <em>Salvia divinorum</em> como especie.[3]"
+   ],
+   [
     "1982",
-    "Ortega aísla la salvinorina A"
+    "Ortega y sus colegas aíslan la salvinorina A de las hojas.[2][3]"
+   ],
+   [
+    "1994",
+    "Siebert comprueba que es la responsable del efecto y que tragada se inactiva.[5]"
    ],
    [
     "2002",
-    "Se identifica el receptor opioide kappa"
+    "Roth y colegas descubren que actúa sobre el receptor opioide kappa.[1]"
+   ],
+   [
+    "2011",
+    "Un ensayo de Johns Hopkins describe sus efectos en voluntarios.[4]"
    ]
   ],
-  "nombres": [],
+  "nombres": [
+   [
+    "salvinorina A",
+    "castellano"
+   ],
+   [
+    "salvinorin A",
+    "inglés"
+   ],
+   [
+    "divinorina A",
+    "nombre que recibió al principio"
+   ],
+   [
+    "ska María Pastora, ska Pastora",
+    "mazateco"
+   ],
+   [
+    "hierba de la pastora, hojas de la Pastora",
+    "castellano de Oaxaca"
+   ],
+   [
+    "diviner’s sage",
+    "inglés"
+   ]
+  ],
   "nota_nombres": "",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
-  "etq": "Contexto y cuidado",
-  "titulo": "Origen y contexto",
+  "etq": "Territorio y cuidado",
+  "titulo": "Barrancas húmedas de Oaxaca",
   "parrafos": [
-   "El pueblo mazateco de Oaxaca la usa desde hace siglos en prácticas espirituales y de adivinación.[7][3]"
+   "La planta solo crece de forma natural en las barrancas de la sierra de Oaxaca, en el territorio mazateco, y como apenas produce semillas viables, cada mata nueva sale de un esqueje de otra.[2] Fuera de allí vive en macetas y en invernaderos."
   ],
   "uicn": null,
   "ayuda": [
-   "Informarse en fuentes fiables.",
-   "Distinguir investigación, experiencia y uso regulado.",
-   "Respetar los marcos legales y clínicos."
+   "Respetar el marco mazateco: allí es una planta de curación y de adivinación, no un pasatiempo.",
+   "No confundirla con la salvia de cocina ni con otras salvias, que pueden tener compuestos dañinos para el hígado.[3]",
+   "Desconfiar de los extractos concentrados: su potencia es muy desigual."
   ],
   "foto": null,
   "mapa": {
@@ -135,45 +169,80 @@
  },
  "quimica": {
   "id": "quimica",
-  "etq": "Química y mecanismo",
-  "titulo": "Opioide kappa, no serotoninérgico",
+  "etq": "Qué contiene",
+  "titulo": "La puerta kappa",
   "parrafos": [
-   "En 2002 se halló que la salvinorina A es un agonista potente y selectivo del receptor opioide kappa; fue el primer agonista opioide selectivo de subtipo no alcaloide.[5][7]",
-   "Sus efectos no están mediados por el receptor 5-HT2A, la diana clásica de LSD o psilocibina.[2]",
-   "Se ha visto también que actúa como agonista parcial del receptor D2.[8]",
-   "Es activa a dosis muy bajas y su duración es muy corta.[8]"
+   "El cuerpo tiene varios receptores opioides. La morfina actúa sobre todo en el mu, el de la euforia y la dependencia; la salvinorina A va al kappa, de forma muy selectiva y muy potente.[1][2] Por eso no da euforia ni la dependencia de los opioides clásicos, y en cambio puede dejar malestar o disforia.[3]",
+   "No activa el receptor 5-HT2A, la diana de la psilocibina, el LSD y la DMT.[2] Fumada llega al cerebro en segundos y su efecto se desvanece en minutos; su principal producto de degradación, la salvinorina B, no es activo.[2]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "Salvinorina A",
+    "clase": "Diterpeno neoclerodano",
+    "img": "salvia.svg",
+    "texto": "Agonista potente y selectivo del receptor opioide kappa; no toca la serotonina.[1][2]"
+   },
+   {
+    "nombre": "Salvinorina B",
+    "clase": "Diterpeno neoclerodano",
+    "img": null,
+    "texto": "Lo que queda cuando el cuerpo le quita un acetato. No tiene actividad.[2][3]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Lo que se describe",
+  "titulo": "Unos minutos fuera del mundo",
   "parrafos": [
-   "Produce un estado alucinógeno leve de corta duración, de unos quince a treinta minutos, según la tradición.[1]"
+   "Fumada, el efecto llega casi de golpe: la persona puede sentir que se convierte en un objeto, que la arrastran fuerzas, que el mundo se pliega o que ha vivido otra vida. Son frecuentes la risa incontrolable, la desorientación y perder la conciencia de dónde se está.[2][3]",
+   "En el ensayo de Johns Hopkins la intensidad máxima llegó a los dos minutos y hacia los veinte ya no quedaban efectos claros; los participantes describieron cambios en la orientación del espacio, recuerdos de la infancia, imágenes como de dibujos animados y contacto con «entidades».[4] Mascada, como hacen los mazatecos, es más suave y más larga.[2]"
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 30,
+   "tramos": [
+    [
+     "a",
+     0,
+     1,
+     "Sube"
+    ],
+    [
+     "b",
+     1,
+     5,
+     "Pico"
+    ],
+    [
+     "c",
+     5,
+     20,
+     "Baja"
+    ]
+   ],
    "res": [
     [
-     "Duración",
-     "15 a 30 minutos, según la fuente[1]"
+     "Empieza",
+     "segundos fumada; 10–15 min mascada"
+    ],
+    [
+     "Dura",
+     "5–15 min fumada; alrededor de 1 h mascada"
     ]
-   ]
+   ],
+   "unidad": "min"
   }
  },
  "investigacion": {
   "id": "investigacion",
   "etq": "Investigación",
   "titulo": "Qué se ha estudiado",
-  "nivel": 3,
+  "nivel": 2,
   "parrafos": [
-   "Se investigan los antagonistas kappa como candidatos a psicofármacos para percepciones distorsionadas como la esquizofrenia o la demencia.[5]",
-   "Sus análogos se estudian como probes de receptores opioides y para diseñar fármacos.[1]",
-   "Hay una revisión de su psicofarmacología.[3]"
+   "Desde 2002, su interés está en la química medicinal: a partir de su estructura se buscan fármacos para el dolor, la adicción o el picor que no toquen el receptor mu. En animales redujo el dolor inflamatorio y la autoadministración de cocaína y de un opioide.[3]",
+   "En personas apenas hay estudios. En el ensayo de Johns Hopkins, cuatro voluntarios sanos con experiencia previa recibieron dosis crecientes inhaladas y placebo, con efectos intensos y breves y sin cambios de pulso ni de tensión;[4] en otro, con ocho voluntarios, bloqueó de forma creciente la información que llega de la vista y el oído y cambió la percepción del propio cuerpo.[6] Para la depresión solo hay un caso clínico publicado.[3]"
   ],
-  "alcance": "Farmacología básica y química medicinal; sin ensayos clínicos."
+  "alcance": "Farmacología básica y química medicinal, con ensayos muy pequeños en personas. Sin aplicaciones terapéuticas establecidas."
  },
  "cuidado": {
   "id": "cuidado",
@@ -181,51 +250,85 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Experiencia",
-    "Su efecto es intenso y desorientador, aunque breve; en la tradición se hace con acompañamiento."
+    "Lo más delicado",
+    "Los accidentes: durante el efecto la persona puede no saber dónde está, levantarse, caerse o quemarse. Hace falta alguien sereno al lado.[6]"
    ],
    [
-    "Receptor",
-    "Su acción opioide kappa difiere de la de los psicodélicos clásicos.[2]"
+    "Lo que no se mezcla",
+    "No hay estudios de interacciones. Con alcohol, disociativos u otros psicodélicos aumentan la desorientación y el riesgo de accidente."
    ],
    [
-    "Uso reciente",
-    "Su uso recreativo ha aumentado en la última década.[9]"
+    "La disforia",
+    "La vía kappa puede dejar malestar en lugar de euforia; mucha gente no quiere repetir.[3]"
+   ],
+   [
+    "Los extractos",
+    "Los concentrados que se venden tienen potencias muy distintas y desiguales: el salto es grande.[3]"
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "Salvia divinorum",
+   "autor": "Jochen Gartz · 2001",
+   "img": null,
+   "url": "biblioteca/salvia-divinorum-2/"
+  },
+  {
+   "titulo": "Salvinorin",
+   "autor": "D. M. Turner · 1996",
+   "img": null,
+   "url": "biblioteca/salvinorin/"
+  },
+  {
+   "titulo": "Sage Spirit",
+   "autor": "Martin W. Ball · 2007",
+   "img": null,
+   "url": "biblioteca/sage-spirit/"
+  }
+ ],
  "parientes": [
   [
    "planta",
    "Hierba de la pastora",
    "Salvia divinorum",
-   "Su fuente vegetal.",
+   "La planta que la fabrica.",
    "enciclopedia/hierba-de-la-pastora/"
   ],
   [
    "molecula",
    "Psilocibina",
    "Triptamina",
-   "Otra tradición mazateca.",
+   "La otra medicina de la sierra mazateca, con otra química.",
    "enciclopedia/psilocibina/"
+  ],
+  [
+   "molecula",
+   "Ketamina",
+   "Disociativo",
+   "Otra vía a la disociación, por el receptor NMDA.",
+   "enciclopedia/ketamina/"
+  ],
+  [
+   "planta",
+   "Adormidera",
+   "Papaver somniferum",
+   "De donde salen los opioides clásicos, los del receptor mu.",
+   "enciclopedia/adormidera/"
   ]
  ],
  "fuentes": [
-  "MAPS. <em>Salvia divinorum: Chemistry and Pharmacology</em>. bibliography.maps.org/resources/download/19202.",
-  "Estudio sobre la salvinorina A como agonista opioide, PubMed Central. pmc.ncbi.nlm.nih.gov/articles/PMC3082450.",
-  "MAPS. Psicofarmacología de Salvia divinorum. bibliography.maps.org/resources/download/19274.",
-  "MAPS. Salvinorinas y receptores opioides. bibliography.maps.org/resources/download/14710.",
-  "Roth, B. L. et al. <em>Salvinorin A: a potent naturally occurring nonnitrogenous kappa opioid selective agonist</em>. <em>PNAS</em>, 2002. pubmed.ncbi.nlm.nih.gov/12192085/.",
-  "Estudio sobre farmacóforo de la salvinorina A, PubMed Central. pmc.ncbi.nlm.nih.gov/articles/PMC2777653.",
-  "Roth, B. L. et al. <em>PNAS</em> 2002 (texto completo). pmc.ncbi.nlm.nih.gov/articles/129372.",
-  "Wikipedia. <em>Salvinorin A</em>. wikipedia.com/wiki/Salvinorin_A.",
-  "MAPS. Salvia divinorum, uso mazateco. bibliography.maps.org/bibliography/resources/download/20612."
+  "Roth BL, Baner K, Westkaemper R, et al. Salvinorin A: a potent naturally occurring nonnitrogenous κ opioid selective agonist. Proc Natl Acad Sci USA. 2002;99(18):11934-11939. doi.org/10.1073/pnas.182234399",
+  "Brito-da-Costa AM, Dias-da-Silva D, Gomes NGM, Dinis-Oliveira RJ, Madureira-Carvalho Á. Pharmacokinetics and Pharmacodynamics of Salvinorin A and <em>Salvia divinorum</em>: Clinical and Forensic Aspects. Pharmaceuticals (Basel). 2021;14(2):116. pmc.ncbi.nlm.nih.gov/articles/PMC7913753",
+  "Calado S, Pires B, Rosendo LM, Rosado T, Gallardo E, Duarte AP. Salvinorin A and <em>Salvia divinorum</em>: toxicology, pharmacological profile, and therapeutic potential. Int J Mol Sci. 2025;26(12):5588. ncbi.nlm.nih.gov/pmc/articles/PMC12193475/",
+  "Johnson MW, MacLean KA, Reissig CJ, Prisinzano TE, Griffiths RR. Human psychopharmacology and dose-effects of salvinorin A, a kappa opioid agonist hallucinogen present in the plant <em>Salvia divinorum</em>. Drug Alcohol Depend. 2011;115(1-2):150-155. doi.org/10.1016/j.drugalcdep.2010.11.005",
+  "Siebert DJ. <em>Salvia divinorum</em> and salvinorin A: new pharmacologic findings. J Ethnopharmacol. 1994;43(1):53-56. doi.org/10.1016/0378-8741(94)90116-3",
+  "Maqueda AE, Valle M, Addy PH, et al. Salvinorin-A induces intense dissociative effects, blocking external sensory perception and modulating interoception and sense of body ownership in humans. Int J Neuropsychopharmacol. 2015;pyv065. doi.org/10.1093/ijnp/pyv065"
  ],
  "tipo_txt": "Molécula",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Salema",
   "salema"
@@ -233,5 +336,11 @@
  "siguiente": [
   "San Isidro",
   "san-isidro"
- ]
+ ],
+ "portada": {
+  "img": "salvinorina-a-hero.jpg",
+  "alt": "Dibujo de la estructura química de Salvinorina A.",
+  "pie": "Estructura química de Salvinorina A (diterpenoide neoclerodano).",
+  "cred": "Dibujo de APDER"
+ }
 }
