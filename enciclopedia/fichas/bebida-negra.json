@@ -69,7 +69,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "bebida-negra-lamina.jpg",
+   "alt": "Lámina antigua: Asa B. Strong, The American Flora, vol. 2, lámina 30, 1855.",
+   "titulo": "Ilex vomitoria",
+   "pie": "Asa B. Strong, <em>The American Flora</em>, vol. 2, lámina 30, 1855.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -315,7 +321,36 @@
   "Edwards AL, Bennett BC. Diversity of methylxanthine content in <em>Ilex cassine</em> L. and <em>Ilex vomitoria</em> Ait.: assessing sources of the North American stimulant cassina. Economic Botany. 2005;59(3):275-285."
  ],
  "tipo_txt": "Preparado",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "bebida-negra-g1.jpg",
+   "cls": "g5",
+   "alt": "Infusión de yaupón reposando en una taza.",
+   "pie": "Infusión de yaupón reposando en una taza.",
+   "cred": "Infrogmation of New Orleans · CC BY-SA 4.0"
+  },
+  {
+   "img": "bebida-negra-g2.jpg",
+   "cls": "g7",
+   "alt": "La infusión, de color oscuro, ya servida.",
+   "pie": "La infusión, de color oscuro, ya servida.",
+   "cred": "Infrogmation of New Orleans · CC BY-SA 4.0"
+  },
+  {
+   "img": "bebida-negra-g3.jpg",
+   "cls": "g7",
+   "alt": "Hojas pequeñas, ovaladas y brillantes.",
+   "pie": "Hojas pequeñas, ovaladas y brillantes.",
+   "cred": "David J · CC BY-SA 4.0"
+  },
+  {
+   "img": "bebida-negra-g4.jpg",
+   "cls": "g5",
+   "alt": "Ramas cargadas de bayas rojas.",
+   "pie": "Ramas cargadas de bayas rojas.",
+   "cred": "David J · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Balché",
@@ -324,5 +359,11 @@
  "siguiente": [
   "Beleño blanco",
   "beleno-blanco"
- ]
+ ],
+ "portada": {
+  "img": "bebida-negra-hero.jpg",
+  "alt": "Fotografía: Yaupón (Ilex vomitoria), la planta de la bebida negra, con bayas rojas.",
+  "pie": "Yaupón (<em>Ilex vomitoria</em>), la planta de la bebida negra, con bayas rojas.",
+  "cred": "Luteus · CC BY 3.0"
+ }
 }

@@ -74,7 +74,12 @@
     "Andes occidentales de Perú"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "antorcha-peruana-planta.jpg",
+   "alt": "Un capullo floral cubierto de pelos oscuros.",
+   "pie": "Un capullo floral cubierto de pelos oscuros.",
+   "cred": "Carlo Brescia · CC BY-SA 4.0"
+  },
   "lamina": null,
   "aviso": null
  },
@@ -119,7 +124,12 @@
    "Preferir ejemplares de cultivo antes que extracciones silvestres.",
    "Respetar el contexto de los curanderos andinos."
   ],
-  "foto": null,
+  "foto": {
+   "img": "antorcha-peruana-territorio.jpg",
+   "alt": "Columnas de antorcha peruana en una ladera de Perú.",
+   "pie": "Columnas de antorcha peruana en una ladera de Perú.",
+   "cred": "David F · CC BY 4.0"
+  },
   "mapa": {
    "img": "mapa-antorcha-peruana.svg",
    "alt": "Mapa con la vertiente occidental de los Andes peruanos sombreada.",
@@ -220,7 +230,36 @@
   "Ogunbodede, O. et al. (2010). <em>Journal of Ethnopharmacology</em> 131: 356–362. uvm.edu/~dbarring/241/241_PUBS/ogunbodede2010.pdf."
  ],
  "tipo_txt": "Cactus",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "antorcha-peruana-g1.jpg",
+   "cls": "g5",
+   "alt": "Flor abierta contra el cielo, en Chavín de Huántar.",
+   "pie": "Flor abierta contra el cielo, en Chavín de Huántar.",
+   "cred": "Carlo Brescia · CC BY-SA 4.0"
+  },
+  {
+   "img": "antorcha-peruana-g2.jpg",
+   "cls": "g7",
+   "alt": "Una flor de perfil, junto al tallo espinoso.",
+   "pie": "Una flor de perfil, junto al tallo espinoso.",
+   "cred": "Carlo Brescia · CC BY-SA 4.0"
+  },
+  {
+   "img": "antorcha-peruana-g3.jpg",
+   "cls": "g7",
+   "alt": "Una flor abierta entre capullos.",
+   "pie": "Una flor abierta entre capullos.",
+   "cred": "Randy · CC BY 2.0"
+  },
+  {
+   "img": "antorcha-peruana-g4.jpg",
+   "cls": "g5",
+   "alt": "Flor blanca sobre un tallo verde azulado, en Perú.",
+   "pie": "Flor blanca sobre un tallo verde azulado, en Perú.",
+   "cred": "Thibaud Aronson · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
   "Amanita pantera",

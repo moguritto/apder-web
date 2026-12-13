@@ -862,19 +862,19 @@
    "nombre": "Cardo santo",
    "detalle": "Argemone mexicana",
    "tipo": "planta",
-   "slug": null
+   "slug": "cardo-santo"
   },
   {
    "nombre": "Rododendro del Ponto (miel loca)",
    "detalle": "Rhododendron ponticum",
    "tipo": "planta",
-   "slug": null
+   "slug": "rododendro-del-ponto"
   },
   {
    "nombre": "Brahmi",
    "detalle": "Bacopa monnieri",
    "tipo": "planta",
-   "slug": null
+   "slug": "brahmi"
   },
   {
    "nombre": "Manacá",
@@ -886,13 +886,13 @@
    "nombre": "Rosita de cacao",
    "detalle": "Quararibea funebris",
    "tipo": "planta",
-   "slug": null
+   "slug": "rosita-de-cacao"
   },
   {
    "nombre": "Celastro",
    "detalle": "Celastrus paniculatus",
    "tipo": "planta",
-   "slug": null
+   "slug": "celastro"
   },
   {
    "nombre": "Cicuta",
@@ -910,7 +910,7 @@
    "nombre": "Desmanto",
    "detalle": "Desmanthus illinoensis",
    "tipo": "planta",
-   "slug": null
+   "slug": "desmanto"
   },
   {
    "nombre": "Corcho australiano",
@@ -940,7 +940,7 @@
    "nombre": "Agara",
    "detalle": "Galbulimima belgraveana",
    "tipo": "planta",
-   "slug": null
+   "slug": "agara"
   },
   {
    "nombre": "Beleño blanco",
@@ -958,7 +958,7 @@
    "nombre": "Hierba de San Juan",
    "detalle": "Hypericum perforatum",
    "tipo": "planta",
-   "slug": null
+   "slug": "hierba-de-san-juan"
   },
   {
    "nombre": "Yaupón",
@@ -976,7 +976,7 @@
    "nombre": "Lobelia",
    "detalle": "Lobelia inflata",
    "tipo": "planta",
-   "slug": null
+   "slug": "lobelia"
   },
   {
    "nombre": "Tupa",
@@ -1000,13 +1000,13 @@
    "nombre": "Loto sagrado",
    "detalle": "Nelumbo nucifera",
    "tipo": "planta",
-   "slug": null
+   "slug": "loto-sagrado"
   },
   {
    "nombre": "Lirio acuático maya",
    "detalle": "Nymphaea ampla",
    "tipo": "planta",
-   "slug": null
+   "slug": "lirio-acuatico-maya"
   },
   {
    "nombre": "Maquira",
@@ -1024,7 +1024,7 @@
    "nombre": "Mucuna",
    "detalle": "Mucuna pruriens",
    "tipo": "planta",
-   "slug": null
+   "slug": "mucuna"
   },
   {
    "nombre": "Muira puama",
@@ -1036,7 +1036,7 @@
    "nombre": "Mirra",
    "detalle": "Commiphora myrrha",
    "tipo": "planta",
-   "slug": null
+   "slug": "mirra"
   },
   {
    "nombre": "Taglli",
@@ -1060,7 +1060,7 @@
    "nombre": "Hierba durmiente",
    "detalle": "Stipa robusta",
    "tipo": "planta",
-   "slug": null
+   "slug": "hierba-durmiente"
   },
   {
    "nombre": "Nuez vómica",
@@ -1090,7 +1090,7 @@
    "nombre": "Matarique",
    "detalle": "Psacalium decompositum",
    "tipo": "planta",
-   "slug": null
+   "slug": "matarique"
   },
   {
    "nombre": "Mulungu",
@@ -1102,7 +1102,7 @@
    "nombre": "Galphimia",
    "detalle": "Galphimia glauca",
    "tipo": "planta",
-   "slug": null
+   "slug": "galphimia"
   },
   {
    "nombre": "Quebracho blanco",
@@ -1126,7 +1126,7 @@
    "nombre": "Hierba loca",
    "detalle": "Astragalus mollissimus",
    "tipo": "planta",
-   "slug": null
+   "slug": "hierba-loca"
   },
   {
    "nombre": "Azurescens",
@@ -1192,7 +1192,7 @@
    "nombre": "Sapo de caña",
    "detalle": "Rhinella marina",
    "tipo": "animal",
-   "slug": null
+   "slug": "sapo-de-cana"
   },
   {
    "nombre": "Chicha",

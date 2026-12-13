@@ -69,7 +69,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "beleno-blanco-lamina.jpg",
+   "alt": "Lámina antigua: Vicente Martín de Argenta, Álbum de la flora médico-farmacéutica. Madrid, 1862-1865.",
+   "titulo": "Hyoscyamus albus",
+   "pie": "Vicente Martín de Argenta, <em>Álbum de la flora médico-farmacéutica</em>. Madrid, 1862-1865.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -313,7 +319,36 @@
   "Hocking GM. Henbane: healing herb of Hercules and of Apollo. Econ Bot. 1947;1(3):306. link.springer.com/doi/10.1007/BF02858575."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "beleno-blanco-g1.jpg",
+   "cls": "g5",
+   "alt": "La flor, amarilla pálida con el centro violeta oscuro.",
+   "pie": "La flor, amarilla pálida con el centro violeta oscuro.",
+   "cred": "Luis nunes alberto · CC BY-SA 3.0"
+  },
+  {
+   "img": "beleno-blanco-g2.jpg",
+   "cls": "g7",
+   "alt": "Flores en hilera a lo largo del tallo.",
+   "pie": "Flores en hilera a lo largo del tallo.",
+   "cred": "C T Johansson · CC BY 3.0"
+  },
+  {
+   "img": "beleno-blanco-g3.jpg",
+   "cls": "g7",
+   "alt": "Una mata junto a la muralla de Susa, en Túnez.",
+   "pie": "Una mata junto a la muralla de Susa, en Túnez.",
+   "cred": "Denis Barthel · CC BY-SA 3.0"
+  },
+  {
+   "img": "beleno-blanco-g4.jpg",
+   "cls": "g5",
+   "alt": "Tallo joven con hojas lobuladas y vellosas.",
+   "pie": "Tallo joven con hojas lobuladas y vellosas.",
+   "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Bebida negra",
@@ -322,5 +357,11 @@
  "siguiente": [
   "Beleño egipcio",
   "beleno-egipcio"
- ]
+ ],
+ "portada": {
+  "img": "beleno-blanco-hero.jpg",
+  "alt": "Fotografía: Beleño blanco (Hyoscyamus albus) en flor junto a una roca, en Creta.",
+  "pie": "Beleño blanco (<em>Hyoscyamus albus</em>) en flor junto a una roca, en Creta.",
+  "cred": "Robert Flogaus-Faust · CC BY 4.0"
+ }
 }

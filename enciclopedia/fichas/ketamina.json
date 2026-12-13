@@ -1,49 +1,43 @@
 {
  "slug": "ketamina",
  "tipo": "molecula",
- "migas": "Molécula · Psicoactivo",
+ "migas": "Molécula · Arilciclohexilaminas · Laboratorio; hospitales de todo el mundo",
  "nombre": "Ketamina",
- "cientifico": "(RS)-2-(2-clorofenil)-2-(metilamino)ciclohexanona",
+ "cientifico": "2-(2-clorofenil)-2-(metilamino)ciclohexanona",
  "autoridad": "",
- "descripcion": "Ketamina: anestésico disociativo sintetizado en 1962 y reposicionado como antidepresivo de acción rápida; su isómero esketamina se aprobó en 2019.",
- "entrada": "La ketamina es un anestésico disociativo sintetizado en 1962 que bloquea los receptores NMDA del glutamato. Aprobada como anestésico en 1970, se estudia desde 2000 como antidepresivo de acción rápida; su isómero esketamina está aprobado desde 2019 para la depresión resistente.[1][2][6]",
- "otros": "ketamina · esketamina (isómero S) · arketamina (isómero R) · Spravato (nombre comercial de la esketamina)",
- "portada": {
-  "img": "ketamina-hero.jpg",
-  "alt": "Dibujo de la estructura química de Ketamina.",
-  "pie": "Estructura química de Ketamina ((RS)-2-(2-clorofenil)-2-(metilamino)ciclohexanona).",
-  "cred": "Dibujo de APDER"
- },
+ "descripcion": "Ketamina: el anestésico disociativo que acabó siendo antidepresivo. Qué es, su historia, cómo actúa, qué se ha estudiado y sus riesgos.",
+ "entrada": "Nació como anestésico en 1962 y se sigue usando en hospitales y en veterinaria. Bloquea el receptor NMDA del glutamato, y desde el año 2000 se sabe que puede aliviar la depresión en horas.[1][2][4]",
+ "otros": "ketamina · esketamina (isómero S) · arketamina (isómero R) · Ketalar · Spravato · keta · K",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Anestésico disociativo sintético"
+   "Disociativo sintético, no un psicodélico clásico"
   ],
   [
    "territorio",
    "Territorio",
-   "Origen de laboratorio, Estados Unidos"
+   "Sin territorio: nació en un laboratorio de Michigan"
   ],
   [
    "parte",
-   "Fuente",
-   "Síntesis farmacéutica"
+   "Parte usada",
+   "Síntesis farmacéutica; se usa en hospitales"
   ],
   [
    "activos",
-   "Mecanismo",
-   "Antagonista no competitivo de receptores NMDA"
+   "Principios activos",
+   "Ketamina; bloquea el receptor NMDA del glutamato"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Efecto agudo breve"
+   "Segundos a minutos · 1–2 horas por vía nasal"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Medicina y psiquiatría"
+   "La anestesiología y, desde 2000, la psiquiatría"
   ]
  ],
  "guia": {
@@ -53,79 +47,116 @@
  },
  "planta": {
   "id": "la-planta",
-  "etq": "La sustancia",
-  "titulo": "Un derivado de la fenciclidina",
+  "etq": "Botánica",
+  "titulo": "Una molécula con dos manos",
   "parrafos": [
-   "La sintetizó en 1962 el químico Calvin Stevens en Parke-Davis, como derivado de la fenciclidina (PCP), con la meta de lograr un anestésico alternativo.[6][7]",
-   "La ketamina es una mezcla racémica: la mitad esketamina (S) y la mitad arketamina (R); la esketamina se une unas cuatro veces más fuerte al receptor NMDA.[4]"
+   "La ketamina es una arilciclohexilamina, un pariente más corto y más suave de la fenciclidina. Calvin Stevens la preparó en 1962 para los laboratorios Parke-Davis con el nombre de CI-581, buscando una anestesia menos problemática.[1]",
+   "La molécula tiene dos formas que son imagen en espejo una de la otra: la esketamina (S) y la arketamina (R). El anestésico de hospital es la mezcla de las dos; la esketamina sola es la que se comercializa en espray nasal.[1][3]",
+   "La esketamina tiene tres o cuatro veces más potencia anestésica y más afinidad por el receptor NMDA; en ratones, en cambio, la arketamina resultó mejor antidepresiva y con menos efectos secundarios.[1]"
   ],
   "rasgos": [
    [
-    "Clase",
-    "Anestésico disociativo"
+    "Familia química",
+    "Arilciclohexilamina"
    ],
    [
-    "Año",
-    "1962"
+    "Fórmula",
+    "C₁₃H₁₆ClNO"
    ],
    [
-    "Isómeros",
-    "Esketamina y arketamina"
+    "Origen",
+    "Laboratorio; derivada de la fenciclidina"
    ],
    [
-    "Receptor",
-    "NMDA"
+    "Descubierta",
+    "1962, por Calvin Stevens"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha descriptiva: sin dosis ni protocolos."
+  "aviso": null
  },
  "tradicion": {
   "id": "memoria",
-  "etq": "Memoria e historia",
-  "titulo": "De anestésico a antidepresivo",
+  "etq": "Memoria y tradición",
+  "titulo": "De la cárcel de Jackson a la consulta del psiquiatra",
   "parrafos": [
-   "Se probó en humanos en 1964 y la FDA la aprobó como anestésico en 1970.[2][1]",
-   "Sus propiedades disociativas, que daban experiencias extrañas y de salida del cuerpo, fueron sus efectos secundarios hasta que se reposicionó.[1]",
-   "En 2000, el psiquiatra John Krystal, de Yale, descubrió que la ketamina alivia rápido los síntomas de la depresión mayor.[6]",
-   "El 5 de marzo de 2019, la FDA aprobó la esketamina (Spravato) intranasal como terapia complementaria en la depresión resistente.[3][7]",
-   "Originalmente un anestésico y una sonda «psicotomimética», se reposicionó como antidepresivo de acción rápida.[5]"
+   "La primera persona que recibió ketamina lo hizo el 3 de agosto de 1964, en la Universidad de Michigan: la administraron Edward Domino y Guenter Corssen a voluntarios de la unidad de investigación de la cárcel de Jackson.[1][10]",
+   "Hacía falta un nombre para aquel estado en que la gente decía flotar y notar los miembros lejanos. Lo propuso Toni, la mujer de Domino: anestésico «disociativo».[10] La primera preparación, Ketalar, se aprobó en 1970, y pronto se convirtió en un anestésico de campaña.[1]",
+   "Fuera del hospital, en los años setenta y ochenta, John Lilly y otros escribieron sobre sus efectos en la conciencia.[11] Al mismo tiempo, en el laboratorio se descubría que bloquea el receptor NMDA del glutamato.[1][10]",
+   "El giro llegó en 2000, con un pequeño estudio de Yale: siete pacientes mejoraron de su depresión en horas, algo que los antidepresivos clásicos no logran.[4] En 2019 se aprobó la esketamina nasal para la depresión resistente.[3]"
   ],
   "cronologia": [
    [
     "1962",
-    "Síntesis por Stevens"
+    "Calvin Stevens prepara el CI-581 para Parke-Davis.[1]"
+   ],
+   [
+    "1964",
+    "El 3 de agosto, Domino y Corssen la administran por primera vez a una persona.[1][10]"
+   ],
+   [
+    "1966",
+    "Se publica el término «anestésico disociativo».[10]"
    ],
    [
     "1970",
-    "Aprobación como anestésico"
+    "Se aprueba Ketalar como anestésico.[1]"
    ],
    [
     "2000",
-    "Krystal describe el efecto antidepresivo rápido"
+    "Un estudio de Yale describe su efecto antidepresivo rápido.[4]"
    ],
    [
     "2019",
-    "Aprobación de la esketamina"
+    "Se aprueba la esketamina nasal para la depresión resistente.[3][9]"
+   ],
+   [
+    "2023",
+    "Un ensayo con 403 personas la compara con la terapia electroconvulsiva.[6]"
    ]
   ],
-  "nombres": [],
+  "nombres": [
+   [
+    "ketamina",
+    "castellano"
+   ],
+   [
+    "ketamine",
+    "inglés"
+   ],
+   [
+    "Ketamin",
+    "alemán"
+   ],
+   [
+    "CI-581",
+    "nombre de laboratorio de Parke-Davis"
+   ],
+   [
+    "Ketalar",
+    "primer nombre comercial"
+   ],
+   [
+    "keta, K",
+    "castellano coloquial"
+   ]
+  ],
   "nota_nombres": "",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
-  "etq": "Contexto y cuidado",
-  "titulo": "Origen y contexto",
+  "etq": "Territorio y cuidado",
+  "titulo": "El hospital como territorio",
   "parrafos": [
-   "Se probó en humanos en 1964 y la FDA la aprobó como anestésico en 1970.[2][1]"
+   "La ketamina no viene de ninguna planta ni de ningún pueblo: su territorio es el quirófano. Está en las listas de medicamentos esenciales de los hospitales de todo el mundo y también en la veterinaria.[1] El mapa señala Michigan, donde una persona la recibió por primera vez.[1]"
   ],
   "uicn": null,
   "ayuda": [
-   "Informarse en fuentes fiables.",
-   "Distinguir investigación, experiencia y uso regulado.",
-   "Respetar los marcos legales y clínicos."
+   "No confundir el uso clínico, con control médico, con el consumo fuera del hospital.",
+   "Recordar que lo que circula como «keta» suele estar mezclado o ser otra cosa.",
+   "Tener presente el daño en la vejiga que deja el uso frecuente."
   ],
   "foto": null,
   "mapa": {
@@ -142,29 +173,65 @@
  },
  "quimica": {
   "id": "quimica",
-  "etq": "Química y mecanismo",
-  "titulo": "Glutamato y NMDA",
+  "etq": "Qué contiene",
+  "titulo": "Un freno que acaba abriendo puertas",
   "parrafos": [
-   "Es un antagonista no competitivo de los receptores NMDA del glutamato.[5]",
-   "A diferencia de los antidepresivos monoaminérgicos, que tardan semanas, parece actuar potenciando la transmisión glutamatérgica.[7][3]",
-   "Se la distingue de los psicodélicos clásicos por su mecanismo, aunque se la suele agrupar en la psiquiatría psicodélica."
+   "El glutamato es el principal mensajero excitador del cerebro. La ketamina bloquea uno de sus receptores, el NMDA, y así desconecta en parte la información de los sentidos y del propio cuerpo: de ahí la sensación de estar separado.[1]",
+   "Ese bloqueo pone en marcha, en cambio, procesos de plasticidad: suben el BDNF y la vía mTOR, y uno de sus productos de degradación activa otro receptor, el AMPA.[1] Se cree que ahí está su efecto antidepresivo rápido, aunque el mecanismo exacto sigue en estudio."
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "Ketamina",
+    "clase": "Arilciclohexilamina",
+    "img": "ketamina.svg",
+    "texto": "Bloquea el receptor NMDA del glutamato, con una salida lenta.[1]"
+   },
+   {
+    "nombre": "Esketamina",
+    "clase": "Isómero S de la ketamina",
+    "img": null,
+    "texto": "La mitad «zurda» de la molécula. Es la que se comercializa en espray nasal para la depresión resistente.[1][3]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Lo que se describe",
+  "titulo": "Mirarse desde fuera, y perder el cuerpo",
   "parrafos": [
-   "Produjo en los primeros ensayos experiencias disociativas, de «desapego», que condicionaron su uso.[1]"
+   "Con poca cantidad hay embriaguez, torpeza, calidez y una sensación de distancia con los problemas. Al subir, el cuerpo parece lejano o irreal, el espacio se deforma y aparecen visiones como de sueño; con dosis altas, la desconexión es casi completa, el llamado «agujero K», que unos viven como algo místico y otros como algo aterrador.[2]",
+   "Lo que la diferencia de los psicodélicos clásicos es su brevedad y la pérdida de control del cuerpo: moverse, hablar o mantener el equilibrio puede resultar muy difícil.[2] Por vía intravenosa el efecto llega en unos minutos y se reparte deprisa; por vía nasal dura una o dos horas.[1][2]"
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 3,
+   "tramos": [
+    [
+     "a",
+     0,
+     0.25,
+     "Sube"
+    ],
+    [
+     "b",
+     0.25,
+     1,
+     "Efecto pleno"
+    ],
+    [
+     "c",
+     1,
+     2,
+     "Baja"
+    ]
+   ],
    "res": [
     [
-     "Duración",
-     "breve por vía parenteral; ver protocolo clínico"
+     "Empieza",
+     "segundos a minutos"
+    ],
+    [
+     "Dura",
+     "1–2 h por vía nasal, más por boca"
     ]
    ]
   }
@@ -173,12 +240,12 @@
   "id": "investigacion",
   "etq": "Investigación",
   "titulo": "Qué se ha estudiado",
-  "nivel": 4,
+  "nivel": 5,
   "parrafos": [
-   "La literatura sugiere posible utilidad en depresión bipolar, TEPT, TOC, ansiedad y la ideación suicida, con estudios piloto.[7]",
-   "El NIMH vincula décadas de investigación con la aprobación de 2019.[1]"
+   "Es la única de estas moléculas que es hoy un medicamento aprobado: anestésico desde 1970 y, como esketamina nasal, tratamiento de la depresión resistente desde 2019, siempre en un centro sanitario.[3][9] En 2006 un ensayo de los Institutos Nacionales de Salud con 18 pacientes confirmó frente a placebo el efecto rápido.[5]",
+   "En 2023, un ensayo con 403 personas con depresión resistente comparó la ketamina intravenosa con la terapia electroconvulsiva: respondió el 55,4 % con ketamina y el 41,2 % con electroconvulsiva, y la ketamina afectó menos a la memoria, aunque el ensayo era abierto.[6] En adicciones, un ensayo de fase 2 con 96 personas halló más días sin beber a los seis meses, sobre todo junto a psicoterapia.[8]"
   ],
-  "alcance": "Uso médico consolidado como anestésico; esketamina aprobada para depresión resistente; otros usos en investigación."
+  "alcance": "Medicamento aprobado como anestésico y, en forma de esketamina, para la depresión resistente. El efecto antidepresivo dura días o semanas y necesita sesiones repetidas."
  },
  "cuidado": {
   "id": "cuidado",
@@ -186,49 +253,90 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Medicina",
-    "Se usa en entorno clínico; la ketamina no psicodélica requiere supervisión médica."
+    "Lo más peligroso",
+    "Accidentes y asfixia por vómito durante el efecto, porque el cuerpo responde mal y la persona se mueve con dificultad.[7]"
    ],
    [
-    "Retos",
-    "Hay desafíos en seguridad, equidad de acceso, regulación y presión comercial.[5]"
+    "Lo que no se mezcla",
+    "Opioides, GHB o alcohol: pérdida de conciencia, vómitos y riesgo de que la respiración se debilite.[2]"
    ],
    [
-    "Uso fuera de indicación",
-    "La ketamina intravenosa racémica se usa mucho fuera de ficha técnica en la práctica.[5]"
+    "El uso frecuente",
+    "La tolerancia crece rápido y empuja a subir la cantidad. Con el tiempo aparecen dependencia y daño en la vejiga.[7]"
+   ],
+   [
+    "El cuerpo",
+    "Sube el pulso y la tensión: desaconsejada con hipertensión no controlada, aneurisma o un episodio cardiovascular reciente.[3]"
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "Ketamine",
+   "autor": "Karl Jansen · 2001",
+   "img": "biblioteca/portadas/libro-372.jpg",
+   "url": "biblioteca/ketamine/"
+  },
+  {
+   "titulo": "The Ketamine Papers",
+   "autor": "Phil Wolfson y Glenn Hartelius (eds.) · 2016",
+   "img": "biblioteca/portadas/libro-413.jpg",
+   "url": "biblioteca/the-ketamine-papers/"
+  },
+  {
+   "titulo": "Ketamine",
+   "autor": "Bita Moghaddam · 2021",
+   "img": null,
+   "url": "biblioteca/ketamine-2/"
+  }
+ ],
  "parientes": [
   [
    "molecula",
    "MDMA",
-   "Entactógeno",
-   "Otra sustancia en terapia asistida.",
+   "Fenetilamina entactógena",
+   "La otra molécula con ensayos avanzados en psiquiatría.",
    "enciclopedia/mdma/"
   ],
   [
    "molecula",
    "Psilocibina",
-   "Psicodélico clásico",
-   "Contraste farmacológico.",
+   "Triptamina",
+   "Contraste: actúa sobre la serotonina, no sobre el glutamato.",
    "enciclopedia/psilocibina/"
+  ],
+  [
+   "molecula",
+   "Salvinorina A",
+   "Diterpeno",
+   "Otra puerta a la disociación, por otro receptor.",
+   "enciclopedia/salvinorina-a/"
+  ],
+  [
+   "planta",
+   "Kratom",
+   "Mitragyna speciosa",
+   "Otra medicina de acción opioide con debate clínico abierto.",
+   "enciclopedia/kratom/"
   ]
  ],
  "fuentes": [
-  "NIMH. <em>Cracking the Ketamine Code</em>. nimh.nih.gov/news/science-updates/2023/cracking-the-ketamine-code.",
-  "Psychiatric Times. <em>Depression's Journey From Monoamines to Glutamate</em>, 2019. psychiatrictimes.com/esketamine-depressions-journey-monoamines-glutamate.",
-  "Psychiatric Times. <em>Esketamine</em>, aprobación de la FDA. psychiatrictimes.com/view/esketamine-depressions-journey-monoamines-glutamate.",
-  "Psychiatric Times. Isómeros de la ketamina. psychiatrictimes.com/depression/esketamine-depressions-journey-monoamines-glutamate.",
-  "Cabrera Abreu, C. et al. <em>From model psychosis to rapid antidepressant</em>. PubMed Central. pmc.ncbi.nlm.nih.gov/articles/PMC12698990.",
-  "Yale School of Medicine. <em>Ketamine: How Yale Redefined Depression Treatment</em>. medicine.yale.edu/news-article/ketamine-how-yale-redefined-depression-treatment/.",
-  "The Carlat Report. <em>Esketamine Gets FDA Approval</em>. thecarlatreport.com/articles/2962-esketamine-gets-fda-approval."
+  "Li L, Vlisides PE. Ketamine: 50 years of modulating the mind. Front Hum Neurosci. 2016;10:612. pmc.ncbi.nlm.nih.gov/articles/PMC5126726",
+  "TripSit. Ketamine: ficha y combinaciones (fuente secundaria de reducción de riesgos). tripsit.me/factsheets/ketamine",
+  "AEMPS-CIMA. Ficha técnica de Spravato (esketamina) solución para pulverización nasal. cima.aemps.es/cima/dochtml/ft/1191410001/FT_1191410001.html",
+  "Berman RM, Cappiello A, Anand A, et al. Antidepressant effects of ketamine in depressed patients. Biol Psychiatry. 2000;47(4):351-354. doi.org/10.1016/S0006-3223(99)00230-9",
+  "Zarate CA Jr, Singh JB, Carlson PJ, et al. A randomized trial of an N-methyl-D-aspartate antagonist in treatment-resistant major depression. Arch Gen Psychiatry. 2006;63(8):856-864. doi.org/10.1001/archpsyc.63.8.856",
+  "Anand A, Mathew SJ, Sanacora G, et al. Ketamine versus ECT for nonpsychotic treatment-resistant major depression. N Engl J Med. 2023;388(25):2315-2325. doi.org/10.1056/NEJMoa2302399",
+  "Morgan CJ, Curran HV; Independent Scientific Committee on Drugs. Ketamine use: a review. Addiction. 2012;107(1):27-38. doi.org/10.1111/j.1360-0443.2011.03576.x",
+  "Grabski M, McAndrew A, Lawn W, et al. Adjunctive ketamine with relapse prevention-based psychological therapy in the treatment of alcohol use disorder. Am J Psychiatry. 2022;179(2):152-162. doi.org/10.1176/appi.ajp.2021.21030277",
+  "Popova V, Daly EJ, Trivedi M, et al. Efficacy and safety of flexibly dosed esketamine nasal spray combined with a newly initiated oral antidepressant in treatment-resistant depression. Am J Psychiatry. 2019;176(6):428-438. doi.org/10.1176/appi.ajp.2019.19020172",
+  "Domino EF. Taming the ketamine tiger. Anesthesiology. 2010;113(3):678-684. asa2.silverchair.com/anesthesiology/article-split/113/3/678/10426/Taming-the-Ketamine-Tiger",
+  "Jansen K. Ketamine: Dreams and Realities. Sarasota: MAPS; 2001."
  ],
  "tipo_txt": "Molécula",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Kava",
   "kava"
@@ -236,5 +344,11 @@
  "siguiente": [
   "Khat",
   "khat"
- ]
+ ],
+ "portada": {
+  "img": "ketamina-hero.jpg",
+  "alt": "Dibujo de la estructura química de Ketamina.",
+  "pie": "Estructura química de Ketamina ((RS)-2-(2-clorofenil)-2-(metilamino)ciclohexanona).",
+  "cred": "Dibujo de APDER"
+ }
 }

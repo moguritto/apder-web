@@ -75,7 +75,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "adormidera-lamina.jpg",
+   "alt": "Lámina antigua: Köhler's Medizinal-Pflanzen. Gera, siglo XIX.",
+   "titulo": "Papaver somniferum",
+   "pie": "<em>Köhler's Medizinal-Pflanzen</em>. Gera, siglo XIX.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -148,7 +154,12 @@
    "Diferenciar su papel medicinal del uso sin control.",
    "Respetar los marcos legales y sanitarios de cada país."
   ],
-  "foto": null,
+  "foto": {
+   "img": "adormidera-territorio.jpg",
+   "alt": "Campo de adormidera de flor blanca cerca de Sirkovo, en Macedonia del Norte.",
+   "pie": "Campo de adormidera de flor blanca cerca de Sirkovo, en Macedonia del Norte.",
+   "cred": "Македонец · CC BY-SA 4.0"
+  },
   "mapa": {
    "img": "mapa-adormidera.svg",
    "alt": "Mapa del Mediterráneo y Asia Menor sombreados.",
@@ -263,14 +274,43 @@
   "Kapoor, L. D. <em>Chemical and Pharmacological Aspects of Opium Alkaloids</em>, cap. 8. Taylor &amp; Francis. taylorfrancis.com/books/e/9781003075356/chapters/10.1201/9781003075356-8."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "adormidera-g1.jpg",
+   "cls": "g5",
+   "alt": "El centro de la flor: el ovario rodeado de estambres.",
+   "pie": "El centro de la flor: el ovario rodeado de estambres.",
+   "cred": "Ermell · CC BY-SA 4.0"
+  },
+  {
+   "img": "adormidera-g2.jpg",
+   "cls": "g7",
+   "alt": "Flor roja junto a una cápsula todavía verde.",
+   "pie": "Flor roja junto a una cápsula todavía verde.",
+   "cred": "Donaviamoris · CC BY-SA 4.0"
+  },
+  {
+   "img": "adormidera-g3.jpg",
+   "cls": "g7",
+   "alt": "Un capullo cerrado, inclinado sobre su tallo.",
+   "pie": "Un capullo cerrado, inclinado sobre su tallo.",
+   "cred": "SAplants · CC BY-SA 4.0"
+  },
+  {
+   "img": "adormidera-g4.jpg",
+   "cls": "g5",
+   "alt": "Plantas en flor en un huerto.",
+   "pie": "Plantas en flor en un huerto.",
+   "cred": "peganum · CC BY-SA 2.0"
+  }
+ ],
  "revisado": "25 de noviembre de 2026",
  "anterior": [
   "Acónito",
   "aconito"
  ],
  "siguiente": [
-  "Ajenjo",
-  "ajenjo"
+  "Agara",
+  "agara"
  ]
 }

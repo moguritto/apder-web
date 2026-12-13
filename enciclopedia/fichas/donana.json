@@ -69,7 +69,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "donana-lamina.jpg",
+   "alt": "Lámina antigua: George Engelmann, Cactaceae of the Boundary, lámina 14. Washington, 1859.",
+   "titulo": "Mammillaria macromeris",
+   "pie": "George Engelmann, <em>Cactaceae of the Boundary</em>, lámina 14. Washington, 1859.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -142,7 +148,12 @@
    "Preferir plantas de vivero con origen claro.",
    "No presentarla como sustituto del peyote ni como planta sagrada sin pruebas."
   ],
-  "foto": null,
+  "foto": {
+   "img": "donana-territorio.jpg",
+   "alt": "Desierto chihuahuense al pie de los montes Doña Ana, en Nuevo México.",
+   "pie": "Desierto chihuahuense al pie de los montes Doña Ana, en Nuevo México.",
+   "cred": "Patrick Alexander · CC0"
+  },
   "mapa": {
    "img": "mapa-donana.svg",
    "alt": "Mapa del norte de México y el sur de Estados Unidos con el área de la donana en el desierto chihuahuense.",
@@ -302,7 +313,36 @@
   "Wikipedia. «Macromerine» (cita a Brown, Hodgkins y Reinecke, J Org Chem. 1972;37(5):773-775). en.wikipedia.org/wiki/Macromerine."
  ],
  "tipo_txt": "Cactus",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "donana-g1.jpg",
+   "cls": "g5",
+   "alt": "La flor, de un magenta intenso.",
+   "pie": "La flor, de un magenta intenso.",
+   "cred": "Patrick Alexander · CC0"
+  },
+  {
+   "img": "donana-g2.jpg",
+   "cls": "g7",
+   "alt": "En flor sobre el suelo agrietado del desierto.",
+   "pie": "En flor sobre el suelo agrietado del desierto.",
+   "cred": "Ulises Pinedo · CC BY 4.0"
+  },
+  {
+   "img": "donana-g3.jpg",
+   "cls": "g7",
+   "alt": "Un montículo de tubérculos largos.",
+   "pie": "Un montículo de tubérculos largos.",
+   "cred": "Amante Darmanin · CC BY 2.0"
+  },
+  {
+   "img": "donana-g4.jpg",
+   "cls": "g5",
+   "alt": "Su paisaje: matorral del desierto chihuahuense.",
+   "pie": "Su paisaje: matorral del desierto chihuahuense.",
+   "cred": "Patrick Alexander · CC0"
+  }
+ ],
  "revisado": "13 de diciembre de 2026",
  "anterior": [
   "DMT",
@@ -311,5 +351,11 @@
  "siguiente": [
   "Efedra",
   "efedra"
- ]
+ ],
+ "portada": {
+  "img": "donana-hero.jpg",
+  "alt": "Fotografía: Donana (Coryphantha macromeris) entre piedras del desierto.",
+  "pie": "Donana (<em>Coryphantha macromeris</em>) entre piedras del desierto.",
+  "cred": "Susan Barnum · CC BY-SA 4.0"
+ }
 }

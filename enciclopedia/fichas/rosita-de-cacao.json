@@ -1,0 +1,332 @@
+{
+ "slug": "rosita-de-cacao",
+ "tipo": "planta",
+ "migas": "Planta · Malváceas · Sureste de México y Centroamérica",
+ "nombre": "Rosita de cacao",
+ "cientifico": "Quararibea funebris",
+ "autoridad": "(La Llave) Vischer",
+ "descripcion": "Rosita de cacao (Quararibea funebris): la flor que perfuma el tejate zapoteco y el pozonque. Su historia, su química y lo que se sabe de su efecto.",
+ "entrada": "Es la flor blanca y perfumada que da aroma y espuma al tejate de Oaxaca. Los mexicas ya la mezclaban con su cacao, y nadie ha demostrado que embriague.[2][3]",
+ "otros": "cacahuaxóchitl · flor de cacao · madre de cacao · molinillo · flor de tejate · yieb-die · huyu",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Árbol tropical de flores aromáticas"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Selvas del sureste de México y Centroamérica"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Flores secas y tostadas; ramitas como molinillo"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Alcaloides pirrólicos: funebrina y funebradiol"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Zapotecos de los Valles Centrales y tejateras de Oaxaca"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Un árbol alto con flores que no pierden el olor",
+  "parrafos": [
+   "Es un árbol siempre verde que en la selva puede pasar de 25 metros. Sus flores son blancas, de unos cuatro centímetros, y muy olorosas.[3]",
+   "Al secarse, la flor no pierde el perfume. Schultes contaba que lo conservaban pliegos de herbario de más de un siglo.[1]",
+   "Pertenece a las malváceas, la familia de la ceiba y del propio cacao. Sus flores son mucilaginosas y espesan las bebidas, y con sus ramitas se baten.[1]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Malvaceae (antes Bombacaceae)"
+   ],
+   [
+    "Forma de vida",
+    "Árbol siempre verde"
+   ],
+   [
+    "Flor",
+    "Blanca y muy perfumada"
+   ],
+   [
+    "Hábitat",
+    "Selva alta y huertos"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Sin rosita no hay tejate",
+  "parrafos": [
+   "El tejate es una bebida zapoteca de los Valles Centrales de Oaxaca. Lleva maíz nixtamalizado con ceniza, cacao, hueso de mamey y rosita de cacao, tostados y molidos en metate. Se vierte desde lo alto para levantar espuma, que guarda el olor de la flor.[2]",
+   "Las tejateras lo venden en jícaras en mercados y fiestas, y se sirve en bautizos, quinceañeras, Semana Santa y como pago del trabajo en el campo. Las vendedoras lo dicen claro: sin rosita, no es tejate.[2][3]",
+   "La flor también perfuma el chocolate y el pozonque, una bebida fría de maíz y cacao que en Izúcar se toma en bodas y fiestas. Allí se celebraban funerales bajo un gran árbol de esta especie, y de ahí su apellido, <em>funebris</em>.[1][3]",
+   "La costumbre es antigua. Las vasijas mayas pintan sus flores,[7] y los mexicas la llamaban cacahuaxóchitl, «flor del cacao».[1]"
+  ],
+  "cronologia": [
+   [
+    "Siglo XVI",
+    "Sahagún describe el árbol, lo dibuja y compara sus flores con el jazmín.[1][3]"
+   ],
+   [
+    "1825",
+    "La Llave y Lexarza la describen como <em>Lexarza funebris</em>.[1]"
+   ],
+   [
+    "1957",
+    "Schultes estudia el género en México y el uso de sus flores para aromatizar el chocolate.[6]"
+   ],
+   [
+    "1980",
+    "Wasson propone que era el poyomatli que acompañaba a los hongos en el chocolate frío de los nobles.[3]"
+   ],
+   [
+    "1983",
+    "Raffauf y Zennie aíslan la funebrina, el primer alcaloide conocido en su antigua familia.[3]"
+   ],
+   [
+    "1990",
+    "Zennie y Cassady describen otro alcaloide de la flor, el funebradiol.[4]"
+   ],
+   [
+    "2022",
+    "Se documenta cómo el tejate viaja con los migrantes oaxaqueños hasta Los Ángeles.[2]"
+   ]
+  ],
+  "nombres": [
+   [
+    "cacahuaxóchitl",
+    "náhuatl"
+   ],
+   [
+    "rosita de cacao, rosital",
+    "castellano de Oaxaca"
+   ],
+   [
+    "madre de cacao, molinillo",
+    "castellano de México"
+   ],
+   [
+    "yieb-die",
+    "zapoteco"
+   ],
+   [
+    "ghilo (el tejate)",
+    "zapoteco"
+   ],
+   [
+    "huyu",
+    "maya"
+   ],
+   [
+    "funeral tree, swizzle stick tree",
+    "inglés"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "De la selva al huerto de casa",
+  "parrafos": [
+   "Crece silvestre en las selvas siempre verdes de Veracruz, Tabasco, Campeche, Chiapas, el norte de Puebla y la Chinantla, y sigue por Belice, Guatemala, Honduras, El Salvador, Nicaragua y Costa Rica.[1][3]",
+   "En los Valles Centrales de Oaxaca no es silvestre: se cultiva en los solares, sobre todo en San Andrés Huayápam. Muchas familias tienen su árbol y venden las flores secas a las tejateras.[2][3]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Comprar la flor a las familias que cuidan sus árboles en Huayápam y los Valles.",
+   "Apoyar a las tejateras, que sostienen la bebida con muchas horas de trabajo.",
+   "Contar el tejate como cultura viva, no como un producto exótico."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-rosita-de-cacao.svg",
+   "alt": "Mapa del sureste de México y Centroamérica: en color oscuro, el área donde crece la rosita de cacao; con puntos, San Andrés Huayápam e Izúcar.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la rosita de cacao"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Una química poco conocida",
+  "parrafos": [
+   "Sus flores contienen lactonas y unos alcaloides pirrólicos poco comunes. La funebrina fue el primer alcaloide descrito en su antigua familia, las bombacáceas, y a esas lactonas se les atribuyó una posible actividad antifebril.[3][4]",
+   "También llevan glucosa, fructosa y sacarosa, que pueden explicar su uso como endulzante.[3]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Funebrina",
+    "clase": "Alcaloide pirrólico",
+    "img": null,
+    "texto": "El primer alcaloide aislado de la flor. No se conoce su efecto en personas.[3]"
+   },
+   {
+    "nombre": "Funebradiol",
+    "clase": "Lactona alcaloidea pirrólica",
+    "img": null,
+    "texto": "Descrito en 1990 a partir de las flores; su estructura se resolvió en el laboratorio.[4]"
+   },
+   {
+    "nombre": "Teobromina",
+    "clase": "Metilxantina",
+    "img": "cacao.svg",
+    "texto": "No está en la flor: llega con el cacao del tejate. Sirve para reconocer restos de cacao en vasijas antiguas.[2]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Un perfume, no una visión",
+  "parrafos": [
+   "No hay datos fiables de un efecto psicoactivo. Erowid lo da por desconocido.[5] La idea de que era una flor embriagante viene de Wasson y de lecturas de la poesía náhuatl, y no está demostrada.[3]",
+   "Lo que sí recogen las fuentes es su uso como medicina: el fruto contra la fiebre y la flor para males del ánimo y para regular la menstruación.[3]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Lo publicado es química de laboratorio: la estructura de sus alcaloides y lactonas.[3][4] También se ha analizado la composición nutritiva del tejate.[2]",
+   "No se han hecho estudios en personas sobre sus efectos."
+  ],
+  "alcance": "Química de la flor y del tejate. Ningún estudio de sus efectos."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Se sabe poco de sus alcaloides. Como alimento tiene siglos de uso; como «planta psicoactiva», ninguna base.[3][5]"
+   ],
+   [
+    "La bebida",
+    "El tejate es un alimento de maíz, cacao y hueso de mamey. Lo que aporta de estimulante viene del cacao.[2]"
+   ],
+   [
+    "Embarazo",
+    "Por su uso tradicional sobre la menstruación, mejor evitar la flor sola en el embarazo.[3]"
+   ],
+   [
+    "Cuidado con el mito",
+    "Venderla como «el enteógeno de los aztecas» exagera una hipótesis sin pruebas.[3]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "The True History of Chocolate",
+   "autor": "Sophie D. Coe; Michael D. Coe · 1996",
+   "img": null,
+   "url": "biblioteca/the-true-history-of-chocolate/"
+  },
+  {
+   "titulo": "Chocolate in Mesoamerica",
+   "autor": "Cameron L. McNeil (ed.) · 2006",
+   "img": null,
+   "url": "biblioteca/chocolate-in-mesoamerica/"
+  },
+  {
+   "titulo": "The Cacahuatl Eater",
+   "autor": "Jonathan Ott · 1985",
+   "img": null,
+   "url": "biblioteca/the-cacahuatl-eater/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Cacao",
+   "Theobroma cacao",
+   "Su compañero en el tejate y de la misma familia.",
+   "enciclopedia/cacao/"
+  ],
+  [
+   "hongo",
+   "Hongos psilocibios",
+   "Psilocybe spp.",
+   "Wasson los imaginó juntos en el chocolate de los nobles.",
+   "sustancias/psilocibina/"
+  ],
+  [
+   "preparado",
+   "Chicha",
+   "Bebida de maíz",
+   "Otra bebida de maíz con siglos de historia.",
+   "enciclopedia/chicha/"
+  ],
+  [
+   "preparado",
+   "Balché",
+   "Bebida maya",
+   "La bebida ceremonial de los mayas.",
+   "enciclopedia/balche/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Quararibea funebris</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Quararibea_funebris",
+  "Soleri D, Castillo Cisneros MC, Aragón Cuevas F, Cleveland DA. Tejate through time and space: a traditional Mesoamerican maize and cacao beverage moves from Oaxaca to Oaxacalifornia. Arqueología Mexicana. 2022;173:42-49. cleveland.faculty.es.ucsb.edu/CV/2022_Soleri_et_al_Tejate_through_space_and_time.pdf",
+  "Cervantes Servín LM. Estudio etnobotánico, histórico, de manejo y explotación de «rosita de cacao» <em>Quararibea funebris</em> en los Valles Centrales de Oaxaca. Tesis de maestría, UNAM. 1999. tesiunamdocumentos.dgb.unam.mx/pd1999/273458/273458.pdf",
+  "Zennie TM, Cassady JM. Funebradiol, a new pyrrole lactone alkaloid from <em>Quararibea funebris</em> flowers. Journal of Natural Products. 1990;53(6):1611-1614. doi.org/10.1021/np50072a040",
+  "Erowid. Cacahuaxochitl. Erowid Plants Vault. 2026. cache.erowid.org/plants/cacahuaxochitl",
+  "Schultes RE. The genus <em>Quararibea</em> in Mexico and the use of its flowers as a spice for chocolate. 1957, citado en Wikipedia. en.wikipedia.org/wiki/Quararibea_funebris",
+  "Zidar C, Elisens W. Sacred giants: depiction of Bombacoideae on Maya ceramics. 2009, citado en Wikipedia. en.wikipedia.org/wiki/Quararibea_funebris"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Rosa lisérgica",
+  "rosa-lisergica"
+ ],
+ "siguiente": [
+  "Ruda siria",
+  "ruda-siria"
+ ]
+}

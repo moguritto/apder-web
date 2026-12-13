@@ -68,7 +68,12 @@
     "Otoño y comienzo del invierno"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "azurescens-planta.jpg",
+   "alt": "Dos ejemplares, uno de ellos tumbado, entre la hojarasca.",
+   "pie": "Dos ejemplares, uno de ellos tumbado, entre la hojarasca.",
+   "cred": "user zaca at Mushroom Observer, a source for mycologic · CC BY-SA 3.0"
+  },
   "lamina": null,
   "aviso": "<b>Esto no es una clave de identificación.</b> Los hongos pardos de madera se parecen entre sí y algunos son mortales. Ante la duda, no se come ninguno."
  },
@@ -291,7 +296,22 @@
   "Windsor C, Kreynes AE, Chilton JS, et al. Development of <em>Psilocybe</em> mushroom species reference material: cultivation parameters and chemical profiles. J AOAC Int. 2025;109(1):37-50."
  ],
  "tipo_txt": "Hongo",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "azurescens-g1.jpg",
+   "cls": "g5",
+   "alt": "Un ejemplar entre ramitas y hojarasca.",
+   "pie": "Un ejemplar entre ramitas y hojarasca.",
+   "cred": "user zaca at Mushroom Observer, a source for mycologic · CC BY-SA 3.0"
+  },
+  {
+   "img": "azurescens-g2.jpg",
+   "cls": "g7",
+   "alt": "El sombrero, visto desde arriba.",
+   "pie": "El sombrero, visto desde arriba.",
+   "cred": "user zaca at Mushroom Observer, a source for mycologic · CC BY-SA 3.0"
+  }
+ ],
  "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Ayahuasca",
@@ -300,5 +320,11 @@
  "siguiente": [
   "Balché",
   "balche"
- ]
+ ],
+ "portada": {
+  "img": "azurescens-hero.jpg",
+  "alt": "Fotografía: Un grupo de azurescens (Psilocybe azurescens) entre agujas secas.",
+  "pie": "Un grupo de azurescens (<em>Psilocybe azurescens</em>) entre agujas secas.",
+  "cred": "user Caleb Brown · CC BY-SA 3.0"
+ }
 }

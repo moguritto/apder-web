@@ -74,7 +74,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "ajenjo-lamina.jpg",
+   "alt": "Lámina antigua: Köhler's Medizinal-Pflanzen. Gera, siglo XIX.",
+   "titulo": "Artemisia absinthium",
+   "pie": "<em>Köhler's Medizinal-Pflanzen</em>. Gera, siglo XIX.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -144,7 +150,12 @@
    "No confiar en las «esencias de absenta» de internet de contenido incierto.",
    "Respetar la tradición europea de usarlo con cuidado y en poca cantidad."
   ],
-  "foto": null,
+  "foto": {
+   "img": "ajenjo-territorio.jpg",
+   "alt": "Ajenjo silvestre a orillas del Kraichbach, en Hockenheim (Alemania).",
+   "pie": "Ajenjo silvestre a orillas del Kraichbach, en Hockenheim (Alemania).",
+   "cred": "AnRo0002 · CC0"
+  },
   "mapa": {
    "img": "mapa-ajenjo.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre Europa y Asia occidental.",
@@ -278,11 +289,40 @@
   "Evergreen State College. Thujone. sites.evergreen.edu/plantchemeco/?p=521."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "ajenjo-g1.jpg",
+   "cls": "g5",
+   "alt": "Racimos de cabezuelas florales contra el cielo.",
+   "pie": "Racimos de cabezuelas florales contra el cielo.",
+   "cred": "Tournasol7 · CC BY 4.0"
+  },
+  {
+   "img": "ajenjo-g2.jpg",
+   "cls": "g7",
+   "alt": "Hojas muy divididas, de un verde plateado.",
+   "pie": "Hojas muy divididas, de un verde plateado.",
+   "cred": "Agnieszka Kwiecień, Nova · CC BY-SA 4.0"
+  },
+  {
+   "img": "ajenjo-g3.jpg",
+   "cls": "g7",
+   "alt": "Planta joven en primavera, en un jardín botánico.",
+   "pie": "Planta joven en primavera, en un jardín botánico.",
+   "cred": "Agnieszka Kwiecień, Nova · CC BY-SA 4.0"
+  },
+  {
+   "img": "ajenjo-g4.jpg",
+   "cls": "g5",
+   "alt": "Una mata entera de ajenjo, en Letonia.",
+   "pie": "Una mata entera de ajenjo, en Letonia.",
+   "cred": "AfroBrazilian · CC BY-SA 3.0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Adormidera",
-  "adormidera"
+  "Agara",
+  "agara"
  ],
  "siguiente": [
   "Amanita pantera",

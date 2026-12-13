@@ -1,0 +1,311 @@
+{
+ "slug": "lobelia",
+ "tipo": "planta",
+ "migas": "Planta · Campanuláceas · Este de Norteamérica",
+ "nombre": "Lobelia",
+ "cientifico": "Lobelia inflata",
+ "autoridad": "L.",
+ "descripcion": "Lobelia o tabaco indio (Lobelia inflata): la hierba vomitiva de la medicina de Thomson. Botánica, historia, lobelina, ensayos y riesgos.",
+ "entrada": "Es una hierba pequeña de flores violeta del este de Norteamérica. Se fumó como tabaco, se usó para el asma y fue el gran vomitivo de la medicina popular de Samuel Thomson. Su alcaloide, la lobelina, es potente.[1][2][4]",
+ "otros": "tabaco indio · Indian tobacco · puke weed · gagroot · asthma weed · emetic weed",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hierba medicinal vomitiva, tóxica en exceso"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Praderas y bordes de bosque del este de Norteamérica"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Hojas, flores y semillas; la raíz es tóxica"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Lobelina y otros alcaloides piperidínicos"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Cheroquis, iroqueses y penobscot; herbolarios thomsonianos"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Flores violeta y cápsulas de papel",
+  "parrafos": [
+   "Es una hierba anual o bienal de tallos vellosos, de quince centímetros a un metro de alto. Sus hojas son ovaladas, dentadas y alternas.[1]",
+   "De mediados del verano al otoño da flores violeta, teñidas de amarillo por dentro. Después forma cápsulas pequeñas, pardas y como de papel, llenas de semillas diminutas: ahí se concentra la lobelina.[1]",
+   "Pertenece a las campanuláceas, la familia de las campanillas, y no tiene parentesco con el tabaco verdadero.[1]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Campanulaceae"
+   ],
+   [
+    "Forma de vida",
+    "Hierba anual o bienal"
+   ],
+   [
+    "Flor",
+    "Violeta, del verano al otoño"
+   ],
+   [
+    "Fruto",
+    "Cápsula parda y fina"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "El vomitivo de Thomson",
+  "parrafos": [
+   "Los cheroquis, iroqueses y penobscot la usaban para el pecho y los músculos, como purgante y en ceremonias. Mascaban y fumaban las hojas, y los cheroquis quemaban la planta para espantar a los mosquitos.[1] Lloyd matizaba que las pruebas de un saber indígena amplio sobre esta especie son escasas.[2]",
+   "Su gran fama llegó con Samuel Thomson, un herbolario estadounidense que la convirtió en el centro de su sistema de medicina popular: hacer vomitar y sudar para limpiar el cuerpo. Sus seguidores, y después los médicos eclécticos, la usaron para el asma, la ansiedad, la epilepsia, el insomnio y los espasmos.[2][4]",
+   "A Thomson lo acusaron ante un tribunal de haber matado a un paciente con lobelia. De ahí, según algunos, viene su fama de veneno, que en parte es exagerada.[4]"
+  ],
+  "cronologia": [
+   [
+    "1770",
+    "Ya es un remedio doméstico en Nueva Inglaterra para las anginas.[2]"
+   ],
+   [
+    "1785",
+    "Manasseh Cutler la describe como «hierba emética», el primer texto impreso sobre su efecto.[2][7]"
+   ],
+   [
+    "1807",
+    "Thomson empieza a darla en tintura contra el asma.[2]"
+   ],
+   [
+    "1810",
+    "Nace en una publicación la idea de que la lobelia mata con facilidad; la exageración llega hasta hoy.[4]"
+   ],
+   [
+    "2010",
+    "Un ensayo multicéntrico de lobelina para dejar de fumar no muestra beneficio.[6]"
+   ],
+   [
+    "2012",
+    "Una revisión Cochrane concluye que no hay pruebas de que ayude a dejar el tabaco.[5]"
+   ],
+   [
+    "2018",
+    "Un estudio pequeño en adultos con TDAH ve una leve mejora de la memoria de trabajo.[3][4]"
+   ]
+  ],
+  "nombres": [
+   [
+    "tabaco indio, lobelia",
+    "castellano"
+   ],
+   [
+    "Indian tobacco",
+    "inglés"
+   ],
+   [
+    "puke weed, gagroot",
+    "inglés popular"
+   ],
+   [
+    "asthma weed",
+    "inglés"
+   ],
+   [
+    "emetic weed",
+    "inglés del siglo XVIII"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del Atlántico a Kansas",
+  "parrafos": [
+   "Es nativa del este de Norteamérica: desde Nueva Escocia y el sureste de Ontario hasta Alabama, y hacia el oeste hasta Kansas.[1]",
+   "Crece en campos abiertos, bordes de bosque y terrenos removidos. Al ser anual o bienal, depende de que caigan sus semillas cada año.[1]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Recoger solo la parte aérea y dejar plantas que den semilla.",
+   "No arrancar la raíz, que además es la parte más tóxica.",
+   "Recordar que fue medicina de pueblos del este antes de ser producto de herbolario."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-lobelia.svg",
+   "alt": "Mapa del este de Norteamérica: en color oscuro, el área de la lobelia, de Nueva Escocia y Ontario a Alabama y Kansas.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la lobelia"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Un alcaloide que recuerda a la nicotina",
+  "parrafos": [
+   "La lobelina es un alcaloide piperidínico que se une a los receptores nicotínicos, como la nicotina, pero no actúa igual: en el laboratorio frena la liberación de dopamina que provoca la nicotina.[3][4]",
+   "A dosis bajas estimula el sistema nervioso y abre los bronquios; a dosis altas lo deprime, y también la respiración. La planta lleva además otros alcaloides, flavonoides y cumarinas.[1][3]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Lobelina",
+    "clase": "Alcaloide piperidínico",
+    "img": "lobelina.svg",
+    "texto": "Se une a los receptores nicotínicos y modula la dopamina. Por eso se estudió para el tabaquismo y las adicciones.[3][4]"
+   },
+   {
+    "nombre": "Norlobelanina",
+    "clase": "Alcaloide piperidínico",
+    "img": null,
+    "texto": "Otro de los alcaloides de la planta, mucho menos estudiado.[1]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Náusea antes que viaje",
+  "parrafos": [
+   "Lo primero que provoca es náusea y vómito: por eso Thomson la usaba. También mareo e irritación de garganta.[3][4] Fumada, se usó como sustituto del tabaco.[2][4]",
+   "No hay datos fiables de un efecto visionario ni de cuándo empieza o cuánto dura su efecto."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 4,
+  "parrafos": [
+   "La lobelina se probó para dejar de fumar en ensayos clínicos, incluido uno multicéntrico de fase 3, y no funcionó. Una revisión Cochrane llegó a la misma conclusión.[5][6]",
+   "En animales se ha estudiado para las adicciones a estimulantes, y un estudio pequeño en adultos con TDAH vio una mejora leve de la memoria, pero no de la atención.[3][4]"
+  ],
+  "alcance": "Ensayos negativos en tabaquismo; lo demás, laboratorio y estudios pequeños."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "En exceso causa sudor, vómitos, temblores, taquicardia, confusión, convulsiones y depresión de la respiración. La raíz es especialmente tóxica.[1][3]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Tabaco, parches o cigarrillos con nicotina: sus efectos pueden sumarse.[3][4]"
+   ],
+   [
+    "Embarazo",
+    "No se ha establecido su seguridad en el embarazo, la lactancia, la infancia ni en enfermedad del hígado o del riñón.[4]"
+   ],
+   [
+    "Para dejar de fumar",
+    "Los ensayos no muestran que sirva para dejar el tabaco.[5][6]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  },
+  {
+   "titulo": "The Garden of Eden",
+   "autor": "Snu Voogelbreinder · 2009",
+   "img": null,
+   "url": "biblioteca/the-garden-of-eden/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Tabaco",
+   "Nicotiana tabacum",
+   "La planta a la que sustituía en la pipa.",
+   "enciclopedia/tabaco/"
+  ],
+  [
+   "planta",
+   "Mapacho",
+   "Nicotiana rustica",
+   "El tabaco fuerte de los pueblos americanos.",
+   "enciclopedia/mapacho/"
+  ],
+  [
+   "planta",
+   "Pituri",
+   "Duboisia hopwoodii",
+   "Otra planta de alcaloides parecidos a la nicotina.",
+   "enciclopedia/pituri/"
+  ],
+  [
+   "planta",
+   "Cardo santo",
+   "Argemone mexicana",
+   "Otra medicina norteamericana de doble filo.",
+   "enciclopedia/cardo-santo/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Lobelia inflata</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Lobelia_inflata",
+  "Lloyd JU. History of the vegetable drugs of the U.S.P.: Lobelia. 1911. Henriette's Herbal Homepage. henriettes-herb.com/eclectic/lloyd-hist/lobelia.html",
+  "Memorial Sloan Kettering Cancer Center. Lobelia. About Herbs. 2025. mskcc.org/cancer-care/integrative-medicine/herbs/lobelia",
+  "EBSCO CAM Review Board. Lobelia's therapeutic uses. EBSCO Research Starters. 2024. ebsco.com/research-starters/health-and-medicine/lobelias-therapeutic-uses",
+  "Stead LF, Hughes JR. Revisión Cochrane sobre la lobelina para dejar de fumar. 2012, citado en Memorial Sloan Kettering. mskcc.org/cancer-care/integrative-medicine/herbs/lobelia",
+  "Glover ED et al. Ensayo multicéntrico de fase 3 con lobelina. American Journal of Health Behavior. 2010, citado en Memorial Sloan Kettering. mskcc.org/cancer-care/integrative-medicine/herbs/lobelia",
+  "Cutler M. Account of indigenous vegetables. 1785, citado en Lloyd 1911. henriettes-herb.com/eclectic/lloyd-hist/lobelia.html"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Lirio acuático maya",
+  "lirio-acuatico-maya"
+ ],
+ "siguiente": [
+  "Loto azul",
+  "loto-azul"
+ ]
+}

@@ -76,7 +76,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "amanita-pantera-lamina.jpg",
+   "alt": "Lámina antigua: Jacob Christian Schäffer, Fungorum qui in Bavaria et Palatinatu… icones, lámina 90. Ratisbona, 1762-1774.",
+   "titulo": "Agaricus maculatus",
+   "pie": "Jacob Christian Schäffer, <em>Fungorum qui in Bavaria et Palatinatu… icones</em>, lámina 90. Ratisbona, 1762-1774.",
+   "cred": "Dominio público"
+  },
   "aviso": "Esta ficha no es una guía de identificación: varias amanitas son tóxicas y se confunden entre sí."
  },
  "tradicion": {
@@ -116,7 +122,12 @@
    "Conocer el riesgo de confusión con hongos comestibles.",
    "No recolectar en espacios protegidos."
   ],
-  "foto": null,
+  "foto": {
+   "img": "amanita-pantera-territorio.jpg",
+   "alt": "Varios ejemplares en el sotobosque.",
+   "pie": "Varios ejemplares en el sotobosque.",
+   "cred": "Tomasz Sobczak · CC BY-SA 4.0"
+  },
   "mapa": {
    "img": "mapa-amanita-pantera.svg",
    "alt": "Mapa con Eurasia templada sombreada.",
@@ -230,7 +241,36 @@
   "Catalfomo, P. y Eugster, C. H. <em>Bulletin on Narcotics</em>. unodc.org/unodc/en/data-and-analysis/bulletin/bulletin_1970-01-01_4_page005.html."
  ],
  "tipo_txt": "Hongo",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "amanita-pantera-g1.jpg",
+   "cls": "g5",
+   "alt": "Un ejemplar joven, todavía cerrado, con el sombrero moteado.",
+   "pie": "Un ejemplar joven, todavía cerrado, con el sombrero moteado.",
+   "cred": "Björn S · CC BY-SA 2.0"
+  },
+  {
+   "img": "amanita-pantera-g2.jpg",
+   "cls": "g7",
+   "alt": "Un ejemplar adulto entre la hierba, en Eslovenia.",
+   "pie": "Un ejemplar adulto entre la hierba, en Eslovenia.",
+   "cred": "Matej Frančeškin · CC BY 4.0"
+  },
+  {
+   "img": "amanita-pantera-g3.jpg",
+   "cls": "g7",
+   "alt": "Un grupo de sombreros abiertos sobre la hierba.",
+   "pie": "Un grupo de sombreros abiertos sobre la hierba.",
+   "cred": "Σ64 · CC BY 3.0"
+  },
+  {
+   "img": "amanita-pantera-g4.jpg",
+   "cls": "g5",
+   "alt": "Entre el musgo y la hojarasca, en el Aveyron (Francia).",
+   "pie": "Entre el musgo y la hojarasca, en el Aveyron (Francia).",
+   "cred": "Krzysztof Golik · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
   "Ajenjo",

@@ -324,3 +324,6 @@
 .enc .f-tecnica dd{margin:2px 0 0;font-weight:700;font-size:.95rem;line-height:1.3}
 /* Apertura sin foto: el mapa del territorio */
 .enc .f-ap-mapa img{aspect-ratio:auto;object-fit:contain;background:#fbf7ee;border:1px solid rgba(255,255,255,.12)}
+/* Tarjeta de molécula sin dibujo: un hueco del mismo alto, con el icono, para que las tarjetas casen */
+.enc .f-mol-sin{display:grid;place-items:center;height:120px}
+.enc .f-mol-ico{width:46px;height:46px;fill:none;stroke:var(--linea);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}

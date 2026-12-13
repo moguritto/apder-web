@@ -1,49 +1,43 @@
 {
  "slug": "lsd",
  "tipo": "molecula",
- "migas": "Molécula · Psicoactivo",
+ "migas": "Molécula · Ergolinas · Laboratorio, a partir del cornezuelo",
  "nombre": "LSD",
  "cientifico": "dietilamida del ácido lisérgico",
  "autoridad": "",
- "descripcion": "LSD: derivado semisintético del cornezuelo creado por Hofmann en 1938; potente psicodélico agonista 5-HT2A, de nuevo en investigación clínica.",
- "entrada": "El LSD es una dietilamida del ácido lisérgico sintetizada en 1938 por Albert Hofmann a partir de alcaloides del cornezuelo. Su efecto psicoactivo se descubrió en 1943. Es un potente psicodélico que actúa sobre receptores serotoninérgicos, y se investigó en psicoterapia en los años cincuenta y sesenta; hoy vuelve a estudiarse.[1][2][4]",
- "otros": "LSD-25 · ácido · Delysid (nombre comercial histórico de Sandoz)",
- "portada": {
-  "img": "lsd-hero.jpg",
-  "alt": "Dibujo de la estructura química de LSD.",
-  "pie": "Estructura química de LSD (dietilamida del ácido lisérgico).",
-  "cred": "Dibujo de APDER"
- },
+ "descripcion": "LSD: el psicodélico que Albert Hofmann sacó del cornezuelo en 1938. Qué es, su historia, cómo actúa, qué se ha estudiado y sus riesgos.",
+ "entrada": "Es uno de los psicodélicos más potentes que se conocen. Albert Hofmann lo preparó en Basilea en 1938 a partir del cornezuelo del centeno, y en 1943 descubrió su efecto. Dura de ocho a doce horas.[1][3]",
+ "otros": "LSD-25 · dietilamida del ácido lisérgico · Lysergsäurediethylamid · Delysid · ácido · tripi",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Psicodélico semisintético"
+   "Psicodélico clásico semisintético, de la familia de las ergolinas"
   ],
   [
    "territorio",
    "Territorio",
-   "Basilea, Suiza"
+   "Nacido en Basilea; hoy, en todo el mundo"
   ],
   [
    "parte",
-   "Fuente",
-   "Síntesis a partir de alcaloides del cornezuelo"
+   "Parte usada",
+   "Síntesis a partir del ácido lisérgico del cornezuelo"
   ],
   [
    "activos",
-   "Mecanismo",
-   "Agonista de receptores 5-HT2A, 5-HT1A y otros"
+   "Principios activos",
+   "LSD; activa el receptor 5-HT2A"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Muchas horas"
+   "30–90 min · 8–12 horas"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Hofmann, Sandoz y la investigación psicodélica"
+   "Hofmann, la psiquiatría de los cincuenta y la clínica actual"
   ]
  ],
  "guia": {
@@ -53,81 +47,120 @@
  },
  "planta": {
   "id": "la-planta",
-  "etq": "La sustancia",
-  "titulo": "Un derivado del cornezuelo",
+  "etq": "Botánica",
+  "titulo": "Un hongo del centeno y un químico paciente",
   "parrafos": [
-   "Se sintetizó en 1938 en los laboratorios Sandoz, de Basilea, como el vigésimo quinto compuesto de una serie de Hofmann, que buscaba sustancias con efecto sobre la circulación.[3][5]",
-   "Al principio no se vio ningún beneficio y no se investigó más durante cinco años.[7]",
-   "Pertenece a los alcaloides derivados del ergot o cornezuelo.[5]"
+   "El LSD no existe tal cual en la naturaleza. Se fabrica en el laboratorio a partir del ácido lisérgico, el núcleo común de los alcaloides del cornezuelo, un hongo que parasita el centeno y otros cereales.[2]",
+   "Es una ergolina: cuatro anillos fusionados, con un grupo dietilamida que le da el nombre. Es uno de los psicodélicos más potentes que se conocen, activo con millonésimas de gramo.[1]",
+   "Hofmann lo preparó en 1938 como el compuesto número 25 de una serie de derivados del ácido lisérgico. Buscaba un estimulante de la circulación y la respiración, y en los animales no vio nada que le llamara la atención.[1]"
   ],
   "rasgos": [
    [
-    "Clase",
-    "Lisergamida"
+    "Familia química",
+    "Ergolina (lisergamida)"
+   ],
+   [
+    "Fórmula",
+    "C₂₀H₂₅N₃O"
    ],
    [
     "Origen",
-    "Cornezuelo"
+    "Semisintético, del ácido lisérgico"
    ],
    [
-    "Síntesis",
-    "1938"
-   ],
-   [
-    "Descubrimiento",
-    "1943"
+    "Descubierta",
+    "1938; su efecto, en 1943"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha descriptiva: sin dosis ni síntesis."
+  "aviso": null
  },
  "tradicion": {
   "id": "memoria",
-  "etq": "Memoria e historia",
-  "titulo": "El día de la bicicleta",
+  "etq": "Memoria y tradición",
+  "titulo": "Del fuego de San Antonio al día de la bicicleta",
   "parrafos": [
-   "Hofmann sintetizó LSD-25 en 1938 y sus propiedades psicoactivas no se reconocieron hasta 1943, tras ingerir accidentalmente una pequeña cantidad.[2][5]",
-   "El 16 de abril de 1943 sufrió una ansiedad creciente de camino a casa en bicicleta, según el relato divulgado.[6]",
-   "En 1947 Sandoz lo llamó Delysid y empezó a distribuirlo como fármaco psiquiátrico experimental.[2]",
-   "En los años cincuenta y sesenta se estudió contra el alcoholismo, la ansiedad y el trauma, y se administró a más de 40 000 pacientes.[2][9]",
-   "La investigación se detuvo a principios de los setenta por presión política tras su uso masivo no controlado.[8]",
-   "Hofmann lo llamó «mi niño problema» en su libro de 1980.[5]"
+   "Mucho antes del LSD, el cornezuelo ya tenía historia. En la Europa medieval, el pan de centeno contaminado causaba epidemias de ergotismo, el «fuego de San Antonio», con gangrena y convulsiones, y desde el siglo XVI se usó para provocar las contracciones del parto.[2]",
+   "A principios de los años treinta, Jacobs y Craig, del Instituto Rockefeller, describieron el ácido lisérgico.[2] Sobre él trabajaba Albert Hofmann en los laboratorios Sandoz, en Basilea, cuando en 1938 preparó el LSD-25.[1]",
+   "El 16 de abril de 1943 notó efectos extraños tras absorber por accidente una pequeña cantidad. Tres días después lo tomó a propósito y volvió a casa en bicicleta en plena experiencia: el 19 de abril se recuerda hoy como el día de la bicicleta.[1]",
+   "Sandoz lo distribuyó a investigadores con el nombre de Delysid. Hacia 1963 se habían publicado más de mil artículos sobre unas cuarenta mil personas, pero desde 1970 la investigación quedó casi detenida durante décadas.[1]"
   ],
   "cronologia": [
    [
+    "Edad Media",
+    "Epidemias de ergotismo, el «fuego de San Antonio», por el centeno contaminado.[2]"
+   ],
+   [
+    "Años treinta",
+    "Jacobs y Craig describen el ácido lisérgico.[2]"
+   ],
+   [
     "1938",
-    "Síntesis"
+    "Hofmann sintetiza el LSD-25 en Sandoz, en Basilea.[1]"
    ],
    [
     "1943",
-    "Descubrimiento de sus efectos"
+    "El 19 de abril, Hofmann lo toma a propósito: el día de la bicicleta.[1]"
    ],
    [
     "1947",
-    "Sandoz lo distribuye como Delysid"
+    "Se publica el primer estudio clínico, de W. A. Stoll.[1]"
    ],
    [
-    "Años 1970",
-    "Se detiene la investigación"
+    "1970",
+    "La investigación queda casi detenida durante décadas.[1]"
+   ],
+   [
+    "2014",
+    "Un ensayo en Suiza retoma su estudio con personas enfermas.[10]"
    ]
   ],
-  "nombres": [],
+  "nombres": [
+   [
+    "LSD",
+    "castellano e inglés"
+   ],
+   [
+    "dietilamida del ácido lisérgico",
+    "castellano"
+   ],
+   [
+    "lysergic acid diethylamide",
+    "inglés"
+   ],
+   [
+    "Lysergsäurediethylamid",
+    "alemán, de donde sale la sigla"
+   ],
+   [
+    "LSD-25",
+    "nombre de laboratorio de Hofmann"
+   ],
+   [
+    "Delysid",
+    "nombre comercial de Sandoz"
+   ],
+   [
+    "ácido, tripi",
+    "castellano coloquial"
+   ]
+  ],
   "nota_nombres": "",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
-  "etq": "Contexto y cuidado",
-  "titulo": "Origen y contexto",
+  "etq": "Territorio y cuidado",
+  "titulo": "Una molécula nacida en Basilea",
   "parrafos": [
-   "Hofmann sintetizó LSD-25 en 1938 y sus propiedades psicoactivas no se reconocieron hasta 1943, tras ingerir accidentalmente una pequeña cantidad.[2][5]"
+   "El LSD no tiene territorio natural: nació en un laboratorio de Basilea a partir de un hongo de los cereales.[1][2] De allí salió hacia las clínicas de medio mundo, y a Suiza volvió en este siglo la investigación clínica.[4]"
   ],
   "uicn": null,
   "ayuda": [
-   "Informarse en fuentes fiables.",
-   "Distinguir investigación, experiencia y uso regulado.",
-   "Respetar los marcos legales y clínicos."
+   "Recordar que un cartón puede contener otra cosa: solo un análisis lo aclara.",
+   "Separar la historia del LSD de sus leyendas: los datos están en la investigación publicada.",
+   "Reservar el día entero y el siguiente: la experiencia es larga."
   ],
   "foto": null,
   "mapa": {
@@ -144,29 +177,65 @@
  },
  "quimica": {
   "id": "quimica",
-  "etq": "Química y mecanismo",
-  "titulo": "Serotonina, dopamina y adrenérgicos",
+  "etq": "Qué contiene",
+  "titulo": "Una tapa que se cierra sobre la llave",
   "parrafos": [
-   "Se une potentemente a receptores serotoninérgicos 5-HT1A, 5-HT2A y 5-HT2C, a dopaminérgicos D2 y a adrenérgicos alfa-2.[10]",
-   "Los receptores 5-HT2A median sobre todo sus efectos alucinógenos.[10][8]",
-   "En un estudio, aumentó la sensación de cercanía a los demás, apertura, confianza y sugestionabilidad, y elevó la entropía cerebral global.[8]"
+   "Su acción principal está en el receptor de serotonina 5-HT2A: la ketanserina, que lo bloquea, anula sus efectos en personas.[1] En 2017 se vio que, una vez unido, el receptor cierra una especie de tapa sobre la molécula y la retiene, lo que podría explicar su potencia y su duración.[5]",
+   "También actúa sobre receptores de dopamina.[4] Tomado por boca, alcanza su máximo en sangre hacia la hora y media y la mitad se elimina en pocas horas, aunque el efecto dura bastante más.[1][3]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "LSD",
+    "clase": "Ergolina",
+    "img": "lsd.svg",
+    "texto": "Activa el receptor 5-HT2A y también receptores de dopamina.[1][4]"
+   },
+   {
+    "nombre": "Ácido lisérgico",
+    "clase": "Ergolina",
+    "img": "acido-lisergico.svg",
+    "texto": "El núcleo común de los alcaloides del cornezuelo y el punto de partida del LSD.[2]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Lo que se describe",
+  "titulo": "Doce horas de mente encendida",
   "parrafos": [
-   "Aumentó los sentimientos de cercanía, apertura y confianza, mediados por el receptor 5-HT2A.[8]"
+   "Empieza entre los 30 y los 90 minutos, lo más intenso llega entre la segunda y la quinta hora, y todo dura de ocho a doce horas.[1][3] Cambian la percepción, el pensamiento y las emociones: colores intensos, patrones con los ojos cerrados y un pensar rápido, lleno de asociaciones.[4]",
+   "Muchas personas lo describen como más eléctrico y mental que las setas, aunque varía mucho. Por su duración, una experiencia difícil también puede hacerse larga, y el estado de partida y el lugar pesan tanto como la sustancia.[8]"
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 12,
+   "tramos": [
+    [
+     "a",
+     0.5,
+     2,
+     "Sube"
+    ],
+    [
+     "b",
+     2,
+     8,
+     "Efecto pleno"
+    ],
+    [
+     "c",
+     8,
+     12,
+     "Baja"
+    ]
+   ],
    "res": [
     [
-     "Duración",
-     "muchas horas, según las revisiones"
+     "Empieza",
+     "30–90 min"
+    ],
+    [
+     "Dura",
+     "8–12 h"
     ]
    ]
   }
@@ -177,11 +246,10 @@
   "titulo": "Qué se ha estudiado",
   "nivel": 4,
   "parrafos": [
-   "Hay trabajo reciente con LSD en Europa, y ensayos pequeños con psilocibina en depresión, ansiedad y adicciones.[1]",
-   "En personas con ansiedad por una enfermedad que amenaza la vida, la ansiedad bajó durante dos meses tras dos dosis de LSD.[8]",
-   "Se discute si los beneficios de la microdosificación proceden del LSD o del placebo.[2]"
+   "En los años cincuenta y sesenta se estudió en el alcoholismo, en psicoterapia y como modelo de psicosis. Un análisis de 2012 reunió seis ensayos de aquella época con 536 personas con alcoholismo y halló menos consumo en los meses siguientes.[7]",
+   "La investigación moderna empezó en Suiza: en 2014, un pequeño ensayo halló menos ansiedad en personas con enfermedades graves, y en 2023 otro con 42 participantes confirmó mejoras frente a placebo.[10][6] Los ensayos son aún pocos y pequeños, y casi todos los participantes saben si han tomado la sustancia."
   ],
-  "alcance": "Ensayos clínicos recientes de fase 2; ensayos controlados aún limitados."
+  "alcance": "Ensayos de fase 2 en ansiedad y un medicamento en desarrollo. Los estudios modernos son aún pocos y pequeños."
  },
  "cuidado": {
   "id": "cuidado",
@@ -189,59 +257,89 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Evidencia",
-    "Faltan ensayos controlados amplios; los resultados son prometedores pero preliminares.[1]"
+    "Lo más delicado",
+    "Antecedentes personales o familiares de psicosis o trastorno bipolar: la investigación con psicodélicos excluye a estas personas.[8]"
    ],
    [
-    "Contexto",
-    "La experiencia depende de preparación, acompañamiento e integración."
+    "Lo que no se mezcla",
+    "El litio, asociado a convulsiones,[9] y el tramadol. Los ISRS suelen atenuar el efecto: no se dejan sin hablarlo con el médico."
    ],
    [
-    "Microdosis",
-    "Se discute si el beneficio es farmacológico o placebo.[2]"
+    "El cuerpo",
+    "Sube algo el pulso, la tensión y la temperatura; en entornos controlados, de forma moderada.[1]"
+   ],
+   [
+    "La duración",
+    "Doce horas son muchas. No se conduce ni se trabaja ese día, y conviene dejar pasar una noche de sueño."
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "LSD – mein Sorgenkind",
+   "autor": "Albert Hofmann · 1979",
+   "img": "biblioteca/portadas/libro-316.jpg",
+   "url": "biblioteca/lsd-mein-sorgenkind/"
+  },
+  {
+   "titulo": "LSD Psychotherapy",
+   "autor": "Stanislav Grof · 1980",
+   "img": "biblioteca/portadas/libro-400.jpg",
+   "url": "biblioteca/lsd-psychotherapy/"
+  },
+  {
+   "titulo": "LSD — The Wonder Child",
+   "autor": "Thomas Hatsis · 2021",
+   "img": "biblioteca/portadas/libro-275.jpg",
+   "url": "biblioteca/lsd-the-wonder-child/"
+  }
+ ],
  "parientes": [
   [
-   "molecula",
-   "Psilocibina",
-   "Triptamina fúngica",
-   "Psicodélico clásico más estudiado.",
-   "enciclopedia/psilocibina/"
+   "hongo",
+   "Cornezuelo",
+   "Claviceps purpurea",
+   "El hongo del centeno del que sale su núcleo químico.",
+   "enciclopedia/cornezuelo/"
   ],
   [
    "molecula",
    "LSA",
    "Amida del ácido lisérgico",
-   "Pariente natural.",
+   "Su pariente natural, en semillas de enredaderas.",
    "enciclopedia/lsa/"
   ],
   [
-   "hongo",
-   "Cornezuelo",
-   "Claviceps purpurea",
-   "Su origen químico.",
-   "enciclopedia/cornezuelo/"
+   "planta",
+   "Ololiuqui",
+   "Ipomoea corymbosa",
+   "Semillas sagradas de México con lisergamidas.",
+   "enciclopedia/ololiuqui/"
+  ],
+  [
+   "molecula",
+   "Psilocibina",
+   "Triptamina",
+   "El otro psicodélico clásico, con tolerancia cruzada.",
+   "enciclopedia/psilocibina/"
   ]
  ],
  "fuentes": [
-  "Passie, T. y Halpern, J. H. Historia del LSD, MAPS. bibliography.maps.org/resources/download/16431.",
-  "Berkeley Center for the Science of Psychedelics. <em>LSD</em>. psychedelics.berkeley.edu/substance/lsd/.",
-  "Berkeley Center for the Science of Psychedelics. LSD, historia. psychedelics.berkeley.edu/?p=174.",
-  "Hagenbach, D. y Werthmüller, L. <em>Mystic Chemist</em>, reseña. psychedelics.berkeley.edu/tag/albert-hofmann/.",
-  "EBSCO Research Starters. <em>Hofmann Synthesizes the Potent Psychedelic Drug LSD-25</em>. ebsco.com/research-starters/health-and-medicine/hofmann-synthesizes-potent-psychedelic-drug-lsd-25.",
-  "MAPS. <em>First LSD Hallucination: April 16, 1943</em>. maps.org/news/media/first-lsd-hallucination-april-16-1943/.",
-  "Lucas, K. <em>LSD Throughout Time</em>, Clemson OpenText. opentextbooks.clemson.edu/hlth4000holcombtugman/chapter/lsd-throughout-time/.",
-  "Liechti, M. E. <em>Clinical pharmacology and use of LSD in psychiatry</em>. <em>Neuropsychopharmacology</em>, 2017. nature.com/articles/npp201786.",
-  "MAPS. <em>First LSD Hallucination</em> (investigación en 1950-1960). maps.org/?p=5783.",
-  "Revisión de la investigación clínica con LSD, PubMed Central. pmc.ncbi.nlm.nih.gov/articles/PMC5603820."
+  "Nichols DE. Dark Classics in Chemical Neuroscience: Lysergic Acid Diethylamide (LSD). ACS Chem Neurosci. 2018;9:2331-2343. bibliography.maps.org/resources/download/16431",
+  "May P. LSD. Molecule of the Month. Universidad de Bristol. 1998, actualizado en 2017. chm.bris.ac.uk/motm/lsd/lsdh.htm",
+  "Dolder PC, Schmid Y, Steuer AE, et al. Pharmacokinetics and pharmacodynamics of lysergic acid diethylamide in healthy subjects. Clin Pharmacokinet. 2017;56(10):1219-1230. doi.org/10.1007/s40262-017-0513-9",
+  "Liechti ME. Modern clinical research on LSD. Neuropsychopharmacology. 2017;42(11):2114-2127. doi.org/10.1038/npp.2017.86",
+  "Wacker D, Wang S, McCorvy JD, et al. Crystal structure of an LSD-bound human serotonin receptor. Cell. 2017;168(3):377-389. doi.org/10.1016/j.cell.2016.12.033",
+  "Holze F, Gasser P, Müller F, Dolder PC, Liechti ME. Lysergic acid diethylamide-assisted therapy in patients with anxiety with and without a life-threatening illness: a randomized, double-blind, placebo-controlled phase II study. Biol Psychiatry. 2023;93(3):215-223. doi.org/10.1016/j.biopsych.2022.08.025",
+  "Krebs TS, Johansen PØ. Lysergic acid diethylamide (LSD) for alcoholism: meta-analysis of randomized controlled trials. J Psychopharmacol. 2012;26(7):994-1002. doi.org/10.1177/0269881112439253",
+  "Johnson MW, Richards WA, Griffiths RR. Human hallucinogen research: guidelines for safety. J Psychopharmacol. 2008;22(6):603-620. doi.org/10.1177/0269881108093587",
+  "Nayak SM, Gukasyan N, Barrett FS, et al. Classic psychedelic coadministration with lithium, but not lamotrigine, is associated with seizures. Pharmacopsychiatry. 2021;54(5):240-245. doi.org/10.1055/a-1524-2794",
+  "Gasser P, Holstein D, Michel Y, et al. Safety and efficacy of lysergic acid diethylamide-assisted psychotherapy for anxiety associated with life-threatening diseases. J Nerv Ment Dis. 2014;202(7):513-520. doi.org/10.1097/NMD.0000000000000113"
  ],
  "tipo_txt": "Molécula",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "LSA",
   "lsa"
@@ -249,5 +347,11 @@
  "siguiente": [
   "Manacá",
   "manaca"
- ]
+ ],
+ "portada": {
+  "img": "lsd-hero.jpg",
+  "alt": "Dibujo de la estructura química de LSD.",
+  "pie": "Estructura química de LSD (dietilamida del ácido lisérgico).",
+  "cred": "Dibujo de APDER"
+ }
 }

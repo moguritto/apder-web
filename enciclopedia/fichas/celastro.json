@@ -1,0 +1,317 @@
+{
+ "slug": "celastro",
+ "tipo": "planta",
+ "migas": "Planta · Celastráceas · Subcontinente indio, Indochina y sur de China",
+ "nombre": "Celastro",
+ "cientifico": "Celastrus paniculatus",
+ "autoridad": "Willd.",
+ "descripcion": "Celastro (Celastrus paniculatus): el «árbol del intelecto» del Ayurveda. Cómo es, dónde vive, su aceite, qué contiene y qué se ha estudiado.",
+ "entrada": "Es una liana del subcontinente indio cuyas semillas van envueltas en rojo. El Ayurveda la llama jyotishmati y usa desde antiguo el aceite de esas semillas para la memoria y el intelecto.[2][3]",
+ "otros": "jyotishmati · malkangni · intellect tree · black oil plant · oriental bittersweet · staff-vine",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Liana trepadora, tónico de la mente en el Ayurveda"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Subcontinente indio, Himalaya, Indochina y sur de China"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Las semillas y su aceite"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Alcaloides como la celastrina y ésteres sesquiterpénicos"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "El Ayurveda y pueblos tribales de la India"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una liana de semillas vestidas de rojo",
+  "parrafos": [
+   "Es una liana leñosa que trepa sobre los árboles vecinos hasta más de diez metros.[1][3]",
+   "Las hojas son simples, alternas y de borde dentado. Las flores, pequeñas, verde amarillentas y olorosas, cuelgan en racimos ramificados al final de las ramas.[1][3] En el Himalaya florece de noviembre a febrero.[3]",
+   "El fruto es una cápsula amarilla que se abre en tres valvas. Dentro hay de tres a seis semillas envueltas en un arilo rojo escarlata, muy vistoso.[1][3] Carl Ludwig Willdenow describió la especie en 1798.[5]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Celastraceae"
+   ],
+   [
+    "Forma de vida",
+    "Liana leñosa"
+   ],
+   [
+    "Flor",
+    "Pequeña, verde amarillenta"
+   ],
+   [
+    "Semilla",
+    "Con arilo rojo escarlata"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "El árbol del intelecto",
+  "parrafos": [
+   "En la India se le llama el «árbol del intelecto».[3] El Ayurveda lo cuenta entre las plantas <em>medhya rasayana</em>, las que cuidan la mente, y lo asocia a la pérdida de memoria. De sus semillas se saca en frío un aceite con fama de avivarla.[2]",
+   "Los textos clásicos le dan otros usos: la falta de regla, enfermedades de la piel o la picadura de araña.[1]",
+   "Los pueblos tribales de la India usan la raíz contra la mordedura de serpiente, la savia de la hoja como antídoto del opio y la planta para heridas, tos e insomnio.[1]"
+  ],
+  "cronologia": [
+   [
+    "Textos clásicos",
+    "La Charaka lo recomienda para males de la cabeza y epilepsia; la Sushruta, para el vientre.[1]"
+   ],
+   [
+    "1798",
+    "Carl Ludwig Willdenow lo describe como <em>Celastrus paniculatus</em>.[5]"
+   ],
+   [
+    "1957",
+    "Se describe un efecto tranquilizante del aceite de malkangni en animales.[1]"
+   ],
+   [
+    "1997",
+    "En ratas jóvenes, el aceite revierte los fallos de memoria causados por la escopolamina.[1]"
+   ],
+   [
+    "2005",
+    "Un ensayo con un preparado ayurvédico que lo incluye se hace en 30 pacientes con esquizofrenia.[1]"
+   ],
+   [
+    "2015",
+    "En ratones, mejora la memoria espacial y la del miedo con la toma continuada.[2]"
+   ]
+  ],
+  "nombres": [
+   [
+    "jyotishmati",
+    "sánscrito"
+   ],
+   [
+    "malkangni (मालकंगनी)",
+    "hindi"
+   ],
+   [
+    "intellect tree, black oil plant",
+    "inglés"
+   ],
+   [
+    "oriental bittersweet, staff-vine",
+    "inglés"
+   ],
+   [
+    "celastro",
+    "castellano"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del Himalaya a Indochina",
+  "parrafos": [
+   "Es nativa del subcontinente indio, del Himalaya, de Indochina y del sur de China, en el trópico húmedo.[4] En la India crece en casi todo el país y sube hasta unos 1800 metros en el Himalaya subtropical.[1] En Florida aparece en estado silvestre, fuera de su área de origen.[5]",
+   "Sus semillas preocupan: un repaso de 2012 advierte que la recolección sin medida de semillas y frutos podría ponerla en peligro.[1]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Recoger solo una parte de los frutos de cada planta.",
+   "Preferir semillas y aceites de origen conocido.",
+   "Reconocer el saber ayurvédico y tribal del que viene su uso."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-celastro.svg",
+   "alt": "Mapa: en oscuro, el área aproximada del celastro, del subcontinente indio a Indochina y el sur de China.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada del celastro"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Aceite, alcaloides y ésteres",
+  "parrafos": [
+   "En inglés se le llama «planta del aceite negro».[3] El aceite de sus semillas contiene esteroles, alcaloides y un pigmento de color vivo; las hojas tienen alcaloides, un glucósido y colorantes.[1]",
+   "Los alcaloides descritos son la celapanina, la celapanigina, la celapagina, la celastrina y la paniculatina. Del aceite se ha aislado además un éster de un poliol sesquiterpénico.[1] No está claro cuál explica su fama para la memoria."
+  ],
+  "moleculas": [
+   {
+    "nombre": "Celastrina",
+    "clase": "Alcaloide",
+    "img": null,
+    "texto": "Uno de los alcaloides descritos en la planta.[1]"
+   },
+   {
+    "nombre": "Paniculatina",
+    "clase": "Alcaloide",
+    "img": null,
+    "texto": "Otro alcaloide citado en los repasos químicos de la especie.[1]"
+   },
+   {
+    "nombre": "Éster sesquiterpénico",
+    "clase": "Poliol esterificado",
+    "img": null,
+    "texto": "Aislado del aceite de las semillas, mostró en animales efecto analgésico y contra la fiebre.[1]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Un tónico, no un viaje",
+  "parrafos": [
+   "No es una planta visionaria. Quien la toma busca más memoria, atención o calma, en la línea de su uso ayurvédico como tónico de los nervios.[2][3] En animales, el aceite tuvo efecto tranquilizante y un extracto de la corteza de la raíz potenció un somnífero.[1]",
+   "No hay datos fiables sobre cuándo empieza a notarse ni cuánto dura. En ratones, la mejora de la memoria llegó con la toma continuada y no con una sola toma.[2]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Casi todo lo que se sabe viene de roedores. El aceite de las semillas mejoró el aprendizaje y revirtió fallos de memoria causados por la escopolamina; también se le atribuyen efectos antioxidantes y antiinflamatorios.[1][2] En un estudio aumentó la acetilcolina en el cerebro de ratas, aunque en otro no frenó la enzima que la degrada.[2]",
+   "En personas solo hay un ensayo pequeño con un preparado ayurvédico de plantas y minerales que lo incluye, en treinta pacientes con esquizofrenia residual; once mejoraron de forma clara.[1]"
+  ],
+  "alcance": "No hay ensayos con la planta sola en personas: lo visto en roedores no demuestra que funcione."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Su seguridad apenas se ha estudiado: los repasos no recogen datos de toxicidad en personas.[1]"
+   ],
+   [
+    "Embarazo",
+    "En la India tribal la corteza se ha usado como abortiva. En el embarazo, mejor no tomarla.[1]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Sedantes y somníferos: en animales, un extracto de la raíz potenció un barbitúrico.[1]"
+   ],
+   [
+    "Semillas y aceites",
+    "Origen a menudo poco claro; además, la recolección sin medida amenaza a la planta.[1]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  },
+  {
+   "titulo": "Shamanism and Tantra in the Himalayas",
+   "autor": "Claudia Müller-Ebeling, Christian Rätsch y Surendra Bahadur Shahi · 2002",
+   "img": "biblioteca/portadas/libro-106.jpg",
+   "url": "biblioteca/shamanism-and-tantra-in-the-himalayas/"
+  },
+  {
+   "titulo": "Plantas psicoactivas : 69 plantas con efectos estimulantes, eufóricos, calmantes, afrodisíacos",
+   "autor": "Círculo Sociocultural De Castellar De La Frontera",
+   "img": null,
+   "url": "biblioteca/plantas-psicoactivas-69-plantas-con-efectos-estimulantes-euforicos-calma-565/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Brahmi",
+   "Bacopa monnieri",
+   "La otra gran hierba ayurvédica de la memoria.",
+   "enciclopedia/brahmi/"
+  ],
+  [
+   "planta",
+   "Ashwagandha",
+   "Withania somnifera",
+   "Otra <em>rasayana</em> del Ayurveda, de raíz tónica.",
+   "enciclopedia/ashwagandha/"
+  ],
+  [
+   "planta",
+   "Cálamo aromático",
+   "Acorus calamus",
+   "Otra planta de la medicina tradicional india, de rizoma aromático.",
+   "enciclopedia/calamo-aromatico/"
+  ],
+  [
+   "planta",
+   "Mucuna",
+   "Mucuna pruriens",
+   "Una legumbre trepadora del Ayurveda, rica en L-DOPA.",
+   "enciclopedia/mucuna/"
+  ]
+ ],
+ "fuentes": [
+  "Debnath M, Reshmi P, Harshita K, Nishteswar K. Medico ethnobotanical perspectives of Jyotismati (<em>Celastrus paniculatus</em> Willd): a herbal tranquilizer. J Drug Deliv Ther. 2012;2(3):8-11. core.ac.uk/download/230731746.pdf",
+  "Raut SB, Parekar RR, Jadhav KS, Marathe PA, Rege NN. Effect of Jyotiṣmatī seed oil on spatial and fear memory using scopolamine induced amnesia in mice. Anc Sci Life. 2015;34(3):130-133. pmc.ncbi.nlm.nih.gov/articles/PMC4458902",
+  "Uttarakhand State Council for Science and Technology (UCOST). <em>Celastrus paniculatus</em>. Ficha de planta. ucost.uk.gov.in/plants/230 (consultada el 13-12-2026).",
+  "Royal Botanic Gardens, Kew. <em>Celastrus paniculatus</em> subsp. <em>paniculatus</em>. Plants of the World Online. powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77228256-1",
+  "Atlas of Florida Plants. <em>Celastrus paniculatus</em> Willd., Sp. Pl. 1: 1125 (1798). University of South Florida. florida.plantatlas.usf.edu/plant/species/4180"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Cebil",
+  "cebil"
+ ],
+ "siguiente": [
+  "Chacruna",
+  "chacruna"
+ ]
+}

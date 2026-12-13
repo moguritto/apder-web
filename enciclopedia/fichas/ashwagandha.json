@@ -75,7 +75,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "ashwagandha-lamina.jpg",
+   "alt": "Lámina antigua: Ferdinand Bauer, acuarela para la Flora Graeca. Biblioteca Bodleiana, Oxford.",
+   "titulo": "Physalis somnifera",
+   "pie": "Ferdinand Bauer, acuarela para la <em>Flora Graeca</em>. Biblioteca Bodleiana, Oxford.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -132,7 +138,12 @@
    "Informarse de su contexto ayurvédico, no solo de su uso como suplemento.",
    "Consultar con un profesional sanitario antes de tomarla junto a otros tratamientos."
   ],
-  "foto": null,
+  "foto": {
+   "img": "ashwagandha-territorio.jpg",
+   "alt": "Una mata en el desierto de Judea, cerca de Arad (Israel).",
+   "pie": "Una mata en el desierto de Judea, cerca de Arad (Israel).",
+   "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+  },
   "mapa": {
    "img": "mapa-ashwagandha.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre la India.",
@@ -242,7 +253,36 @@
   "Bhat JA, Akther T, Najar RA, Rasool F, Hamid A. Withania somnifera (L.) Dunal (Ashwagandha): current understanding and future prospect as a potential drug candidate. Front Pharmacol. 2022;13:1029123."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "ashwagandha-g1.jpg",
+   "cls": "g5",
+   "alt": "Flores pequeñas y frutos en formación.",
+   "pie": "Flores pequeñas y frutos en formación.",
+   "cred": "SAplants · CC BY-SA 4.0"
+  },
+  {
+   "img": "ashwagandha-g2.jpg",
+   "cls": "g7",
+   "alt": "Rama con cálices secos sobre suelo desértico, en Israel.",
+   "pie": "Rama con cálices secos sobre suelo desértico, en Israel.",
+   "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+  },
+  {
+   "img": "ashwagandha-g3.jpg",
+   "cls": "g7",
+   "alt": "Una baya roja asoma de su cáliz hinchado.",
+   "pie": "Una baya roja asoma de su cáliz hinchado.",
+   "cred": "botaneek · CC BY-SA 4.0"
+  },
+  {
+   "img": "ashwagandha-g4.jpg",
+   "cls": "g5",
+   "alt": "Raíces secas de ashwagandha, ya clasificadas.",
+   "pie": "Raíces secas de ashwagandha, ya clasificadas.",
+   "cred": "Piyush Kothari · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
   "Antorcha peruana",

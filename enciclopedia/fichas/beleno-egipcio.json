@@ -68,7 +68,12 @@
     "Uadis, pedregales y llanuras secas"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "beleno-egipcio-planta.jpg",
+   "alt": "La flor, con nervios violeta oscuro, en Dhofar (Omán).",
+   "pie": "La flor, con nervios violeta oscuro, en Dhofar (Omán).",
+   "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+  },
   "lamina": null,
   "aviso": null
  },
@@ -142,7 +147,12 @@
    "Respetar el saber tuareg sin sacarlo de su contexto ni convertirlo en reclamo.",
    "No tocarla con las manos y luego llevarlas a la boca o a los ojos."
   ],
-  "foto": null,
+  "foto": {
+   "img": "beleno-egipcio-territorio.jpg",
+   "alt": "Una mata sobre la arena, en la península del Sinaí (Egipto).",
+   "pie": "Una mata sobre la arena, en la península del Sinaí (Egipto).",
+   "cred": "Luca Fornasari · CC BY-SA 3.0"
+  },
   "mapa": {
    "img": "mapa-beleno-egipcio.svg",
    "alt": "Mapa del norte de África y Asia occidental: en color oscuro, la franja desértica donde es nativo el beleño egipcio, de Mauritania a la India. Un punto marca Tamanrasset.",
@@ -295,7 +305,36 @@
   "Hocking GM. Henbane: healing herb of Hercules and of Apollo. Econ Bot. 1947;1(3):306. link.springer.com/doi/10.1007/BF02858575."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "beleno-egipcio-g1.jpg",
+   "cls": "g5",
+   "alt": "Flores blancas con vetas violetas.",
+   "pie": "Flores blancas con vetas violetas.",
+   "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+  },
+  {
+   "img": "beleno-egipcio-g2.jpg",
+   "cls": "g7",
+   "alt": "Detalle de la flor con los estambres salientes.",
+   "pie": "Detalle de la flor con los estambres salientes.",
+   "cred": "Luca Fornasari · CC BY-SA 3.0"
+  },
+  {
+   "img": "beleno-egipcio-g3.jpg",
+   "cls": "g7",
+   "alt": "Tallos floridos al borde de un camino, en Omán.",
+   "pie": "Tallos floridos al borde de un camino, en Omán.",
+   "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+  },
+  {
+   "img": "beleno-egipcio-g4.jpg",
+   "cls": "g5",
+   "alt": "Hojas carnosas y vellosas, en el Sinaí.",
+   "pie": "Hojas carnosas y vellosas, en el Sinaí.",
+   "cred": "Luca Fornasari · CC BY-SA 3.0"
+  }
+ ],
  "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Beleño blanco",
@@ -304,5 +343,11 @@
  "siguiente": [
   "Beleño negro",
   "beleno-negro"
- ]
+ ],
+ "portada": {
+  "img": "beleno-egipcio-hero.jpg",
+  "alt": "Fotografía: Beleño egipcio (Hyoscyamus muticus) en flor junto a una carretera de Omán.",
+  "pie": "Beleño egipcio (<em>Hyoscyamus muticus</em>) en flor junto a una carretera de Omán.",
+  "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+ }
 }

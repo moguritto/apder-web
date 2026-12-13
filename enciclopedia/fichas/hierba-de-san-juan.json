@@ -1,0 +1,325 @@
+{
+ "slug": "hierba-de-san-juan",
+ "tipo": "planta",
+ "migas": "Planta · Hipericáceas · Europa, Oriente Próximo y norte de África",
+ "nombre": "Hierba de San Juan",
+ "cientifico": "Hypericum perforatum",
+ "autoridad": "L.",
+ "descripcion": "Hierba de San Juan (Hypericum perforatum): la flor del solsticio. Su historia, su química, qué dicen los ensayos y sus muchas interacciones.",
+ "entrada": "Es una hierba de flores amarillas que se abre en torno al solsticio y protege la noche de San Juan. Se estudia contra la depresión, pero reduce el efecto de muchos medicamentos.[1][4]",
+ "otros": "hipérico · herba de San Xoán · abeluria · St John's wort · Johanniskraut · millepertuis · <em>fuga daemonum</em>",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hierba de flor amarilla, del solsticio y del ánimo"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Europa, Oriente Próximo y norte de África"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Sobre todo las flores y las partes altas"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Hipericina, hiperforina y flavonoides"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin efecto inmediato; en los ensayos, semanas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Las fiestas de San Juan; en Galicia, San Xoán"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Hojas que parecen perforadas",
+  "parrafos": [
+   "Es una hierba perenne y erguida, de 25 a 90 centímetros, a menudo algo leñosa en la base.[4][5]",
+   "Las hojas, opuestas y sin rabillo, tienen puntitos translúcidos: a contraluz parecen agujeros, y de ahí el nombre <em>perforatum</em>.[4] Las flores tienen cinco pétalos amarillos con puntos negros en el borde y se abren en ramilletes, sobre todo en verano; en Galicia se ven de abril a noviembre.[4][6]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Hypericaceae"
+   ],
+   [
+    "Forma de vida",
+    "Hierba perenne"
+   ],
+   [
+    "Hoja",
+    "Con puntos translúcidos"
+   ],
+   [
+    "Flor",
+    "Amarilla, con puntos negros"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "La flor del solsticio",
+  "parrafos": [
+   "Florece en torno al solsticio de verano, y su nombre le viene de San Juan Bautista, cuya fiesta cae el 24 de junio.[2] Sus flores se veían como un símbolo de la luz y del sol.[4]",
+   "Las flores que entraban en casa la víspera guardaban del mal de ojo y alejaban a las brujas. Herbarios de los siglos XVI y XVII la llaman <em>fuga daemonum</em>, «la que ahuyenta a los demonios».[4]",
+   "En Galicia sigue viva en la noche de San Xoán. La tarde del 23 de junio se recogen las hierbas y se dejan en agua al sereno; por la mañana, uno se lava la cara con esa agua. Se cree que protege del mal de ojo, de las meigas y de los trasnos.[5]"
+  ],
+  "cronologia": [
+   [
+    "Siglo I",
+    "Dioscórides la recomienda para la ciática y las quemaduras.[4]"
+   ],
+   [
+    "Siglo XVI",
+    "Paracelso la describe como amuleto contra encantamientos y apariciones.[4]"
+   ],
+   [
+    "Hacia 1600",
+    "El herbolario inglés John Gerard alaba su ungüento para las heridas profundas.[4]"
+   ],
+   [
+    "1787",
+    "Cirillo describe por primera vez su toxicidad para el ganado.[4]"
+   ],
+   [
+    "2002",
+    "En un ensayo con 340 personas con depresión moderada no supera al placebo.[1]"
+   ],
+   [
+    "2008",
+    "Un repaso de 29 estudios la sitúa por encima del placebo en la depresión leve o moderada.[1]"
+   ]
+  ],
+  "nombres": [
+   [
+    "hierba de San Juan, hipérico",
+    "castellano"
+   ],
+   [
+    "herba de San Xoán, abeluria",
+    "gallego"
+   ],
+   [
+    "St John's wort",
+    "inglés"
+   ],
+   [
+    "Johanniskraut",
+    "alemán"
+   ],
+   [
+    "millepertuis",
+    "francés"
+   ],
+   [
+    "<em>fuga daemonum</em>",
+    "latín de los herbarios"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "De la orilla del camino a medio mundo",
+  "parrafos": [
+   "Es nativa de Europa, Oriente Próximo y el norte de África.[3] Introducida en muchas regiones templadas, a menudo se vuelve mala hierba, como en Norteamérica y Australia.[3] En Galicia crece en las orillas de los caminos.[6]",
+   "Comida en grandes cantidades, vuelve la piel del ganado sensible al sol.[4]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Recoger solo una parte de las plantas de cada lugar.",
+   "No recogerla en cunetas tratadas ni junto a carreteras con mucho tráfico.",
+   "Mantener viva la costumbre de San Xoán sin arrancar las plantas de raíz."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-hierba-de-san-juan.svg",
+   "alt": "Mapa: en oscuro, Europa, Oriente Próximo y el norte de África, donde es nativa; en claro, zonas de Norteamérica y Australia donde se ha introducido.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Nativa"
+    ],
+    [
+     "#e3a98b",
+     "Introducida, a menudo como mala hierba"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Una química que se enciende con la luz",
+  "parrafos": [
+   "Sus sustancias más estudiadas son la hipericina y la pseudohipericina, la hiperforina y la adhiperforina, y flavonoides como el hiperósido, la rutina y la quercetina. Su cantidad cambia mucho de una planta a otra.[3]",
+   "La hipericina solo se vuelve tóxica cuando la activa la luz, y de ahí la sensibilidad al sol.[3] La hiperforina activa en el hígado un receptor, el PXR, que acelera las enzimas y las bombas con que el cuerpo elimina muchos fármacos.[2]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Hipericina",
+    "clase": "Naftodiantrona",
+    "img": null,
+    "texto": "Se activa con la luz y causa fotosensibilidad. También se le ha atribuido frenar la monoaminooxidasa.[2][3]"
+   },
+   {
+    "nombre": "Hiperforina",
+    "clase": "Floroglucinol prenilado",
+    "img": null,
+    "texto": "Activa el receptor PXR del hígado: es la gran responsable de las interacciones con medicamentos.[2]"
+   },
+   {
+    "nombre": "Quercetina",
+    "clase": "Flavonoide",
+    "img": "quercetina.svg",
+    "texto": "Flavonoide común en muchas plantas; se le atribuye parte del efecto sobre el ánimo.[2]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Un ánimo que cambia despacio",
+  "parrafos": [
+   "No altera la percepción ni produce visiones. Lo que se busca es un alivio del ánimo bajo, y los ensayos lo miden tras semanas de toma diaria: uno duró doce semanas y otro, veintiséis.[1]",
+   "Sus efectos secundarios suelen ser leves y poco frecuentes: molestias de estómago, boca seca, dolor de cabeza, mareo y sensibilidad al sol. Como estimula, puede aumentar la ansiedad.[1]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Efecto estudiado tras semanas de toma diaria"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 4,
+  "parrafos": [
+   "En varios países de Europa se receta mucho para la depresión.[1] Un repaso de 29 estudios concluyó que, en la depresión leve o moderada, superaba al placebo y se parecía a los antidepresivos, con menos efectos secundarios.[1]",
+   "Otros ensayos no lo confirmaron, y la NCCIH concluye que no es eficaz de forma constante.[1]"
+  ],
+  "alcance": "Resultados dispares y extractos muy distintos entre sí: lo visto con uno no vale para todos.[2][3]"
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Reduce el efecto de muchos fármacos: anticonceptivos, ciclosporina, digoxina, warfarina, oxicodona, antirretrovirales y medicamentos contra el cáncer como el irinotecán.[1][2]"
+   ],
+   [
+    "Con antidepresivos",
+    "Juntarla con ciertos antidepresivos puede causar un síndrome serotoninérgico: agitación, diarrea, taquicardia, fiebre y alucinaciones. Puede ser grave.[1]"
+   ],
+   [
+    "Siempre consultar",
+    "Con cualquier medicación, consultar antes. Al dejarla, su efecto sobre otros fármacos tarda unas dos semanas en desaparecer.[2]"
+   ],
+   [
+    "Ánimo y psicosis",
+    "En el trastorno bipolar o la esquizofrenia se han descrito empeoramientos. Una depresión no se trata a solas con hierbas.[1]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Historia de las hierbas mágicas y medicinales",
+   "autor": "Mar Rey Bueno",
+   "img": "biblioteca/portadas/ol-isbn-9788497634281.jpg",
+   "url": "biblioteca/historia-de-las-hierbas-magicas-y-medicinales-606/"
+  },
+  {
+   "titulo": "Hexenmedizin",
+   "autor": "Claudia Müller-Ebeling, Christian Rätsch y Wolf-Dieter Storl · 1998",
+   "img": "biblioteca/portadas/apder-adicional-096.jpg",
+   "url": "biblioteca/hexenmedizin/"
+  },
+  {
+   "titulo": "Plantas psicoactivas : 69 plantas con efectos estimulantes, eufóricos, calmantes, afrodisíacos",
+   "autor": "Círculo Sociocultural De Castellar De La Frontera",
+   "img": null,
+   "url": "biblioteca/plantas-psicoactivas-69-plantas-con-efectos-estimulantes-euforicos-calma-565/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Artemisa",
+   "Artemisia spp.",
+   "Otra hierba de la noche de San Juan.",
+   "enciclopedia/otras/#artemisa"
+  ],
+  [
+   "planta",
+   "Valeriana",
+   "Valeriana officinalis",
+   "La otra gran hierba europea de los nervios.",
+   "enciclopedia/otras/#valeriana"
+  ],
+  [
+   "planta",
+   "Ajenjo",
+   "Artemisia absinthium",
+   "Otra hierba amarga de la tradición europea.",
+   "enciclopedia/ajenjo/"
+  ],
+  [
+   "planta",
+   "Brahmi",
+   "Bacopa monnieri",
+   "Otra hierba que se vende para la mente, esta vez de la India.",
+   "enciclopedia/brahmi/"
+  ]
+ ],
+ "fuentes": [
+  "National Center for Complementary and Integrative Health (NCCIH). St. John's wort and depression: in depth. 2017. www.nccih.nih.gov/health/St-Johns-wort-and-depression-in-depth",
+  "Nobakht SZ, Akaberi M, Mohammadpour AH, Tafazoli Moghadam A, Emami SA. <em>Hypericum perforatum</em>: traditional uses, clinical trials, and drug interactions. Iran J Basic Med Sci. 2022;25(9):1045-1058. pmc.ncbi.nlm.nih.gov/articles/PMC9526892",
+  "Bruni R, Sacchetti G. Factors affecting polyphenol biosynthesis in wild and field grown St. John's wort (<em>Hypericum perforatum</em> L.). Molecules. 2009;14(2):682-725. pmc.ncbi.nlm.nih.gov/articles/PMC6253782",
+  "Hobbs C. St. John's wort: a review. 2014, revisado en 2023. christopherhobbs.com/library/articles-on-herbs-and-health/st-johns-wort-a-review/",
+  "Deputación de Lugo, Hortos urbanos. «A noite de San Xoán». Guía en PDF. 2024. hortosurbanos.deputacionlugo.org/wp-content/uploads/2024/06/guia_sanxoan_mestralara.pdf",
+  "García XR. Guía das plantas de Galicia. Vigo: Xerais; 2008. Ficha «Hypericum perforatum». oma.webs.uvigo.es/Natureza/Biodiversidade/CatalogoFaunaFlora/BiodiversidadePontevedra/herbaceas_pontevedra/Hypericum-perforatum.pdf"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Hierba de los sueños",
+  "hierba-de-los-suenos"
+ ],
+ "siguiente": [
+  "Hierba durmiente",
+  "hierba-durmiente"
+ ]
+}

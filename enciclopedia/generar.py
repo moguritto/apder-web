@@ -217,7 +217,7 @@ def ficha(d):
     s = d["quimica"]
     mols = ""
     for mo in s["moleculas"]:
-        im = f'<img src="{pre}sustancias/moleculas/{mo["img"]}" alt="Estructura química de {mo["nombre"].lower()}" loading="lazy">' if mo.get("img") else ""
+        im = f'<img src="{pre}sustancias/moleculas/{mo["img"]}" alt="Estructura química de {mo["nombre"].lower()}" loading="lazy">' if mo.get("img") else f'<span class="f-mol-sin" aria-hidden="true">{ico("molecula", "f-mol-ico")}</span>' 
         mols += f'<div class="f-mol">{im}<b>{mo["nombre"]}</b><small>{mo["clase"]}</small><p>{fmt(mo["texto"])}</p></div>'
     creditos.append(("Dibujos de moléculas", "APDER"))
     h.append(f'<section class="f-sec" id="quimica">{cab_sec(s)}{parrafos(s["parrafos"])}<div class="f-mols">{mols}</div></section>')

@@ -1,49 +1,43 @@
 {
  "slug": "mescalina",
  "tipo": "molecula",
- "migas": "Molécula · Psicoactivo",
+ "migas": "Molécula · Fenetilaminas · Cactus de México y de los Andes",
  "nombre": "Mescalina",
  "cientifico": "3,4,5-trimetoxifenetilamina",
  "autoridad": "",
- "descripcion": "Mescalina: protoalcaloide fenetilamínico del peyote y de cactus del género Trichocereus, aislado en 1897 y sintetizado por Späth; agonista serotoninérgico.",
- "entrada": "La mescalina es un protoalcaloide psicodélico de la familia de las fenetilaminas, presente en el peyote y en cactus columnares como el San Pedro. Heffter la aisló en 1897 y Späth la sintetizó en 1919. Sus efectos se comparan con los del LSD y la psilocibina y actúa sobre receptores serotoninérgicos 5-HT2A.[1][2][4][7]",
- "otros": "3,4,5-trimetoxifenetilamina · TMPEA · mescalina (mescalin)",
- "portada": {
-  "img": "mescalina-hero.jpg",
-  "alt": "Dibujo de la estructura química de Mescalina.",
-  "pie": "Estructura química de Mescalina (3,4,5-trimetoxifenetilamina).",
-  "cred": "Dibujo de APDER"
- },
+ "descripcion": "Mescalina: el alcaloide del peyote y del San Pedro. Qué es, de qué cactus sale, su historia, cómo actúa, qué se ha estudiado y sus riesgos.",
+ "entrada": "Es el principio activo del peyote, del San Pedro y de otros cactus americanos, con miles de años de uso. Fue el primer psicodélico aislado en un laboratorio, en 1897, y su experiencia es la más larga de los clásicos.[1][3][5]",
+ "otros": "mescaline · Meskalin · TMPEA · 3,4,5-trimetoxifenetilamina",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Psicodélico fenetilamínico natural"
+   "Psicodélico clásico de la familia de las fenetilaminas"
   ],
   [
    "territorio",
    "Territorio",
-   "México, Andes y suroeste de Estados Unidos"
+   "Norte de México, sur de Texas y Andes"
   ],
   [
    "parte",
-   "Fuente",
-   "Peyote, San Pedro y otros cactus"
+   "Parte usada",
+   "Cactus, sobre todo la capa verde del tallo"
   ],
   [
    "activos",
-   "Mecanismo",
-   "Agonista 5-HT2A; también 5-HT1A y α2A"
+   "Principios activos",
+   "Mescalina, con pelotina, anhalonidina y hordenina en el peyote"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Muchas horas"
+   "45–90 min · 8–12 horas, a veces 14"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Pueblos que usan peyote y San Pedro"
+   "Wixárika, Iglesia Nativa Americana y curanderos andinos"
   ]
  ],
  "guia": {
@@ -53,77 +47,112 @@
  },
  "planta": {
   "id": "la-planta",
-  "etq": "La sustancia",
-  "titulo": "Un protoalcaloide de cactus",
+  "etq": "Botánica",
+  "titulo": "Una fenetilamina que guardan los cactus",
   "parrafos": [
-   "Se encuentra en el peyote (<em>Lophophora williamsii</em>) y en cactus columnares como <em>Echinopsis pachanoi</em>, <em>E. peruviana</em> y <em>E. lageniformis</em>.[1]",
-   "La concentración varía mucho entre ejemplares de una misma especie; en los cactus columnares se concentra en la parte superior y en el peyote, en los lados.[1]",
-   "El peyote contiene además otros alcaloides, como pelotina, anhalonidina e hordenina.[6]"
+   "La mescalina es una fenetilamina: un anillo con tres grupos metoxi y una cadena corta que acaba en nitrógeno. Es el único psicodélico clásico de esa familia; las setas y la DMT son triptaminas.[1]",
+   "La fabrican varios cactus americanos. En el peyote es el alcaloide principal, alrededor de un tercio del total.[2] En el San Pedro y sus parientes andinos la cantidad cambia mucho de una planta a otra, y es mayor en la capa verde exterior del tallo.[4]",
+   "El cactus la construye a partir de la tirosina, un aminoácido corriente. En el peyote se han hallado los genes de las enzimas que recorren ese camino.[2]"
   ],
   "rasgos": [
    [
-    "Clase",
+    "Familia química",
     "Fenetilamina"
    ],
    [
-    "Fuentes",
-    "Peyote, San Pedro"
+    "Fórmula",
+    "C₁₁H₁₇NO₃"
    ],
    [
-    "Aislamiento",
-    "1897"
+    "Origen",
+    "Peyote, San Pedro y otros cactus"
    ],
    [
-    "Síntesis",
-    "1919"
+    "Descubierta",
+    "1897, por Arthur Heffter"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha descriptiva: sin dosis ni extracción."
+  "aviso": null
  },
  "tradicion": {
   "id": "memoria",
-  "etq": "Memoria e historia",
-  "titulo": "De Heffter a Huxley",
+  "etq": "Memoria y tradición",
+  "titulo": "Cinco milenios de cactus y un siglo de laboratorio",
   "parrafos": [
-   "Heffter publicó en 1894 sobre el «pellote» como embriagante y medicina en el norte de México, y aisló antes la pelotina.[8]",
-   "El 23 de noviembre de 1897, Arthur Heffter aisló e identificó la mescalina, que nombró por «mescal», otro nombre del peyote.[3][4]",
-   "Ernst Späth la sintetizó en Viena en 1919 y estableció su fórmula, algo distinta de la propuesta por Heffter.[3][5]",
-   "En 1927 Kurt Beringer publicó un extenso estudio con 32 sujetos.[4]",
-   "En 1954 Aldous Huxley publicó <em>Las puertas de la percepción</em>, sobre su experiencia con mescalina en 1953.[4]",
-   "En 1960 Alexander Shulgin la probó por primera vez.[4]"
+   "Su historia empieza mucho antes de tener nombre. Unos botones de peyote de un yacimiento arqueológico se han datado en unos 5.700 años, y en el siglo XVI fray Bernardino de Sahagún describió su uso en México.[2][10]",
+   "Hoy los wixárika peregrinan cada año a Wirikuta para recoger el peyote, y en Estados Unidos la Iglesia Nativa Americana, que lo toma como sacramento, se consolidó en 1918.[1][2]",
+   "Los químicos alemanes llegaron a finales del siglo XIX. Louis Lewin publicó sobre el cactus en 1888, y Arthur Heffter aisló la mescalina en Leipzig en 1897 y la probó en sí mismo con peyote de los huicholes. Ernst Späth la sintetizó en Viena en 1919.[1][3]",
+   "Después vinieron los psiquiatras y los escritores. Kurt Beringer publicó en 1927 un estudio con unos sesenta voluntarios, y en 1953 Humphry Osmond le dio mescalina a Aldous Huxley, que contó la experiencia en <em>Las puertas de la percepción</em>.[3]"
   ],
   "cronologia": [
    [
+    "Hace 5.700 años",
+    "Botones de peyote de un yacimiento arqueológico, datados por radiocarbono.[10]"
+   ],
+   [
+    "1888",
+    "Louis Lewin publica sus primeros trabajos sobre el peyote.[1]"
+   ],
+   [
     "1897",
-    "Heffter aísla la mescalina"
+    "Arthur Heffter aísla la mescalina en Leipzig.[3]"
    ],
    [
     "1919",
-    "Späth la sintetiza"
+    "Ernst Späth la sintetiza en Viena.[3]"
+   ],
+   [
+    "1927",
+    "Kurt Beringer publica <em>Der Meskalinrausch</em>.[3]"
    ],
    [
     "1954",
-    "Huxley publica su libro"
+    "Aldous Huxley publica <em>Las puertas de la percepción</em>.[3]"
+   ],
+   [
+    "2023",
+    "Un ensayo en Basilea la compara con el LSD y la psilocibina.[5]"
    ]
   ],
-  "nombres": [],
+  "nombres": [
+   [
+    "mescalina",
+    "castellano, italiano y portugués"
+   ],
+   [
+    "mescaline",
+    "inglés y francés"
+   ],
+   [
+    "Meskalin",
+    "alemán"
+   ],
+   [
+    "TMPEA",
+    "abreviatura química"
+   ],
+   [
+    "3,4,5-trimetoxifenetilamina",
+    "nombre químico"
+   ]
+  ],
   "nota_nombres": "",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
-  "etq": "Contexto y cuidado",
-  "titulo": "Origen y contexto",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del desierto chihuahuense a los valles andinos",
   "parrafos": [
-   "Heffter publicó en 1894 sobre el «pellote» como embriagante y medicina en el norte de México, y aisló antes la pelotina.[8]"
+   "La mescalina sale de dos grandes territorios: el peyote crece en el norte de México y el sur de Texas, y el San Pedro y sus parientes columnares, en los Andes. En el Perú lo siguen usando curanderos, y en 1960 se aisló por primera vez de un San Pedro bien identificado.[4]"
   ],
   "uicn": null,
   "ayuda": [
-   "Informarse en fuentes fiables.",
-   "Distinguir investigación, experiencia y uso regulado.",
-   "Respetar los marcos legales y clínicos."
+   "No arrancar peyote silvestre: tarda más de diez años en crecer y es sagrado para varios pueblos.",
+   "Respetar las ceremonias wixárika y de la Iglesia Nativa Americana como lo que son: ritos, no espectáculos.",
+   "Recordar que la molécula se aisló de un peyote que habían guardado los huicholes."
   ],
   "foto": null,
   "mapa": {
@@ -140,30 +169,71 @@
  },
  "quimica": {
   "id": "quimica",
-  "etq": "Química y mecanismo",
-  "titulo": "Serotonina 5-HT2A",
+  "etq": "Qué contiene",
+  "titulo": "Poca potencia y una larga cola",
   "parrafos": [
-   "Los efectos psicoactivos del peyote se deben a la activación del receptor 5-HT2A y la liberación de calcio.[6]",
-   "Se une también a 5-HT1A y α2A en un rango de concentración similar, y se excreta sobre todo sin cambios por la orina.[8]",
-   "Como derivado de fenetilamina, los signos son compatibles con un efecto simpaticomimético.[9]"
+   "Activa el receptor de serotonina 5-HT2A, como la psilocibina y el LSD: en un ensayo de 2024, la ketanserina, que bloquea ese receptor, evitó casi todos sus efectos.[6] Con menos fuerza se une también a receptores 5-HT1A, adrenérgicos, dopaminérgicos y TAAR1.[2]",
+   "Es un psicodélico de baja potencia: hacen falta cantidades unas treinta veces mayores que de psilocibina. Tarda en llegar a su máximo en sangre, y por eso la subida es lenta y la experiencia, larga.[5]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "Mescalina",
+    "clase": "Fenetilamina",
+    "img": "mescalina.svg",
+    "texto": "El alcaloide principal del peyote y del San Pedro. Activa el receptor 5-HT2A.[2][6]"
+   },
+   {
+    "nombre": "Pelotina",
+    "clase": "Tetrahidroisoquinolina",
+    "img": null,
+    "texto": "El segundo alcaloide del peyote. A finales del siglo XIX se probó como sedante en Viena y Berlín.[1][2]"
+   },
+   {
+    "nombre": "Hordenina",
+    "clase": "Fenetilamina",
+    "img": "hordenina.svg",
+    "texto": "Otro alcaloide del peyote, en menor proporción.[2]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Lo que se describe",
+  "titulo": "Un día entero de color",
   "parrafos": [
-   "Los efectos clínicos se parecen a los de LSD y psilocibina e incluyen euforia, alucinaciones y despersonalización.[9]",
-   "Se la ha tratado como una de las clásicas con los mismos marcos de set y setting.[6]"
+   "La subida es lenta: empieza entre los 45 y los 90 minutos, a menudo con náuseas, y lo más intenso llega entre la segunda y la sexta hora. Todo dura de ocho a doce horas, a veces hasta catorce.[2][5]",
+   "Se describe como cálida y luminosa, muy ligada a los colores y a la belleza de las cosas. En el ensayo de Basilea se pareció mucho al LSD y a la psilocibina; lo que cambió fue la duración, con algo más de cansancio y dolor de cabeza al día siguiente.[5]"
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 14,
+   "tramos": [
+    [
+     "a",
+     0.75,
+     2,
+     "Sube"
+    ],
+    [
+     "b",
+     2,
+     6,
+     "Efecto pleno"
+    ],
+    [
+     "c",
+     6,
+     12,
+     "Baja"
+    ]
+   ],
    "res": [
     [
-     "Duración",
-     "muchas horas, según las revisiones"
+     "Empieza",
+     "45–90 min"
+    ],
+    [
+     "Dura",
+     "8–12 h, a veces hasta 14"
     ]
    ]
   }
@@ -174,10 +244,10 @@
   "titulo": "Qué se ha estudiado",
   "nivel": 3,
   "parrafos": [
-   "Se evalúa hoy su beneficio terapéutico.[6]",
-   "La investigación se frenó en los años sesenta y setenta con la prohibición.[9]"
+   "Fue el primer psicodélico estudiado en psiquiatría. En 1920 Merck ya la vendía en solución inyectable para investigación, y en los años cincuenta se probó en la esquizofrenia sin beneficio.[2][3]",
+   "Hoy hay estudios con voluntarios sanos en Basilea y encuestas: entre 452 personas que la habían tomado en contextos naturales, muchas describían mejoras en el ánimo o en el consumo de alcohol y drogas.[5][9] Una encuesta no permite saber si la mejora se debe a la mescalina."
   ],
-  "alcance": "Farmacología histórica y revisión reciente; ensayos clínicos escasos."
+  "alcance": "Estudios con voluntarios sanos y encuestas. No hay ensayos clínicos en ningún trastorno."
  },
  "cuidado": {
   "id": "cuidado",
@@ -185,64 +255,101 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Contexto",
-    "El peyote es sacramento de iglesias y pueblos indígenas."
+    "Lo más delicado",
+    "Antecedentes personales o familiares de psicosis o trastorno bipolar: la investigación con psicodélicos excluye a estas personas.[7]"
    ],
    [
-    "Conservación",
-    "El peyote es de crecimiento lento; ver la ficha del peyote."
+    "Lo que no se mezcla",
+    "El litio, asociado a convulsiones,[8] y el tramadol. IMAO y estimulantes piden precaución; los ISRS suelen atenuar el efecto."
    ],
    [
-    "Cuerpo",
-    "Tiene efectos simpaticomiméticos.[9]"
+    "El cuerpo",
+    "Sube el pulso y la tensión durante muchas horas, más cuanto mayor es la cantidad. Con el cactus, las náuseas y los vómitos son frecuentes.[6]"
+   ],
+   [
+    "El tiempo",
+    "Una experiencia difícil también se hace larga. Conviene reservar el día entero y dejar libre el siguiente."
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "Mescaline",
+   "autor": "Mike Jay · 2019",
+   "img": "biblioteca/portadas/libro-271.jpg",
+   "url": "biblioteca/mescaline/"
+  },
+  {
+   "titulo": "The Doors of Perception",
+   "autor": "Aldous Huxley · 1954",
+   "img": "biblioteca/portadas/apder-adicional-175.jpg",
+   "url": "biblioteca/the-doors-of-perception/"
+  },
+  {
+   "titulo": "Peyote",
+   "autor": "Edward F. Anderson · 1980",
+   "img": "biblioteca/portadas/libro-066.jpg",
+   "url": "biblioteca/peyote/"
+  }
+ ],
  "parientes": [
   [
-   "planta",
+   "cactus",
    "Peyote",
    "Lophophora williamsii",
-   "Su fuente más conocida.",
+   "El pequeño cactus del que se aisló.",
    "enciclopedia/peyote/"
   ],
   [
-   "planta",
+   "cactus",
    "San Pedro",
    "Echinopsis pachanoi",
-   "Cactus andino.",
+   "El gran cactus columnar de los Andes.",
    "enciclopedia/san-pedro/"
   ],
   [
+   "cactus",
+   "Antorcha peruana",
+   "Echinopsis peruviana",
+   "Pariente andino del San Pedro, también con mescalina.",
+   "enciclopedia/antorcha-peruana/"
+  ],
+  [
    "molecula",
-   "MDMA",
-   "Fenetilamina",
-   "Pariente químico lejano.",
-   "enciclopedia/mdma/"
+   "2C-B",
+   "Fenetilamina sintética",
+   "Prima química nacida en un laboratorio.",
+   "enciclopedia/2c-b/"
   ]
  ],
  "fuentes": [
-  "Wikipedia. <em>Mescaline</em>. wikipedia.com/wiki/Mescalin.",
-  "Springer. Historia de la investigación sobre el peyote. link.springer.com/article/10.1007/s00706-019-02444-0.",
-  "Chacruna. <em>A Century of Mescaline</em>. chacruna.net/century_of_mescaline/.",
-  "Erowid. <em>Mescaline Timeline</em>. erowid.org/mescaline/mescaline_timeline.php.",
-  "Chacruna. <em>A Century of Mescaline</em> (archivo). chacruna.net/?p=103022.",
-  "Peyote y mescalina, PubMed Central. pmc.ncbi.nlm.nih.gov/articles/PMC10746114/.",
-  "Wikipedia. <em>Mescaline</em> (síntesis). en.wikipedia.com/wiki/Mescalin.",
-  "Dark Classics in Chemical Neuroscience. repositorio.uchile.cl/bitstream/handle/2250/155746/Dark_Classics_in_Chemical.pdf.",
-  "Farmacocinética y toxicidad de la mescalina, PubMed Central. pmc.ncbi.nlm.nih.gov/articles/PMC6864602."
+  "Gurschler I. The fourfold discovery of Mescaline (1896–1919). Monatsh Chem. 2019;150:941-947. link.springer.com/article/10.1007/s00706-019-02444-0",
+  "Doesburg-van Kleffens M, Zimmermann-Klemd AM, Gründemann C. An Overview on the Hallucinogenic Peyote and Its Alkaloid Mescaline: The Importance of Context, Ceremony and Culture. Molecules. 2023;28(24):7942. pmc.ncbi.nlm.nih.gov/articles/PMC10746114",
+  "Jay M. A Century of Mescaline. Chacruna. 2021. chacruna.net/century_of_mescaline/",
+  "Ogunbodede O, McCombs D, Trout K, Daley P, Terry M. New mescaline concentrations from 14 taxa/cultivars of <em>Echinopsis</em> spp. (Cactaceae) («San Pedro») and their relevance to shamanic practice. J Ethnopharmacol. 2010;131:356-362. doi.org/10.1016/j.jep.2010.07.021",
+  "Ley L, Holze F, Arikci D, et al. Comparative acute effects of mescaline, lysergic acid diethylamide, and psilocybin in a randomized, double-blind, placebo-controlled cross-over study in healthy participants. Neuropsychopharmacology. 2023;48(11):1659-1667. doi.org/10.1038/s41386-023-01607-2",
+  "Klaiber A, Schmid Y, Becker AM, et al. Acute dose-dependent effects of mescaline in a double-blind placebo-controlled study in healthy subjects. Transl Psychiatry. 2024;14:395. doi.org/10.1038/s41398-024-03116-2",
+  "Johnson MW, Richards WA, Griffiths RR. Human hallucinogen research: guidelines for safety. J Psychopharmacol. 2008;22(6):603-620. doi.org/10.1177/0269881108093587",
+  "Nayak SM, Gukasyan N, Barrett FS, et al. Classic psychedelic coadministration with lithium, but not lamotrigine, is associated with seizures. Pharmacopsychiatry. 2021;54(5):240-245. doi.org/10.1055/a-1524-2794",
+  "Agin-Liebes G, Haas TF, Lancelotta R, et al. Naturalistic use of mescaline is associated with self-reported psychiatric improvements and enduring positive life changes. ACS Pharmacol Transl Sci. 2021;4(2):543-552. doi.org/10.1021/acsptsci.1c00018",
+  "Bruhn JG, De Smet PAGM, El-Seedi HR, Beck O. Mescaline use for 5700 years. Lancet. 2002;359(9320):1866."
  ],
  "tipo_txt": "Molécula",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "MDMA",
   "mdma"
  ],
  "siguiente": [
-  "Mitraginina",
-  "mitraginina"
- ]
+  "Mirra",
+  "mirra"
+ ],
+ "portada": {
+  "img": "mescalina-hero.jpg",
+  "alt": "Dibujo de la estructura química de Mescalina.",
+  "pie": "Estructura química de Mescalina (3,4,5-trimetoxifenetilamina).",
+  "cred": "Dibujo de APDER"
+ }
 }

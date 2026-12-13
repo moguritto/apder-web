@@ -1,0 +1,302 @@
+{
+ "slug": "hierba-loca",
+ "tipo": "planta",
+ "migas": "Planta · Fabáceas · Grandes Llanuras y suroeste de Estados Unidos",
+ "nombre": "Hierba loca",
+ "cientifico": "Astragalus mollissimus",
+ "autoridad": "Torr.",
+ "descripcion": "Hierba loca (Astragalus mollissimus): el locoweed que «enloquece» al ganado. Botánica, la swainsonina, el hongo que la fabrica y sus riesgos.",
+ "entrada": "Es una leguminosa lanosa de flores moradas de las llanuras del oeste norteamericano. Un hongo que vive dentro de ella fabrica swainsonina, y el ganado que la come durante semanas acaba «loco».[1][2][3]",
+ "otros": "woolly locoweed · woolly loco · purple locoweed · locoweed",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Leguminosa tóxica para el ganado, no visionaria"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Llanuras y mesetas secas del oeste de Estados Unidos"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Toda la planta, fresca o seca, es tóxica"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Swainsonina, fabricada por un hongo endófito"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos en personas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Ganaderos y veterinarios del Oeste"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una almohada de lana con flores moradas",
+  "parrafos": [
+   "Es una hierba perenne y baja, cubierta de pelos suaves; de ahí su nombre, <em>mollissimus</em>, «muy blando». Sale de una raíz gruesa y leñosa y apenas tiene tallo.[1][2]",
+   "Sus hojas llevan entre quince y treinta y cinco hojuelas. Entre marzo y agosto da espigas de flores rosadas, moradas o blanquecinas, y luego vainas hinchadas en forma de media luna.[1][2]",
+   "Varía mucho y se divide en varias subespecies.[2]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Fabaceae"
+   ],
+   [
+    "Forma de vida",
+    "Hierba perenne lanosa"
+   ],
+   [
+    "Flor",
+    "Rosada a morada, de marzo a agosto"
+   ],
+   [
+    "Fruto",
+    "Vainas hinchadas"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Cuando el ganado «se vuelve loco»",
+  "parrafos": [
+   "Los ganaderos del Oeste aprendieron a temerla. El nombre inglés, <em>locoweed</em>, toma prestada la palabra española <em>loco</em>: el animal que la come durante semanas camina raro, mira al vacío y se asusta de todo.[1][2]",
+   "No hay ninguna fuente fiable de un uso humano, ni medicinal ni ritual. Su historia es la de un problema ganadero, y la de una larga búsqueda para saber qué la hacía tóxica.[2][4]",
+   "La respuesta llegó tarde y fue sorprendente: el veneno no lo fabrica la planta, sino un hongo que vive entre sus células y pasa a la semilla.[3][5]"
+  ],
+  "cronologia": [
+   [
+    "1936",
+    "Fraps y Carlyle llaman «locoína» al veneno de una hierba loca de Texas.[6]"
+   ],
+   [
+    "1979",
+    "Se aísla la swainsonina de <em>Swainsona canescens</em>, una leguminosa australiana.[3]"
+   ],
+   [
+    "1982",
+    "Molyneux y James hallan alcaloides de este tipo en otra hierba loca norteamericana.[3]"
+   ],
+   [
+    "2009",
+    "Se da nombre propio, <em>Undifilum</em>, al hongo que fabrica la swainsonina.[3]"
+   ],
+   [
+    "2024",
+    "Se observa que el hongo pasa de generación en generación por la cubierta de la semilla.[5]"
+   ],
+   [
+    "2025",
+    "El hongo se reclasifica como una sección del género <em>Alternaria</em>.[3]"
+   ]
+  ],
+  "nombres": [
+   [
+    "hierba loca",
+    "castellano"
+   ],
+   [
+    "woolly locoweed",
+    "inglés"
+   ],
+   [
+    "woolly loco",
+    "inglés del suroeste"
+   ],
+   [
+    "purple locoweed",
+    "inglés"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Llanuras secas, del Dakota a Texas",
+  "parrafos": [
+   "Crece desde el suroeste de Dakota del Sur y Wyoming hasta Texas, Nuevo México y Arizona, en praderas y en el bosquete de pino piñonero y enebro de la meseta del Colorado. Prefiere suelos secos, arenosos o de grava.[1][2]",
+   "Es una planta nativa y segura en su área.[1] Forma parte de un grupo de unas veinticinco hierbas locas de los géneros <em>Astragalus</em> y <em>Oxytropis</em> que viven en los pastos del oeste.[5]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Mantener los pastos en buen estado: con buena hierba, el ganado nativo suele evitarla.",
+   "Recordar que es nativa: forma parte de la flora de la pradera, no es una invasora.",
+   "Vigilar sobre todo a los animales llegados de zonas sin hierba loca, que son los más vulnerables."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-hierba-loca.svg",
+   "alt": "Mapa del oeste de Estados Unidos: en color oscuro, el área de la hierba loca, de Dakota del Sur y Wyoming a Texas, Nuevo México y Arizona.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la hierba loca"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Un veneno prestado",
+  "parrafos": [
+   "La swainsonina es un alcaloide indolizidínico. Bloquea una enzima, la alfa-manosidasa, que las células necesitan para procesar sus glucoproteínas. Los restos se acumulan en vacuolas y las células se hinchan, sobre todo las del cerebro.[3][4]",
+   "No la fabrica la planta. La produce un hongo endófito de la sección <em>Undifilum</em> del género <em>Alternaria</em>, que necesita un gen concreto para hacerlo. La planta con el hongo no sufre: incluso crece algo más.[3][5]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Swainsonina",
+    "clase": "Alcaloide indolizidínico",
+    "img": null,
+    "texto": "Bloquea la alfa-manosidasa y causa una enfermedad de almacenamiento en las células. Pasa a la leche.[2][3][4]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "La locura es del ganado",
+  "parrafos": [
+   "No hay datos en personas. En los animales, el «locoísmo» se ve en la cabeza baja, la mirada perdida, los temblores, la torpeza al andar y una excitación exagerada ante cualquier estímulo. En los caballos avanza más rápido que en las vacas.[2][4]",
+   "Los casos leves pueden revertir al sacar al animal de esos pastos. El daño del cerebro, en cambio, suele ser permanente, y un caballo muy afectado puede quedar peligroso para montar.[2][4]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Tras semanas de consumo, en animales"
+    ],
+    [
+     "Dura",
+     "El daño cerebral puede ser permanente"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "La investigación es veterinaria y de laboratorio: cómo actúa la swainsonina, qué hongo la fabrica, cómo pasa de una generación a otra y cómo proteger al ganado.[3][5]",
+   "Además del daño nervioso, la swainsonina causa abortos, malformaciones de las crías, menor fertilidad, edemas y fallo cardiaco en los animales.[4]"
+  ],
+  "alcance": "Solo estudios veterinarios y de laboratorio. Ningún uso humano estudiado."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Es una planta tóxica, fresca o seca. No tiene ningún uso humano documentado y no debe probarse.[1][4]"
+   ],
+   [
+    "Animales gestantes",
+    "Causa abortos y malformaciones en las crías del ganado.[2][4]"
+   ],
+   [
+    "La leche",
+    "La swainsonina pasa a la leche y puede afectar a los terneros que maman.[2]"
+   ],
+   [
+    "Herbicidas",
+    "Tras fumigarla, la planta se vuelve más tóxica y más apetecible hasta que se seca.[2]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Intoxication",
+   "autor": "Ronald K. Siegel · 1989",
+   "img": null,
+   "url": "biblioteca/intoxication/"
+  },
+  {
+   "titulo": "Animales que se drogan",
+   "autor": "Giorgio Samorini",
+   "img": null,
+   "url": "biblioteca/animales-que-se-drogan-582/"
+  },
+  {
+   "titulo": "Animali che si drogano",
+   "autor": "Giorgio Samorini · 2000",
+   "img": null,
+   "url": "biblioteca/animali-che-si-drogano/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Hierba durmiente",
+   "Stipa robusta",
+   "Otra planta del Oeste cuyo efecto sobre el ganado viene de un hongo.",
+   "enciclopedia/hierba-durmiente/"
+  ],
+  [
+   "hongo",
+   "Cornezuelo",
+   "Claviceps purpurea",
+   "Otro hongo cuyos alcaloides enferman a quien come la planta.",
+   "enciclopedia/cornezuelo/"
+  ],
+  [
+   "planta",
+   "Frijolillo",
+   "Sophora secundiflora",
+   "Otra leguminosa tóxica de Texas.",
+   "enciclopedia/frijolillo/"
+  ],
+  [
+   "planta",
+   "Desmanto",
+   "Desmanthus illinoensis",
+   "Otra leguminosa de las praderas, con otra química.",
+   "enciclopedia/desmanto/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Astragalus mollissimus</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Astragalus_mollissimus",
+  "Texas A&M AgriLife Extension. Woolly loco, woolly locoweed. Plants of Texas Rangelands. 2026. rangeplants.tamu.edu/?p=178",
+  "Neyaz M, Adebisi O, Cook D, Creamer R. Morphological and phylogenetic characterization of <em>Alternaria</em> section <em>Undifilum</em> fungal endophytes from <em>Astragalus</em> and <em>Swainsona</em> spp. Journal of Fungi. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12295656",
+  "Cornell University, Department of Animal Science. Plants poisonous to livestock: locoweed and swainsonine. 2018. poisonousplants.ansci.cornell.edu/locoweed/swain2.html",
+  "Sterling T. How locoweeds host a fungus that makes them toxic to livestock, but don't seem to care. Monthly Weed Post, Montana State University Extension. 2024. montana.edu/extension/invasiveplants/extension/monthly-weed-posts/2024-december-locoweed.html",
+  "Fraps GS, Carlyle EC. Locoine, the poisonous principle of locoweed, <em>Astragalus earlei</em>. 1936, citado en Wikipedia. en.wikipedia.org/wiki/Astragalus_mollissimus"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Hierba durmiente",
+  "hierba-durmiente"
+ ],
+ "siguiente": [
+  "Iboga",
+  "iboga"
+ ]
+}

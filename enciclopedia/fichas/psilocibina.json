@@ -1,49 +1,43 @@
 {
  "slug": "psilocibina",
  "tipo": "molecula",
- "migas": "Molécula · Psicoactivo",
+ "migas": "Molécula · Triptaminas · Hongos de casi todo el mundo",
  "nombre": "Psilocibina",
- "cientifico": "fosfato de 4-hidroxi-N,N-dimetiltriptamina",
+ "cientifico": "4-fosforiloxi-N,N-dimetiltriptamina",
  "autoridad": "",
- "descripcion": "Psilocibina: triptamina de los hongos Psilocybe aislada por Hofmann en 1958; profármaco de la psilocina, agonista 5-HT2A, en ensayos clínicos avanzados.",
- "entrada": "La psilocibina es una triptamina presente en hongos del género <em>Psilocybe</em> y en otros. Hofmann la aisló en 1958. En el cuerpo se convierte en psilocina, que activa receptores serotoninérgicos 5-HT2A. Tras décadas de pausa, se estudia en depresión, ansiedad y adicciones, con ensayos de fase 3.[1][3][4][4]",
- "otros": "psilocibina · psilocina (metabolito activo) · Indocybin (nombre comercial histórico de Sandoz)",
- "portada": {
-  "img": "psilocibina-hero.jpg",
-  "alt": "Dibujo de la estructura química de Psilocibina.",
-  "pie": "Estructura química de Psilocibina (fosfato de 4-hidroxi-N,N-dimetiltriptamina).",
-  "cred": "Dibujo de APDER"
- },
+ "descripcion": "Psilocibina: la triptamina de los hongos sagrados de Mesoamérica. Qué es, de dónde sale, su historia, cómo actúa, qué se ha estudiado y sus riesgos.",
+ "entrada": "Es la sustancia que da su fuerza a los hongos sagrados de Mesoamérica. Albert Hofmann la aisló en 1958; el cuerpo la convierte en psilocina, y hoy es el psicodélico más estudiado en salud mental.[1][3]",
+ "otros": "psilocybin · 4-PO-DMT · Indocybin · teonanácatl (los hongos) · niños santos (los hongos)",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Triptamina psicodélica fúngica"
+   "Triptamina psicodélica que fabrican los hongos"
   ],
   [
    "territorio",
    "Territorio",
-   "Hongos Psilocybe de todo el mundo"
+   "Hongos de casi todo el mundo; memoria viva en Oaxaca"
   ],
   [
    "parte",
-   "Fuente",
-   "Hongos o síntesis"
+   "Parte usada",
+   "Setas y trufas; en los ensayos, psilocibina sintética"
   ],
   [
    "activos",
-   "Mecanismo",
-   "Profármaco de la psilocina; agonista 5-HT2A"
+   "Principios activos",
+   "Psilocibina, que el cuerpo convierte en psilocina"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Varias horas"
+   "20–60 min · 4–6 horas, hasta 8"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Pueblos mazatecos, mixtecos y otros; investigación clínica"
+   "Mazatecos y otros pueblos de la sierra de Oaxaca"
   ]
  ],
  "guia": {
@@ -53,81 +47,120 @@
  },
  "planta": {
   "id": "la-planta",
-  "etq": "La sustancia",
-  "titulo": "Un profármaco de la psilocina",
+  "etq": "Botánica",
+  "titulo": "Una llave que lleva un fosfato de más",
   "parrafos": [
-   "Al ingerirse, la psilocibina se metaboliza en psilocina, la forma activa del compuesto; la psilocibina intacta es poco activa.[4][5]",
-   "Fosfatasas alcalinas y esterasas la desfosforilan en intestino e hígado.[5]",
-   "Los hongos con psilocibina se han usado en rituales religiosos durante siglos, quizá milenios.[1]",
-   "Los IMAO que produce el propio hongo podrían intensificar los efectos de la psilocina.[5]"
+   "La psilocibina es una triptamina, de la misma familia química que la serotonina. Su nombre técnico lo cuenta casi todo: es una dimetiltriptamina con un grupo fosfato enganchado en la posición 4.[2]",
+   "La fabrican los hongos. Más de cien especies del género <em>Psilocybe</em> la producen, y también otras de géneros distintos, como <em>Inocybe aeruginascens</em>. En los hongos secos suele rondar entre el 0,2 y el 0,4 % del peso, con solo trazas de psilocina.[1][2]",
+   "Por sí misma apenas actúa: es un profármaco. En el intestino y el hígado, unas enzimas le quitan el fosfato y la convierten en psilocina, que es la que llega al cerebro.[1]"
   ],
   "rasgos": [
    [
-    "Clase",
+    "Familia química",
     "Triptamina"
    ],
    [
-    "Fuentes",
-    "Hongos Psilocybe"
+    "Fórmula",
+    "C₁₂H₁₇N₂O₄P"
    ],
    [
-    "Aislamiento",
-    "1958"
+    "Origen",
+    "Más de cien especies de hongos"
    ],
    [
-    "Metabolito activo",
-    "Psilocina"
+    "Descubierta",
+    "1958, por Albert Hofmann"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha descriptiva: sin dosis ni cultivo."
+  "aviso": null
  },
  "tradicion": {
   "id": "memoria",
-  "etq": "Memoria e historia",
-  "titulo": "Wasson, María Sabina y Hofmann",
+  "etq": "Memoria y tradición",
+  "titulo": "De la carne de los dioses a un laboratorio de Basilea",
   "parrafos": [
-   "Hacia 1952 Robert Gordon Wasson se interesó por los trabajos de Schultes y viajó a México con su esposa Valentina Pavlovna.[2]",
-   "En 1955 Wasson participó en una velada con la sabia mazateca María Sabina, en Huautla de Jiménez, Oaxaca.[2][3]",
-   "Sin su consentimiento, Wasson reveló la identidad y ubicación de Sabina, y la popularidad de su obra trajo una oleada de occidentales a Oaxaca que trastornó la comunidad.[2]",
-   "Roger Heim cultivó los hongos en Francia y envió una muestra de <em>Psilocybe mexicana</em> a Hofmann, que caracterizó la psilocibina por cromatografía y diseñó una síntesis comercializada por Sandoz como Indocybin.[2][3]",
-   "Hofmann la aisló en 1958.[3][5][7]"
+   "Los mexicas llamaban a estos hongos <em>teonanácatl</em>, palabra náhuatl que suele traducirse como «carne de los dioses». Fray Bernardino de Sahagún contó en el siglo XVI que se comían en fiestas y en curaciones, y los misioneros intentaron borrar esas prácticas por todos los medios, con un éxito solo parcial.[2][3]",
+   "La costumbre siguió viva, discreta, en las sierras del sur de México. En 1955 R. Gordon Wasson participó en Huautla de Jiménez en una velada de María Sabina, sabia y poeta mazateca, y en 1957 lo contó en la revista <em>Life</em>, sin dar su nombre ni su pueblo.[4]",
+   "Ese mismo año, Albert Hofmann recibió en los laboratorios Sandoz, en Basilea, ejemplares secos de <em>Psilocybe mexicana</em>. Aisló el principio activo, lo llamó psilocibina y en 1958 publicó su estructura y su síntesis.[1]",
+   "Para Huautla, la fama tuvo un precio: llegaron visitantes en masa, María Sabina fue repudiada por parte de su comunidad y su casa ardió.[4]"
   ],
   "cronologia": [
    [
+    "Siglo XVI",
+    "Sahagún describe el uso del teonanácatl en fiestas y en curaciones.[2]"
+   ],
+   [
+    "1936–1938",
+    "Weitlaner, Reko, Johnson y Schultes encuentran ceremonias con hongos en el sur de México.[2]"
+   ],
+   [
     "1955",
-    "Wasson participa en una velada"
+    "Wasson participa en una velada de María Sabina en Huautla de Jiménez.[4]"
    ],
    [
     "1958",
-    "Hofmann aísla psilocibina"
-   ],
-   [
-    "1998",
-    "Vollenweider muestra el papel del 5-HT2A"
+    "Hofmann publica la estructura y la síntesis de la psilocibina.[1]"
    ],
    [
     "2006",
-    "Johns Hopkins publica el estudio de experiencia mística"
+    "Un estudio de Johns Hopkins describe experiencias de tipo místico con significado duradero.[9]"
+   ],
+   [
+    "2017",
+    "Se describe la ruta con que <em>Psilocybe cubensis</em> la fabrica.[1]"
    ]
   ],
-  "nombres": [],
+  "nombres": [
+   [
+    "psilocibina",
+    "castellano"
+   ],
+   [
+    "psilocybin",
+    "inglés"
+   ],
+   [
+    "Psilocybin",
+    "alemán"
+   ],
+   [
+    "psilocybine",
+    "francés"
+   ],
+   [
+    "teonanácatl, los hongos",
+    "náhuatl"
+   ],
+   [
+    "niños santos, los hongos",
+    "castellano de la sierra mazateca"
+   ],
+   [
+    "Indocybin",
+    "nombre comercial de Sandoz"
+   ],
+   [
+    "4-PO-DMT",
+    "abreviatura química"
+   ]
+  ],
   "nota_nombres": "",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
-  "etq": "Contexto y cuidado",
-  "titulo": "Origen y contexto",
+  "etq": "Territorio y cuidado",
+  "titulo": "Una molécula repartida por medio mundo",
   "parrafos": [
-   "Hacia 1952 Robert Gordon Wasson se interesó por los trabajos de Schultes y viajó a México con su esposa Valentina Pavlovna.[2]"
+   "No hay un territorio de la psilocibina: los hongos que la fabrican crecen en casi todos los continentes, y <em>Psilocybe cubensis</em> es el más extendido.[1] El mapa señala otra cosa: la sierra del sur de México donde se conservó su uso ceremonial.[2]"
   ],
   "uicn": null,
   "ayuda": [
-   "Informarse en fuentes fiables.",
-   "Distinguir investigación, experiencia y uso regulado.",
-   "Respetar los marcos legales y clínicos."
+   "Recordar que su historia moderna empezó en Huautla, con una comunidad que pagó un precio alto.",
+   "Respetar las veladas mazatecas como lo que son: ceremonias de curación, no espectáculos.",
+   "No recoger setas silvestres para consumirlas sin la ayuda de alguien experto."
   ],
   "foto": null,
   "mapa": {
@@ -144,30 +177,71 @@
  },
  "quimica": {
   "id": "quimica",
-  "etq": "Química y mecanismo",
-  "titulo": "Serotonina 5-HT2A",
+  "etq": "Qué contiene",
+  "titulo": "Un espejo de la serotonina",
   "parrafos": [
-   "La psilocina es agonista parcial del receptor 5-HT2A; la psilocibina en sí, no.[3]",
-   "Se une con afinidad moderada a otros receptores serotoninérgicos, y menos a D3 y α2-adrenérgicos.[3]",
-   "El efecto psicotomimético se frena con antagonistas 5-HT2A como la ketanserina.[1]",
-   "La ocupación cerebral de 5-HT2A por psilocina se correlaciona con la intensidad de la experiencia.[3]"
+   "La psilocina se parece mucho a la serotonina y por eso encaja en sus receptores. Se une con fuerza al 5-HT2A y con menos afinidad a otros, como el 5-HT1A y el 5-HT2C.[1] Cuando el 5-HT2A se bloquea con ketanserina, la experiencia casi desaparece: es la vía principal.[5]",
+   "Los hongos no fabrican solo psilocibina. Junto a ella aparecen parientes cercanos, como la baeocistina, la norbaeocistina, la norpsilocina o la aeruginascina.[1]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "Psilocibina",
+    "clase": "Triptamina con fosfato",
+    "img": "psilocibina.svg",
+    "texto": "La forma que guarda el hongo. Es estable, pero casi no actúa hasta que el cuerpo le quita el fosfato.[1]"
+   },
+   {
+    "nombre": "Psilocina",
+    "clase": "Triptamina",
+    "img": "psilocina.svg",
+    "texto": "La molécula activa. Llega al cerebro y activa el receptor 5-HT2A.[1][5]"
+   },
+   {
+    "nombre": "Baeocistina",
+    "clase": "Triptamina",
+    "img": "baeocistina.svg",
+    "texto": "Pariente cercana que aparece junto a la psilocibina en los hongos.[1]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Lo que se describe",
+  "titulo": "Unas horas en que cambia el color del mundo",
   "parrafos": [
-   "Los estudios de Johns Hopkins hallaron que produce experiencias que los voluntarios valoran, tras catorce meses, entre las más significativas de su vida.[6]"
+   "La subida llega entre los 20 y los 60 minutos, lo más intenso cae entre la primera y la tercera hora, y todo dura de cuatro a seis horas, hasta ocho con dosis altas. Cambian la percepción, las emociones y la vivencia del propio yo.[1][5]",
+   "Con dosis altas puede haber experiencias de tipo místico: en Johns Hopkins, muchos voluntarios las situaron meses después entre las más significativas de su vida.[9] También puede aparecer miedo, confusión o desconfianza, y el estado de partida y el lugar pesan tanto como la sustancia.[6]"
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 8,
+   "tramos": [
+    [
+     "a",
+     0.33,
+     1,
+     "Sube"
+    ],
+    [
+     "b",
+     1,
+     3,
+     "Efecto pleno"
+    ],
+    [
+     "c",
+     3,
+     6,
+     "Baja"
+    ]
+   ],
    "res": [
     [
-     "Duración",
-     "varias horas"
+     "Empieza",
+     "20–60 min"
+    ],
+    [
+     "Dura",
+     "4–6 h, hasta 8 con dosis altas"
     ]
    ]
   }
@@ -178,12 +252,10 @@
   "titulo": "Qué se ha estudiado",
   "nivel": 4,
   "parrafos": [
-   "Un ensayo de fase 2 doble ciego, el mayor hasta la fecha, halló menos síntomas depresivos a las tres semanas con una dosis de 25 mg de psilocibina sintética más psicoterapia.[4]",
-   "COMPASS Pathways reportó mejoras significativas en dos ensayos de fase 3 en depresión resistente.[7]",
-   "Dos ensayos cruzados en depresión y ansiedad por cáncer (NYU y Johns Hopkins) hallaron reducciones grandes y duraderas.[7]",
-   "Una revisión no halló eventos adversos graves en los estudios actuales, aunque quedan preguntas de seguridad.[1]"
+   "Sandoz la distribuyó para investigación en los años sesenta como Indocybin. Después los estudios casi se detuvieron durante décadas, hasta que en 2004 se retomaron con pacientes de cáncer en Los Ángeles.[1]",
+   "En 2022, un ensayo con 233 personas con depresión resistente halló que una dosis alta reducía los síntomas más que una muy baja a las tres semanas; hubo ideas suicidas en todos los grupos, lo que recuerda la importancia del seguimiento.[10] La FDA la calificó de terapia innovadora en 2018 y 2019.[1]"
   ],
-  "alcance": "Ensayos de fase 2 y 3 en depresión, ansiedad al final de la vida y adicciones."
+  "alcance": "Ensayos de fase 2 y 3 en depresión, ansiedad ante el cáncer y adicciones. Resultados prometedores, con seguimientos aún cortos."
  },
  "cuidado": {
   "id": "cuidado",
@@ -191,56 +263,89 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Contexto",
-    "El efecto depende de preparación, acompañamiento e integración."
+    "Lo más delicado",
+    "Antecedentes personales o familiares de psicosis o trastorno bipolar: los ensayos excluyen a estas personas por el riesgo de desencadenar un episodio.[6]"
    ],
    [
-    "Seguridad",
-    "Persisten preguntas de seguridad y utilidad.[1]"
+    "Lo que no se mezcla",
+    "El litio, que se ha asociado a convulsiones,[8] y el tramadol. Los antidepresivos ISRS suelen atenuar el efecto: no se dejan sin hablarlo con el médico."
    ],
    [
-    "Náuseas",
-    "Es frecuente la náusea con los hongos.[5]"
+    "El cuerpo",
+    "Sube el pulso y la tensión durante horas. Son frecuentes las náuseas y, en algunas personas, el dolor de cabeza.[7]"
+   ],
+   [
+    "Las setas silvestres",
+    "El mayor peligro físico no es la psilocibina, sino confundir especies: algunas setas mortales crecen en sitios parecidos."
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "Magic Mushrooms Around the World",
+   "autor": "Jochen Gartz · 1996",
+   "img": "biblioteca/portadas/libro-090.jpg",
+   "url": "biblioteca/magic-mushrooms-around-the-world/"
+  },
+  {
+   "titulo": "Psilocybin Mushrooms of the World",
+   "autor": "Paul Stamets · 1996",
+   "img": "biblioteca/portadas/libro-024.jpg",
+   "url": "biblioteca/psilocybin-mushrooms-of-the-world/"
+  },
+  {
+   "titulo": "Les champignons hallucinogènes du Mexique",
+   "autor": "Roger Heim y R. Gordon Wasson · 1958",
+   "img": null,
+   "url": "biblioteca/les-champignons-hallucinogenes-du-mexique/"
+  }
+ ],
  "parientes": [
   [
    "hongo",
    "San Isidro",
    "Psilocybe cubensis",
-   "Hongo con psilocibina.",
+   "El hongo con psilocibina más extendido del mundo.",
    "enciclopedia/san-isidro/"
   ],
   [
    "hongo",
-   "Psilocybe azulado",
-   "Psilocybe spp.",
-   "Género con psilocibina.",
-   "enciclopedia/psilocibe-azulado/"
+   "Mongui",
+   "Psilocybe semilanceata",
+   "La seta de psilocibina de los prados europeos.",
+   "enciclopedia/mongui/"
+  ],
+  [
+   "molecula",
+   "4-AcO-DMT",
+   "Triptamina sintética",
+   "El cuerpo también la convierte en psilocina.",
+   "enciclopedia/4-aco-dmt/"
   ],
   [
    "molecula",
    "LSD",
-   "Psicodélico semisintético",
-   "Comparte mecanismo 5-HT2A.",
+   "Lisergamida",
+   "El otro psicodélico clásico, con tolerancia cruzada.",
    "enciclopedia/lsd/"
   ]
  ],
  "fuentes": [
-  "Reseña sobre psilocibina y depresión, PubMed Central. pmc.ncbi.nlm.nih.gov/articles/PMC8538432.",
-  "Psilocybin and Hallucinogenic Mushrooms. Cambridge Core. cambridge.org/core/product/140D11EABA6F8494D7B0A68A6582DAC1.",
-  "Cayman Chemical. <em>Rediscovering Psilocybin and Its Therapeutic Potential</em>. caymanchem.com/news/rediscovering-psilocybin-and-its-therapeutic-potential.",
-  "American Society for Microbiology. <em>Psilocybin and Mental Health</em>. asm.org/articles/2023/february/psilocybin-and-mental-health-the-magic-in-the-mush.",
-  "PowerPak. Curso sobre psilocibina. powerpak.com/course/print/121140.",
-  "MoreBlossom. <em>Psilocybin: Research journey</em>. moreblossom.com/compounds/psilocybin/timeline.",
-  "MoreBlossom. <em>Psilocybin</em>. moreblossom.com/compounds/psilocybin."
+  "Lowe H, Toyang N, Steele B, et al. The Therapeutic Potential of Psilocybin. Molecules. 2021;26(10):2948. pmc.ncbi.nlm.nih.gov/articles/PMC8156539",
+  "Hofmann A. Teonanácatl, the «sacred mushroom» of the Aztecs. UNODC. 1971. unodc.org/unodc/en/data-and-analysis/bulletin/bulletin_1971-01-01_1_page003.html",
+  "Nichols DE. Psilocybin: from ancient magic to modern medicine. J Antibiot. 2020;73:679-686. nature.com/articles/s41429-020-0311-8",
+  "Wikipedia. María Sabina (con Estrada Á. Vida de María Sabina, 1977, y otras fuentes). 2026. en.wikipedia.org/wiki/María_Sabina",
+  "Vollenweider FX, Vollenweider-Scherpenhuyzen MF, Bäbler A, Vogel H, Hell D. Psilocybin induces schizophrenia-like psychosis in humans via a serotonin-2 agonist action. NeuroReport. 1998;9(17):3897-3902. doi.org/10.1097/00001756-199812010-00024",
+  "Johnson MW, Richards WA, Griffiths RR. Human hallucinogen research: guidelines for safety. J Psychopharmacol. 2008;22(6):603-620. doi.org/10.1177/0269881108093587",
+  "Breeksema JJ, Kuin BW, Kamphuis J, et al. Adverse events in clinical treatments with serotonergic psychedelics and MDMA: a mixed-methods systematic review. J Psychopharmacol. 2022;36(10):1100-1117. pmc.ncbi.nlm.nih.gov/articles/PMC9548934",
+  "Nayak SM, Gukasyan N, Barrett FS, et al. Classic psychedelic coadministration with lithium, but not lamotrigine, is associated with seizures. Pharmacopsychiatry. 2021;54(5):240-245. doi.org/10.1055/a-1524-2794",
+  "Griffiths RR, Richards WA, McCann U, Jesse R. Psilocybin can occasion mystical-type experiences having substantial and sustained personal meaning and spiritual significance. Psychopharmacology. 2006;187(3):268-283. doi.org/10.1007/s00213-006-0457-5",
+  "Goodwin GM, Aaronson ST, Alvarez O, et al. Single-dose psilocybin for a treatment-resistant episode of major depression. N Engl J Med. 2022;387(18):1637-1648. doi.org/10.1056/NEJMoa2206443"
  ],
  "tipo_txt": "Molécula",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Psilocibe baeocystis",
   "psilocibe-baeocystis"
@@ -248,5 +353,11 @@
  "siguiente": [
   "Raíz africana de los sueños",
   "raiz-africana-de-los-suenos"
- ]
+ ],
+ "portada": {
+  "img": "psilocibina-hero.jpg",
+  "alt": "Dibujo de la estructura química de Psilocibina.",
+  "pie": "Estructura química de Psilocibina (fosfato de 4-hidroxi-N,N-dimetiltriptamina).",
+  "cred": "Dibujo de APDER"
+ }
 }

@@ -1,49 +1,43 @@
 {
  "slug": "5-meo-dmt",
  "tipo": "molecula",
- "migas": "Molécula · Psicoactivo",
+ "migas": "Molécula · Triptaminas · Plantas sudamericanas y un sapo del desierto",
  "nombre": "5-MeO-DMT",
  "cientifico": "5-metoxi-N,N-dimetiltriptamina",
  "autoridad": "",
- "descripcion": "5-MeO-DMT: triptamina de acción muy breve presente en el sapo del desierto de Sonora, plantas y hongos; en estudio por sus experiencias de tipo místico.",
- "entrada": "5-MeO-DMT es una triptamina psicoactiva natural de acción corta, presente en la secreción del sapo del desierto de Sonora, en varias plantas y en algunos hongos. Se investiga por experiencias de tipo místico intensas, aunque los ensayos clínicos son aún escasos.[1][2][3]",
- "otros": "5-metoxi-DMT · «Bufo» · «la molécula de Dios» · «el sapo»",
- "portada": {
-  "img": "5-meo-dmt-hero.jpg",
-  "alt": "Dibujo de la estructura química de 5-MeO-DMT.",
-  "pie": "Estructura química de 5-MeO-DMT (5-metoxi-N,N-dimetiltriptamina).",
-  "cred": "Dibujo de APDER"
- },
+ "descripcion": "5-MeO-DMT: la triptamina de los rapés sudamericanos y del sapo de Sonora. Qué es, su historia, cómo actúa, qué se estudia y sus riesgos.",
+ "entrada": "Es una triptamina de acción fulminante que está en semillas y resinas de rapés sudamericanos y en la secreción del sapo del desierto de Sonora. Inhalada, disuelve el sentido del yo en segundos.[1][2]",
+ "otros": "5-metoxi-DMT · «el sapo» · «bufo» · 5-metoxi-N,N-dimetiltriptamina",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Triptamina psicodélica natural y sintética"
+   "Triptamina psicodélica, muy rápida y muy potente"
   ],
   [
    "territorio",
    "Territorio",
-   "Desierto de Sonora y plantas sudamericanas"
+   "Sudamérica y desierto de Sonora; también laboratorio"
   ],
   [
    "parte",
-   "Fuente",
-   "Secreción del sapo, plantas, hongos o síntesis"
+   "Parte usada",
+   "Semillas, resinas, secreción del sapo o síntesis"
   ],
   [
    "activos",
-   "Mecanismo",
-   "Agonista serotoninérgico"
+   "Principios activos",
+   "5-MeO-DMT; en el sapo, junto a bufotenina"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Muy breve: unos veinte a treinta minutos"
+   "Segundos · 15–45 minutos"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Investigación contemporánea y tradiciones de plantas"
+   "Pueblos de los rapés sudamericanos; ceremonias recientes"
   ]
  ],
  "guia": {
@@ -53,70 +47,111 @@
  },
  "planta": {
   "id": "la-planta",
-  "etq": "La sustancia",
-  "titulo": "Una triptamina en varios reinos",
+  "etq": "Botánica",
+  "titulo": "La hermana metoxilada de la DMT",
   "parrafos": [
-   "Se encuentra en la secreción de la glándula del sapo del desierto de Sonora (<em>Incilius alvarius</em>, antes <em>Bufo alvarius</em>), en numerosas plantas y puede producirse sintéticamente.[3][4]",
-   "También aparece en los hongos <em>Amanita citrina</em> y <em>Amanita porphyria</em>.[5]",
-   "Las plantas con 5-MeO-DMT se han usado ritualmente a lo largo de la historia.[1]"
+   "Es una triptamina casi igual a la DMT, con un grupo metoxi de más en la posición 5. Ese pequeño cambio le da otra farmacología y otra experiencia.[1]",
+   "Aparece en plantas de los géneros <em>Anadenanthera</em>, <em>Virola</em> y <em>Phalaris</em>, en los hongos <em>Amanita citrina</em> y <em>Amanita porphyria</em>, y en la secreción de las glándulas del sapo del desierto de Sonora (<em>Incilius alvarius</em>, antes <em>Bufo alvarius</em>).[1]",
+   "La secreción del sapo no es 5-MeO-DMT pura: lleva bufotenina y otras sustancias, con riesgos propios, y su concentración cambia mucho de una muestra a otra.[1][2]"
   ],
   "rasgos": [
    [
-    "Clase",
+    "Familia química",
     "Triptamina"
    ],
    [
-    "Fuentes",
-    "Sapo, plantas, hongos"
+    "Fórmula",
+    "C₁₃H₁₈N₂O"
    ],
    [
-    "Acción",
-    "Muy breve"
+    "Origen",
+    "Plantas, hongos, un sapo y el laboratorio"
    ],
    [
-    "Primera síntesis",
-    "1936"
+    "Descubierta",
+    "1936, por Hoshino y Shimodaira"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha descriptiva: sin dosis ni preparación."
+  "aviso": null
  },
  "tradicion": {
   "id": "memoria",
-  "etq": "Memoria e historia",
-  "titulo": "De la bufotoxina a los laboratorios",
+  "etq": "Memoria y tradición",
+  "titulo": "Milenios de rapé y cuarenta años de sapo",
   "parrafos": [
-   "Se sintetizó por primera vez en 1936 y después se halló en plantas, hongos y animales.[6]",
-   "La investigación con psilocibina ha renacido en las dos últimas décadas, y 5-MeO-DMT se perfila como candidata con interés clínico.[5]",
-   "Un estudio con personas que habían tomado bufotoxina vaporizada por su cuenta halló experiencias místicas completas en el 75 %.[2]"
+   "Las plantas que la contienen se usan en Sudamérica desde hace milenios. Con semillas de <em>Anadenanthera peregrina</em> se preparan en el norte los rapés llamados yopo y cohoba, documentados antes de la llegada de los europeos hasta las Antillas; con las de <em>A. colubrina</em>, en el centro y el sur, los rapés de vilca, huilca o cebil, y en la Amazonía se usan las resinas de <em>Virola</em>.[1]",
+   "En 1936 Hoshino y Shimodaira la obtuvieron por primera vez en el laboratorio, y en 1959 Pachter y sus colegas la aislaron de una planta, <em>Dictyoloma incanescens</em>.[1] En 1967, un trabajo de Erspamer la situó en las glándulas del sapo de Sonora.[1]",
+   "Lo del sapo es reciente y occidental. No hay pruebas concluyentes de un uso indígena antiguo de su secreción: su popularidad arranca de un folleto de Albert Most publicado en 1984, y las ceremonias se extendieron en la década de 2010 por América y Europa.[1]"
   ],
   "cronologia": [
    [
-    "1936",
-    "Primera síntesis"
+    "Milenios",
+    "Pueblos sudamericanos usan rapés de semillas y resinas que la contienen.[1]"
    ],
    [
-    "2018",
-    "Estudio sobre intensidad de experiencias místicas"
+    "1936",
+    "Hoshino y Shimodaira la sintetizan por primera vez.[1]"
+   ],
+   [
+    "1959",
+    "Pachter y colegas la aíslan de <em>Dictyoloma incanescens</em>.[1]"
+   ],
+   [
+    "1967",
+    "Un trabajo de Erspamer la identifica en las glándulas del sapo de Sonora.[1]"
+   ],
+   [
+    "1984",
+    "Un folleto de Albert Most divulga cómo usar la secreción del sapo.[1]"
+   ],
+   [
+    "Años 2010",
+    "Se extienden las ceremonias con «sapo» en América y Europa.[1]"
+   ],
+   [
+    "2023",
+    "Primeros resultados de un ensayo con una forma inhalada en depresión resistente.[3]"
    ]
   ],
-  "nombres": [],
+  "nombres": [
+   [
+    "5-MeO-DMT",
+    "castellano e inglés"
+   ],
+   [
+    "5-metoxi-N,N-dimetiltriptamina",
+    "nombre químico"
+   ],
+   [
+    "yopo, cohoba",
+    "rapés del norte de Sudamérica"
+   ],
+   [
+    "vilca, huilca, cebil",
+    "rapés del centro y el sur"
+   ],
+   [
+    "«el sapo», «bufo»",
+    "castellano e inglés coloquiales"
+   ]
+  ],
   "nota_nombres": "",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
-  "etq": "Contexto y cuidado",
-  "titulo": "Origen y contexto",
+  "etq": "Territorio y cuidado",
+  "titulo": "Un desierto, una selva y un animal",
   "parrafos": [
-   "Se sintetizó por primera vez en 1936 y después se halló en plantas, hongos y animales.[6]"
+   "Sus fuentes están lejos unas de otras: las plantas de los rapés, en Sudamérica, y el sapo, en el desierto de Sonora, entre México y el suroeste de Estados Unidos.[1] El animal está hoy bajo una presión fuerte, por la pérdida de hábitat y por la demanda de su secreción; «ordeñarlo» es una práctica dañina para él.[4]"
   ],
   "uicn": null,
   "ayuda": [
-   "Informarse en fuentes fiables.",
-   "Distinguir investigación, experiencia y uso regulado.",
-   "Respetar los marcos legales y clínicos."
+   "Preferir la molécula sintética a la secreción del sapo: el animal está bajo presión.[4]",
+   "No atribuir a los pueblos indígenas el uso del sapo: no hay pruebas de un uso antiguo.[1]",
+   "Distinguir los rapés tradicionales, con su contexto y sus maestros, de las ceremonias recientes."
   ],
   "foto": null,
   "mapa": {
@@ -133,33 +168,74 @@
  },
  "quimica": {
   "id": "quimica",
-  "etq": "Química y mecanismo",
-  "titulo": "Serotonina y experiencia pico",
+  "etq": "Qué contiene",
+  "titulo": "Un receptor distinto, otra experiencia",
   "parrafos": [
-   "La revisión de Ermakova y colegas apunta que, pese a estudios en modelos animales, faltan estudios clínicos en humanos y que conviene la misma cautela que con otros psicodélicos clásicos.[5]",
-   "Un solo ensayo clínico publicado demuestra seguridad con dosificación vaporizada hasta 18 mg, según una revisión farmacológica.[7]",
-   "La escalada individual de dosis induce de forma fiable una experiencia «pico», que se considera predictor central de eficacia terapéutica.[7]"
+   "Aunque se parezca a la DMT, su perfil es otro: tiene su afinidad más alta en el receptor 5-HT1A, unas trescientas veces más que en el 5-HT2A, la diana clásica de los psicodélicos.[1] Se cree que esa diferencia explica que dé pocas visiones y una disolución tan completa del sentido del yo.[1][2]",
+   "La elimina sobre todo la enzima MAO, y por eso dura minutos.[1] Ese mismo mecanismo explica el peligro de mezclarla con inhibidores de la MAO: el cuerpo deja de poder eliminarla.[2][5]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "5-MeO-DMT",
+    "clase": "Triptamina",
+    "img": "5-meo-dmt.svg",
+    "texto": "Su afinidad más alta está en el receptor 5-HT1A; produce pocas visiones.[1]"
+   },
+   {
+    "nombre": "Bufotenina",
+    "clase": "Triptamina",
+    "img": "bufotenina.svg",
+    "texto": "Acompaña a la 5-MeO-DMT en la secreción del sapo, con efectos y riesgos propios.[1][2]"
+   },
+   {
+    "nombre": "DMT",
+    "clase": "Triptamina",
+    "img": "dmt.svg",
+    "texto": "La hermana sin el metoxi: más visual y con otro perfil de receptores.[1]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Lo que se describe",
+  "titulo": "Segundos para perderlo todo",
   "parrafos": [
-   "En un estudio con 20 participantes, la inhalación de 5-MeO-DMT vaporizada produjo experiencias místicas intensas, y el 75 % tuvo una «experiencia mística completa».[1][2]",
-   "La intensidad fue similar a la de una dosis alta de psilocibina en laboratorio.[2]",
-   "El inicio es de segundos y dura unos veinte a treinta minutos.[8]"
+   "Inhalada, en pocos segundos la persona pierde la conciencia del entorno y del cuerpo. Puede haber gritos, llanto, movimientos involuntarios o quedarse completamente inmóvil; muchas personas no recuerdan bien lo vivido y otras lo describen como lo más intenso de su vida.[2]",
+   "Lo que más se nombra es una sensación de luz, energía o unidad, con pocas visiones, y también miedo intenso o sensación de morir.[2] Todo dura de quince a cuarenta y cinco minutos, y en los días siguientes algunas personas viven «reactivaciones», momentos breves en que vuelve parte de la sensación.[2]"
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 60,
+   "tramos": [
+    [
+     "a",
+     0,
+     1,
+     "Sube"
+    ],
+    [
+     "b",
+     1,
+     15,
+     "Efecto pleno"
+    ],
+    [
+     "c",
+     15,
+     45,
+     "Baja"
+    ]
+   ],
    "res": [
     [
-     "Duración",
-     "20 a 30 minutos, según la fuente[8]"
+     "Empieza",
+     "segundos"
+    ],
+    [
+     "Dura",
+     "15–45 min"
     ]
-   ]
+   ],
+   "unidad": "min"
   }
  },
  "investigacion": {
@@ -168,10 +244,10 @@
   "titulo": "Qué se ha estudiado",
   "nivel": 3,
   "parrafos": [
-   "Un caso clínico publicado con bufotoxina vaporizada mostró mejoría de TEPT sin efectos adversos graves, con limitaciones metodológicas reconocidas.[6]",
-   "Una revisión indica que su corta duración puede facilitar la búsqueda individual de dosis.[7]"
+   "La investigación clínica es muy reciente. En un ensayo inicial con una formulación inhalada para la depresión resistente, varios participantes alcanzaron la remisión pocas horas después de una pauta de dosis crecientes en un solo día; son resultados preliminares, con pocos participantes.[3]",
+   "Lo demás son encuestas y estudios en contextos naturales: en una encuesta a 362 personas que la habían tomado en grupo, muchas describían mejoras en depresión y ansiedad,[6] y en un estudio con 42 personas que inhalaron la secreción del sapo subió la satisfacción con la vida y bajaron los síntomas en las semanas siguientes.[7] No hay grupo de comparación: no permiten saber cuánto se debe a la sustancia."
   ],
-  "alcance": "Estudios observacionales, un ensayo de seguridad y un caso clínico; aún sin ensayos clínicos terapéuticos consolidados."
+  "alcance": "Un ensayo de fase 1/2 en depresión resistente y varios estudios observacionales. Sin ensayos grandes con placebo."
  },
  "cuidado": {
   "id": "cuidado",
@@ -179,57 +255,86 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Evidencia",
-    "La evidencia terapéutica es preliminar.[7]"
+    "Lo más peligroso",
+    "Los inhibidores de la MAO, incluida la ayahuasca y la ruda siria: la mezcla puede ser mortal y hay casos descritos. Tampoco el mismo día de una ceremonia.[2][5]"
    ],
    [
-    "Combinaciones",
-    "A veces se combina con IMAO, lo que puede alargar e intensificar la experiencia.[8]"
+    "Lo que no se mezcla",
+    "El litio y el tramadol, por el riesgo de convulsiones y de síndrome serotoninérgico; con los ISRS, consecuencias difíciles de prever.[5]"
    ],
    [
-    "Origen",
-    "La bufotoxina implica sapos silvestres; hay controversia por la conservación del animal."
+    "El cuerpo",
+    "Pérdida total del control del cuerpo, con vómitos, caídas y golpes. Quien acompaña vigila la respiración y protege la cabeza.[2]"
+   ],
+   [
+    "El sapo",
+    "La secreción trae otras sustancias y su concentración varía mucho; además, el animal está bajo presión.[1][4]"
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "The Toad and the Jaguar",
+   "autor": "Ralph Metzner · 2013",
+   "img": "biblioteca/portadas/libro-212.jpg",
+   "url": "biblioteca/the-toad-and-the-jaguar/"
+  },
+  {
+   "titulo": "Tryptamine Palace",
+   "autor": "James Oroc · 2009",
+   "img": null,
+   "url": "biblioteca/tryptamine-palace/"
+  },
+  {
+   "titulo": "The Ego Trip",
+   "autor": "Kimon de Greef · 2026",
+   "img": null,
+   "url": "biblioteca/the-ego-trip/"
+  }
+ ],
  "parientes": [
   [
    "animal",
    "Sapo de Sonora",
    "Incilius alvarius",
-   "Una de sus fuentes naturales.",
+   "El animal cuya secreción la contiene.",
    "enciclopedia/sapo-de-sonora/"
   ],
   [
    "molecula",
    "DMT",
    "N,N-dimetiltriptamina",
-   "Su pariente próximo.",
+   "Su hermana, más visual y con otro perfil.",
    "enciclopedia/dmt/"
   ],
   [
    "molecula",
    "Bufotenina",
    "5-HO-DMT",
-   "Metabolito y pariente.",
+   "La otra triptamina del sapo y de los rapés.",
    "enciclopedia/bufotenina/"
+  ],
+  [
+   "planta",
+   "Cebil",
+   "Anadenanthera colubrina",
+   "Las semillas de los rapés del sur de Sudamérica.",
+   "enciclopedia/cebil/"
   ]
  ],
  "fuentes": [
-  "Berkeley Center for the Science of Psychedelics. Síntesis narrativa sobre 5-MeO-DMT. psychedelics.berkeley.edu/open-access/yes/page/36/.",
-  "Uthaug, M. et al. <em>Intensity of Mystical Experiences Occasioned by 5-MeO-DMT</em>. <em>Frontiers in Psychology</em>, 2018. frontiersin.org/articles/10.3389/fpsyg.2018.02459/full.",
-  "PubMed Central. Intensity of mystical experiences occasioned by 5-MeO-DMT. pmc.ncbi.nlm.nih.gov/articles/PMC6292276.",
-  "Frontiers. 5-MeO-DMT, bufotoxina del sapo del Colorado. frontiersin.org/articles/430539.",
-  "Ermakova, A. O. et al. <em>A narrative synthesis of research with 5-MeO-DMT</em>. <em>Journal of Psychopharmacology</em>, 2021. pmc.ncbi.nlm.nih.gov/articles/PMC8902691.",
-  "Caso clínico de bufotoxina vaporizada y TEPT. pmc.ncbi.nlm.nih.gov/articles/PMC10710141/.",
-  "Revisión de farmacología clínica de 5-MeO-DMT. pmc.ncbi.nlm.nih.gov/articles/PMC9314805/.",
-  "Berkeley Center for the Science of Psychedelics. 5-MeO-DMT. psychedelics.berkeley.edu/substance/5-meo-dmt."
+  "Ermakova AO, Dunbar F, Rucker J, Johnson MW. A narrative synthesis of research with 5-MeO-DMT. J Psychopharmacol. 2022;36(3):273-294. pmc.ncbi.nlm.nih.gov/articles/PMC8902691",
+  "APDER. Guía: 5-MeO-DMT (síntesis de fuentes clínicas y de reducción de riesgos). apder.org/sustancias/5-meo-dmt/",
+  "Reckweg JT, van Leeuwen CJ, Henquet C, et al. A phase 1/2 trial to assess safety and efficacy of a vaporized 5-methoxy-N,N-dimethyltryptamine formulation (GH001) in patients with treatment-resistant depression. Front Psychiatry. 2023;14:1133414. doi.org/10.3389/fpsyt.2023.1133414",
+  "Lerer L, Reynolds E, Varia J, Blakolmer K, Lerer B. <em>Incilius alvarius</em> Cell-Based Synthesis of 5-Methoxy-N,N-Dimethyltryptamine. Psychedelic Medicine. 2023;1(1):38-42. pmc.ncbi.nlm.nih.gov/articles/PMC11658656",
+  "Sklerov J, Levine B, Moore KA, King T, Fowler D. A fatal intoxication following the ingestion of 5-methoxy-N,N-dimethyltryptamine in an ayahuasca preparation. J Anal Toxicol. 2005;29(8):838-841.",
+  "Davis AK, So S, Lancelotta R, Barsuglia JP, Griffiths RR. 5-methoxy-N,N-dimethyltryptamine (5-MeO-DMT) used in a naturalistic group setting is associated with unintended improvements in depression and anxiety. Am J Drug Alcohol Abuse. 2019;45(2):161-169. doi.org/10.1080/00952990.2018.1545024",
+  "Uthaug MV, Lancelotta R, van Oorsouw K, et al. A single inhalation of vapor from dried toad secretion containing 5-methoxy-N,N-dimethyltryptamine (5-MeO-DMT) in a naturalistic setting is related to sustained enhancement of satisfaction with life, mindfulness-related capacities, and a decrement of psychopathological symptoms. Psychopharmacology. 2019;236(9):2653-2666. doi.org/10.1007/s00213-019-05236-w"
  ],
  "tipo_txt": "Molécula",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "4-AcO-DMT",
   "4-aco-dmt"
@@ -237,5 +342,11 @@
  "siguiente": [
   "Acacias",
   "acacias"
- ]
+ ],
+ "portada": {
+  "img": "5-meo-dmt-hero.jpg",
+  "alt": "Dibujo de la estructura química de 5-MeO-DMT.",
+  "pie": "Estructura química de 5-MeO-DMT (5-metoxi-N,N-dimetiltriptamina).",
+  "cred": "Dibujo de APDER"
+ }
 }

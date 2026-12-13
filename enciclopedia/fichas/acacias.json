@@ -75,7 +75,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "acacias-lamina.jpg",
+   "alt": "Lámina antigua: Edward Minchen, The Flowering Plants and Ferns of New South Wales, 1895.",
+   "titulo": "Acacia binervia",
+   "pie": "Edward Minchen, <em>The Flowering Plants and Ferns of New South Wales</em>, 1895.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -132,7 +138,12 @@
    "No arrancar ni descortezar árboles silvestres.",
    "Respetar el vínculo de los pueblos aborígenes con estas plantas y con su tierra."
   ],
-  "foto": null,
+  "foto": {
+   "img": "acacias-territorio.jpg",
+   "alt": "Matorral de la reserva de Woronora (Nueva Gales del Sur) con Acacia obtusifolia.",
+   "pie": "Matorral de la reserva de Woronora (Nueva Gales del Sur) con <em>Acacia obtusifolia</em>.",
+   "cred": "John Tann · CC BY 2.0"
+  },
   "mapa": {
    "img": "mapa-acacias.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre Australia.",
@@ -260,7 +271,36 @@
   "Psychedelic Café, n.º 5: Drinking the psychedelic acacias (pódcast). jameswjesso.libsyn.com."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "acacias-g1.jpg",
+   "cls": "g5",
+   "alt": "Ramas de Acacia maidenii cargadas de espigas amarillas.",
+   "pie": "Ramas de <em>Acacia maidenii</em> cargadas de espigas amarillas.",
+   "cred": "John Robert McPherson · CC0"
+  },
+  {
+   "img": "acacias-g2.jpg",
+   "cls": "g7",
+   "alt": "Espigas en flor y vainas retorcidas de Acacia maidenii.",
+   "pie": "Espigas en flor y vainas retorcidas de <em>Acacia maidenii</em>.",
+   "cred": "John Robert McPherson · CC0"
+  },
+  {
+   "img": "acacias-g3.jpg",
+   "cls": "g7",
+   "alt": "Flores de Acacia obtusifolia, de un blanco cremoso.",
+   "pie": "Flores de <em>Acacia obtusifolia</em>, de un blanco cremoso.",
+   "cred": "John Tann · CC BY 2.0"
+  },
+  {
+   "img": "acacias-g4.jpg",
+   "cls": "g5",
+   "alt": "Porte de Acacia maidenii, un árbol esbelto.",
+   "pie": "Porte de <em>Acacia maidenii</em>, un árbol esbelto.",
+   "cred": "John Robert McPherson · CC0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
   "5-MeO-DMT",

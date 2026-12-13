@@ -1,0 +1,321 @@
+{
+ "slug": "mucuna",
+ "tipo": "planta",
+ "migas": "Planta · Fabáceas · Sur de China y este de la India",
+ "nombre": "Mucuna",
+ "cientifico": "Mucuna pruriens",
+ "autoridad": "(L.) DC.",
+ "descripcion": "Mucuna (Mucuna pruriens): la legumbre ayurvédica rica en L-DOPA y de vainas que pican. Cómo es, su historia, qué contiene y qué dicen los ensayos.",
+ "entrada": "Es una legumbre trepadora de vainas cubiertas de pelos que pican. Sus semillas son ricas en L-DOPA, la molécula que el cerebro convierte en dopamina, y el Ayurveda las usa para los temblores del parkinsonismo.[1][2]",
+ "otros": "pica-pica · ojo de venado · chiporro · kapikacchu · atmagupta · velvet bean · cowhage · Kratzbohne",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Legumbre trepadora, medicina ayurvédica"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Sur de China y este de la India; cultivada en los trópicos"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Las semillas; a veces raíz, hojas y vainas"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "L-DOPA; también serotonina y otras triptaminas"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Un caso clínico: empieza a los 40 min, dura 4 h"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Las medicinas ayurvédica, siddha y unani"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una trepadora que pica",
+  "parrafos": [
+   "Es una leguminosa trepadora y vigorosa, de vida anual. Sus flores tienen forma de mariposa, como las de las judías, con tonos que van del blanco al violeta azulado.[1]",
+   "Las vainas, de unos diez centímetros, guardan de cuatro a seis semillas. En las formas urticantes van cubiertas de pelos que causan un picor intenso; las que tienen pelos sedosos e inofensivos se conocen en inglés como <em>velvet bean</em>, «frijol de terciopelo».[1]",
+   "Crece mejor en climas cálidos y húmedos, por debajo de los 1500 metros.[1]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Fabaceae"
+   ],
+   [
+    "Forma de vida",
+    "Trepadora anual"
+   ],
+   [
+    "Vaina",
+    "Con pelos que pican"
+   ],
+   [
+    "Semilla",
+    "Rica en L-DOPA"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "La legumbre que calma el temblor",
+  "parrafos": [
+   "En la medicina ayurvédica se usa para el parkinsonismo, como afrodisiaco y para males nerviosos y de las articulaciones; con la pasta de las semillas se curan las picaduras de escorpión.[1] Las medicinas siddha y unani también la emplean para la infertilidad masculina y los trastornos nerviosos.[3]",
+   "La medicina popular de Asia aprovecha casi toda la planta: las semillas para la fiebre, la disentería o el azúcar de la sangre, las vainas contra las lombrices y las hojas en pasta sobre las úlceras. Y se dice que su raíz, atada al brazo del hombre, alarga el coito.[3][5]",
+   "Viajó con el cultivo a América, África y las islas del Pacífico.[1] En el mundo hispano la llaman pica-pica, por sus vainas, u ojo de venado, por sus semillas.[3]"
+  ],
+  "cronologia": [
+   [
+    "Tradición ayurvédica",
+    "Se usa para el parkinsonismo y como afrodisiaco.[1]"
+   ],
+   [
+    "1990",
+    "Un artículo en <em>The Lancet</em> atribuye el picor de sus pelos a la mucunaína.[1]"
+   ],
+   [
+    "1995",
+    "Un estudio abierto en 60 personas con párkinson describe una mejora motora en doce semanas.[4]"
+   ],
+   [
+    "2004",
+    "Un ensayo la compara con la levodopa: su efecto llega antes y dura más.[2][4]"
+   ],
+   [
+    "2017",
+    "Otro ensayo en 18 pacientes observa menos movimientos involuntarios que con la levodopa.[2][4]"
+   ],
+   [
+    "2025",
+    "Una revisión sistemática reúne cinco ensayos con 108 personas con párkinson.[2]"
+   ]
+  ],
+  "nombres": [
+   [
+    "pica-pica, ojo de venado, chiporro",
+    "castellano"
+   ],
+   [
+    "kapikacchu, atmagupta",
+    "sánscrito"
+   ],
+   [
+    "konch",
+    "hindi"
+   ],
+   [
+    "poonaikkaali",
+    "tamil"
+   ],
+   [
+    "velvet bean, cowhage, cowitch",
+    "inglés"
+   ],
+   [
+    "Kratzbohne",
+    "alemán"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del este de la India al sur de China",
+  "parrafos": [
+   "Es originaria del sur de China y del este de la India.[1] Se cultiva en la India, Pakistán y Bangladés, y hoy también en Australia, América, África y las islas del Pacífico.[1][5]",
+   "Su riqueza en L-DOPA cambia mucho según la variedad: en las semillas estudiadas iba de poco más del 1 % a casi el 10 % de su peso.[4]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Manipular las vainas con guantes y lejos de los ojos.",
+   "Preferir semillas de origen y variedad conocidos.",
+   "Reconocer el saber ayurvédico del que viene su uso."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-mucuna.svg",
+   "alt": "Mapa del sur y el este de Asia: en color oscuro, el área aproximada de origen de la mucuna, del este de la India al sur de China.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de origen"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Una legumbre con L-DOPA",
+  "parrafos": [
+   "La sustancia principal de sus semillas es la L-DOPA, la precursora de la dopamina, que suele suponer entre el 4 y el 6 % de su peso.[1][2]",
+   "También contiene serotonina, triptamina y, según un estudio, DMT, además de tetrahidroisoquinolinas y alcaloides como la mucunina y la prurienina.[1] Las fuentes consultadas no describen efectos visionarios en su uso. El picor de las vainas se debe a una enzima, la mucunaína.[1]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "L-DOPA",
+    "clase": "Aminoácido, precursor de la dopamina",
+    "img": "l-dopa.svg",
+    "texto": "El cerebro la convierte en dopamina. Es la misma sustancia que la levodopa con que se trata el párkinson.[2][4]"
+   },
+   {
+    "nombre": "Serotonina",
+    "clase": "Neurotransmisor",
+    "img": "serotonina.svg",
+    "texto": "Presente en la semilla junto a otras triptaminas.[1]"
+   },
+   {
+    "nombre": "Mucunaína",
+    "clase": "Enzima que corta proteínas",
+    "img": null,
+    "texto": "Está en los pelos de la vaina y causa el picor y la dermatitis.[1]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Más dopamina, no visiones",
+  "parrafos": [
+   "No es una planta visionaria. Al aportar L-DOPA actúa como el fármaco del párkinson: en algunos ensayos, su efecto sobre el movimiento llegaba antes que con la levodopa de farmacia y duraba algo más.[2][4]",
+   "En un caso estudiado en México, el efecto empezaba unos cuarenta minutos después de tomarla y duraba unas cuatro horas. Con cantidades altas aparecieron náuseas, mareo, confusión e incluso alucinaciones visuales.[4]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Unos 40 min, en un caso clínico"
+    ],
+    [
+     "Dura",
+     "Unas 4 h, en ese mismo caso"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 4,
+  "parrafos": [
+   "Una revisión sistemática de 2025 reunió cinco ensayos que la compararon con la levodopa en el párkinson. En varios, el efecto llegó antes y duró más; en otros no hubo diferencias claras en la escala motora.[2]",
+   "En algún ensayo hubo menos discinesias, los movimientos involuntarios que causa la levodopa, pero más somnolencia y molestias digestivas.[2][4] En el laboratorio se estudian además sus efectos sobre la tensión, el colesterol y la coagulación.[3]"
+  ],
+  "alcance": "Ensayos pequeños y de calidad desigual: los autores piden estudios mejores para confirmar eficacia y seguridad.[2]"
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Contiene L-DOPA, como el fármaco del párkinson. Con medicación para el párkinson o el sistema nervioso, consultar antes: los efectos se suman.[2][4]"
+   ],
+   [
+    "Los pelos de la vaina",
+    "Al tocar la piel causan un picor intenso y dermatitis.[1][3]"
+   ],
+   [
+    "Efectos indeseados",
+    "Náuseas, vómitos, insomnio, mareo y somnolencia de día; con cantidades altas, confusión y alucinaciones.[2][4]"
+   ],
+   [
+    "Embarazo y diabetes",
+    "En el embarazo conviene evitarla. Con medicación para la diabetes, consultar antes.[3]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "The Encyclopedia of Aphrodisiacs",
+   "autor": "Christian Rätsch; Claudia Müller-Ebeling · 2003",
+   "img": null,
+   "url": "biblioteca/the-encyclopedia-of-aphrodisiacs/"
+  },
+  {
+   "titulo": "Pharmacotheon",
+   "autor": "Jonathan Ott · 1993",
+   "img": "biblioteca/portadas/libro-368.jpg",
+   "url": "biblioteca/pharmacotheon/"
+  },
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Brahmi",
+   "Bacopa monnieri",
+   "Otra planta ayurvédica para el sistema nervioso.",
+   "enciclopedia/brahmi/"
+  ],
+  [
+   "planta",
+   "Ashwagandha",
+   "Withania somnifera",
+   "Otra <em>rasayana</em> del Ayurveda, también usada como tónico sexual.",
+   "enciclopedia/ashwagandha/"
+  ],
+  [
+   "planta",
+   "Yohimbe",
+   "Pausinystalia johimbe",
+   "Otra planta con fama de afrodisiaca.",
+   "enciclopedia/otras/#yohimbe"
+  ],
+  [
+   "planta",
+   "Jurema",
+   "Mimosa tenuiflora",
+   "Otra leguminosa con DMT, de uso ritual en Brasil.",
+   "enciclopedia/jurema/"
+  ]
+ ],
+ "fuentes": [
+  "Lampariello LR, Cortelazzo A, Guerranti R, Sticozzi C, Valacchi G. The magic velvet bean of <em>Mucuna pruriens</em>. J Tradit Complement Med. 2012;2(4):331-339. pmc.ncbi.nlm.nih.gov/articles/PMC3942911",
+  "Hammoud F, Ismail A, Zaher R, El Majzoub R, Abou-Abbas L. <em>Mucuna pruriens</em> treatment for Parkinson disease: a systematic review of clinical trials. Parkinsons Dis. 2025;2025:1319419. pmc.ncbi.nlm.nih.gov/articles/PMC12377966",
+  "University of Texas at El Paso. Pica-pica (<em>Mucuna pruriens</em>). Hechos herbarios. www.utep.edu/herbal-safety/hechos-herbarios/hojas-de-datos-a-base-de-hierbas/pica-pica.html (consultada el 13-12-2026).",
+  "Botello-Villagrana F, Martinez-Ramirez D. <em>Mucuna pruriens</em> as adjunct therapy to levodopa in advanced Parkinson's disease. Rev Mex Neuroci. 2021;22(5):180-183. doi.org/10.24875/RMN.21000010",
+  "University of Texas at El Paso. Velvet bean (<em>Mucuna pruriens</em>). Herbal Safety. www.utep.edu/herbal-safety/herbal-facts/herbal%20facts%20sheet/velvet-bean.html (consultada el 13-12-2026)."
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Mongui",
+  "mongui"
+ ],
+ "siguiente": [
+  "Muira puama",
+  "muira-puama"
+ ]
+}

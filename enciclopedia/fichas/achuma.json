@@ -72,7 +72,12 @@
     "De 4 a 8"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "achuma-planta.jpg",
+   "alt": "La flor, grande y blanca, con el centro verdoso.",
+   "pie": "La flor, grande y blanca, con el centro verdoso.",
+   "cred": "Santamarcanda · CC BY-SA 4.0"
+  },
   "lamina": null,
   "aviso": null
  },
@@ -154,7 +159,12 @@
    "Preferir plantas de vivero o esquejes con origen claro.",
    "Respetar el sentido que el cactus tiene para quienes lo usan en los Andes."
   ],
-  "foto": null,
+  "foto": {
+   "img": "achuma-territorio.jpg",
+   "alt": "Matas de achuma en una ladera seca de Bolivia.",
+   "pie": "Matas de achuma en una ladera seca de Bolivia.",
+   "cred": "Thomaz Ricardo Favreto Sinani · CC BY 4.0"
+  },
   "mapa": {
    "img": "mapa-achuma.svg",
    "alt": "Mapa de Bolivia con una zona de color en los valles andinos de La Paz, Cochabamba, Chuquisaca y Tarija, donde la achuma es nativa.",
@@ -329,7 +339,36 @@
   "Erowid. Visionary Cactus Guide: <em>Trichocereus</em>. erowid.org/plants/cacti/cacti_guide/cacti_guide_trichoce.shtml."
  ],
  "tipo_txt": "Cactus",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "achuma-g1.jpg",
+   "cls": "g5",
+   "alt": "Una mata de tallos columnares, en Bolivia.",
+   "pie": "Una mata de tallos columnares, en Bolivia.",
+   "cred": "Alfredo F · CC0"
+  },
+  {
+   "img": "achuma-g2.jpg",
+   "cls": "g7",
+   "alt": "Un capullo a punto de abrirse.",
+   "pie": "Un capullo a punto de abrirse.",
+   "cred": "Santamarcanda · CC BY-SA 4.0"
+  },
+  {
+   "img": "achuma-g3.jpg",
+   "cls": "g7",
+   "alt": "Varios tallos en flor a la vez.",
+   "pie": "Varios tallos en flor a la vez.",
+   "cred": "Alfredo F · CC0"
+  },
+  {
+   "img": "achuma-g4.jpg",
+   "cls": "g5",
+   "alt": "Tallos erguidos entre el matorral, en Bolivia.",
+   "pie": "Tallos erguidos entre el matorral, en Bolivia.",
+   "cred": "Alfredo F · CC0"
+  }
+ ],
  "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Acacias",
@@ -338,5 +377,11 @@
  "siguiente": [
   "Ácido iboténico",
   "acido-ibotenico"
- ]
+ ],
+ "portada": {
+  "img": "achuma-hero.jpg",
+  "alt": "Fotografía: Achuma (Echinopsis lageniformis) con una flor blanca abierta.",
+  "pie": "Achuma (<em>Echinopsis lageniformis</em>) con una flor blanca abierta.",
+  "cred": "NatashaG on Pixabay\n\n1 · CC0"
+ }
 }
