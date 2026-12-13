@@ -124,10 +124,10 @@
   "mapa": {
    "img": "mapa-thc.svg",
    "alt": "Mapa de Israel.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Lugar del aislamiento del THC"
     ]
    ]

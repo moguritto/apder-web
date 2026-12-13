@@ -136,10 +136,10 @@
   "mapa": {
    "img": "mapa-acacias.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre Australia.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de las acacias psicoactivas (Australia)"
     ]
    ]
@@ -157,13 +157,13 @@
    {
     "nombre": "DMT",
     "clase": "Triptamina",
-    "img": null,
+    "img": "dmt.svg",
     "texto": "Triptamina presente en algunas especies australianas.[1]"
    },
    {
     "nombre": "MMT",
     "clase": "Triptamina",
-    "img": null,
+    "img": "mmt.svg",
     "texto": "Suele acompañar al DMT en las acacias.[3]"
    },
    {

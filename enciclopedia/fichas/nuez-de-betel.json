@@ -129,11 +129,15 @@
   "mapa": {
    "img": "mapa-nuez-de-betel.svg",
    "alt": "Mapa con zonas sombreadas en ocre sobre Asia del Sur, el Sudeste Asiático, Oceanía y el este de África.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la nuez de betel"
+    ],
+    [
+     "#e3a98b",
+     "Introducida o cultivada"
     ]
    ]
   }
@@ -151,13 +155,13 @@
    {
     "nombre": "Arecolina",
     "clase": "Alcaloide",
-    "img": null,
+    "img": "arecolina.svg",
     "texto": "Principal alcaloide de la nuez, agonista muscarínico.[3][7]"
    },
    {
     "nombre": "Arecaidina",
     "clase": "Alcaloide",
-    "img": null,
+    "img": "arecaidina.svg",
     "texto": "Producto hidrolizado de la arecolina.[2]"
    },
    {
@@ -262,8 +266,8 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Muscimol",
-  "muscimol"
+  "Niños",
+  "ninos"
  ],
  "siguiente": [
   "Nuez moscada",

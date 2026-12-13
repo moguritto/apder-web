@@ -148,10 +148,10 @@
   "mapa": {
    "img": "mapa-tabaco.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre los Andes de Sudamérica.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del origen andino del tabaco"
     ]
    ]
@@ -169,7 +169,7 @@
    {
     "nombre": "Nicotina",
     "clase": "Alcaloide · principal",
-    "img": null,
+    "img": "tabaco.svg",
     "texto": "Fumada, llega al cerebro en segundos y su efecto dura poco: el cuerpo aprende enseguida a pedir la siguiente.[3]"
    }
   ]

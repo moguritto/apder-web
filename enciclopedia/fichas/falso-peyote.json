@@ -130,10 +130,10 @@
   "mapa": {
    "img": "mapa-falso-peyote.svg",
    "alt": "Mapa con el desierto chihuahuense sombreado.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del falso peyote"
     ]
    ]

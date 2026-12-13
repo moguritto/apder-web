@@ -131,10 +131,10 @@
   "mapa": {
    "img": "mapa-unguentos-de-brujas.svg",
    "alt": "Mapa de Europa occidental y central sombreada.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de los relatos europeos"
     ]
    ]
@@ -239,8 +239,8 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Toloache",
-  "toloache"
+  "Trufas mágicas",
+  "trufas-magicas"
  ],
  "siguiente": [
   "Vino de jurema",

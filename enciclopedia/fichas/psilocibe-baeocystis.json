@@ -1,0 +1,303 @@
+{
+ "slug": "psilocibe-baeocystis",
+ "tipo": "hongo",
+ "migas": "Hongo · Hymenogastráceas · Noroeste del Pacífico, Norteamérica",
+ "nombre": "Psilocibe baeocystis",
+ "cientifico": "Psilocybe baeocystis",
+ "autoridad": "Singer & A.H. Sm.",
+ "descripcion": "Psilocibe baeocystis: el hongo de la corteza triturada del noroeste del Pacífico. Cómo es, dónde vive, su historia, qué contiene y qué se sabe.",
+ "entrada": "Es un hongo de jardines mulchados y de bosques de coníferas del noroeste del Pacífico. Da nombre a la baeocistina, una molécula parecida a la psilocibina que se aisló por primera vez en él.[1][3]",
+ "otros": "Psilocybe baeocystis · psilocibe baeocystis",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hongo de corteza y astillas, con psilocibina"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Noroeste del Pacífico de Norteamérica"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El cuerpo fructífero entero"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Psilocibina, psilocina, baeocistina y norbaeocistina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Sin tradición ritual documentada; descripción científica de 1958"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Micología",
+  "titulo": "Un hongo de mantillo y de corteza triturada",
+  "parrafos": [
+   "El sombrero mide entre 1,5 y 5,5 centímetros, es cónico o convexo y va del pardo oliva al ante, a veces con tonos azul acero. Se aclara al secarse y azulea en el borde.[1]",
+   "El pie, de 5 a 7 centímetros, es quebradizo y lleva rizomorfos en la base. La esporada es pardo púrpura oscura y el olor y el sabor recuerdan a la harina.[1]",
+   "Crece sobre corteza molida, astillas de madera, turba y mantillo de coníferas, a veces en céspedes y pastos y rara vez en bosques de coníferas. Fructifica de agosto a diciembre.[1]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Hymenogastraceae"
+   ],
+   [
+    "Forma de vida",
+    "Saprótrofo de corteza y mantillo"
+   ],
+   [
+    "Sombrero",
+    "Pardo oliva, azulea en el borde"
+   ],
+   [
+    "Temporada",
+    "De agosto a diciembre"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": "<b>Esto no es una clave de identificación.</b> Los hongos pardos de astillas y mantillo se parecen entre sí y algunos son mortales. Ante la duda, no se come ninguno."
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Un hongo de jardín que dio nombre a una molécula",
+  "parrafos": [
+   "No hay un uso ritual antiguo que se conozca de esta especie. Las fuentes consultadas no recogen tradición de los pueblos de la costa del noroeste, y su descripción científica es relativamente reciente.",
+   "El primer ejemplar que cita la literatura se recogió en 1945 en Eugene, Oregón. Rolf Singer y Alexander Smith la describieron como especie nueva en 1958.[1]",
+   "Su fama científica llegó después. En ella se encontraron la psilocina y, a finales de los años sesenta, dos moléculas nuevas, la baeocistina y la norbaeocistina, que llevan su nombre.[1][3]"
+  ],
+  "cronologia": [
+   [
+    "1945",
+    "Se recoge en Eugene, Oregón, el ejemplar más antiguo que cita la literatura.[1]"
+   ],
+   [
+    "1958",
+    "Singer y Smith la describen como especie nueva en <em>Mycologia</em>.[1][4]"
+   ],
+   [
+    "1962",
+    "Benedict, Brady y Tyler encuentran psilocina en ella.[1]"
+   ],
+   [
+    "1967",
+    "Leung y Paul comunican el hallazgo de la baeocistina en un cultivo del hongo.[1]"
+   ],
+   [
+    "1981",
+    "Beug y Bigwood miden sus compuestos con cromatografía.[1][5]"
+   ]
+  ],
+  "nombres": [
+   [
+    "Psilocybe baeocystis",
+    "nombre científico"
+   ],
+   [
+    "bottle caps",
+    "inglés, uso moderno"
+   ],
+   [
+    "blue bells",
+    "inglés, uso moderno"
+   ],
+   [
+    "knobby tops",
+    "inglés, uso moderno"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Mantillo, astillas y lluvia del Pacífico norte",
+  "parrafos": [
+   "Es un hongo común en el noroeste del Pacífico, en una zona de clima hemiboreal. Las fuentes consultadas no precisan sus límites, así que el mapa muestra una zona aproximada.[1]",
+   "Aparece sobre todo en lugares donde las personas han extendido corteza molida o astillas: jardines, parques y macizos de arbustos.[1]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Recoger sin remover el mantillo ni las astillas, donde vive el micelio.",
+   "No pisotear el suelo de los jardines públicos y los parques.",
+   "Respetar los espacios privados y las normas de los parques donde crece."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-psilocibe-baeocystis.svg",
+   "alt": "Mapa de Norteamérica con una zona de color en la costa del noroeste del Pacífico, en Oregón y Washington, donde la especie es común.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada donde es común"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "La molécula que le dio nombre",
+  "parrafos": [
+   "Contiene psilocibina, psilocina, baeocistina y norbaeocistina. Las cifras publicadas llegan hasta el 0,85 % del peso en psilocibina, el 0,59 % en psilocina y el 0,10 % en baeocistina, según el estudio y la muestra.[1]",
+   "La baeocistina se aisló aquí por primera vez, en 1968. Es parecida a la psilocibina, pero sin uno de sus grupos metilo.[2][3] En roedores no produjo la respuesta típica de los psicodélicos, y los datos en personas son débiles.[2]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Psilocibina",
+    "clase": "Triptamina, profármaco",
+    "img": "psilocibina.svg",
+    "texto": "Se transforma en el cuerpo en psilocina, que activa receptores de serotonina y causa los efectos psicodélicos.[1]"
+   },
+   {
+    "nombre": "Baeocistina",
+    "clase": "Triptamina parecida a la psilocibina",
+    "img": "baeocistina.svg",
+    "texto": "Se cree que se transforma en norpsilocina. En animales no mostró efecto psicodélico y se sabe poco de su papel en personas.[2]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Poco escrito, mucha cautela",
+  "parrafos": [
+   "Las fuentes consultadas no recogen relatos fiables de su experiencia ni sus tiempos. Se sabe qué contiene, pero eso no basta para describir lo que se vive.[1]",
+   "Lo que sí se discute es el papel de la baeocistina: en animales parece inactiva, y lo que se cuenta en personas procede de experimentos personales no publicados.[2]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "No hay ensayos clínicos con <em>Psilocybe baeocystis</em>. Lo que se estudia en personas es la psilocibina pura, no esta especie.",
+   "Los trabajos sobre el hongo son de química y farmacología. Varios laboratorios han probado en roedores sus triptaminas, entre ellas la baeocistina, y una empresa estudia esa molécula como candidata para trastornos del desarrollo.[2]"
+  ],
+  "alcance": "Es un campo de laboratorio, no de efectos en personas. Las pruebas en animales no sirven para saber qué se vive."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Confundirlo con otro hongo pardo de mantillo o astillas. En esos ambientes crecen especies tóxicas, entre ellas mortales."
+   ],
+   [
+    "Una mezcla poco conocida",
+    "Lleva varias triptaminas y su cantidad cambia mucho. No se puede prever el efecto.[1]"
+   ],
+   [
+    "Una especie poco medida",
+    "Los análisis publicados son antiguos y muy distintos entre sí, así que no hay una cifra fiable de su contenido.[1]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Medicamentos que actúan sobre la serotonina o el ánimo. Conviene consultarlo con un profesional de la salud."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Psilocybin Mushrooms of the World",
+   "autor": "Paul Stamets · 1996",
+   "img": "biblioteca/portadas/libro-024.jpg",
+   "url": "biblioteca/psilocybin-mushrooms-of-the-world/"
+  },
+  {
+   "titulo": "Psilocybe Mushrooms & Their Allies",
+   "autor": "Paul Stamets · 1978",
+   "img": null,
+   "url": "biblioteca/psilocybe-mushrooms-their-allies/"
+  },
+  {
+   "titulo": "The Genus Psilocybe",
+   "autor": "Gastón Guzmán · 1983",
+   "img": null,
+   "url": "biblioteca/the-genus-psilocybe/"
+  }
+ ],
+ "parientes": [
+  [
+   "hongo",
+   "Azurescens",
+   "Psilocybe azurescens",
+   "Otro hongo de astillas del noroeste del Pacífico.",
+   "enciclopedia/azurescens/"
+  ],
+  [
+   "hongo",
+   "Psilocibe azulado",
+   "Psilocybe cyanescens",
+   "Otro hongo de astillas con psilocibina y psilocina.",
+   "enciclopedia/psilocibe-azulado/"
+  ],
+  [
+   "hongo",
+   "Mongui",
+   "Psilocybe semilanceata",
+   "El hongo europeo de los prados húmedos.",
+   "enciclopedia/mongui/"
+  ],
+  [
+   "molecula",
+   "Psilocibina",
+   "Fosfato de 4-hidroxi-DMT",
+   "La molécula central de todos estos hongos.",
+   "enciclopedia/psilocibina/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Psilocybe baeocystis</em>. en.wikipedia.org/wiki/Psilocybe_baeocystis",
+  "Wikipedia. Baeocystin. en.wikipedia.org/wiki/Baeocystin",
+  "Leung AY, Paul AG. Baeocystin and norbaeocystin: new analogs of psilocybin from <em>Psilocybe baeocystis</em>. J Pharm Sci. 1968;57(10):1667-1671. doi:10.1002/jps.2600571007",
+  "Singer R, Smith AH. Descripción original de <em>Psilocybe baeocystis</em>. Mycologia. 1958;50(1):141-142 (citada por [1]).",
+  "Beug MW, Bigwood J. Quantitative analysis of psilocybin and psilocin (análisis por cromatografía). J Chromatogr. 1981;207(3):379-385 (citada por [1])."
+ ],
+ "tipo_txt": "Hongo",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Psilocibe azulado",
+  "psilocibe-azulado"
+ ],
+ "siguiente": [
+  "Psilocibina",
+  "psilocibina"
+ ]
+}

@@ -126,10 +126,10 @@
   "mapa": {
    "img": "mapa-2c-b.svg",
    "alt": "Mapa de Estados Unidos.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Origen de la síntesis"
     ]
    ]

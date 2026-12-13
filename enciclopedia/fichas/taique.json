@@ -132,10 +132,10 @@
   "mapa": {
    "img": "mapa-taique.svg",
    "alt": "Mapa con una zona sombreada en ocre a lo largo de los Andes.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del taique"
     ]
    ]

@@ -151,8 +151,12 @@
    "mundo": true,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del ajenjo (zonas templadas de Eurasia)"
+    ],
+    [
+     "#e3a98b",
+     "Introducida o cultivada"
     ]
    ]
   }
@@ -169,7 +173,7 @@
    {
     "nombre": "Tuyona",
     "clase": "Monoterpeno",
-    "img": null,
+    "img": "tuyona.svg",
     "texto": "Componente principal del aceite esencial, en forma alfa y beta.[1][2]"
    },
    {

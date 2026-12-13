@@ -137,7 +137,7 @@
    "mundo": true,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de Copelandia"
     ]
    ]
@@ -156,13 +156,13 @@
    {
     "nombre": "Psilocibina",
     "clase": "triptamina",
-    "img": null,
+    "img": "psilocibina.svg",
     "texto": "Precursor de la psilocina; presente en la especie según los estudios citados.[4]"
    },
    {
     "nombre": "Psilocina",
     "clase": "triptamina",
-    "img": null,
+    "img": "psilocina.svg",
     "texto": "Presente en todas las colecciones analizadas por Stijve.[4]"
    }
   ]

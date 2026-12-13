@@ -138,7 +138,7 @@
    "mundo": true,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del beleño negro (Europa y Siberia)"
     ]
    ]
@@ -156,13 +156,13 @@
    {
     "nombre": "Hiosciamina",
     "clase": "Alcaloide tropánico",
-    "img": null,
+    "img": "atropina.svg",
     "texto": "Alcaloide principal; en su forma racémica se llama atropina.[3][8]"
    },
    {
     "nombre": "Escopolamina (hioscina)",
     "clase": "Alcaloide tropánico",
-    "img": null,
+    "img": "datura.svg",
     "texto": "Anticolinérgico con efectos psicoactivos.[1][3]"
    }
   ]

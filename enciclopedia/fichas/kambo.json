@@ -131,10 +131,10 @@
   "mapa": {
    "img": "mapa-kambo.svg",
    "alt": "Mapa con la Amazonía occidental sombreada.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del kambó"
     ]
    ]

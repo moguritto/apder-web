@@ -142,10 +142,10 @@
   "mapa": {
    "img": "mapa-hierba-de-los-suenos.svg",
    "alt": "Mapa con una zona sombreada en ocre de México a Costa Rica.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la hierba de los sueños"
     ]
    ]
@@ -163,7 +163,7 @@
    {
     "nombre": "Ácido clorogénico",
     "clase": "Ácido fenólico",
-    "img": null,
+    "img": "acido-clorogenico.svg",
     "texto": "Descrito en la hoja.[7]"
    },
    {

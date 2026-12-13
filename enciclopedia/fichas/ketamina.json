@@ -131,10 +131,10 @@
   "mapa": {
    "img": "mapa-ketamina.svg",
    "alt": "Mapa de Estados Unidos.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Origen de la síntesis"
     ]
    ]

@@ -143,10 +143,10 @@
   "mapa": {
    "img": "mapa-cebil.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre los Andes centro-sur y las tierras bajas vecinas.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del cebil"
     ]
    ]
@@ -165,13 +165,13 @@
    {
     "nombre": "Bufotenina",
     "clase": "Triptamina",
-    "img": null,
+    "img": "bufotenina.svg",
     "texto": "Principal componente activo de la vilca.[2][6]"
    },
    {
     "nombre": "DMT",
     "clase": "Triptamina",
-    "img": null,
+    "img": "dmt.svg",
     "texto": "Identificada en trazas de un contexto arqueológico andino.[7]"
    }
   ]

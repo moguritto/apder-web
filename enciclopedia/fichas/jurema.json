@@ -139,10 +139,10 @@
   "mapa": {
    "img": "mapa-jurema.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre el nordeste de Brasil.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del uso ritual de la jurema"
     ]
    ]
@@ -162,7 +162,7 @@
    {
     "nombre": "DMT",
     "clase": "Triptamina",
-    "img": null,
+    "img": "dmt.svg",
     "texto": "Presente sobre todo en la corteza de la raíz.[4][7]"
    },
    {
@@ -269,8 +269,8 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Ibogaína",
-  "ibogaina"
+  "Inocybe aeruginascens",
+  "inocybe-aeruginascens"
  ],
  "siguiente": [
   "Kambó",

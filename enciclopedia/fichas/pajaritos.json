@@ -140,10 +140,10 @@
   "mapa": {
    "img": "mapa-pajaritos.svg",
    "alt": "Mapa con Oaxaca y la Sierra Mazateca sombreadas.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de Psilocybe mexicana"
     ]
    ]
@@ -161,7 +161,7 @@
    {
     "nombre": "Psilocibina",
     "clase": "triptamina",
-    "img": null,
+    "img": "psilocibina.svg",
     "texto": "Compuesto psicoactivo característico del género <em>Psilocybe</em>.[3]"
    }
   ]
@@ -246,11 +246,11 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Ololiuqui",
-  "ololiuqui"
+  "Pajarito zapoteca",
+  "pajarito-zapoteca"
  ],
  "siguiente": [
-  "Pericón",
-  "pericon"
+  "Panaeolus subbalteatus",
+  "panaeolus-subbalteatus"
  ]
 }

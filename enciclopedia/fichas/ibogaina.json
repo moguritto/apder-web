@@ -123,10 +123,10 @@
   "mapa": {
    "img": "mapa-ibogaina.svg",
    "alt": "Mapa de África central.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Origen de la iboga: África centro-occidental"
     ]
    ]
@@ -230,7 +230,7 @@
   "iboga"
  ],
  "siguiente": [
-  "Jurema",
-  "jurema"
+  "Inocybe aeruginascens",
+  "inocybe-aeruginascens"
  ]
 }

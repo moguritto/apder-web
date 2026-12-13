@@ -132,10 +132,10 @@
   "mapa": {
    "img": "mapa-mdma.svg",
    "alt": "Mapa de Alemania.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Lugar de la primera síntesis"
     ]
    ]

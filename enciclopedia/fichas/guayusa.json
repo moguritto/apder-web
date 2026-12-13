@@ -140,10 +140,10 @@
   "mapa": {
    "img": "mapa-guayusa.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre la alta Amazonia de Colombia, Ecuador y Perú.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la guayusa"
     ]
    ]
@@ -162,13 +162,13 @@
    {
     "nombre": "Cafeína",
     "clase": "Xantina",
-    "img": null,
+    "img": "cafeina.svg",
     "texto": "Presente en altas concentraciones.[1]"
    },
    {
     "nombre": "Teobromina",
     "clase": "Xantina",
-    "img": null,
+    "img": "cacao.svg",
     "texto": "Presente junto a la cafeína.[9]"
    }
   ]

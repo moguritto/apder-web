@@ -138,10 +138,10 @@
   "mapa": {
    "img": "mapa-damiana.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre México, Centroamérica, el Caribe y Sudamérica.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la damiana"
     ]
    ]
@@ -159,13 +159,13 @@
    {
     "nombre": "Apigenina",
     "clase": "Flavonoide",
-    "img": null,
+    "img": "apigenina.svg",
     "texto": "Identificada en experimentos animales como compuesto ansiolítico.[1]"
    },
    {
     "nombre": "Cafeína",
     "clase": "Alcaloide",
-    "img": null,
+    "img": "cafeina.svg",
     "texto": "Hallada en el género <em>Turnera</em>.[1]"
    }
   ]

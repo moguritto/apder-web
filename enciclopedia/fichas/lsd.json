@@ -133,10 +133,10 @@
   "mapa": {
    "img": "mapa-lsd.svg",
    "alt": "Mapa de Suiza.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Lugar de síntesis, Basilea"
     ]
    ]

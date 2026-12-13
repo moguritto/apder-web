@@ -119,10 +119,10 @@
   "mapa": {
    "img": "mapa-peyotillo.svg",
    "alt": "Mapa con el norte de San Luis Potosí sombreado.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del peyotillo"
     ]
    ]

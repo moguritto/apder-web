@@ -129,10 +129,10 @@
   "mapa": {
    "img": "mapa-mescalina.svg",
    "alt": "Mapa del norte de México.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Región del peyote"
     ]
    ]

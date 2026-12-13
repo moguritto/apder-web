@@ -127,7 +127,7 @@
    "mundo": true,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de Gymnopilus junonius"
     ]
    ]
@@ -153,7 +153,7 @@
    {
     "nombre": "Psilocibina",
     "clase": "triptamina",
-    "img": null,
+    "img": "psilocibina.svg",
     "texto": "Presente en algunas poblaciones y ausente en otras.[1][7]"
    }
   ]

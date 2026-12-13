@@ -150,10 +150,10 @@
   "mapa": {
    "img": "mapa-ololiuqui.svg",
    "alt": "Mapa con una zona sombreada en ocre desde México hasta Perú.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del ololiuqui (México a Perú)"
     ]
    ]
@@ -171,7 +171,7 @@
    {
     "nombre": "Ergina (LSA)",
     "clase": "Ergolina · principal",
-    "img": null,
+    "img": "ergina.svg",
     "texto": "Amida del ácido lisérgico; el alcaloide principal de las semillas.[1][4]"
    },
    {
@@ -279,7 +279,7 @@
   "nuez-moscada"
  ],
  "siguiente": [
-  "Pajaritos",
-  "pajaritos"
+  "Pajarito zapoteca",
+  "pajarito-zapoteca"
  ]
 }

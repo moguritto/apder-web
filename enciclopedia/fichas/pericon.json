@@ -130,10 +130,10 @@
   "mapa": {
    "img": "mapa-pericon.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre México y Centroamérica.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del pericón"
     ]
    ]
@@ -151,13 +151,13 @@
    {
     "nombre": "Metileugenol",
     "clase": "Fenilpropanoide",
-    "img": null,
+    "img": "metileugenol.svg",
     "texto": "Compuesto aromático identificado en la planta.[1]"
    },
    {
     "nombre": "Quercetina",
     "clase": "Flavonoide",
-    "img": null,
+    "img": "quercetina.svg",
     "texto": "Flavonoide presente en la planta.[1]"
    }
   ]
@@ -243,8 +243,8 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Pajaritos",
-  "pajaritos"
+  "Panaeolus subbalteatus",
+  "panaeolus-subbalteatus"
  ],
  "siguiente": [
   "Peyote",

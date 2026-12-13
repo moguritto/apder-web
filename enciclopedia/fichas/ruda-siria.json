@@ -130,10 +130,10 @@
   "mapa": {
    "img": "mapa-ruda-siria.svg",
    "alt": "Mapa con una zona sombreada en ocre del Mediterráneo a Asia central.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la ruda siria"
     ]
    ]
@@ -153,19 +153,19 @@
    {
     "nombre": "Harmina",
     "clase": "β-carbolina",
-    "img": null,
+    "img": "ayahuasca.svg",
     "texto": "Alcaloide más estudiado; inhibidor reversible de la MAO-A.[2][4]"
    },
    {
     "nombre": "Harmalina",
     "clase": "β-carbolina",
-    "img": null,
+    "img": "harmalina.svg",
     "texto": "Inhibidor de la MAO-A, junto a la harmina.[2]"
    },
    {
     "nombre": "Peganina (vasicina)",
     "clase": "Alcaloide quinazolínico",
-    "img": null,
+    "img": "vasicina.svg",
     "texto": "Alcaloide principal citado en revisiones.[3]"
    }
   ]

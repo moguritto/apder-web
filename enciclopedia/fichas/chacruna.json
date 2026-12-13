@@ -140,10 +140,10 @@
   "mapa": {
    "img": "mapa-chacruna.svg",
    "alt": "Mapa con dos zonas sombreadas en ocre sobre la Amazonía y la selva atlántica de Brasil.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la chacruna"
     ]
    ]
@@ -161,7 +161,7 @@
    {
     "nombre": "DMT",
     "clase": "Triptamina · principal",
-    "img": null,
+    "img": "dmt.svg",
     "texto": "Presente en la hoja en cantidad variable; solo es activo por vía oral junto a los inhibidores de la MAO de la liana.[2][3]"
    }
   ]

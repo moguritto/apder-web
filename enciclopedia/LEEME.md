@@ -64,3 +64,10 @@ Las plantas de efecto leve, cotidiano o poco estudiado no llevan ficha: van en `
 - Página https://apder.org/enciclopedia/generos/: lo que recogen los libros de referencia y aún no tiene ficha ni línea en «Otras». Solo nombre, nombre científico (cuando hay certeza) y libros que lo citan.
 - `grupos`: cada uno con `id`, `titulo`, `texto`, `unidad` («géneros» o «nombres») e `items` (`nombre`, `cientifico`, `libros`, y `url` opcional relativa a `docs/`, p. ej. `psiconautica/mda/`). `libros`: la lista de la sección de fuentes (`ref` y, si existe, `biblioteca` = slug de su ficha en la Biblioteca).
 - 30-11-2026: cruzados 21 libros de la carpeta Alejandría/Psicodélicos (Rätsch, Ott, Schultes y Hofmann, Stafford, Gottlieb…). 389 nombres en 13 grupos. Se edita el JSON a mano y se vuelve a lanzar `generar.py` y después `scripts/cabecera.py`.
+
+## 13-12-2026: mapas claros, moléculas y ficha técnica
+
+- **Mapas:** todos en el estilo claro del peyote y la salvia. Se dibujan con los países de Natural Earth (`docs/formaciones/mundo.json`): países enteros en terracota, zonas propias suavizadas y recortadas a tierra firme, y lo introducido en un tono más claro. Si la zona abarca medio mundo, sale un mapamundi (`"mundo": true`); si no, un mapa regional junto al texto.
+- **Moléculas:** unos 85 dibujos en `docs/sustancias/moleculas/` (RDKit). Cada molécula de una ficha lleva su dibujo cuando existe.
+- **Ficha técnica:** si la planta no tiene lámina ni foto, los rasgos van al lado del texto, en una tarjeta. Si la ficha no tiene foto de portada, la apertura muestra el mapa.
+- Las herramientas de esa jornada (molde compacto, mapas, moléculas) no están en el repositorio: las fichas y los SVG que producen, sí.

@@ -148,10 +148,10 @@
   "mapa": {
    "img": "mapa-sapo-de-sonora.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre el noroeste de México y el suroeste de EE. UU.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del sapo de Sonora"
     ]
    ]

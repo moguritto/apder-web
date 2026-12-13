@@ -124,10 +124,10 @@
   "mapa": {
    "img": "mapa-bufotenina.svg",
    "alt": "Mapa de Sudamérica.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Zona de uso de Anadenanthera"
     ]
    ]
@@ -232,8 +232,8 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Betel",
-  "betel"
+  "Bovista mixteca",
+  "bovista-mixteca"
  ],
  "siguiente": [
   "Cacao",

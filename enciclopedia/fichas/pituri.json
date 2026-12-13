@@ -147,10 +147,10 @@
   "mapa": {
    "img": "mapa-pituri.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre el interior de Australia.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del uso del pituri"
     ]
    ]
@@ -169,13 +169,13 @@
    {
     "nombre": "Nicotina",
     "clase": "Alcaloide",
-    "img": null,
+    "img": "tabaco.svg",
     "texto": "Principal alcaloide de la planta.[4][5]"
    },
    {
     "nombre": "Nornicotina",
     "clase": "Alcaloide",
-    "img": null,
+    "img": "nornicotina.svg",
     "texto": "Predomina en plantas de algunas regiones.[4]"
    }
   ]
@@ -275,7 +275,7 @@
   "peyotillo"
  ],
  "siguiente": [
-  "Psilocibe azulado",
-  "psilocibe-azulado"
+  "Pluteus salicinus",
+  "pluteus-salicinus"
  ]
 }

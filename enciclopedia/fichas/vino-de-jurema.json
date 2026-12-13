@@ -137,10 +137,10 @@
   "mapa": {
    "img": "mapa-vino-de-jurema.svg",
    "alt": "Mapa del nordeste de Brasil sombreado.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del uso ritual de la jurema"
     ]
    ]

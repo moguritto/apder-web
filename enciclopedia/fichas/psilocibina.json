@@ -133,10 +133,10 @@
   "mapa": {
    "img": "mapa-psilocibina.svg",
    "alt": "Mapa del sur de México.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Región de Huautla, Oaxaca"
     ]
    ]
@@ -242,8 +242,8 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Psilocibe azulado",
-  "psilocibe-azulado"
+  "Psilocibe baeocystis",
+  "psilocibe-baeocystis"
  ],
  "siguiente": [
   "Raíz africana de los sueños",

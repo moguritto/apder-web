@@ -1,0 +1,300 @@
+{
+ "slug": "inocybe-aeruginascens",
+ "tipo": "hongo",
+ "migas": "Hongo · Inocibáceas · Suelos arenosos con álamos y tilos, Europa",
+ "nombre": "Inocybe aeruginascens",
+ "cientifico": "Inocybe aeruginascens",
+ "autoridad": "Babos",
+ "descripcion": "Inocybe aeruginascens: un hongo europeo que da nombre a la aeruginascina. Cómo es, qué contiene, qué se sabe y por qué hay que tener cuidado con su género.",
+ "entrada": "Es un hongo europeo de suelos arenosos que vive con álamos, tilos y sauces. Contiene psilocibina y aeruginascina, una molécula rara que lleva su nombre, y su género tiene especies muy tóxicas por muscarina.[1][2][6]",
+ "otros": "Inocybe aeruginascens",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hongo de suelo arenoso, con triptaminas"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Europa y zonas templadas; poco precisado"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El cuerpo fructífero entero"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Psilocibina, aeruginascina y baeocistina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Sin tradición ritual documentada; solo casos accidentales"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Micología",
+  "titulo": "Un hongo pardo que se tiñe de verde azulado",
+  "parrafos": [
+   "El sombrero suele medir menos de 5 centímetros. Es cónico o convexo, ante a pardo amarillento, con manchas verdosas que se atenúan al secarse y fibras en el borde. Las láminas son pardas y la esporada, pardo arcilla.[1]",
+   "El pie, de 2 a 7 centímetros, es macizo, gris pálido, y se tiñe de verde azulado desde la base. Huele a jabón y su carne azulea al tocarla.[1]",
+   "Vive en suelos arenosos húmedos, unido por micorrizas a álamos, tilos, robles y sauces.[1]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Inocybaceae"
+   ],
+   [
+    "Forma de vida",
+    "Micorriza con árboles"
+   ],
+   [
+    "Sombrero",
+    "Ante, con manchas verdosas"
+   ],
+   [
+    "Olor",
+    "A jabón"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": "<b>Esto no es una clave de identificación.</b> El género <em>Inocybe</em> es muy grande y muchas de sus especies son tóxicas por muscarina. Ante la duda, no se come ninguna."
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Un hongo que se descubrió por accidente",
+  "parrafos": [
+   "No hay un uso ritual antiguo que se conozca de este hongo. Las fuentes consultadas no recogen tradición de ningún pueblo; lo que hay son intoxicaciones accidentales y estudios de laboratorio.[1]",
+   "Se documentó por primera vez el 15 de junio de 1965 en Ócsa, Hungría, y Babos lo describió en 1968. Años después se supo que varias personas lo habían comido sin querer, quizá por confundirlo con el senderuelo (<em>Marasmius oreades</em>).[1]",
+   "De esos casos salió la molécula que lo distingue. Jochen Gartz la nombró aeruginascina al analizar el hongo, y en 2006 Jensen, Gartz y Laatsch publicaron su estructura.[2][3][4]"
+  ],
+  "cronologia": [
+   [
+    "1965",
+    "I. Ferencz documenta el hongo en Ócsa, Hungría.[1]"
+   ],
+   [
+    "1968",
+    "Babos lo describe como especie nueva.[1]"
+   ],
+   [
+    "1982",
+    "Drewitz y Babos recogen al menos veintitrés intoxicaciones accidentales con síntomas alucinógenos.[1]"
+   ],
+   [
+    "1989",
+    "Gartz comunica la aeruginascina tras analizar el hongo.[2][4]"
+   ],
+   [
+    "2006",
+    "Jensen, Gartz y Laatsch describen la estructura de la aeruginascina.[3]"
+   ]
+  ],
+  "nombres": [
+   [
+    "Inocybe aeruginascens",
+    "nombre científico"
+   ],
+   [
+    "aeruginascina",
+    "molécula que lleva su nombre"
+   ],
+   [
+    "Inocybe aeruginascens Babos",
+    "con su autor"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Suelos de arena entre árboles de ribera",
+  "parrafos": [
+   "Se describe como una especie muy extendida en Europa y en zonas templadas. Las fuentes consultadas no precisan sus límites, así que el mapa muestra solo Hungría y una zona aproximada de Europa central.[1]",
+   "Crece en suelos arenosos húmedos, unida a árboles como el álamo, el tilo, el roble y el sauce.[1]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Recoger sin remover el suelo arenoso ni dañar las raíces del árbol.",
+   "No pisotear las orillas y los claros donde crece.",
+   "Dejar el hongo en su sitio: vive unido al árbol y no se traslada."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-inocybe-aeruginascens.svg",
+   "alt": "Mapa de Europa con Hungría y una zona del centro del continente en color, donde se ha citado la especie.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Zona aproximada"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Una rareza entre las triptaminas",
+  "parrafos": [
+   "Contiene psilocibina, psilocina y baeocistina, y aeruginascina, una molécula casi exclusiva de este hongo. Un análisis de dos ejemplares dio cerca del 0,03 % del peso seco en aeruginascina y del 0,013 % en psilocibina.[1][5]",
+   "Gartz había medido unas diez veces más de ambas, así que las cifras dependen mucho del ejemplar y del método.[5]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Aeruginascina",
+    "clase": "Parecida a la psilocibina, con tres metilos",
+    "img": "aeruginascina.svg",
+    "texto": "Su forma activa, la 4-HO-TMT, se une a receptores de serotonina. En ratones no produjo la respuesta típica de los psicodélicos.[2]"
+   },
+   {
+    "nombre": "Psilocibina",
+    "clase": "Triptamina, profármaco",
+    "img": "psilocibina.svg",
+    "texto": "Se transforma en el cuerpo en psilocina, que activa receptores de serotonina y causa los efectos psicodélicos.[1]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Pocos casos y todos accidentales",
+  "parrafos": [
+   "No hay relatos de uso buscado en las fuentes consultadas ni tiempos fiables. Lo que se sabe viene de casos accidentales, con síntomas alucinógenos.[1]",
+   "Según se ha contado, esos casos hablaban solo de euforia, sin la disforia que a veces dan los hongos con solo psilocibina. Los datos son preliminares y no permiten concluir qué aporta la aeruginascina.[2]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "No hay ensayos clínicos con <em>Inocybe aeruginascens</em>. Lo que se estudia en personas es la psilocibina pura, no esta especie.",
+   "Los trabajos sobre el hongo son de química y farmacología: aislar la aeruginascina, probarla en ratones y ver cómo se une a receptores de serotonina.[2][3]"
+  ],
+  "alcance": "Es un campo de laboratorio, no de efectos en personas. Se sabe muy poco de la aeruginascina pura."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Muchas especies de <em>Inocybe</em> contienen muscarina, que produce babeo, lagrimeo, vómitos y dificultad para respirar. Requieren atención médica.[6]"
+   ],
+   [
+    "Una confusión real",
+    "Se ha comido por error en lugar del senderuelo. Un hongo pequeño y pardo no se identifica a simple vista.[1]"
+   ],
+   [
+    "Un género poco estudiado",
+    "La toxicología de <em>Inocybe</em> se ha estudiado solo en unas pocas especies, así que quedan venenos por conocer.[6]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Medicamentos que actúan sobre la serotonina o el ánimo. Conviene consultarlo con un profesional de la salud."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Narrenschwämme",
+   "autor": "Jochen Gartz · 1993",
+   "img": null,
+   "url": "biblioteca/narrenschwamme/"
+  },
+  {
+   "titulo": "Psilocybin Mushrooms of the World",
+   "autor": "Paul Stamets · 1996",
+   "img": "biblioteca/portadas/libro-024.jpg",
+   "url": "biblioteca/psilocybin-mushrooms-of-the-world/"
+  },
+  {
+   "titulo": "Funghi allucinogeni",
+   "autor": "Giorgio Samorini · 2001",
+   "img": null,
+   "url": "biblioteca/funghi-allucinogeni/"
+  }
+ ],
+ "parientes": [
+  [
+   "hongo",
+   "Pluteus salicinus",
+   "Pluteus salicinus",
+   "Otro hongo europeo con psilocibina, de otra familia.",
+   "enciclopedia/pluteus-salicinus/"
+  ],
+  [
+   "hongo",
+   "Conocybe",
+   "Conocybe siligineoides",
+   "Otro género con psilocibinas y con especies mortales.",
+   "enciclopedia/conocybe/"
+  ],
+  [
+   "hongo",
+   "Mongui",
+   "Psilocybe semilanceata",
+   "El hongo europeo de los prados húmedos.",
+   "enciclopedia/mongui/"
+  ],
+  [
+   "molecula",
+   "Psilocibina",
+   "Fosfato de 4-hidroxi-DMT",
+   "La molécula central de estos hongos.",
+   "enciclopedia/psilocibina/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Inocybe aeruginascens</em>. en.wikipedia.org/wiki/Inocybe_aeruginascens",
+  "Wikipedia. Aeruginascin. en.wikipedia.org/wiki/Aeruginascin",
+  "Jensen N, Gartz J, Laatsch H. Aeruginascin, a trimethylammonium analogue of psilocybin from the hallucinogenic mushroom <em>Inocybe aeruginascens</em>. Planta Med. 2006;72(7):665-666. doi:10.1055/s-2006-931576",
+  "Gartz J. Analysis of aeruginascin in fruit bodies of the mushroom <em>Inocybe aeruginascens</em>. Int J Crude Drug Res. 1989;27(3):141-144. doi:10.3109/13880208909053954",
+  "Gotvaldová K, Borovička J, Hájková K, Cihlářová P, Rockefeller A, Kuchař M. Extensive collection of psychotropic mushrooms with determination of their tryptamine alkaloids. Int J Mol Sci. 2022;23(22):14068. doi:10.3390/ijms232214068",
+  "Patocka J, Wu R, Nepovimova E, Valis M, Wu W, Kuca K. Chemistry and toxicology of major bioactive substances in <em>Inocybe</em> mushrooms. Int J Mol Sci. 2021;22(4):2218."
+ ],
+ "tipo_txt": "Hongo",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Ibogaína",
+  "ibogaina"
+ ],
+ "siguiente": [
+  "Jurema",
+  "jurema"
+ ]
+}

@@ -144,10 +144,10 @@
   "mapa": {
    "img": "mapa-cacao.svg",
    "alt": "Mapa con dos zonas sombreadas en ocre: la Alta Amazonía y Mesoamérica.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Origen en la Alta Amazonía y uso ceremonial en Mesoamérica (áreas aproximadas)"
     ]
    ]
@@ -165,7 +165,7 @@
    {
     "nombre": "Teobromina",
     "clase": "Metilxantina · principal",
-    "img": null,
+    "img": "cacao.svg",
     "texto": "Estimulante más suave que la cafeína; su semivida en voluntarios sanos es de unas 10 horas, más larga que la de la cafeína.[5]"
    }
   ]

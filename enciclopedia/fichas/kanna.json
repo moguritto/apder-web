@@ -152,10 +152,10 @@
   "mapa": {
    "img": "mapa-kanna.svg",
    "alt": "Mapa con una zona sombreada en ocre en el suroeste de Sudáfrica.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la kanna (Karoo y Namaqualand)"
     ]
    ]
@@ -173,13 +173,13 @@
    {
     "nombre": "Mesembrina",
     "clase": "Alcaloide · principal",
-    "img": null,
+    "img": "kanna.svg",
     "texto": "Es el más potente sobre el transportador de serotonina.[5]"
    },
    {
     "nombre": "Mesembrenona",
     "clase": "Alcaloide",
-    "img": null,
+    "img": "mesembrenona.svg",
     "texto": "Actúa sobre el transportador de serotonina y sobre la PDE4.[5]"
    }
   ]

@@ -123,10 +123,10 @@
   "mapa": {
    "img": "mapa-voacanga.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre África occidental y central.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la voacanga"
     ]
    ]
@@ -158,7 +158,7 @@
    {
     "nombre": "Ibogaína",
     "clase": "Alcaloide de tipo iboga",
-    "img": null,
+    "img": "ibogaina.svg",
     "texto": "Citada en las semillas por una revisión; la planta contiene alcaloides relacionados.[1][3]"
    }
   ]

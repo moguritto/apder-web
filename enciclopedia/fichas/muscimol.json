@@ -116,8 +116,12 @@
    "mundo": true,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Zonas donde crecen las amanitas"
+    ],
+    [
+     "#e3a98b",
+     "Introducida o cultivada"
     ]
    ]
   }
@@ -220,7 +224,7 @@
   "mongui"
  ],
  "siguiente": [
-  "Nuez de betel",
-  "nuez-de-betel"
+  "Niños",
+  "ninos"
  ]
 }

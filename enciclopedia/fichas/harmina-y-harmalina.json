@@ -119,10 +119,10 @@
   "mapa": {
    "img": "mapa-harmina-y-harmalina.svg",
    "alt": "Mapa de Asia central y Oriente Medio.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área de la ruda siria"
     ]
    ]

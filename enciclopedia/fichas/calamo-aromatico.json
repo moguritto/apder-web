@@ -141,11 +141,15 @@
   "mapa": {
    "img": "mapa-calamo-aromatico.svg",
    "alt": "Mapa con zonas sombreadas en ocre sobre Eurasia y Norteamérica.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del cálamo aromático"
+    ],
+    [
+     "#e3a98b",
+     "Introducida o cultivada"
     ]
    ]
   }
@@ -162,13 +166,13 @@
    {
     "nombre": "Beta-asarona",
     "clase": "Fenilpropanoide",
-    "img": null,
+    "img": "asarona.svg",
     "texto": "Compuesto predominante del rizoma; se ha descrito genotoxicidad y mutagenicidad.[1]"
    },
    {
     "nombre": "Alfa-asarona",
     "clase": "Fenilpropanoide",
-    "img": null,
+    "img": "asarona.svg",
     "texto": "Isómero de la beta-asarona.[1][4]"
    }
   ]

@@ -125,10 +125,10 @@
   "mapa": {
    "img": "mapa-cawe.svg",
    "alt": "Mapa con la costa pacífica y el oeste de México sombreados.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del cawé"
     ]
    ]

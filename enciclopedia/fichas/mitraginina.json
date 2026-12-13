@@ -118,10 +118,10 @@
   "mapa": {
    "img": "mapa-mitraginina.svg",
    "alt": "Mapa del sudeste asiático.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Región nativa del kratom"
     ]
    ]

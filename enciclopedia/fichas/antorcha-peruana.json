@@ -123,10 +123,10 @@
   "mapa": {
    "img": "mapa-antorcha-peruana.svg",
    "alt": "Mapa con la vertiente occidental de los Andes peruanos sombreada.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la antorcha peruana"
     ]
    ]

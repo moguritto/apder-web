@@ -1,0 +1,316 @@
+{
+ "slug": "trufas-magicas",
+ "tipo": "hongo",
+ "migas": "Hongo · Hymenogastráceas · Florida, México y Países Bajos",
+ "nombre": "Trufas mágicas",
+ "cientifico": "Psilocybe tampanensis",
+ "autoridad": "Guzmán & S.H. Pollock (esclerocios)",
+ "descripcion": "Trufas mágicas (esclerocios de Psilocybe tampanensis y P. mexicana): qué son, de dónde vienen, su historia en Florida, México y Países Bajos.",
+ "entrada": "No son trufas ni setas: son esclerocios, masas duras de micelio que algunos Psilocybe forman bajo tierra. Los de <em>P. tampanensis</em> se descubrieron en Florida en 1977 y hoy se venden en los Países Bajos.[1][2]",
+ "otros": "trufas mágicas · magic truffles · esclerocios · piedras filosofales · philosopher's stones",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Esclerocio: masa dura de micelio con psilocibina"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Florida, México y Centroamérica; comercio en Países Bajos"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El esclerocio, bajo tierra"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Psilocibina y psilocina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Sin tradición ritual documentada; historia reciente"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Micología",
+  "titulo": "Una piedra blanda bajo la tierra",
+  "parrafos": [
+   "Un esclerocio es una masa endurecida de micelio que aguanta mejor las condiciones duras que el micelio normal. Para el hongo es una forma de reposo, y se cree que lo protege de incendios y otros desastres.[1]",
+   "Se parece a un muesli apelmazado y tiene un sabor algo amargo, como de nuez. De él puede salir después un hongo con sombrero y pie.[2]",
+   "Varias especies de <em>Psilocybe</em> los forman, entre ellas <em>P. tampanensis</em>, <em>P. mexicana</em>, <em>P. atlantis</em> y <em>P. galindoi</em>.[2][4]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Hymenogastraceae"
+   ],
+   [
+    "Forma de vida",
+    "Micelio endurecido, de reposo"
+   ],
+   [
+    "Aspecto",
+    "Masa tipo muesli apelmazado"
+   ],
+   [
+    "Especies",
+    "P. tampanensis, P. mexicana y otras"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": "<b>Esto no es una clave de identificación.</b> Los esclerocios no se reconocen a simple vista y en el suelo hay otros hongos y tubérculos que se les parecen. Ante la duda, no se come ninguno."
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "De una duna de Tampa a los escaparates de Ámsterdam",
+  "parrafos": [
+   "Steven Pollock halló en 1977 un único ejemplar de <em>Psilocybe tampanensis</em> en una duna cerca de Tampa, en Florida, y lo clonó. Casi todos los cultivos actuales derivan de ese ejemplar. Guzmán y Pollock la describieron en 1978.[1][3]",
+   "Los esclerocios de las especies mexicanas tienen otra historia. El equipo de Roger Heim cultivó en el laboratorio especies mexicanas de <em>Psilocybe</em>, y con material cultivado de <em>P. mexicana</em> los químicos de Sandoz aislaron la psilocibina y la psilocina.[5]",
+   "La tradición neerlandesa de las trufas es de otro tipo, comercial y reciente. Los hermanos Ali y Murat empezaron con hongos hacia 1994 y, tras los cambios de 2007 y 2008, las trufas se convirtieron en lo que se vendía en las tiendas de ese país.[2][3]"
+  ],
+  "cronologia": [
+   [
+    "1957",
+    "Heim describe <em>Psilocybe mexicana</em>, cuyos esclerocios se cultivarán después.[4]"
+   ],
+   [
+    "1958",
+    "Hofmann y Sandoz aíslan psilocibina y psilocina de <em>P. mexicana</em> cultivada.[4][5]"
+   ],
+   [
+    "1977",
+    "Pollock halla el único ejemplar conocido de <em>P. tampanensis</em> cerca de Tampa.[1]"
+   ],
+   [
+    "1978",
+    "Guzmán y Pollock publican la especie.[1][6]"
+   ],
+   [
+    "1994",
+    "Dos hermanos empiezan en los Países Bajos el negocio que acabará en las trufas.[3]"
+   ],
+   [
+    "2007",
+    "Cambia la situación de los hongos en los Países Bajos y las trufas pasan a ser la oferta habitual.[2][3]"
+   ]
+  ],
+  "nombres": [
+   [
+    "trufas mágicas",
+    "castellano, uso moderno"
+   ],
+   [
+    "esclerocios",
+    "término científico"
+   ],
+   [
+    "piedras filosofales",
+    "castellano, de «philosopher's stones»"
+   ],
+   [
+    "philosopher's stones",
+    "inglés, nombre comercial"
+   ],
+   [
+    "magic truffles",
+    "inglés"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Dunas de Florida y laderas de México",
+  "parrafos": [
+   "<em>Psilocybe tampanensis</em> se conoce de la localidad tipo, al sureste de Brandon, en Florida, y de una cita de 1996 en el condado de Pearl River, en Misisipi. Tras el hallazgo de 1977 no se volvió a ver allí en unos cuarenta años.[1]",
+   "<em>Psilocybe mexicana</em> vive en México, Costa Rica, El Salvador y Guatemala, entre musgos de caminos, praderas húmedas y maizales.[4]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "No recoger en el campo: los esclerocios son la reserva del hongo.",
+   "No remover el suelo de dunas y praderas, donde el hongo vive en poblaciones muy pequeñas.",
+   "No presentar un producto comercial como si fuera tradición indígena."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-trufas-magicas.svg",
+   "alt": "Mapa del norte de América con áreas de color en México, Florida y Misisipi, donde se han hallado las especies que forman esclerocios, y los Países Bajos, donde se venden.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Donde viven las especies que los forman"
+    ],
+    [
+     "#e3a98b",
+     "Donde se venden como trufas"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Menos que el hongo, pero la misma molécula",
+  "parrafos": [
+   "Contienen psilocibina y psilocina, las mismas del hongo adulto. En esclerocios de <em>P. tampanensis</em> se han medido entre el 0,31 y el 0,68 % de psilocibina del peso seco, según el medio en que crecieron.[1]",
+   "En <em>P. mexicana</em> los esclerocios llevan menos sustancia activa que el hongo con sombrero.[4] Dos tandas de la misma especie pueden diferir mucho.[1]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Psilocibina",
+    "clase": "Triptamina, profármaco",
+    "img": "psilocibina.svg",
+    "texto": "Se transforma en el cuerpo en psilocina, que activa receptores de serotonina y causa los efectos psicodélicos.[2]"
+   },
+   {
+    "nombre": "Psilocina",
+    "clase": "Triptamina activa",
+    "img": "psilocina.svg",
+    "texto": "Es la forma activa en el cerebro. Los hongos que la contienen suelen azulear al tocarlos.[1]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Una experiencia que se cuenta poco con rigor",
+  "parrafos": [
+   "Las fuentes consultadas describen las trufas como alucinógenas, pero no dan relatos fiables ni tiempos de inicio y duración.[2]",
+   "Por eso se habla aquí de lo que contienen y no de lo que provocan. Lo que se vive depende de la persona, de la ocasión y del estado de ánimo, y no se puede predecir con una etiqueta."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 1,
+  "parrafos": [
+   "No hay ensayos clínicos con trufas mágicas como tales. Lo que se estudia en personas es la psilocibina pura, no los esclerocios.",
+   "Sobre la tolerancia, las fuentes recuerdan que la psilocibina la produce con el uso repetido, pero que no se ha investigado en trufas en concreto.[2]"
+  ],
+  "alcance": "Es un campo de micología y de mercado, no de efectos en personas. Lo que se sabe de la experiencia viene de relatos."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Su contenido varía mucho entre tandas, y la etiqueta de un producto comercial no lo garantiza.[1]"
+   ],
+   [
+    "Confusión",
+    "Fuera del comercio, un esclerocio no se distingue de otras masas del suelo. Algunas son tóxicas."
+   ],
+   [
+    "Tolerancia",
+    "La psilocibina baja el efecto si se repite seguido. En las trufas no se ha estudiado.[2]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Medicamentos que actúan sobre la serotonina o el ánimo. Conviene consultarlo con un profesional de la salud."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Psilocybin Mushrooms of the World",
+   "autor": "Paul Stamets · 1996",
+   "img": "biblioteca/portadas/libro-024.jpg",
+   "url": "biblioteca/psilocybin-mushrooms-of-the-world/"
+  },
+  {
+   "titulo": "The Genus Psilocybe",
+   "autor": "Gastón Guzmán · 1983",
+   "img": null,
+   "url": "biblioteca/the-genus-psilocybe/"
+  },
+  {
+   "titulo": "Shroom",
+   "autor": "Andy Letcher · 2006",
+   "img": "biblioteca/portadas/libro-249.jpg",
+   "url": "biblioteca/shroom/"
+  }
+ ],
+ "parientes": [
+  [
+   "hongo",
+   "Pajaritos",
+   "Psilocybe mexicana",
+   "La especie mexicana de la que se cultivaron esclerocios.",
+   "enciclopedia/pajaritos/"
+  ],
+  [
+   "hongo",
+   "San Isidro",
+   "Psilocybe cubensis",
+   "El hongo psicodélico más extendido del mundo.",
+   "enciclopedia/san-isidro/"
+  ],
+  [
+   "hongo",
+   "Mongui",
+   "Psilocybe semilanceata",
+   "El hongo europeo de los prados húmedos.",
+   "enciclopedia/mongui/"
+  ],
+  [
+   "molecula",
+   "Psilocibina",
+   "Fosfato de 4-hidroxi-DMT",
+   "La molécula central de todos estos hongos.",
+   "enciclopedia/psilocibina/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Psilocybe tampanensis</em>. en.wikipedia.org/wiki/Psilocybe_tampanensis",
+  "Wikipedia. Magic truffle. en.wikipedia.org/wiki/Magic_truffle",
+  "Morris H. Hamilton and the Philosopher's Stone (Shroom Ban Means More Magical Truffles for the Netherlands). VICE. 13 de febrero de 2012. vice.com/en/article/hamilton-and-the-philosophers-stone-part-2",
+  "Wikipedia. <em>Psilocybe mexicana</em>. en.wikipedia.org/wiki/Psilocybe_mexicana",
+  "Hofmann A. Teonanácatl and Ololiuqui, two ancient magic drugs of Mexico. Bull Narc. 1971;23(1):3-14. unodc.org",
+  "Guzmán G, Pollock SH. A new bluing species of <em>Psilocybe</em> from Florida, U.S.A. Mycotaxon. 1978;7(2):373-376. doi:10.5962/p.417839"
+ ],
+ "tipo_txt": "Hongo",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Toloache",
+  "toloache"
+ ],
+ "siguiente": [
+  "Ungüentos de brujas",
+  "unguentos-de-brujas"
+ ]
+}

@@ -144,10 +144,10 @@
   "mapa": {
    "img": "mapa-mapacho.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre la Amazonía.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de uso amazónico del mapacho"
     ]
    ]
@@ -165,7 +165,7 @@
    {
     "nombre": "Nicotina",
     "clase": "Alcaloide · principal",
-    "img": null,
+    "img": "tabaco.svg",
     "texto": "Es la sustancia que explica la dependencia y la intoxicación.[8]"
    }
   ]

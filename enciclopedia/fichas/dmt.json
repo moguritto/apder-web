@@ -123,10 +123,10 @@
   "mapa": {
    "img": "mapa-dmt.svg",
    "alt": "Mapa de la Amazonía.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Zona de uso tradicional de plantas con DMT"
     ]
    ]

@@ -133,10 +133,10 @@
   "mapa": {
    "img": "mapa-soma.svg",
    "alt": "Mapa con el noroeste de India y Asia central sombreados.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del soma védico"
     ]
    ]

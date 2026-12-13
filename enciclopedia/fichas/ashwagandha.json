@@ -136,10 +136,10 @@
   "mapa": {
    "img": "mapa-ashwagandha.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre la India.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la ashwagandha (India)"
     ]
    ]

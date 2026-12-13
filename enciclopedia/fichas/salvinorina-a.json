@@ -124,10 +124,10 @@
   "mapa": {
    "img": "mapa-salvinorina-a.svg",
    "alt": "Mapa de la Sierra Mazateca, Oaxaca.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Región de uso tradicional"
     ]
    ]

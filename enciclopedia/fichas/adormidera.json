@@ -152,10 +152,10 @@
   "mapa": {
    "img": "mapa-adormidera.svg",
    "alt": "Mapa del Mediterráneo y Asia Menor sombreados.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de su origen y primer cultivo"
     ]
    ]

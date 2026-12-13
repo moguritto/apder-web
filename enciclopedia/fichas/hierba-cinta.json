@@ -138,7 +138,7 @@
    "mundo": true,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Distribución aproximada de la hierba cinta"
     ]
    ]
@@ -158,25 +158,25 @@
    {
     "nombre": "5-MeO-DMT",
     "clase": "Triptamina",
-    "img": null,
+    "img": "5-meo-dmt.svg",
     "texto": "Presente en algunos cultivares de hierba cinta.[4]"
    },
    {
     "nombre": "DMT",
     "clase": "Triptamina",
-    "img": null,
+    "img": "dmt.svg",
     "texto": "Presente en las hojas.[1]"
    },
    {
     "nombre": "Gramina",
     "clase": "Alcaloide indólico",
-    "img": null,
+    "img": "gramina.svg",
     "texto": "Alcaloide frecuente en las gramíneas del género.[1]"
    },
    {
     "nombre": "Hordenina",
     "clase": "Alcaloide",
-    "img": null,
+    "img": "hordenina.svg",
     "texto": "Alcaloide frecuente en las gramíneas del género.[1]"
    }
   ]

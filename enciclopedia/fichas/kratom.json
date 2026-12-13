@@ -148,10 +148,10 @@
   "mapa": {
    "img": "mapa-kratom.svg",
    "alt": "Mapa con zonas sombreadas en ocre en Tailandia, Malasia, Sumatra, Borneo y Nueva Guinea.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada nativa del kratom"
     ]
    ]
@@ -169,7 +169,7 @@
    {
     "nombre": "Mitraginina",
     "clase": "Alcaloide indólico · principal",
-    "img": null,
+    "img": "kratom.svg",
     "texto": "Es el alcaloide más abundante de la hoja.[1][2]"
    },
    {

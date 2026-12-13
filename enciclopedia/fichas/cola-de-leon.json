@@ -142,10 +142,10 @@
   "mapa": {
    "img": "mapa-cola-de-leon.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre el sur de África.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la cola de león"
     ]
    ]
@@ -170,7 +170,7 @@
    {
     "nombre": "Leonurina",
     "clase": "Alcaloide",
-    "img": null,
+    "img": "leonurina.svg",
     "texto": "Citada en la literatura popular; no confirmada en la revisión de 2015.[1]"
    }
   ]

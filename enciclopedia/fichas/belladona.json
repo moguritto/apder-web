@@ -136,10 +136,10 @@
   "mapa": {
    "img": "mapa-belladona.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre Europa y Asia occidental.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada original de la belladona"
     ]
    ]
@@ -157,19 +157,19 @@
    {
     "nombre": "Atropina",
     "clase": "Alcaloide tropánico",
-    "img": null,
+    "img": "atropina.svg",
     "texto": "Forma racémica de la hiosciamina; dilata la pupila.[4][7]"
    },
    {
     "nombre": "Escopolamina",
     "clase": "Alcaloide tropánico",
-    "img": null,
+    "img": "datura.svg",
     "texto": "Anticolinérgico potente, con efectos psicoactivos.[3][4]"
    },
    {
     "nombre": "Hiosciamina",
     "clase": "Alcaloide tropánico",
-    "img": null,
+    "img": "atropina.svg",
     "texto": "Uno de los principales alcaloides de la planta.[3][7]"
    }
   ]

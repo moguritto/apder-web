@@ -19,7 +19,7 @@ import unicodedata
 AQUI = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.normpath(os.path.join(AQUI, "..", "docs"))
 SALIDA = os.path.join(DOCS, "enciclopedia")
-HOY = "2026-12-08"
+HOY = "2026-12-13"
 
 def leer(ruta):
     with open(ruta, encoding="utf-8") as f:
@@ -142,7 +142,11 @@ def ficha(d):
     creditos = [(d["portada"]["pie"], d["portada"]["cred"])] if d.get("portada") else []
     g = d.get("guia")
     h = []
-    ap_foto = f'<figure class="f-ap-foto"><img src="{img}{d["portada"]["img"]}" alt="{d["portada"]["alt"]}"><figcaption>{d["portada"]["pie"]} {d["portada"]["cred"]}</figcaption></figure>' if d.get("portada") else ""
+    if d.get("portada"):
+        ap_foto = f'<figure class="f-ap-foto"><img src="{img}{d["portada"]["img"]}" alt="{d["portada"]["alt"]}"><figcaption>{d["portada"]["pie"]} {d["portada"]["cred"]}</figcaption></figure>'
+    else:                                        # sin foto todavía: el mapa de su territorio
+        mp = d["territorio"]["mapa"]
+        ap_foto = f'<figure class="f-ap-foto f-ap-mapa"><img src="{img}{mp["img"]}" alt="{mp["alt"]}"><figcaption>{mp["leyenda"][0][1]}. Mapa de APDER con datos de Natural Earth.</figcaption></figure>' 
     h.append(f'''<section class="f-apertura"><div class="ancho f-ap-in">
 <div class="f-ap-txt"><a class="f-volver" href="../">{ico("volver", "ico peq")} Enciclopedia de medicinas</a>
 <p class="etq oro">{d["migas"]}</p><h1>{d["nombre"]}</h1>
@@ -166,7 +170,12 @@ def ficha(d):
     elif s.get("foto"):
         lado = figura(s["foto"], estilo="aspect-ratio:4/5"); creditos.append((s["foto"]["pie"], s["foto"]["cred"]))
     aviso = f'<p class="f-aviso">{s["aviso"]}</p>' if s.get("aviso") else ""
-    h.append(f'<section class="f-sec" id="{s["id"]}">{cab_sec(s)}<div class="f-dos"><div>{parrafos(s["parrafos"])}{aviso}</div>{lado}</div><dl class="f-rasgos">{rasgos}</dl></section>')
+    abajo = f'<dl class="f-rasgos">{rasgos}</dl>'
+    if not lado:                                 # sin lámina ni foto: los rasgos van al lado, como una ficha técnica
+        filas = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in s["rasgos"])
+        lado = f'<aside class="f-tecnica" aria-label="Ficha técnica">{ico(d["tipo"], "f-tec-ico")}<p class="etq">Ficha técnica</p><p class="f-tec-lat">{d["cientifico"]}</p><dl>{filas}</dl></aside>'
+        abajo = ""
+    h.append(f'<section class="f-sec" id="{s["id"]}">{cab_sec(s)}<div class="f-dos"><div>{parrafos(s["parrafos"])}{aviso}</div>{lado}</div>{abajo}</section>')
     # memoria y tradición
     s = d["tradicion"]
     crono = "".join(f"<li><time>{f}</time><p>{fmt(t)}</p></li>" for f, t in s["cronologia"])
@@ -184,7 +193,9 @@ def ficha(d):
         cuerpo = f'<div class="f-dos"><div>{parrafos(s["parrafos"])}</div>{lamina(s["lamina"])}</div>'
     else:
         cuerpo = parrafos(s["parrafos"])
-    h.append(f'<section class="f-sec" id="memoria">{cab_sec(s)}{cuerpo}{banda}<h3>En el tiempo</h3><ol class="f-crono">{crono}</ol>{retr}<h3>Sus nombres</h3><dl class="f-nombres">{nombres}</dl>{nota}</section>')
+    crono_h = f'<h3>En el tiempo</h3><ol class="f-crono">{crono}</ol>' if crono else ""
+    nombres_h = f'<h3>Sus nombres</h3><dl class="f-nombres">{nombres}</dl>' if nombres else ""
+    h.append(f'<section class="f-sec" id="memoria">{cab_sec(s)}{cuerpo}{banda}{crono_h}{retr}{nombres_h}{nota}</section>')
     # territorio y cuidado
     s = d["territorio"]
     m = s["mapa"]
@@ -207,7 +218,7 @@ def ficha(d):
     mols = ""
     for mo in s["moleculas"]:
         im = f'<img src="{pre}sustancias/moleculas/{mo["img"]}" alt="Estructura química de {mo["nombre"].lower()}" loading="lazy">' if mo.get("img") else ""
-        mols += f'<div class="f-mol">{im}<b>{mo["nombre"]}</b><small>{mo["clase"]}</small><p>{mo["texto"]}</p></div>'
+        mols += f'<div class="f-mol">{im}<b>{mo["nombre"]}</b><small>{mo["clase"]}</small><p>{fmt(mo["texto"])}</p></div>'
     creditos.append(("Dibujos de moléculas", "APDER"))
     h.append(f'<section class="f-sec" id="quimica">{cab_sec(s)}{parrafos(s["parrafos"])}<div class="f-mols">{mols}</div></section>')
     # la experiencia

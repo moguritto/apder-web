@@ -142,8 +142,12 @@
    "mundo": true,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del cornezuelo"
+    ],
+    [
+     "#e3a98b",
+     "Introducida o cultivada"
     ]
    ]
   }
@@ -162,13 +166,13 @@
    {
     "nombre": "Ácido lisérgico",
     "clase": "ergolina",
-    "img": null,
+    "img": "acido-lisergico.svg",
     "texto": "Núcleo común de los alcaloides del cornezuelo y punto de partida del LSD.[3]"
    },
    {
     "nombre": "LSA (ergina)",
     "clase": "ergolina",
-    "img": null,
+    "img": "ergina.svg",
     "texto": "Amida del ácido lisérgico presente entre los alcaloides del ergot.[7]"
    }
   ]

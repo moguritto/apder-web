@@ -132,10 +132,10 @@
   "mapa": {
    "img": "mapa-balche.svg",
    "alt": "Mapa con Yucatán y la selva Lacandona sombreados.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del balché"
     ]
    ]
@@ -233,8 +233,8 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Ayahuasca",
-  "ayahuasca"
+  "Azurescens",
+  "azurescens"
  ],
  "siguiente": [
   "Beleño negro",

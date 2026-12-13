@@ -156,10 +156,10 @@
   "mapa": {
    "img": "mapa-cannabis.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre China y Asia central.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Zona aproximada de la primera domesticación (Asia oriental)"
     ]
    ]
@@ -177,13 +177,13 @@
    {
     "nombre": "THC",
     "clase": "Cannabinoide · principal",
-    "img": null,
+    "img": "cannabis.svg",
     "texto": "Lo aislaron y describieron Gaoni y Mechoulam en 1964.[7]"
    },
    {
     "nombre": "CBD",
     "clase": "Cannabinoide",
-    "img": null,
+    "img": "cbd.svg",
     "texto": "No produce el efecto psicoactivo del THC; se usa como medicamento en algunas epilepsias graves.[14]"
    }
   ]

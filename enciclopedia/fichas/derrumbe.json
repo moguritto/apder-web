@@ -143,10 +143,10 @@
   "mapa": {
    "img": "mapa-derrumbe.svg",
    "alt": "Mapa con Oaxaca y Veracruz sombreados.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del derrumbe"
     ]
    ]

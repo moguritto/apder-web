@@ -134,10 +134,10 @@
   "mapa": {
    "img": "mapa-betel.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre Asia del Sur y el Sudeste Asiático.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del betel"
     ]
    ]
@@ -155,7 +155,7 @@
    {
     "nombre": "Hidroxichavicol",
     "clase": "Fenol",
-    "img": null,
+    "img": "hidroxichavicol.svg",
     "texto": "Compuesto bioactivo principal de la hoja.[2][4]"
    },
    {
@@ -256,7 +256,7 @@
   "belladona"
  ],
  "siguiente": [
-  "Bufotenina",
-  "bufotenina"
+  "Bovista mixteca",
+  "bovista-mixteca"
  ]
 }

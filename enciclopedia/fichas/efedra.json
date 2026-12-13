@@ -145,7 +145,7 @@
    "mundo": true,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la efedra"
     ]
    ]
@@ -163,13 +163,13 @@
    {
     "nombre": "Efedrina",
     "clase": "Alcaloide",
-    "img": null,
+    "img": "efedrina.svg",
     "texto": "Alcaloide principal, aislado en 1885.[2][5]"
    },
    {
     "nombre": "Pseudoefedrina",
     "clase": "Alcaloide",
-    "img": null,
+    "img": "efedrina.svg",
     "texto": "Estereoisómero acompañante.[5]"
    }
   ]

@@ -123,7 +123,7 @@
    "mundo": true,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la amanita pantera"
     ]
    ]
@@ -144,13 +144,13 @@
    {
     "nombre": "Muscimol",
     "clase": "isoxazol",
-    "img": null,
+    "img": "amanita.svg",
     "texto": "Producto de descarboxilación del ácido iboténico; señalado como principal responsable de los efectos psicoactivos.[6]"
    },
    {
     "nombre": "Ácido iboténico",
     "clase": "aminoácido",
-    "img": null,
+    "img": "acido-ibotenico.svg",
     "texto": "Compuesto atribuido a la toxicidad del hongo; precursor del muscimol.[3]"
    }
   ]

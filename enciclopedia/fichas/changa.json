@@ -136,10 +136,10 @@
   "mapa": {
    "img": "mapa-changa.svg",
    "alt": "Mapa con Australia sombreada.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Origen de la changa"
     ]
    ]

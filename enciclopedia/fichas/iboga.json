@@ -150,10 +150,10 @@
   "mapa": {
    "img": "mapa-iboga.svg",
    "alt": "Mapa de África con una zona sombreada en ocre en Gabón y países vecinos de África central.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la iboga"
     ]
    ]
