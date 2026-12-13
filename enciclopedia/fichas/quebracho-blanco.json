@@ -1,0 +1,308 @@
+{
+ "slug": "quebracho-blanco",
+ "tipo": "planta",
+ "migas": "Planta · Apocináceas · Gran Chaco",
+ "nombre": "Quebracho blanco",
+ "cientifico": "Aspidosperma quebracho-blanco",
+ "autoridad": "Schltdl.",
+ "descripcion": "Quebracho blanco (Aspidosperma quebracho-blanco): el árbol del Gran Chaco de corteza medicinal. Botánica, usos, yohimbina, aspidospermina y riesgos.",
+ "entrada": "Es un árbol de madera dura del Gran Chaco. La medicina popular de la región usa su corteza para la fiebre, la tos, el ahogo del asma y la impotencia. Lleva alcaloides como la aspidospermina y la yohimbina.[1][3]",
+ "otros": "kebrako · white quebracho",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Árbol medicinal de corteza amarga, sin efecto visionario conocido"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Gran Chaco: Argentina, Paraguay, Bolivia, Brasil y Uruguay"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "La corteza del tronco; a veces raíz y flores"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Aspidospermina, quebrachamina, yohimbina y otros alcaloides indólicos"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Medicina popular criolla e indígena del Gran Chaco"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Un árbol que quiebra el hacha",
+  "parrafos": [
+   "Es un árbol de hoja perenne, con hojas duras y coriáceas. En el Chaco húmedo puede pasar de veinte metros; en el Chaco seco se queda en ocho o doce.[1][4]",
+   "Su madera es amarillo ocre, pesada y muy dura, y se usa en carpintería y para hacer carbón. La corteza guarda muchos taninos y alcaloides.[1][2][4]",
+   "No hay que confundirlo con los quebrachos colorados, del género <em>Schinopsis</em>, que comparten nombre pero no familia. El quebracho blanco pertenece a las apocináceas, como la iboga.[4]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Apocynaceae"
+   ],
+   [
+    "Forma de vida",
+    "Árbol de hoja perenne"
+   ],
+   [
+    "Madera",
+    "Amarillo ocre, dura y pesada"
+   ],
+   [
+    "Parte usada",
+    "Corteza del tronco"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "La corteza amarga del monte",
+  "parrafos": [
+   "En el Chaco, la corteza de quebracho blanco es un remedio de casa. Se usa para la fiebre y el paludismo, la tos, el dolor de cabeza, las hinchazones, el estómago, el ahogo del asma, la impotencia y los problemas de próstata.[1]",
+   "En 1921, la Encuesta Nacional de Folklore argentina ya recogía en el Chaco húmedo la infusión de corteza o de raíz contra el paludismo, la de flores contra la tos y los baños con su cocimiento.[3]",
+   "En el Chaco paraguayo, la corteza se toma en cocimiento, en infusión o mezclada con el mate y el tereré. Se le atribuyen usos para el estómago, la tos, el asma, las úlceras, los parásitos y las heridas, y también como abortivo.[2][5] Las fuentes consultadas no recogen los nombres ni los usos propios de los pueblos indígenas del Chaco."
+  ],
+  "cronologia": [
+   [
+    "1921",
+    "La Encuesta Nacional de Folklore registra su uso contra el paludismo y la tos.[3]"
+   ],
+   [
+    "1997",
+    "Degen Naumann y Mereles lo citan en Paraguay como abortivo, depurativo y contra los cólicos.[2][5]"
+   ],
+   [
+    "2002",
+    "Se estudian preparados de su corteza usados contra la disfunción eréctil.[2]"
+   ],
+   [
+    "2007",
+    "Se describen efectos analgésicos e hipotensores de algunos de sus alcaloides.[2][6]"
+   ],
+   [
+    "2021",
+    "Una revisión reúne sus usos, sus alcaloides y lo que se sabe de su farmacología.[1]"
+   ],
+   [
+    "2023",
+    "Un análisis de la corteza del Chaco paraguayo identifica diecisiete alcaloides.[2]"
+   ]
+  ],
+  "nombres": [
+   [
+    "quebracho blanco",
+    "castellano"
+   ],
+   [
+    "kebrako",
+    "otra grafía"
+   ],
+   [
+    "white quebracho",
+    "inglés"
+   ],
+   [
+    "quebracho, a secas",
+    "nombre compartido con los <em>Schinopsis</em>"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "El monte del Gran Chaco",
+  "parrafos": [
+   "Es nativo del norte de Argentina, Paraguay, Bolivia y zonas vecinas de Brasil y Uruguay.[4] Vive sobre todo en los bosques secos de suelos arcillosos del Gran Chaco, y llega al Chaco húmedo, al Espinal argentino y a los bosques secos de montaña de Bolivia.[4]",
+   "Es una especie característica del bosque seco chaqueño.[2]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Usar corteza de árboles ya talados o de podas, no descortezar árboles en pie.",
+   "Cuidar el monte chaqueño, del que salen su madera y su corteza.",
+   "Recordar que estos usos son saber de familias criollas e indígenas del Chaco."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-quebracho-blanco.svg",
+   "alt": "Mapa del centro de Sudamérica: en color oscuro, el área aproximada del quebracho blanco en el Gran Chaco, entre Bolivia, Paraguay y el norte de Argentina.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada del quebracho blanco"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Alcaloides indólicos en la corteza",
+  "parrafos": [
+   "Sus principios activos son alcaloides indólicos terpénicos: aspidospermina, desacetilaspidospermina, quebrachamina y yohimbina, entre otros. La corteza tiene además muchos taninos y quebrachitol, un ciclitol emparentado con los azúcares.[1][4]",
+   "En una corteza del Chaco paraguayo, los alcaloides más abundantes fueron la quebrachamina y la aspidospermina.[2] La «quebrachina» de los textos antiguos es la misma yohimbina.[4]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Yohimbina",
+    "clase": "Alcaloide indólico",
+    "img": "yohimbina.svg",
+    "texto": "Bloquea receptores adrenérgicos, los de la adrenalina. Es la misma del yohimbe africano.[1][4]"
+   },
+   {
+    "nombre": "Aspidospermina",
+    "clase": "Alcaloide indólico",
+    "img": null,
+    "texto": "Uno de los alcaloides principales de la corteza, y el que da nombre al género.[1][2]"
+   },
+   {
+    "nombre": "Quebrachamina",
+    "clase": "Alcaloide indólico",
+    "img": null,
+    "texto": "Muy abundante en algunas cortezas analizadas.[2]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Una medicina, no un viaje",
+  "parrafos": [
+   "Las fuentes consultadas lo describen como remedio para la fiebre, la tos, el ahogo o la impotencia, no como planta visionaria. No describen efectos sobre la percepción.[1][3]",
+   "No hay datos fiables de cuándo empieza su efecto ni de cuánto dura."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "En el laboratorio, sus extractos y alcaloides muestran actividad contra el parásito de la malaria, bloquean receptores adrenérgicos y alivian un poco el dolor. Algunos relajan el músculo y bajan la tensión.[1][2][6]",
+   "Se han estudiado preparados de la corteza usados contra la disfunción eréctil, y la revisión de 2021 pide estudios en animales y personas antes de sacar conclusiones.[1][2]"
+  ],
+  "alcance": "Laboratorio. No hay ensayos en personas en las fuentes consultadas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Sus alcaloides actúan sobre la tensión arterial y el sistema nervioso, y no hay estudios de seguridad en personas.[1][6]"
+   ],
+   [
+    "Embarazo",
+    "En Paraguay se le atribuye un uso abortivo. Debe evitarse en el embarazo y la lactancia.[2][5]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Fármacos para la tensión, el corazón o la erección, y antidepresivos: sus alcaloides podrían interferir."
+   ],
+   [
+    "Para la impotencia",
+    "Que se use para ello no demuestra que funcione: solo hay pruebas de laboratorio.[1]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "The Encyclopedia of Aphrodisiacs",
+   "autor": "Christian Rätsch; Claudia Müller-Ebeling · 2003",
+   "img": null,
+   "url": "biblioteca/the-encyclopedia-of-aphrodisiacs/"
+  },
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Yohimbe",
+   "Pausinystalia johimbe",
+   "El árbol africano de la yohimbina.",
+   "enciclopedia/otras/#yohimbe"
+  ],
+  [
+   "planta",
+   "Iboga",
+   "Tabernanthe iboga",
+   "De la misma familia, con otros alcaloides indólicos.",
+   "enciclopedia/iboga/"
+  ],
+  [
+   "planta",
+   "Voacanga",
+   "Voacanga africana",
+   "Otra apocinácea de alcaloides indólicos.",
+   "enciclopedia/voacanga/"
+  ],
+  [
+   "planta",
+   "Cebil",
+   "Anadenanthera colubrina",
+   "Su vecino del monte chaqueño, de semillas visionarias.",
+   "enciclopedia/cebil/"
+  ]
+ ],
+ "fuentes": [
+  "Sampietro DA, Sánchez Matías M del H, Vattuone MA, Catalán CAN. <em>Aspidosperma quebracho-blanco</em> Schltdl. En: Máthé Á, Bandoni A (eds). Medicinal and Aromatic Plants of South America, vol. 2. Springer. 2021. link.springer.com/10.1007/978-3-030-62818-5_4",
+  "Chaparro LP, Chena Galeano MR, Grau Torales ML, Gamarra Ruiz Diaz LM, González Yaryes A. Alcaloides de la corteza de <em>Aspidosperma quebracho-blanco</em> Schltdl. del Chaco paraguayo. Quebracho, Revista de Ciencias Forestales. 2023;31(2):111-118. redalyc.org/journal/481/48179350003/48179350003.pdf",
+  "Scarpa, Rosso. Sobre las plantas medicinales del Chaco húmedo en la Encuesta Nacional de Folklore de 1921. Bonplandia. 2019;28(1):5-42. revistas.unne.edu.ar/index.php/bon/article/download/3572/3232",
+  "Wikipedia. <em>Aspidosperma quebracho-blanco</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Aspidosperma_quebracho-blanco",
+  "Degen Naumann, Mereles. Rojasiana. 1997;4(1), citado en Chaparro et al. 2023. redalyc.org/journal/481/48179350003/48179350003.pdf",
+  "Pereira et al. Química Nova. 2007;30(4), citado en Chaparro et al. 2023. redalyc.org/journal/481/48179350003/48179350003.pdf"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Psilocibina",
+  "psilocibina"
+ ],
+ "siguiente": [
+  "Raíz africana de los sueños",
+  "raiz-africana-de-los-suenos"
+ ]
+}

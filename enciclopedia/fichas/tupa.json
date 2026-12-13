@@ -1,0 +1,303 @@
+{
+ "slug": "tupa",
+ "tipo": "planta",
+ "migas": "Planta · Campanuláceas · Centro y sur de Chile",
+ "nombre": "Tupa",
+ "cientifico": "Lobelia tupa",
+ "autoridad": "L.",
+ "descripcion": "Tupa o tabaco del diablo (Lobelia tupa): la lobelia gigante de flores rojas de Chile. Botánica, saber mapuche, látex, lobelina y riesgos.",
+ "entrada": "Es una lobelia gigante de flores rojas, endémica de Chile. La llaman tabaco del diablo. Su látex, acre y venenoso, se ponía en las muelas cariadas para calmar el dolor; tragado, provoca vómitos y delirio.[1][3][4]",
+ "otros": "trupa · tabaco del diablo · tupa veneno · devil's tobacco",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Gran hierba perenne de flores rojas, con látex tóxico"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Centro y sur de Chile, de Valparaíso a Los Lagos"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El látex de tallos y raíces; se dice que las hojas"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Lobelina y otros alcaloides, según fuentes generales"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Medicina mapuche y campesina de Chile"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Llamas rojas en la ladera seca",
+  "parrafos": [
+   "Es una planta perenne y siempre verde que puede alcanzar cuatro metros. Sus hojas, gris verdosas y afelpadas, son elípticas y miden de diez a quince centímetros. Prefiere los suelos secos.[1]",
+   "Las flores son rojas o purpúreas, tubulares y con dos labios, y se agrupan en racimos largos al final de los tallos. Tallos y raíces guardan un látex lechoso y muy acre.[1][4]",
+   "Linneo la describió en 1753. En el siglo XIX se la llevó a un género propio, <em>Tupa</em>, y a la familia de las lobeliáceas; hoy está en las campanuláceas, junto a la lobelia de Norteamérica.[2][4]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Campanulaceae"
+   ],
+   [
+    "Forma de vida",
+    "Hierba perenne grande, hasta 4 m"
+   ],
+   [
+    "Flor",
+    "Roja, tubular, en racimos largos"
+   ],
+   [
+    "Látex",
+    "Lechoso, acre y cáustico"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Veneno para la muela",
+  "parrafos": [
+   "El nombre es un enigma. El lingüista Lenz anotó que <em>tupa</em> o <em>trupa</em> no aparece en los diccionarios, y Mösbach lo tradujo como «mancha», por sus hojas anchas.[3] En el Chile del siglo XIX se la llamaba también <em>tupa veneno</em>.[4]",
+   "La medicina mapuche y campesina la usó con tiento. El látex se ponía sobre las muelas cariadas para calmar el dolor, y algunos lo aplicaban como cáustico a los caballos enfermos.[3][4] El cronista Diego de Rosales la menciona como remedio contra el chavalongo.[3][7]",
+   "Carmen Gloria Olivos, en su estudio de la herbolaria mapuche, la incluye entre las plantas psicoactivas, pero aclara que su efecto al fumarla es solo una conjetura sugerida por el nombre de «tabaco».[3] Otras fuentes dicen que los mapuches la consideran sagrada y fuman sus hojas, sin citar de dónde lo sacan.[1]"
+  ],
+  "cronologia": [
+   [
+    "1753",
+    "Linneo la describe en <em>Species plantarum</em>.[2]"
+   ],
+   [
+    "1877",
+    "Se publica la crónica de Diego de Rosales, que la cita como remedio.[3][7]"
+   ],
+   [
+    "1889",
+    "Adolfo Murillo describe su látex cáustico y su uso para las muelas cariadas.[4]"
+   ],
+   [
+    "1905–1910",
+    "Lenz anota que la palabra <em>tupa</em> no figura en los diccionarios.[3]"
+   ],
+   [
+    "1992",
+    "Se reedita la <em>Botánica indígena de Chile</em> de Mösbach, con sus usos y sus riesgos.[3][6]"
+   ],
+   [
+    "2004",
+    "Carmen Gloria Olivos la estudia entre las plantas psicoactivas de la herbolaria mapuche.[3]"
+   ]
+  ],
+  "nombres": [
+   [
+    "tupa, trupa",
+    "Chile, de origen incierto"
+   ],
+   [
+    "tabaco del diablo",
+    "castellano de Chile"
+   ],
+   [
+    "tupa veneno",
+    "castellano de Chile, siglo XIX"
+   ],
+   [
+    "devil's tobacco",
+    "inglés"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "De Valparaíso a Los Lagos",
+  "parrafos": [
+   "Es endémica de Chile. Crece en el centro y el sur del país, desde la región de Valparaíso hasta la de Los Lagos, pasando por O'Higgins, el Maule, el Biobío, la Araucanía y Los Ríos.[1][2]",
+   "Busca terrenos secos.[1][4] El banco nacional de semillas de Chile, del INIA, guarda semillas suyas.[2]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "No arrancarla: es una planta que solo vive en Chile.",
+   "Si se cultiva como ornamental, no probar ni manipular su látex sin guantes.",
+   "Recordar que sus usos vienen del saber mapuche y campesino, no de un catálogo de «plantas de poder»."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-tupa.svg",
+   "alt": "Mapa del Cono Sur: en color oscuro, el área de la tupa en el centro y el sur de Chile, de Valparaíso a Los Lagos.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la tupa"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Un látex acre y un alcaloide conocido",
+  "parrafos": [
+   "A finales del siglo XIX, la química aún no había estudiado su látex; Murillo sospechaba de una resina parecida a la de las euforbias.[4]",
+   "Las fuentes generales le atribuyen alcaloides, entre ellos la lobelina, la misma de la lobelia norteamericana. La lobelina se une a los receptores nicotínicos del sistema nervioso.[1][5] No hemos encontrado un análisis publicado de esta especie."
+  ],
+  "moleculas": [
+   {
+    "nombre": "Lobelina",
+    "clase": "Alcaloide piperidínico",
+    "img": "lobelina.svg",
+    "texto": "Activa y bloquea a la vez los receptores nicotínicos. Se le atribuye a la tupa, pero falta un análisis de la especie.[1][5]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Más veneno que visión",
+  "parrafos": [
+   "Lo que describen las fuentes es una intoxicación. Tragado, el látex provoca vómitos, diarreas a veces con sangre, inflamación y delirio; sobre la piel, irrita.[3][4]",
+   "No hay descripciones fiables de lo que se siente al fumar sus hojas, ni datos de cuándo empieza un efecto o cuánto dura."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 1,
+  "parrafos": [
+   "Las fuentes consultadas no recogen estudios de laboratorio ni en personas con esta especie. Lo que hay son notas de botánicos, cronistas y etnógrafos.[3][4]",
+   "La lobelina sí se ha estudiado, en otras plantas y como fármaco, para el tabaquismo y las adicciones; eso no dice nada de la tupa como planta.[1][5]"
+  ],
+  "alcance": "Saber tradicional y notas etnobotánicas. Ningún estudio de la especie."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "El látex es venenoso. Tragado provoca vómitos, diarreas con sangre, inflamación y delirio.[3][4]"
+   ],
+   [
+    "Sobre la piel",
+    "Irrita la piel y las mucosas. Mejor no tocar tallos ni raíces cortados.[4]"
+   ],
+   [
+    "Embarazo",
+    "Se le atribuye un uso abortivo.[1] Es una razón más para evitarla."
+   ],
+   [
+    "Lo que no se mezcla",
+    "Tabaco y productos con nicotina: la lobelina actúa sobre los mismos receptores.[5]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Plants of the Gods",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1979",
+   "img": null,
+   "url": "biblioteca/plants-of-the-gods/"
+  },
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  },
+  {
+   "titulo": "The Botany and Chemistry of Hallucinogens",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1973",
+   "img": "biblioteca/portadas/apder-adicional-362.jpg",
+   "url": "biblioteca/the-botany-and-chemistry-of-hallucinogens/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Lobelia",
+   "Lobelia inflata",
+   "Su pariente norteamericana, el vomitivo de Thomson.",
+   "enciclopedia/lobelia/"
+  ],
+  [
+   "planta",
+   "Latué",
+   "Latua pubiflora",
+   "Otra planta temida de la medicina mapuche.",
+   "enciclopedia/latue/"
+  ],
+  [
+   "planta",
+   "Tabaco",
+   "Nicotiana tabacum",
+   "El tabaco verdadero, del que solo toma el nombre.",
+   "enciclopedia/tabaco/"
+  ],
+  [
+   "planta",
+   "Taglli",
+   "Pernettya parvifolia",
+   "Otra planta andina embriagante y apenas estudiada.",
+   "enciclopedia/taglli/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Lobelia tupa</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Lobelia_tupa",
+  "Royal Botanic Garden Edinburgh. <em>Lobelia tupa</em> L., Sp. Pl. 1: 929 (1753). Chilean Endemics. chileanendemics.rbge.org.uk/taxa/lobelia-tupa-l",
+  "Olivos Herreros CG. Plantas psicoactivas de eficacia simbólica: indagaciones en la herbolaria mapuche. Chungara, Revista de Antropología Chilena. 2004;36(2):997-1014. redalyc.org/pdf/326/32619794036.pdf",
+  "Murillo A. Plantes médicinales du Chili. Exposition Universelle de Paris, Section Chilienne. 1889. Entrada «Tupa». archive.org/download/murilloplantes1889/murilloplantes1889.pdf",
+  "Damaj MI et al. Sobre la lobelina y los receptores nicotínicos. J Pharmacol Exp Ther. 1997, citado en Wikipedia. en.wikipedia.org/wiki/Lobelia_tupa",
+  "Mösbach E de. Botánica indígena de Chile. 1992, citado en Olivos Herreros 2004. redalyc.org/pdf/326/32619794036.pdf",
+  "Rosales D. Historia general del Reino de Chile. 1877, citado en Olivos Herreros 2004. redalyc.org/pdf/326/32619794036.pdf"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Trufas mágicas",
+  "trufas-magicas"
+ ],
+ "siguiente": [
+  "Ungüentos de brujas",
+  "unguentos-de-brujas"
+ ]
+}

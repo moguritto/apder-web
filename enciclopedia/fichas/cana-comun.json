@@ -75,7 +75,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "cana-comun-lamina.jpg",
+   "alt": "Lámina antigua: Otto Wilhelm Thomé, Flora von Deutschland, Österreich und der Schweiz. Gera, 1885.",
+   "titulo": "Arundo donax",
+   "pie": "Otto Wilhelm Thomé, <em>Flora von Deutschland, Österreich und der Schweiz</em>. Gera, 1885.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -126,7 +132,12 @@
    "No presentarla como fuente de nada: los datos son escasos.",
    "Tratarla con la misma prudencia con que se trata cualquier dato sin contrastar."
   ],
-  "foto": null,
+  "foto": {
+   "img": "cana-comun-territorio.jpg",
+   "alt": "Cañaveral junto a la laguna de Albufeira, cerca de Setúbal (Portugal).",
+   "pie": "Cañaveral junto a la laguna de Albufeira, cerca de Setúbal (Portugal).",
+   "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+  },
   "mapa": {
    "img": "mapa-cana-comun.svg",
    "alt": "Mapa con zonas sombreadas en ocre sobre regiones templadas y cálidas.",
@@ -261,7 +272,36 @@
   "Erowid. ¿Qué gramíneas contienen DMT? erowid.org/ask/ask.php?ID=3155."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "cana-comun-g1.jpg",
+   "cls": "g5",
+   "alt": "Un cañaveral denso en Guanajuato (México).",
+   "pie": "Un cañaveral denso en Guanajuato (México).",
+   "cred": "Juan Carlos Fonseca Mata · CC BY-SA 4.0"
+  },
+  {
+   "img": "cana-comun-g2.jpg",
+   "cls": "g7",
+   "alt": "Hojas largas y colgantes, en el valle de Xoxo (Cabo Verde).",
+   "pie": "Hojas largas y colgantes, en el valle de Xoxo (Cabo Verde).",
+   "cred": "Krzysztof Ziarnek, Kenraiz · CC BY 4.0"
+  },
+  {
+   "img": "cana-comun-g3.jpg",
+   "cls": "g7",
+   "alt": "Un rizoma arrastrado por el mar a una playa de Andalucía.",
+   "pie": "Un rizoma arrastrado por el mar a una playa de Andalucía.",
+   "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+  },
+  {
+   "img": "cana-comun-g4.jpg",
+   "cls": "g5",
+   "alt": "Cañas cortadas y atadas, material de la arquitectura tradicional española.",
+   "pie": "Cañas cortadas y atadas, material de la arquitectura tradicional española.",
+   "cred": "Keinmy · CC0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
   "Cálamo aromático",

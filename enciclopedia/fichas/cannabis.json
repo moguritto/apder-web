@@ -79,7 +79,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "cannabis-lamina.jpg",
+   "alt": "Lámina antigua: Köhler's Medizinal-Pflanzen. Gera, siglo XIX.",
+   "titulo": "Cannabis sativa",
+   "pie": "<em>Köhler's Medizinal-Pflanzen</em>. Gera, siglo XIX.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -152,7 +158,12 @@
    "Preferir producto de origen conocido y, si existe, analizado: la potencia varía mucho.",
    "Recordar que la planta da fibra, alimento y medicina; no solo una droga."
   ],
-  "foto": null,
+  "foto": {
+   "img": "cannabis-territorio.jpg",
+   "alt": "Campo de cáñamo en Debring, cerca de Bamberg (Alemania).",
+   "pie": "Campo de cáñamo en Debring, cerca de Bamberg (Alemania).",
+   "cred": "Ermell · CC BY-SA 4.0"
+  },
   "mapa": {
    "img": "mapa-cannabis.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre China y Asia central.",
@@ -309,7 +320,36 @@
   "Agencia de la Unión Europea sobre Drogas (EUDA). Cannabis: the current situation in Europe (European Drug Report 2026). euda.europa.eu."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "cannabis-g1.jpg",
+   "cls": "g5",
+   "alt": "Una flor cubierta de tricomas, las glándulas de la resina.",
+   "pie": "Una flor cubierta de tricomas, las glándulas de la resina.",
+   "cred": "Skalle-Per Hedenhös · CC BY-SA 4.0"
+  },
+  {
+   "img": "cannabis-g2.jpg",
+   "cls": "g7",
+   "alt": "Una planta macho con sus flores colgantes.",
+   "pie": "Una planta macho con sus flores colgantes.",
+   "cred": "Plantman · CC BY-SA 4.0"
+  },
+  {
+   "img": "cannabis-g3.jpg",
+   "cls": "g7",
+   "alt": "Una planta femenina en flor.",
+   "pie": "Una planta femenina en flor.",
+   "cred": "Thayne Tuason · CC BY-SA 4.0"
+  },
+  {
+   "img": "cannabis-g4.jpg",
+   "cls": "g5",
+   "alt": "Un haz de fibra de cáñamo para hilar, con una banda antigua.",
+   "pie": "Un haz de fibra de cáñamo para hilar, con una banda antigua.",
+   "cred": "Bernd Schwabe in Hannover · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
   "Caña común",

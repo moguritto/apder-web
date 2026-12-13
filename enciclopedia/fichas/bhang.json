@@ -69,7 +69,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "bhang-lamina.jpg",
+   "alt": "Lámina antigua: Franz Eugen Köhler, Köhler's Medizinal-Pflanzen. Gera, 1883-1914.",
+   "titulo": "Cannabis sativa",
+   "pie": "Franz Eugen Köhler, <em>Köhler's Medizinal-Pflanzen</em>. Gera, 1883-1914.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -302,7 +308,36 @@
   "Barrus DG, Capogrossi KL, Cates SC, et al. Tasty THC: promises and challenges of cannabis edibles. Methods Rep RTI Press. 2016. doi.org/10.3768/rtipress.2016.op.0035.1611"
  ],
  "tipo_txt": "Preparado",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "bhang-g1.jpg",
+   "cls": "g5",
+   "alt": "Una tienda autorizada de bhang en Jaisalmer (India).",
+   "pie": "Una tienda autorizada de bhang en Jaisalmer (India).",
+   "cred": "Satish Krishnamurthy · CC BY 2.0"
+  },
+  {
+   "img": "bhang-g2.jpg",
+   "cls": "g7",
+   "alt": "Cartel de una tienda de bhang autorizada por el Gobierno.",
+   "pie": "Cartel de una tienda de bhang autorizada por el Gobierno.",
+   "cred": "Rolling Okie · CC BY 2.0"
+  },
+  {
+   "img": "bhang-g3.jpg",
+   "cls": "g7",
+   "alt": "Una planta de Cannabis sativa.",
+   "pie": "Una planta de <em>Cannabis sativa</em>.",
+   "cred": "Chmee2 · CC BY 3.0"
+  },
+  {
+   "img": "bhang-g4.jpg",
+   "cls": "g5",
+   "alt": "Planta joven de cannabis, vista desde arriba.",
+   "pie": "Planta joven de cannabis, vista desde arriba.",
+   "cred": "Jedesto · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Betel",
@@ -311,5 +346,11 @@
  "siguiente": [
   "Bovista mixteca",
   "bovista-mixteca"
- ]
+ ],
+ "portada": {
+  "img": "bhang-hero.jpg",
+  "alt": "Fotografía: Bhang lassi, servido en un vaso de papel.",
+  "pie": "Bhang lassi, servido en un vaso de papel.",
+  "cred": "Scott Dexter · CC BY-SA 2.0"
+ }
 }

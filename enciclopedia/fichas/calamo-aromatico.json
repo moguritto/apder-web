@@ -75,7 +75,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "calamo-aromatico-lamina.jpg",
+   "alt": "Lámina antigua: Köhler's Medizinal-Pflanzen. Gera, siglo XIX.",
+   "titulo": "Acorus calamus",
+   "pie": "<em>Köhler's Medizinal-Pflanzen</em>. Gera, siglo XIX.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -137,7 +143,12 @@
    "Informarse de la variedad: la tetraploide tiene mucha más beta-asarona.",
    "Respetar su lugar en las medicinas tradicionales de la India y China."
   ],
-  "foto": null,
+  "foto": {
+   "img": "calamo-aromatico-territorio.jpg",
+   "alt": "Una mata en la orilla de un estanque de la isla del Danubio, en Viena.",
+   "pie": "Una mata en la orilla de un estanque de la isla del Danubio, en Viena.",
+   "cred": "Stefan.lefnaer · CC BY-SA 4.0"
+  },
   "mapa": {
    "img": "mapa-calamo-aromatico.svg",
    "alt": "Mapa con zonas sombreadas en ocre sobre Eurasia y Norteamérica.",
@@ -258,7 +269,36 @@
   "<em>Acorus calamus</em>: revisión de actividades farmacológicas. eurekaselect.com/article/152936."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "calamo-aromatico-g1.jpg",
+   "cls": "g5",
+   "alt": "La inflorescencia joven, un espádice verde que brota de lado.",
+   "pie": "La inflorescencia joven, un espádice verde que brota de lado.",
+   "cred": "Christian Fischer · CC BY-SA 3.0"
+  },
+  {
+   "img": "calamo-aromatico-g2.jpg",
+   "cls": "g7",
+   "alt": "Rizoma con raíces en la orilla de un estanque austriaco.",
+   "pie": "Rizoma con raíces en la orilla de un estanque austriaco.",
+   "cred": "Stefan.lefnaer · CC BY-SA 4.0"
+  },
+  {
+   "img": "calamo-aromatico-g3.jpg",
+   "cls": "g7",
+   "alt": "Rizomas al descubierto en el fondo de un estanque vaciado (Chequia).",
+   "pie": "Rizomas al descubierto en el fondo de un estanque vaciado (Chequia).",
+   "cred": "Kostka Martin · CC0"
+  },
+  {
+   "img": "calamo-aromatico-g4.jpg",
+   "cls": "g5",
+   "alt": "La infrutescencia, ya madura y parda.",
+   "pie": "La infrutescencia, ya madura y parda.",
+   "cred": "Stefan.lefnaer · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
   "Cactus peruano",

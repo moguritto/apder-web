@@ -76,7 +76,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "hierba-cinta-lamina.jpg",
+   "alt": "Lámina antigua: Lámina de la Flora Batava, volumen 7.",
+   "titulo": "Phalaris arundinacea",
+   "pie": "Lámina de la <em>Flora Batava</em>, volumen 7.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -131,7 +137,12 @@
    "No confundirla con una planta de tradición ritual.",
    "Respetar los humedales donde crece."
   ],
-  "foto": null,
+  "foto": {
+   "img": "hierba-cinta-territorio.jpg",
+   "alt": "Matas en la orilla de un arroyo en Veringenstadt (Alemania).",
+   "pie": "Matas en la orilla de un arroyo en Veringenstadt (Alemania).",
+   "cred": "Robert Flogaus-Faust · CC BY 4.0"
+  },
   "mapa": {
    "img": "mapa-hierba-cinta.svg",
    "alt": "Mapa con zonas sombreadas en ocre sobre Eurasia y Norteamérica.",
@@ -260,7 +271,36 @@
   "Wikipedia. <em>Phalaris</em> (planta). wikipedia.com/wiki/Phalaroides."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "hierba-cinta-g1.jpg",
+   "cls": "g5",
+   "alt": "Panícula en flor cerca de Valwig, en Alemania.",
+   "pie": "Panícula en flor cerca de Valwig, en Alemania.",
+   "cred": "Robert Flogaus-Faust · CC BY 4.0"
+  },
+  {
+   "img": "hierba-cinta-g2.jpg",
+   "cls": "g7",
+   "alt": "Panícula joven a orillas del Elba, en Baja Sajonia.",
+   "pie": "Panícula joven a orillas del Elba, en Baja Sajonia.",
+   "cred": "Steppeland · CC BY 4.0"
+  },
+  {
+   "img": "hierba-cinta-g3.jpg",
+   "cls": "g7",
+   "alt": "Un prado denso de hierba cinta en el noroeste de Polonia.",
+   "pie": "Un prado denso de hierba cinta en el noroeste de Polonia.",
+   "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+  },
+  {
+   "img": "hierba-cinta-g4.jpg",
+   "cls": "g5",
+   "alt": "Panícula con tonos violáceos.",
+   "pie": "Panícula con tonos violáceos.",
+   "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
   "Hidromiel",

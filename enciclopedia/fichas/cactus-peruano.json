@@ -72,7 +72,12 @@
     "Hasta 21 cm, cerca de la punta"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "cactus-peruano-planta.jpg",
+   "alt": "Dos flores blancas abiertas, en Chavín de Huántar (Perú).",
+   "pie": "Dos flores blancas abiertas, en Chavín de Huántar (Perú).",
+   "cred": "Carlo Brescia · CC BY-SA 4.0"
+  },
   "lamina": null,
   "aviso": null
  },
@@ -146,7 +151,12 @@
    "Preferir esquejes de cultivo con origen claro.",
    "Respetar el sentido de la wachuma para los curanderos que la usan."
   ],
-  "foto": null,
+  "foto": {
+   "img": "cactus-peruano-territorio.jpg",
+   "alt": "Ladera con cactus en el distrito de Tinco, Callejón de Huaylas (Perú).",
+   "pie": "Ladera con cactus en el distrito de Tinco, Callejón de Huaylas (Perú).",
+   "cred": "Carlo Brescia · CC BY-SA 4.0"
+  },
   "mapa": {
    "img": "mapa-cactus-peruano.svg",
    "alt": "Mapa del Perú y el oeste de Bolivia con el área aproximada del cactus peruano en los valles altos andinos.",
@@ -300,7 +310,36 @@
   "APDER. Mescalina: guía (tiempos, efectos y riesgos; cita a Ley et al. 2023 y Klaiber et al. 2024). apder.org/sustancias/mescalina/."
  ],
  "tipo_txt": "Cactus",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "cactus-peruano-g1.jpg",
+   "cls": "g5",
+   "alt": "El centro de la flor, con sus muchos estambres.",
+   "pie": "El centro de la flor, con sus muchos estambres.",
+   "cred": "Carlo Brescia · CC BY-SA 4.0"
+  },
+  {
+   "img": "cactus-peruano-g2.jpg",
+   "cls": "g7",
+   "alt": "Tallos altos entre el matorral, en Tinco (Áncash).",
+   "pie": "Tallos altos entre el matorral, en Tinco (Áncash).",
+   "cred": "Carlo Brescia · CC BY-SA 4.0"
+  },
+  {
+   "img": "cactus-peruano-g3.jpg",
+   "cls": "g7",
+   "alt": "Una flor vista de perfil.",
+   "pie": "Una flor vista de perfil.",
+   "cred": "Carlo Brescia · CC BY-SA 4.0"
+  },
+  {
+   "img": "cactus-peruano-g4.jpg",
+   "cls": "g5",
+   "alt": "Un ejemplar joven con varios tallos.",
+   "pie": "Un ejemplar joven con varios tallos.",
+   "cred": "Frenchguy · CC BY-SA 3.0"
+  }
+ ],
  "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Cacao",
@@ -309,5 +348,11 @@
  "siguiente": [
   "Cálamo aromático",
   "calamo-aromatico"
- ]
+ ],
+ "portada": {
+  "img": "cactus-peruano-hero.jpg",
+  "alt": "Fotografía: Cactus peruano (Trichocereus macrogonus): tallos columnares entre árboles.",
+  "pie": "Cactus peruano (<em>Trichocereus macrogonus</em>): tallos columnares entre árboles.",
+  "cred": "LUFJARD · CC BY 4.0"
+ }
 }

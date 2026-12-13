@@ -982,7 +982,7 @@
    "nombre": "Tupa",
    "detalle": "Lobelia tupa",
    "tipo": "planta",
-   "slug": null
+   "slug": "tupa"
   },
   {
    "nombre": "Cizaña",
@@ -1084,7 +1084,7 @@
    "nombre": "Maconha brava",
    "detalle": "Zornia latifolia",
    "tipo": "planta",
-   "slug": null
+   "slug": "maconha-brava"
   },
   {
    "nombre": "Matarique",
@@ -1096,7 +1096,7 @@
    "nombre": "Mulungu",
    "detalle": "Erythrina mulungu",
    "tipo": "planta",
-   "slug": null
+   "slug": "mulungu"
   },
   {
    "nombre": "Galphimia",
@@ -1108,7 +1108,7 @@
    "nombre": "Quebracho blanco",
    "detalle": "Aspidosperma quebracho-blanco",
    "tipo": "planta",
-   "slug": null
+   "slug": "quebracho-blanco"
   },
   {
    "nombre": "Chautle",

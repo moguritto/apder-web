@@ -68,7 +68,12 @@
     "De 8 a 14"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "cardon-grande-planta.jpg",
+   "alt": "La flor, blanca y ancha, entre las costillas espinosas.",
+   "pie": "La flor, blanca y ancha, entre las costillas espinosas.",
+   "cred": "Lucas Kaminski · CC BY 4.0"
+  },
   "lamina": null,
   "aviso": null
  },
@@ -146,7 +151,12 @@
    "No comprar madera ni artesanía de cardón de origen dudoso.",
    "Respetar los cardones como parte del paisaje y de la memoria kolla."
   ],
-  "foto": null,
+  "foto": {
+   "img": "cardon-grande-territorio.jpg",
+   "alt": "Cardones en una ladera de roca roja, en La Rioja (Argentina).",
+   "pie": "Cardones en una ladera de roca roja, en La Rioja (Argentina).",
+   "cred": "Leonel Roget · CC BY-SA 4.0"
+  },
   "mapa": {
    "img": "mapa-cardon-grande.svg",
    "alt": "Mapa del noroeste de Argentina y el sur de Bolivia con el área del cardón grande en los valles andinos, de Tarija a San Juan.",
@@ -301,7 +311,36 @@
   "APDER. Mescalina: guía (tiempos, efectos y riesgos; cita a Ley et al. 2023 y Klaiber et al. 2024). apder.org/sustancias/mescalina/."
  ],
  "tipo_txt": "Cactus",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "cardon-grande-g1.jpg",
+   "cls": "g5",
+   "alt": "Dos flores abiertas junto a un capullo.",
+   "pie": "Dos flores abiertas junto a un capullo.",
+   "cred": "Efraimstochter · CC0"
+  },
+  {
+   "img": "cardon-grande-g2.jpg",
+   "cls": "g7",
+   "alt": "Un ejemplar viejo y muy ramificado, en Argentina.",
+   "pie": "Un ejemplar viejo y muy ramificado, en Argentina.",
+   "cred": "Tom Field · CC BY 4.0"
+  },
+  {
+   "img": "cardon-grande-g3.jpg",
+   "cls": "g7",
+   "alt": "Las espinas, largas y amarillentas, en La Rioja.",
+   "pie": "Las espinas, largas y amarillentas, en La Rioja.",
+   "cred": "Leonel Roget · CC BY-SA 4.0"
+  },
+  {
+   "img": "cardon-grande-g4.jpg",
+   "cls": "g5",
+   "alt": "Tallos con una flor recién abierta, en Argentina.",
+   "pie": "Tallos con una flor recién abierta, en Argentina.",
+   "cred": "Rosario · CC BY 4.0"
+  }
+ ],
  "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Cardo santo",
@@ -310,5 +349,11 @@
  "siguiente": [
   "Carpintero",
   "carpintero"
- ]
+ ],
+ "portada": {
+  "img": "cardon-grande-hero.jpg",
+  "alt": "Fotografía: Cardones grandes (Leucostele terscheckii) en un valle seco de Argentina.",
+  "pie": "Cardones grandes (<em>Leucostele terscheckii</em>) en un valle seco de Argentina.",
+  "cred": "Carl Howard-Morton · CC0"
+ }
 }

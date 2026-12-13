@@ -69,7 +69,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "carpintero-lamina.jpg",
+   "alt": "Lámina antigua: Michel Étienne Descourtilz, Flore médicale des Antilles. París, 1821-1829.",
+   "titulo": "Carmantine pectorale",
+   "pie": "Michel Étienne Descourtilz, <em>Flore médicale des Antilles</em>. París, 1821-1829.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -327,5 +333,11 @@
  "siguiente": [
   "Cawé",
   "cawe"
- ]
+ ],
+ "portada": {
+  "img": "carpintero-hero.jpg",
+  "alt": "Fotografía: Carpintero (Justicia pectoralis) con sus pequeñas flores lilas.",
+  "pie": "Carpintero (<em>Justicia pectoralis</em>) con sus pequeñas flores lilas.",
+  "cred": "scott.zona · CC BY 2.0"
+ }
 }

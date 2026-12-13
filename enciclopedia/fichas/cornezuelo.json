@@ -1,121 +1,141 @@
 {
  "slug": "cornezuelo",
  "tipo": "hongo",
- "migas": "Hongo · Clavicipitáceas · Europa y regiones cerealistas",
+ "migas": "Hongo · Clavicipitáceas · Campos de cereal, sobre todo en Europa",
  "nombre": "Cornezuelo",
  "cientifico": "Claviceps purpurea",
  "autoridad": "(Fr.) Tul.",
- "descripcion": "Cornezuelo (Claviceps purpurea): hongo parásito del centeno de cuyos alcaloides nació el LSD; historia de ergotismo medieval y de la hipótesis de Eleusis.",
- "entrada": "Un hongo parásito que infecta cereales, sobre todo el centeno, y forma unos espolones negros en lugar del grano. Sus alcaloides provocaron el ergotismo medieval, y de su ácido lisérgico partió Albert Hofmann hasta el LSD. Es también el centro de la hipótesis que lo une al kykeon de Eleusis.[1][2][3]",
- "otros": "cornezuelo · cornezuelo del centeno · ergot · ergot of rye · Claviceps purpurea · fuego de San Antonio (ergotismo)",
- "portada": {
-  "img": "cornezuelo-hero.jpg",
-  "alt": "Fotografía: Cornezuelo (Claviceps purpurea).",
-  "pie": "Cornezuelo (<em>Claviceps purpurea</em>).",
-  "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
- },
+ "descripcion": "Cornezuelo (Claviceps purpurea): el hongo del centeno que causó el fuego de San Antonio y del que salió la LSD. Historia, química y riesgos.",
+ "entrada": "Es un hongo que parasita la flor del centeno y de otras gramíneas y convierte el grano en un espolón negro. Envenenó durante siglos el pan de Europa, dio medicamentos al parto y a la migraña, y de su química salió la LSD.[1][2]",
+ "otros": "cornezuelo · cornezuelo del centeno · ergot · Mutterkorn · fuego de San Antonio · ignis sacer",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Hongo parásito de cereales que forma esclerocios negros"
+   "Hongo parásito de gramíneas que forma espolones negros"
   ],
   [
    "territorio",
    "Territorio",
-   "Regiones cerealistas, sobre todo de Europa"
+   "Campos de cereal templados, sobre todo en Europa"
   ],
   [
    "parte",
    "Parte usada",
-   "Esclerocio («espolón»)"
+   "El espolón (esclerocio), solo en farmacia y ya purificado"
   ],
   [
    "activos",
    "Principios activos",
-   "Alcaloides del ergot, base del ácido lisérgico"
+   "Alcaloides del ácido lisérgico: ergotamina, ergometrina"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "No aplica: no se describe un uso psicoactivo directo seguro"
+   "No aplica: es un veneno, no una medicina"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Europa medieval; Eleusis, según una hipótesis"
+   "Parteras europeas; Eleusis, según una hipótesis discutida"
   ]
  ],
  "guia": null,
  "planta": {
   "id": "la-planta",
-  "etq": "Botánica",
-  "titulo": "El espolón negro",
+  "etq": "Micología",
+  "titulo": "El espolón negro de la espiga",
   "parrafos": [
-   "<em>Claviceps purpurea</em> es uno de casi cincuenta especies del género <em>Claviceps</em> y la más común en Europa; a diferencia de muchas parientes, puede infectar a muchas especies de plantas, incluidos varios cereales.[4]",
-   "Ataca sobre todo al centeno: infecta el grano y lo sustituye por un cuerpo fúngico oscuro llamado esclerocio.[5]",
-   "La palabra inglesa «ergot» viene del francés <em>argot</em>, que significa «espolón».[4]",
-   "El esclerocio contiene una mezcla de alcaloides con efectos distintos sobre quien lo consume.[4]"
+   "Es una de las casi cincuenta especies del género <em>Claviceps</em> y la más común en Europa. Puede parasitar más de cuatrocientas especies de gramíneas y plantas afines, pero su huésped principal es el centeno, donde forma los espolones más grandes.[1][2]",
+   "Solo infecta la flor. En primavera, los espolones que pasaron el invierno en el suelo sueltan esporas; a la semana la espiga rezuma una melaza cargada de esporas nuevas, y a las dos semanas el grano se ha convertido en un cuerpo duro y oscuro, el esclerocio.[1]",
+   "Ese esclerocio es el espolón que se cosechaba sin querer con el grano. Su nombre inglés y francés, <em>ergot</em>, viene del francés antiguo <em>argot</em>, «espolón».[2]"
   ],
   "rasgos": [
    [
     "Familia",
-    "Clavicipitáceas"
+    "Clavicipitaceae"
    ],
    [
-    "Hospedador",
-    "Cereales, sobre todo centeno"
+    "Forma de vida",
+    "Parásito de la flor de las gramíneas"
    ],
    [
-    "Estructura",
-    "Esclerocio negro, forma de espolón"
+    "Huésped principal",
+    "Centeno"
    ],
    [
-    "Alcaloides",
-    "Ergotamina, ergometrina, ergocristina, ergosina"
+    "Lo que se ve",
+    "Un espolón negro en la espiga"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha de naturaleza histórica y botánica. El cornezuelo es un hongo venenoso; no es una medicina para uso personal."
+  "aviso": "<b>Esto no es una clave de identificación.</b> El cornezuelo es un hongo venenoso, no una medicina para uso personal. Sus alcaloides solo son útiles como fármacos purificados y dosificados."
  },
  "tradicion": {
   "id": "memoria",
   "etq": "Memoria y tradición",
-  "titulo": "Fuego de San Antonio",
+  "titulo": "El fuego de San Antonio",
   "parrafos": [
-   "Desde que se cultivan cereales, estos han sido susceptibles al cornezuelo; el hongo ha asolado cosechas y sociedades europeas durante siglos.[5]",
-   "Al llegar al pan o a la cerveza de cebada, causa el ergotismo, conocido como «fuego de San Antonio».[5] En la Edad Media se dieron dos formas: la convulsiva, más frecuente al este del Rin, y la gangrenosa, más frecuente al oeste; no se sabe por qué.[4]",
-   "Una hipótesis de 1976 publicada en <em>Science</em> sugirió que los juicios de Salem de 1692 pudieron estar ligados al ergotismo.[2]",
-   "En <em>El camino a Eleusis</em> (Wasson, Hofmann y Ruck) se propuso que los sacerdotes de los misterios eleusinos usaban cornezuelo para el kykeon, la bebida sagrada; es una hipótesis, no un hecho establecido.[6][7]",
-   "Un estudio reciente retomó esa hipótesis y observó en laboratorio que el tratamiento alcalino de cornezuelo convertía ergopéptidos tóxicos en amidas del ácido lisérgico, aunque los datos experimentales sobre preparaciones antiguas siguen siendo escasos.[8]"
+   "Desde que hay cereales hay cornezuelo. Una tablilla asiria de hacia el 600 a. C. habla ya de una «pústula nociva en la espiga».[1]",
+   "En la Europa medieval, el pan de centeno contaminado causaba epidemias de ergotismo. Al oeste del Rin dominaba la forma gangrenosa, el <em>ignis sacer</em> o fuego sagrado; al este, la convulsiva. En 1095 nació en el sur de Francia la orden hospitalaria de San Antonio, que llegó a tener más de 370 hospitales, y la enfermedad tomó su nombre.[2]",
+   "Las parteras lo usaban para acelerar el parto: Adam Lonicer lo anotó en su herbario en 1582, y en 1808 el médico estadounidense John Stearns lo llevó a la medicina académica.[1][3][4] El vínculo entre espolones y enfermedad se estableció en 1596, y el hongo no se describió hasta 1853, con Tulasne.[2]",
+   "En el siglo XX se le buscó un lugar en la historia de lo sagrado. En 1978, Wasson, Hofmann y Ruck propusieron que el kykeon de Eleusis llevaba cornezuelo. Otra hipótesis lo relaciona con los juicios de brujas de Salem, en el siglo XVII.[1][5]"
   ],
   "cronologia": [
    [
-    "1692",
-    "Juicios de Salem, vinculados al ergotismo por una hipótesis de 1976"
+    "Hacia 600 a. C.",
+    "Una tablilla asiria menciona una «pústula nociva en la espiga».[1]"
+   ],
+   [
+    "1095",
+    "Se funda en el sur de Francia la orden hospitalaria de San Antonio.[2]"
+   ],
+   [
+    "1582",
+    "Adam Lonicer anota que las parteras lo usan para acelerar el parto.[1][3]"
+   ],
+   [
+    "1853",
+    "Louis René Tulasne identifica el hongo.[2]"
+   ],
+   [
+    "1918",
+    "Arthur Stoll aísla la ergotamina, el primer alcaloide puro del cornezuelo.[3]"
    ],
    [
     "1938",
-    "Hofmann sintetiza LSD-25 en Sandoz"
+    "Albert Hofmann obtiene en Sandoz la LSD a partir del ácido lisérgico.[1][2]"
    ],
    [
-    "1976",
-    "Artículo de <em>Science</em> sobre Salem y el ergotismo"
+    "1978",
+    "Wasson, Hofmann y Ruck proponen que el kykeon de Eleusis llevaba cornezuelo.[5]"
    ]
   ],
   "nombres": [
    [
-    "cornezuelo",
+    "cornezuelo, cornezuelo del centeno",
     "castellano"
    ],
    [
     "ergot",
-    "inglés"
+    "inglés y francés"
+   ],
+   [
+    "argot, «espolón»",
+    "francés antiguo"
+   ],
+   [
+    "Mutterkorn",
+    "alemán"
    ],
    [
     "fuego de San Antonio",
-    "nombre del ergotismo"
+    "castellano, para el ergotismo"
+   ],
+   [
+    "ignis sacer, «fuego sagrado»",
+    "latín, para el ergotismo"
    ]
   ],
   "nota_nombres": "",
@@ -124,16 +144,15 @@
  "territorio": {
   "id": "territorio",
   "etq": "Territorio y cuidado",
-  "titulo": "Los campos de cereal",
+  "titulo": "Allí donde se siembra cereal",
   "parrafos": [
-   "Se encuentra en regiones cerealistas del mundo; en Europa es la especie de <em>Claviceps</em> más común.[4]",
-   "Ha seguido llegando a la dieta humana por ignorancia o por descuido de agricultores y panaderos, aun después de conocerse su causa.[2]"
+   "Vive donde crecen gramíneas, silvestres o cultivadas, y es más conocido en Europa, donde el centeno fue durante siglos el pan de la gente pobre.[1][2] Las últimas grandes epidemias de ergotismo se dieron en Alemania entre 1879 y 1881 y en Rusia en 1926 y 1927; en Etiopía, en 1977 y 1978.[1] En 1951 se le atribuyó un brote en Pont-Saint-Esprit, en Francia.[4]"
   ],
   "uicn": null,
   "ayuda": [
-   "Conocerlo sobre todo como contaminante de cereal.",
-   "No consumirlo ni experimentar con él.",
-   "Interesarse por su historia y por la química del ácido lisérgico."
+   "Conocerlo como contaminante del cereal, no como planta de poder.",
+   "No consumirlo ni experimentar con él: es un veneno potente.",
+   "Acercarse a su historia: parteras, hospitales medievales y química del siglo XX."
   ],
   "foto": null,
   "mapa": {
@@ -155,43 +174,51 @@
  "quimica": {
   "id": "quimica",
   "etq": "Qué contiene",
-  "titulo": "El ácido lisérgico",
+  "titulo": "Un núcleo de ácido lisérgico",
   "parrafos": [
-   "Produce una familia de alcaloides del ergot, entre ellos ergotamina, ergometrina, ergocristina y ergosina; todos comparten un núcleo de ácido lisérgico.[3]",
-   "A partir de ese núcleo, Albert Hofmann sintetizó en los años treinta la dietilamida del ácido lisérgico (LSD-25), en Sandoz, buscando medicamentos para las contracciones uterinas.[2][3]",
-   "Entre los alcaloides del ergot se describen también amida del ácido lisérgico (LSA, ergina) e iso-LSA.[7]",
-   "El ergot contiene alcaloides muy venenosos y psicoactivos a la vez.[5]"
+   "Sus alcaloides comparten un esqueleto, la ergolina, y casi todos derivan del ácido lisérgico. Los más abundantes son péptidos como la ergotamina, la ergocristina y la ergosina, que estrechan los vasos sanguíneos: de ahí la gangrena.[1][2]",
+   "La ergometrina, más sencilla, contrae el útero. Y al tratar los espolones con lejía de ceniza, los alcaloides tóxicos se rompen y aparecen otros, como la ergina, mucho menos peligrosos.[5]"
   ],
   "moleculas": [
    {
     "nombre": "Ácido lisérgico",
-    "clase": "ergolina",
+    "clase": "Ergolina",
     "img": "acido-lisergico.svg",
-    "texto": "Núcleo común de los alcaloides del cornezuelo y punto de partida del LSD.[3]"
+    "texto": "El núcleo común de los alcaloides del cornezuelo y el punto de partida de la LSD.[1]"
    },
    {
-    "nombre": "LSA (ergina)",
-    "clase": "ergolina",
+    "nombre": "Ergometrina",
+    "clase": "Amida del ácido lisérgico",
+    "img": "ergometrina.svg",
+    "texto": "Contrae el útero. Se descubrió en 1935 y aún se usa para frenar la hemorragia tras el parto.[2][3]"
+   },
+   {
+    "nombre": "Ergina",
+    "clase": "Amida del ácido lisérgico",
     "img": "ergina.svg",
-    "texto": "Amida del ácido lisérgico presente entre los alcaloides del ergot.[7]"
+    "texto": "La LSA. Aparece al tratar el cornezuelo con una lejía; es mucho menos potente que la LSD.[5]"
    }
   ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "No hay experiencia segura",
+  "titulo": "Un fuego que nadie busca",
   "parrafos": [
-   "El ergotismo se describe con dolor intenso, convulsiones y alucinaciones.[7] En la forma gangrenosa, la constricción de los vasos sanguíneos llevó a muchos a perder partes de sus extremidades.[5]",
-   "No es una experiencia que las fuentes consideren segura de buscar."
+   "El cornezuelo no se toma: se padece. La forma convulsiva del ergotismo traía paranoia, alucinaciones y espasmos; la gangrenosa, pérdida de sensibilidad y la muerte de los tejidos de manos y pies.[1]",
+   "Las fuentes no describen ninguna experiencia segura con el hongo entero. La experiencia psicodélica que se asocia a su nombre viene de moléculas derivadas, como la LSD."
   ],
   "tiempo": {
    "horas": 0,
    "tramos": [],
    "res": [
     [
+     "Empieza",
+     "No aplica"
+    ],
+    [
      "Dura",
-     "no aplica"
+     "No aplica: es un veneno"
     ]
    ]
   }
@@ -200,12 +227,12 @@
   "id": "investigacion",
   "etq": "Investigación",
   "titulo": "Qué se ha estudiado",
-  "nivel": 4,
+  "nivel": 5,
   "parrafos": [
-   "La historia del cornezuelo se ha estudiado desde la antigüedad hasta 1980; entre 1940 y 1980 dominaron las figuras de Arthur Stoll y Albert Hofmann, cuyo grupo aisló del ergot el LSD.[1][9]",
-   "La hipótesis de Eleusis sigue en debate y se ha retomado con experimentos de laboratorio.[8]"
+   "Pocos hongos han dado tanta medicina. La ergotamina, aislada por Stoll en 1918, se usa contra la migraña; la ergometrina, descubierta en 1935 en cuatro laboratorios a la vez, frena la hemorragia del parto, y de la misma familia salió la bromocriptina.[1][2][3] De esa química nació también la LSD: Hofmann la sintetizó en 1938 y descubrió sus efectos en abril de 1943.[2][4]",
+   "La hipótesis de Eleusis se puso a prueba en el laboratorio en 2026: una lejía de ceniza convierte sus alcaloides tóxicos en ergina. Prueba que era posible, no que se hiciera.[5]"
   ],
-  "alcance": "Muy estudiado en química, historia y medicina; la hipótesis eleusina sigue abierta."
+  "alcance": "Los medicamentos son alcaloides purificados y dosificados. El hongo entero es un veneno, y la hipótesis de Eleusis sigue abierta."
  },
  "cuidado": {
   "id": "cuidado",
@@ -214,57 +241,83 @@
   "tarjetas": [
    [
     "Lo más delicado",
-    "Es un hongo venenoso; su ingestión accidental causó epidemias.[1][5]"
+    "Es un hongo venenoso: sus alcaloides estrechan los vasos y causaron durante siglos epidemias de ergotismo.[1][2]"
    ],
    [
     "Historia, no receta",
-    "Interesa por su valor histórico y químico, no como sustancia de uso."
+    "Interesa por su historia y por su química, no como sustancia para tomar."
    ],
    [
-    "Hipótesis de Eleusis",
-    "Es una propuesta de Wasson, Hofmann y Ruck, no un hecho cerrado.[6][8]"
+    "Eleusis, con cautela",
+    "Es una hipótesis. El estudio de 2026 muestra que era posible químicamente, no que se hiciera.[5]"
+   ],
+   [
+    "Sus fármacos",
+    "La ergotamina y la ergometrina son medicamentos potentes, con contraindicaciones; solo con receta y control médico."
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "The Road to Eleusis",
+   "autor": "R. Gordon Wasson, Albert Hofmann y Carl A. P. Ruck · 1978",
+   "img": "biblioteca/portadas/apder-adicional-227.jpg",
+   "url": "biblioteca/the-road-to-eleusis/"
+  },
+  {
+   "titulo": "Die Mutterkornalkaloide",
+   "autor": "Albert Hofmann · 1964",
+   "img": null,
+   "url": "biblioteca/die-mutterkornalkaloide/"
+  },
+  {
+   "titulo": "Poisons of the Past",
+   "autor": "Mary Kilbourne Matossian · 1989",
+   "img": null,
+   "url": "biblioteca/poisons-of-the-past/"
+  }
+ ],
  "parientes": [
   [
    "molecula",
    "LSD",
    "Dietilamida del ácido lisérgico",
-   "Derivado sintético del ácido lisérgico del ergot.",
+   "La molécula que Hofmann obtuvo de sus alcaloides.",
    "enciclopedia/lsd/"
   ],
   [
    "molecula",
    "LSA",
-   "Amida del ácido lisérgico",
-   "Alcaloide del ergot presente también en otras plantas.",
+   "Amida del ácido lisérgico (ergina)",
+   "El alcaloide que asoma en la hipótesis del kykeon.",
    "enciclopedia/lsa/"
   ],
   [
    "preparado",
    "Kykeon",
    "Bebida de Eleusis",
-   "La bebida a la que se asocia la hipótesis.",
+   "La bebida sagrada a la que se ha querido unir.",
    "enciclopedia/kykeon/"
+  ],
+  [
+   "planta",
+   "Ololiuqui",
+   "Ipomoea corymbosa",
+   "Una enredadera mexicana con alcaloides de la misma familia.",
+   "enciclopedia/ololiuqui/"
   ]
  ],
  "fuentes": [
-  "Royal College of Physicians of Edinburgh. <em>The history of ergot of rye (Claviceps purpurea) I: From antiquity to 1900</em>. rcpe.ac.uk/taxonomy/term/1013.",
-  "McGill Office for Science and Society. Ergotismo y LSD. mcgill.ca/oss/node/8653.",
-  "Tripsitter. <em>The Medieval Plague That Opened a Portal to the Mind</em>. tripsitter.substack.com/p/ergotism.",
-  "Microbiology Society. <em>The highs and lows of ergot</em> (2015). microbiologysociety.org/resource/the-highs-and-lows-of-ergot.html.",
-  "U.S. Forest Service. <em>Ergot: The Psychoactive Fungus that Changed History</em>. fs.usda.gov/wildflowers/ethnobotany/Mind_and_Spirit/ergot.shtml.",
-  "Webster, P. Artículo sobre LSA y los misterios eleusinos. taz4.erowid.org/chemicals/lsa/lsa_article1.pdf.",
-  "OPEN Foundation. <em>Science Revisits Kykeon</em>. open-foundation.org/?p=55471.",
-  "<em>Investigating the psychedelic hypothesis of kykeon, the sacred elixir of the Eleusinian Mysteries</em>. ouci.dntb.gov.ua/en/works/73181WMQ/.",
-  "Royal College of Physicians of Edinburgh. <em>The history of ergot of rye III: 1940–80</em>. rcpe.ac.uk/taxonomy/term/1014."
+  "Haarmann T, Rolke Y, Giesbert S, Tudzynski P. Ergot: from witchcraft to biotechnology. Mol Plant Pathol. 2009;10(4):563-577. doi:10.1111/j.1364-3703.2009.00548.x. pmc.ncbi.nlm.nih.gov/articles/PMC6640538",
+  "Nicholson P. The highs and lows of ergot. Microbiology Society (Microbiology Today). 2015. microbiologysociety.org/resource/the-highs-and-lows-of-ergot.html",
+  "Hofmann A. Historical view on ergot alkaloids. Pharmacology. 1978;16 Suppl 1:1-11. doi:10.1159/000136803",
+  "Schiff PL Jr. Ergot and its alkaloids. Am J Pharm Educ. 2006;70(5):98. doi:10.5688/aj700598. pmc.ncbi.nlm.nih.gov/articles/PMC1637017",
+  "Metcalfe T. Ancient Greek mystery cult priestesses may have chemically tweaked fungus to induce psychedelic hallucinations. Live Science. 2026. Sobre Antonopoulos RK, Dadiotis E, et al. Investigating the psychedelic hypothesis of kykeon, the sacred elixir of the Eleusinian Mysteries. Sci Rep. 2026. doi:10.1038/s41598-026-39568-3. livescience.com"
  ],
  "tipo_txt": "Hongo",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Corcho australiano",
   "corcho-australiano"
@@ -272,5 +325,11 @@
  "siguiente": [
   "Damiana",
   "damiana"
- ]
+ ],
+ "portada": {
+  "img": "cornezuelo-hero.jpg",
+  "alt": "Fotografía: Cornezuelo (Claviceps purpurea).",
+  "pie": "Cornezuelo (<em>Claviceps purpurea</em>).",
+  "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+ }
 }
