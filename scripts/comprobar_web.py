@@ -46,7 +46,17 @@ REGLAS = {
     "o-json": "Archivos .json de docs/ que no se pueden leer",
     "p-consola": "console.log / debugger olvidados en los .js de docs/",
     "q-enlace-vacio": "Enlaces sin texto ni nombre accesible (aria-label, title o imagen con alt)",
+    "r-inyeccion": "Señales de spam o inyección: redirección a otro dominio, código ofuscado, enlaces externos ocultos",
+    "s-datos-estructurados": "Datos estructurados (JSON-LD) que no se pueden leer o sin @context de schema.org",
 }
+
+# r) inyección o spam: patrones típicos de webs comprometidas
+RE_OFUSCADO = re.compile(r"\b(eval|atob|unescape)\s*\(|String\.fromCharCode|document\.write\s*\(")
+RE_OCULTO = re.compile(
+    r'<(div|span|p|section|font)\b[^>]*style="[^"]*(display\s*:\s*none|visibility\s*:\s*hidden|font-size\s*:\s*0'
+    r'|(left|top|text-indent)\s*:\s*-\d{3,})[^"]*"[^>]*>((?:(?!</\1>).){0,2000}?)</\1>', re.I | re.S)
+RE_SCRIPT_EN_LINEA = re.compile(r"<script\b(?![^>]*\bsrc=)(?![^>]*application/ld\+json)[^>]*>(.*?)</script>", re.I | re.S)
+RE_JSONLD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 
 ATRIBUTOS_RECURSO = {
     "link": ("href",), "script": ("src",), "img": ("src", "srcset"),
@@ -332,6 +342,32 @@ class Comprobador:
         for linea, ident in p.ids_repetidos:
             self.anota("m-ids", "error", rel, f"id=\"{ident}\" repetido", linea)
 
+        # r) inyección o spam
+        m = re.search(r'http-equiv="refresh"[^>]*content="[^"]*url\s*=\s*([^"\s]+)', texto, re.I)
+        if m and urlsplit(m.group(1)).hostname and not es_interno(urlsplit(m.group(1)).hostname):
+            self.anota("r-inyeccion", "error", rel, f"redirige a otro dominio: {m.group(1)}")
+        for m in RE_SCRIPT_EN_LINEA.finditer(texto):
+            o = RE_OFUSCADO.search(m.group(1))
+            if o:
+                self.anota("r-inyeccion", "error", rel, f"guion en línea con código ofuscado ({o.group(0)})",
+                           texto.count("\n", 0, m.start()) + 1)
+        for m in RE_OCULTO.finditer(texto):
+            for u in re.findall(r'href="(https?://[^"]+)"', m.group(4)):
+                if not es_interno(urlsplit(u).hostname):
+                    self.anota("r-inyeccion", "error", rel, f"enlace externo dentro de un bloque oculto: {u}",
+                               texto.count("\n", 0, m.start()) + 1)
+
+        # s) datos estructurados
+        for m in RE_JSONLD.finditer(texto):
+            n = texto.count("\n", 0, m.start()) + 1
+            try:
+                d = json.loads(m.group(1))
+            except ValueError as e:
+                self.anota("s-datos-estructurados", "error", rel, f"JSON-LD no válido: {e}", n)
+                continue
+            if "schema.org" not in str(d.get("@context", "") if isinstance(d, dict) else ""):
+                self.anota("s-datos-estructurados", "error", rel, "JSON-LD sin @context de schema.org", n)
+
         # q) enlaces vacíos
         for linea, href in p.vacios:
             self.anota("q-enlace-vacio", "error", rel, f"enlace sin texto ni nombre accesible: {href}", linea)
@@ -427,6 +463,9 @@ class Comprobador:
     def comprobar_js(self, f):
         if f.name.endswith(".min.js"):
             return  # bibliotecas de terceros minimizadas
+        o = RE_OFUSCADO.search(f.read_text(encoding="utf-8", errors="replace"))
+        if o:
+            self.anota("r-inyeccion", "error", self.ruta(f), f"código ofuscado ({o.group(0)})")
         for n, l in enumerate(f.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
             if re.search(r"\bconsole\.(log|debug)\s*\(|^\s*debugger\s*;?\s*$", l):
                 self.anota("p-consola", "aviso", self.ruta(f), f"depuración olvidada: {l.strip()[:80]}", n)

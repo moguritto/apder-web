@@ -7,12 +7,14 @@
  *                                                    y npx playwright install chromium)
  *        node scripts/prueba_navegador.js ruta/ otra/ (solo esas páginas)
  *
- * Sirve docs/ en 127.0.0.1 (puerto libre al azar), abre cada página en escritorio (1366 px) y en móvil
- * (390 px) y comprueba:
+ * Sirve docs/ en 127.0.0.1 (puerto libre al azar), abre cada página en escritorio (1280 px), tableta (768 px)
+ * y móvil (360 px) y comprueba:
  *   - que no haya errores de JavaScript ni mensajes de error en la consola,
  *   - que todos los recursos locales respondan (sin 404),
- *   - que en móvil la página no se salga por los lados (sin desplazamiento horizontal),
- *   - que en móvil el botón «Menú» abra y cierre el menú.
+ *   - que no haya saltos de maquetación al cargar (CLS como mucho 0,1),
+ *   - que en móvil y tableta la página no se salga por los lados (sin desplazamiento horizontal) ni deje
+ *     texto cortado por el borde derecho,
+ *   - que en móvil y tableta el botón «Menú» abra y cierre el menú.
  * Sale con 0 si todo está bien y con 1 si algo falla. No toca nada de docs/.
  */
 'use strict';
@@ -69,13 +71,23 @@ function servidor() {
   const nav = await chromium.launch();
   const fallos = [];
   const vistas = [
-    { nombre: 'escritorio', viewport: { width: 1366, height: 900 } },
-    { nombre: 'móvil', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
+    { nombre: 'escritorio', viewport: { width: 1280, height: 900 } },
+    { nombre: 'tableta', viewport: { width: 768, height: 1024 }, isMobile: true, hasTouch: true },
+    { nombre: 'móvil', viewport: { width: 360, height: 800 }, isMobile: true, hasTouch: true },
   ];
   for (const v of vistas) {
     const ctx = await nav.newContext({ viewport: v.viewport, isMobile: !!v.isMobile, hasTouch: !!v.hasTouch });
     for (const p of PAGINAS) {
       const pg = await ctx.newPage();
+      // salto de maquetación (CLS): se suma desde el principio de la carga
+      await pg.addInitScript(() => {
+        window.__cls = 0;
+        try {
+          new PerformanceObserver((l) => {
+            for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value;
+          }).observe({ type: 'layout-shift', buffered: true });
+        } catch (e) { /* navegador sin la API */ }
+      });
       const mal = [];
       const esperado404 = p === 'no-existe/';
       pg.on('pageerror', (e) => mal.push(`error de JavaScript: ${e.message}`));
@@ -92,9 +104,30 @@ function servidor() {
       });
       try {
         await pg.goto(base + p, { waitUntil: 'networkidle', timeout: 30000 });
+        await pg.waitForTimeout(400);
+        const cls = await pg.evaluate(() => window.__cls || 0);
+        if (cls > 0.1) mal.push(`salto de maquetación al cargar: CLS ${cls.toFixed(3)} (máximo 0,1)`);
         if (v.isMobile) {
           const ancho = await pg.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
-          if (ancho > 1) mal.push(`en móvil se sale ${ancho} px por la derecha (desplazamiento horizontal)`);
+          if (ancho > 1) mal.push(`se sale ${ancho} px por la derecha (desplazamiento horizontal)`);
+          // texto que queda cortado por el borde derecho (sin barra de desplazamiento que lo deje ver)
+          const cortados = await pg.evaluate(() => {
+            const fuera = [];
+            for (const e of document.querySelectorAll('main *')) {
+              if (e.children.length || !e.textContent.trim()) continue;
+              const r = e.getBoundingClientRect();
+              if (r.width <= 1 || r.right <= window.innerWidth + 2) continue;
+              let a = e, tapado = false;
+              for (; a && a !== document.body; a = a.parentElement) {
+                const c = getComputedStyle(a);
+                if (/(auto|scroll|hidden|clip)/.test(c.overflowX) || c.clipPath !== 'none' || c.clip !== 'auto'
+                    || a.getAttribute('aria-hidden') === 'true' || c.position === 'fixed') { tapado = true; break; }
+              }
+              if (!tapado) fuera.push('«' + e.textContent.trim().slice(0, 40) + '»');
+            }
+            return fuera.slice(0, 3);
+          });
+          for (const t of cortados) mal.push(`texto cortado por el borde derecho: ${t}`);
           const boton = await pg.$('.menu-toggle');
           if (boton && await boton.isVisible()) {
             await boton.click();
