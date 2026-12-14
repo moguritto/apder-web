@@ -284,6 +284,18 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 - Versión inglesa: `docs/en/terapia/psilocibina/` se volvió a montar; el texto nuevo sale en español hasta que se traduzca (regla de las 24 horas).
 - La selección de medios, voces y vídeos se revisa con la página, cada tres meses.
 
+## Las otras seis guías de terapia: diseño editorial (14-12-2026)
+
+- Desde el 14-12-2026 pasan al diseño y al enfoque de las guías de MDMA y de psilocibina: todo el cuerpo en un `<main class="tg">`, con `docs/terapia/guia.css` y `docs/terapia/guia.js` (los mismos archivos, sin cambios; se piden como `../guia.css` y `../guia.js`). Ya no usan las clases `art-*`. Hechas: LSD.
+- Mismo orden y mismas anclas que las otras dos: portada con una escena dibujada, franja de cuatro datos, tira «Lo han contado», barra de capítulos y cinco capítulos (Conocer, Vivirlo, Con cuidado, Comprender y Seguir).
+- Se montaron con un guion de la sesión (fuera del repositorio) que conserva la cabecera, el hilo y el pie de la página publicada y reutiliza las referencias, los medios y los libros que ya estaban contrastados. Desde ahora se corrigen sobre el HTML publicado, como las de MDMA y psilocibina.
+- Lo que se quitó de la versión anterior: «En pocas palabras» con «Dónde», «Lo que da seguridad», las fases y el estado regulatorio, los registros de ensayos, «háblalo con tu médico» como requisito y las cifras de notas de empresa. Reglas del texto, las de siempre: sin dosis, horas ni número de sesiones; sin legalidad, requisitos ni costes; sin tono alarmista; la ciencia es «una voz más»; APDER no ofrece terapias ni sesiones.
+- «Voces»: citas literales de menos de quince palabras, una por fuente, con su enlace; las de otros idiomas son traducción de APDER. Antes de añadir una voz hay que abrir la fuente y comprobar la cita.
+- Dibujos: SVG escritos dentro de cada página. La portadilla del capítulo 1 lleva el emblema de esa medicina de la portada de Guías de terapia; las otras cuatro son las de la guía de psilocibina.
+- Datos estructurados en el `<head>`: artículo, migas y preguntas frecuentes (el mismo texto que se ve). Si cambian las preguntas, hay que rehacer ese bloque.
+- Versión inglesa: cada página se volvió a montar; el texto nuevo sale en español hasta que se traduzca (regla de las 24 horas).
+- La selección de medios y voces se revisa con la página, cada tres meses.
+
 ## La experiencia (página propia, 27-11-2026)
 
 - Por qué: el desplegable «La experiencia» llevaba a tres sitios con aspectos distintos (cuatro páginas de Psiconáutica, un apartado de Medicinas por familias y la guía de Microdosis). La dirección eligió una página propia: ahora los seis enlaces del menú van a los apartados de `/experiencia/` y desde ahí a Psiconáutica, la Biblioteca, Terapia y las guías.
