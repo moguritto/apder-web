@@ -223,7 +223,7 @@ nav.s-toc{position:sticky;top:24px;align-self:start;font-size:0.95rem}
 .s-faq details p{margin:0;padding:0 22px 18px}
 
 /* referencias y revisión */
-.s-refs{font-size:0.95rem;color:var(--texto);padding-left:1.6em}
+.s-refs{font-size:0.95rem;color:var(--texto);padding-left:1.6em;overflow-wrap:anywhere}
 .s-refs li{margin-bottom:.7em;scroll-margin-top:24px;padding:2px 6px;border-radius:8px}
 .s-refs li:target{background:var(--arena)}
 .s-revisado{font-size:0.85rem;color:var(--suave);margin-top:2.4em;padding-top:1em;border-top:1px solid var(--linea)}

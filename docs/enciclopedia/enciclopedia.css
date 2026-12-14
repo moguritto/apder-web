@@ -250,7 +250,7 @@
 .enc .f-pariente b{display:block;font-family:var(--serif);font-weight:400;font-size:1.25rem;line-height:1.15;margin-top:10px}
 .enc .f-pariente i{display:block;font-family:var(--serif);color:var(--suave);font-size:.95rem}
 .enc .f-pariente p{font-size:.84rem;line-height:1.4;margin-top:6px}
-.enc .f-fuentes{padding-left:1.4em;display:grid;gap:7px;font-size:.88rem;line-height:1.5;max-width:52em}
+.enc .f-fuentes{padding-left:1.4em;display:grid;gap:7px;font-size:.88rem;line-height:1.5;max-width:52em;overflow-wrap:anywhere}
 .enc .f-fuentes li::marker{font-weight:700;color:var(--tierra-osc)}
 .enc .f-creditos{margin-top:22px;padding:18px 22px;border-radius:18px;background:#fff;font-size:.8rem;line-height:1.5;color:var(--suave)}
 .enc .f-creditos b{color:var(--texto)}
