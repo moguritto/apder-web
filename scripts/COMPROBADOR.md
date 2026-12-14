@@ -16,6 +16,10 @@ j-noindex-sitemap: páginas noindex o inexistentes en sitemap.xml. j-almohadilla
 k-hilo: el hilo de cada medicina (`scripts/hilo.py`). Error si falta en una página que lo lleva (pasa cuando un
 generador reescribe sus páginas: se arregla lanzando `scripts/cabecera.py`); aviso si no está al día (por ejemplo,
 cambió el número de libros).
+l-anclas: enlaces `#ancla` (en la misma página o en otra de `docs/`) cuyo `id` no existe; `#top` no cuenta.
+m-ids: `id` repetidos en una página. n-blank: `target="_blank"` sin `rel="noopener"` (o `noreferrer`).
+o-json: `.json` de `docs/` que no se pueden leer. p-consola (aviso): `console.log`, `console.debug` o `debugger`
+olvidados en los `.js` de `docs/` (los `.min.js` no se miran).
 `docs/wp-content` y `docs/wp-includes` no se analizan como páginas (sí pesan). Las redirecciones (meta refresh)
 quedan fuera de b y c; las páginas noindex, de c y de og:locale.
 

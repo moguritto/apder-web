@@ -40,6 +40,11 @@ REGLAS = {
     "j-noindex-sitemap": "Páginas noindex (o inexistentes) en sitemap.xml",
     "j-almohadilla": "Enlaces a \"#\" vacíos",
     "k-hilo": "Hilo de cada medicina presente y al día (scripts/hilo.py)",
+    "l-anclas": "Enlaces a #anclas que no existen en la página de destino",
+    "m-ids": "Atributos id repetidos en la misma página",
+    "n-blank": "Enlaces target=\"_blank\" sin rel=\"noopener\" (o noreferrer)",
+    "o-json": "Archivos .json de docs/ que no se pueden leer",
+    "p-consola": "console.log / debugger olvidados en los .js de docs/",
 }
 
 ATRIBUTOS_RECURSO = {
@@ -74,6 +79,10 @@ class Pagina(HTMLParser):
         self.almohadillas = []
         self.pie = []
         self.css_inline = []
+        self.ids = set()
+        self.ids_repetidos = []   # (linea, id)
+        self.fragmentos = []      # (linea, url) de <a href> con #ancla
+        self.blank = []           # (linea, href) de target=_blank sin noopener
         self._pie = 0
         self._oculto = None    # 'script' o 'style' mientras estamos dentro
 
@@ -104,6 +113,19 @@ class Pagina(HTMLParser):
             self.imagenes.append((linea, a.get("alt")))
         elif tag in ("script", "style"):
             self._oculto = tag
+        ident = a.get("id", "").strip()
+        if tag == "a" and not ident:
+            ident = a.get("name", "").strip()
+        if ident:
+            if ident in self.ids:
+                self.ids_repetidos.append((linea, ident))
+            self.ids.add(ident)
+        if tag == "a" and a.get("target", "").strip().lower() == "_blank":
+            rels_a = set(a.get("rel", "").lower().split())
+            if not rels_a & {"noopener", "noreferrer"}:
+                self.blank.append((linea, a.get("href", "")))
+        if tag == "a" and "#" in a.get("href", "") and a["href"].strip() != "#":
+            self.fragmentos.append((linea, a["href"].strip()))
         if tag == "a" and "href" in a:
             if a["href"].strip() == "#":
                 self.almohadillas.append(linea)
@@ -144,6 +166,7 @@ class Comprobador:
         self.hallazgos = []
         self.total_bytes = 0
         self.wp_bytes = 0
+        self.fragmentos = []   # (pagina, linea, url) para comprobar al final, con todos los id
 
     def anota(self, regla, sev, ruta, mensaje, linea=None):
         self.hallazgos.append({"regla": regla, "severidad": sev, "ruta": ruta,
@@ -286,7 +309,20 @@ class Comprobador:
         for linea in p.almohadillas:
             self.anota("j-almohadilla", "error", rel, "enlace <a href=\"#\"> vacío", linea)
 
-        return {"noindex": noindex, "redir": redir}
+        # m) id repetidos
+        for linea, ident in p.ids_repetidos:
+            self.anota("m-ids", "error", rel, f"id=\"{ident}\" repetido", linea)
+
+        # n) target=_blank sin noopener
+        for linea, href in p.blank:
+            self.anota("n-blank", "error", rel, f"target=\"_blank\" sin rel=\"noopener\": {href}", linea)
+
+        # l) anclas: se guardan y se comprueban al final, cuando se conocen los id de todas las páginas
+        if not redir:
+            for linea, url in p.fragmentos:
+                self.fragmentos.append((rel, linea, url))
+
+        return {"noindex": noindex, "redir": redir, "ids": p.ids}
 
     @staticmethod
     def urls_css(css):
@@ -330,6 +366,48 @@ class Comprobador:
             if info.get(pagina, {}).get("noindex"):
                 self.anota("j-noindex-sitemap", "error", "sitemap.xml", f"{loc} es noindex ({pagina}) pero está en el sitemap")
 
+    def pagina_de(self, destino):
+        """Ruta relativa a docs -> ruta del archivo HTML que se sirve (carpeta -> index.html)."""
+        if destino in ("", "."):
+            return "index.html"
+        if (self.docs / destino).is_dir():
+            return destino.rstrip("/") + "/index.html"
+        return destino
+
+    def comprobar_anclas(self, info):
+        vistos = set()
+        for rel, linea, url in self.fragmentos:
+            ancla = unquote(urlsplit(url).fragment)
+            if not ancla or ancla == "top" or ancla.startswith(":~:"):
+                continue  # #top y los fragmentos de texto los resuelve el navegador sin id
+            if url.startswith("#"):
+                pagina = rel
+            else:
+                destino = self.resolver(rel, url)
+                if not destino and destino != "":
+                    continue  # externo, no resoluble o ya avisado en a-enlaces
+                pagina = self.pagina_de(destino)
+            datos = info.get(pagina)
+            if datos is None or datos.get("redir") or (rel, pagina, ancla) in vistos:
+                continue
+            vistos.add((rel, pagina, ancla))
+            if ancla not in datos["ids"]:
+                donde = "en la misma página" if pagina == rel else f"en {pagina}"
+                self.anota("l-anclas", "error", rel, f"ancla #{ancla} no existe {donde} ({url})", linea)
+
+    def comprobar_json(self, f):
+        try:
+            json.loads(f.read_text(encoding="utf-8"))
+        except (ValueError, UnicodeDecodeError) as e:
+            self.anota("o-json", "error", self.ruta(f), f"JSON no válido: {e}")
+
+    def comprobar_js(self, f):
+        if f.name.endswith(".min.js"):
+            return  # bibliotecas de terceros minimizadas
+        for n, l in enumerate(f.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+            if re.search(r"\bconsole\.(log|debug)\s*\(|^\s*debugger\s*;?\s*$", l):
+                self.anota("p-consola", "aviso", self.ruta(f), f"depuración olvidada: {l.strip()[:80]}", n)
+
     def comprobar_hilo(self):
         """El hilo de cada medicina (scripts/hilo.py): que esté en las páginas que lo llevan y al día."""
         try:
@@ -369,7 +447,12 @@ class Comprobador:
                 info[rel] = self.comprobar_html(f)
             elif f.suffix.lower() == ".css":
                 self.comprobar_css(f)
+            elif f.suffix.lower() in (".json", ".webmanifest"):
+                self.comprobar_json(f)
+            elif f.suffix.lower() == ".js":
+                self.comprobar_js(f)
         self.comprobar_sitemap(info)
+        self.comprobar_anclas(info)
         self.comprobar_hilo()
         self.paginas = len(info)
         resto = self.total_bytes - self.wp_bytes
