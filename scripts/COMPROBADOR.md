@@ -7,7 +7,7 @@ Guion de Python 3 sin dependencias que revisa `docs/` antes de publicar.
 - En GitHub corre en cada pull request hacia main (`.github/workflows/comprobar.yml`).
 
 ## Qué revisa (un bloque de salida por regla)
-a-enlaces: enlaces/recursos internos rotos (incluye los absolutos a apder.org). b-h1: un solo `<h1>`.
+a-enlaces: enlaces/recursos internos rotos (incluye los absolutos a apder.org y las tarjetas para compartir: `og:image`, `og:url`, `twitter:image`). b-h1: un solo `<h1>`.
 c-descripcion: meta description de 120 a 160 caracteres. d-idioma: `<html lang="es">` y og:locale `es_ES`.
 e-alt: `<img>` sin alt (error) o con alt vacío (aviso). f-peso: páginas de más de 60 KB (aviso) y peso total.
 g-terceros: css/js/img/fuentes/iframe de otros dominios (los `<a>` externos no cuentan).

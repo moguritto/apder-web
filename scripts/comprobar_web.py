@@ -104,6 +104,9 @@ class Pagina(HTMLParser):
                 self.robots += " " + a.get("content", "").lower()
             elif prop == "og:locale":
                 self.og_locale = a.get("content", "")
+            elif (prop or nombre) in ("og:image", "og:url", "twitter:image") and a.get("content", "").strip():
+                # tarjetas para compartir: la imagen y la dirección deben existir si son de apder.org
+                self.enlaces.append((linea, prop or nombre, a["content"].strip()))
             elif a.get("http-equiv", "").lower() == "refresh":
                 self.redireccion = True
                 m = re.search(r"url\s*=\s*['\"]?([^'\"]+)", a.get("content", ""), re.I)
