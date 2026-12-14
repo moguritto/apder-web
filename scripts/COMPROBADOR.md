@@ -34,7 +34,8 @@ la ruta). Descuenta errores conocidos; cada bloque se justifica con un comentari
 ## Prueba en navegador (scripts/prueba_navegador.js)
 Complemento opcional del comprobador: abre las páginas principales en Chromium, en escritorio y en móvil.
 - `node scripts/prueba_navegador.js` (o con rutas: `node scripts/prueba_navegador.js biblioteca/ en/`). Necesita Node y el
-  paquete `playwright` (`npm i -g playwright` y, la primera vez, `npx playwright install chromium`).
+  paquete `playwright`: la primera vez, en la raíz del repositorio, `npm i --no-save playwright` y
+  `npx playwright install chromium` (la carpeta `node_modules/` queda fuera de git).
 - Sirve `docs/` en `127.0.0.1` con un puerto libre al azar; no hace falta arrancar nada antes.
 - Falla si hay errores de JavaScript o de consola, recursos locales que no cargan, desplazamiento horizontal en móvil
   o si el botón «Menú» no abre y cierra el menú. Sale con 0 si todo está bien y con 1 si no.

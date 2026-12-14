@@ -2,8 +2,9 @@
 /*
  * Prueba de humo en navegador (Chromium con Playwright) de las páginas principales de docs/.
  *
- * Uso:   node scripts/prueba_navegador.js            (necesita el paquete «playwright»: npm i -g playwright
- *                                                    o npm i playwright en una carpeta de trabajo)
+ * Uso:   node scripts/prueba_navegador.js            (necesita el paquete «playwright»; la primera vez, en la
+ *                                                    raíz del repositorio: npm i --no-save playwright
+ *                                                    y npx playwright install chromium)
  *        node scripts/prueba_navegador.js ruta/ otra/ (solo esas páginas)
  *
  * Sirve docs/ en 127.0.0.1 (puerto libre al azar), abre cada página en escritorio (1366 px) y en móvil
@@ -23,7 +24,7 @@ let chromium;
 try {
   ({ chromium } = require('playwright'));
 } catch (e) {
-  console.error('Falta el paquete «playwright». Instálalo con: npm i -g playwright (o npm i playwright)');
+  console.error('Falta el paquete «playwright». En la raíz del repositorio: npm i --no-save playwright && npx playwright install chromium');
   process.exit(2);
 }
 
