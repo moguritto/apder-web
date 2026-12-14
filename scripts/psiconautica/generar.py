@@ -280,6 +280,26 @@ HTTPS_SEGUROS = {
 }
 
 
+# Calcos del inglés en la traducción (frases exactas, para no tocar usos correctos como «castigo severo»)
+ESTILO = [
+    ("se asume que", "se supone que"),
+    ("Se asume que", "Se supone que"),
+    ("podría asumir que", "podría suponer que"),
+    ("de forma repentina y severa", "de forma repentina e intensa"),
+    ("demasiado severos", "demasiado intensos"),
+    ("más severos que los de otros", "más intensos que los de otros"),
+    ("lo bastante severa", "lo bastante grave"),
+    ("se atenúa de forma severa", "se atenúa de forma notable"),
+    ("presión arterial severa", "presión arterial muy alta"),
+]
+
+
+def estilo(c):
+    for antes, despues in ESTILO:
+        c = c.replace(antes, despues)
+    return c
+
+
 def a_https(href):
     m = re.match(r"http://([^/?#]+)", href)
     if m and m.group(1).lower() in HTTPS_SEGUROS:
@@ -335,6 +355,7 @@ def preparar_cuerpo(c, mapa, slug, tipo="", cuenta=None):
             return '<a href="%s">%s</a>' % (href, dentro)
         return m.group(0)
     c = re.sub(r"<a\b([^>]*)>(.*?)</a>", enlace, c, flags=re.S)
+    c = estilo(c)
     # cursiva mal anidada del original (''[[enlace|''Nombre'']] texto''): <em><a></em>Nombre<em> texto</a></em>
     # deja el enlace vacío; se reordena como <a><em>Nombre</em> texto</a>
     c = re.sub(r'<em><a\b([^>]*)>(\s*)</em>((?:(?!</?(?:a|em)\b).)*?)<em>((?:(?!</?(?:a|em)\b).)*?)</a></em>', r'\2<a\1><em>\3</em>\4</a>', c, flags=re.S)
