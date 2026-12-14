@@ -270,6 +270,23 @@ def sin_restos_wiki(c):
 MUERTES_QUITADAS = [0]
 
 
+# Sitios que sirven lo mismo por HTTPS: sus enlaces http:// del original se publican con https://.
+HTTPS_SEGUROS = {
+    "en.wikipedia.org", "www.bluelight.org", "bluelight.org", "www.legislation.gov.uk", "isomerdesign.com",
+    "www.erowid.org", "erowid.org", "www.maps.org", "maps.org", "www.emcdda.europa.eu", "eur-lex.europa.eu",
+    "ecdc.europa.eu", "www.youtube.com", "psychonautwiki.org", "www.reddit.com", "reddit.com",
+    "www.ncbi.nlm.nih.gov", "dailymed.nlm.nih.gov", "www.niaaa.nih.gov", "pubs.niaaa.nih.gov", "doi.org",
+    "dx.doi.org", "www.who.int", "apps.who.int", "www.fda.gov", "www.accessdata.fda.gov",
+}
+
+
+def a_https(href):
+    m = re.match(r"http://([^/?#]+)", href)
+    if m and m.group(1).lower() in HTTPS_SEGUROS:
+        return "https://" + href[len("http://"):]
+    return href
+
+
 def preparar_cuerpo(c, mapa, slug, tipo="", cuenta=None):
     """Devuelve (cuerpo limpio, [(id, título)] de los h2)."""
     cuenta = cuenta if cuenta is not None else [0]
@@ -309,7 +326,7 @@ def preparar_cuerpo(c, mapa, slug, tipo="", cuenta=None):
             if dest == slug:
                 return dentro
         if href.startswith(("http://", "https://")):
-            return '<a class="ext" href="%s" rel="noopener">%s</a>' % (esc(href), dentro)
+            return '<a class="ext" href="%s" rel="noopener">%s</a>' % (esc(a_https(href)), dentro)
         if re.fullmatch(r"\.\./[a-z0-9-]+/", href):
             if href == "../%s/" % slug:
                 return dentro
