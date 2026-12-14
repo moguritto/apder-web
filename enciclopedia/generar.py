@@ -55,7 +55,7 @@ ICO = {
 }
 SING = {"planta": "Planta", "hongo": "Hongo", "cactus": "Cactus", "animal": "Animal", "preparado": "Preparado", "molecula": "Molécula"}
 UICN = [("NE", "No evaluada", "#6b6257"), ("DD", "Datos insuficientes", "#6b6257"), ("LC", "Preocupación menor", "#4f7350"), ("NT", "Casi amenazada", "#7f8a35"),
-        ("VU", "Vulnerable", "#b0811a"), ("EN", "En peligro", "#c2643c"), ("CR", "En peligro crítico", "#9c2b1f")]
+        ("VU", "Vulnerable", "#946a12"), ("EN", "En peligro", "#9c4a26"), ("CR", "En peligro crítico", "#9c2b1f")]
 ESCALA = ["Uso tradicional documentado", "Estudios de laboratorio", "Estudios en personas", "Ensayos clínicos", "Medicamento aprobado"]
 
 def ico(k, cls="ico"):

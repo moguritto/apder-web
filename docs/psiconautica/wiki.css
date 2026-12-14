@@ -126,7 +126,7 @@
 .wk .p-filtros button{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 12px;border:1px solid var(--gris);border-radius:2px;background:var(--claro);font:inherit;font-size:.88rem;cursor:pointer;color:var(--texto)}
 .wk .p-filtros button b{font-weight:400;color:var(--suave)}
 .wk .p-filtros button.on{background:#36c;border-color:#36c;color:#fff}
-.wk .p-filtros button.on b{color:#e0e8ff}
+.wk .p-filtros button.on b{color:#fff}
 .wk .p-res{list-style:none;margin:0 0 14px;padding:0;border-top:1px solid var(--gris-2)}
 .wk .p-res li{border-bottom:1px solid var(--gris-2)}
 .wk .p-res a{display:block;padding:9px 4px;text-decoration:none}
