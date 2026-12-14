@@ -295,7 +295,7 @@ def preparar_cuerpo(c, mapa, slug, tipo="", cuenta=None):
     # la nota de dosis puede compartir párrafo con la entrada: se quita solo la nota, nunca más allá de su </em>
     c = re.sub(r"<em>La información de dosis no se traduce(?:(?!</em>).)*</em>\s*", "", c, flags=re.S)
     c = re.sub(r"<p>\s*</p>", "", c)
-    c = re.sub(r'<div class="p-tabla">(.*?)</div>', r"\1", c, flags=re.S)              # se vuelve a poner abajo
+    c = re.sub(r'<div class="p-tabla"[^>]*>(.*?)</div>', r"\1", c, flags=re.S)              # se vuelve a poner abajo
     c = quitar_apartados(c, lambda t: bool((LEGAL.search(t) and not CON_LEGALIDAD) or AP_DOSIS.search(t)))
     if tipo == "sustancia":
         c = quitar_apartados(c, lambda t: bool(AP_ELABORA.search(t)), hijos=False)
@@ -355,7 +355,8 @@ def preparar_cuerpo(c, mapa, slug, tipo="", cuenta=None):
             indice.append((ident, t))
         return '<h%s id="%s">%s</h%s>' % (nivel, ident, dentro, nivel)
     c = CAB.sub(cab, c)
-    c = re.sub(r"(<table\b.*?</table>)", r'<div class="p-tabla">\1</div>', c, flags=re.S)
+    # tabindex y role: las tablas anchas se desplazan de lado y así también se pueden mover con el teclado
+    c = re.sub(r"(<table\b.*?</table>)", r'<div class="p-tabla" tabindex="0" role="region" aria-label="Tabla">\1</div>', c, flags=re.S)
     c = re.sub(r"\n{2,}", "\n", c).strip()
     return c, indice
 
