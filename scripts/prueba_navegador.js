@@ -36,7 +36,7 @@ const PAGINAS = process.argv.slice(2).length ? process.argv.slice(2) : [
   'experiencia/', 'psiconautica/', 'psiconautica/lsd/', 'terapia/', 'terapia/psilocibina/', 'camino-acompanado/',
   'investigacion-terapeutica/', 'formaciones/', 'biblioteca/', 'quien-es-quien/', 'buscar/?q=mdma',
   'creditos/', 'aviso-legal/', 'politica-de-privacidad/', 'no-existe/',
-  'en/', 'en/medicinas/', 'en/biblioteca/',
+  'en/', 'en/medicinas/', 'en/biblioteca/', 'en/formaciones/',
 ];
 const TIPOS = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json',

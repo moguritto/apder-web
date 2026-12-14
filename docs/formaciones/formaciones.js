@@ -3,6 +3,8 @@
    Las etiquetas de cada campo están en la tabla T: un valor nuevo en los datos se ve tal cual hasta que se añade aquí. */
 (function(){
 'use strict';
+/* los datos se piden junto al propio guion: la versión inglesa (docs/en/formaciones/) carga este mismo archivo */
+var BASE=document.currentScript&&document.currentScript.src?new URL('.',document.currentScript.src).href:'';
 var raiz=document.getElementById('directorio');if(!raiz)return;
 function $(id){return document.getElementById(id)}
 var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -742,8 +744,8 @@ window.addEventListener('beforeprint',function(){if(visibles<ultima.length){visi
 
 /* ---------- carga ---------- */
 function pide(url){return fetch(url,{credentials:'same-origin'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
-var mundo=window.apderGeo?pide('mundo.json').catch(function(){return null}):Promise.resolve(null);
-pide('formaciones.json').then(function(j){
+var mundo=window.apderGeo?pide(BASE+'mundo.json').catch(function(){return null}):Promise.resolve(null);
+pide(BASE+'formaciones.json').then(function(j){
   actualizado=j.actualizado||'';
   datos=lista(j.formaciones||j).filter(function(f){return f&&f.nombre&&f.url&&f.estado!=='retirada'});
   datos.forEach(prepara);
