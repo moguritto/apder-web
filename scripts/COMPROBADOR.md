@@ -18,6 +18,7 @@ generador reescribe sus páginas: se arregla lanzando `scripts/cabecera.py`); av
 cambió el número de libros).
 l-anclas: enlaces `#ancla` (en la misma página o en otra de `docs/`) cuyo `id` no existe; `#top` no cuenta.
 m-ids: `id` repetidos en una página. n-blank: `target="_blank"` sin `rel="noopener"` (o `noreferrer`).
+q-enlace-vacio: enlaces sin texto ni nombre accesible (`aria-label`, `title` o imagen con `alt`).
 o-json: `.json` de `docs/` que no se pueden leer. p-consola (aviso): `console.log`, `console.debug` o `debugger`
 olvidados en los `.js` de `docs/` (los `.min.js` no se miran).
 `docs/wp-content` y `docs/wp-includes` no se analizan como páginas (sí pesan). Las redirecciones (meta refresh)

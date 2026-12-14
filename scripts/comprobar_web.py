@@ -45,6 +45,7 @@ REGLAS = {
     "n-blank": "Enlaces target=\"_blank\" sin rel=\"noopener\" (o noreferrer)",
     "o-json": "Archivos .json de docs/ que no se pueden leer",
     "p-consola": "console.log / debugger olvidados en los .js de docs/",
+    "q-enlace-vacio": "Enlaces sin texto ni nombre accesible (aria-label, title o imagen con alt)",
 }
 
 ATRIBUTOS_RECURSO = {
@@ -83,6 +84,8 @@ class Pagina(HTMLParser):
         self.ids_repetidos = []   # (linea, id)
         self.fragmentos = []      # (linea, url) de <a href> con #ancla
         self.blank = []           # (linea, href) de target=_blank sin noopener
+        self.vacios = []          # (linea, href) de <a href> sin texto ni nombre accesible
+        self._enlace = None       # [linea, href, tiene_nombre] mientras estamos dentro de un <a href>
         self._pie = 0
         self._oculto = None    # 'script' o 'style' mientras estamos dentro
 
@@ -116,6 +119,13 @@ class Pagina(HTMLParser):
             self.imagenes.append((linea, a.get("alt")))
         elif tag in ("script", "style"):
             self._oculto = tag
+        if tag == "a" and "href" in a:
+            con_nombre = any(a.get(k, "").strip() for k in ("aria-label", "aria-labelledby", "title")) \
+                or a.get("aria-hidden") == "true"
+            self._enlace = [linea, a["href"], con_nombre]
+        elif self._enlace and ((tag == "img" and a.get("alt", "").strip())
+                               or (tag == "svg" and a.get("aria-label", "").strip())):
+            self._enlace[2] = True
         ident = a.get("id", "").strip()
         if tag == "a" and not ident:
             ident = a.get("name", "").strip()
@@ -151,12 +161,18 @@ class Pagina(HTMLParser):
             self.css_inline.append((linea, a["style"]))
 
     def handle_endtag(self, tag):
+        if tag == "a" and self._enlace:
+            if not self._enlace[2]:
+                self.vacios.append((self._enlace[0], self._enlace[1]))
+            self._enlace = None
         if tag == "footer" and self._pie:
             self._pie -= 1
         elif tag in ("script", "style") and self._oculto == tag:
             self._oculto = None
 
     def handle_data(self, data):
+        if self._enlace and data.strip() and self._oculto is None:
+            self._enlace[2] = True
         if self._oculto == "style":
             self.css_inline.append((self.getpos()[0], data))
         elif self._oculto is None and self._pie:
@@ -315,6 +331,10 @@ class Comprobador:
         # m) id repetidos
         for linea, ident in p.ids_repetidos:
             self.anota("m-ids", "error", rel, f"id=\"{ident}\" repetido", linea)
+
+        # q) enlaces vacíos
+        for linea, href in p.vacios:
+            self.anota("q-enlace-vacio", "error", rel, f"enlace sin texto ni nombre accesible: {href}", linea)
 
         # n) target=_blank sin noopener
         for linea, href in p.blank:
