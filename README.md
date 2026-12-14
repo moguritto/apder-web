@@ -33,7 +33,7 @@ node scripts/prueba_navegador.js        # opcional: páginas principales en Chro
 
 - `comprobar_web.py` revisa enlaces e imágenes internas, anclas, `id` repetidos, un solo `<h1>`, descripciones, idioma (`lang="es"`), textos alternativos, enlaces vacíos, recursos de terceros, enlaces `target="_blank"` sin `noopener`, JSON, datos estructurados, señales de spam o inyección y restos de depuración. Sale con 1 si hay errores. Las reglas y las excepciones están en [`scripts/COMPROBADOR.md`](scripts/COMPROBADOR.md).
 - `prueba_navegador.js` abre las páginas a 1280, 768 y 360 px y busca errores de JavaScript, recursos que no cargan, saltos de maquetación, desbordes y texto cortado en móvil y tableta, y comprueba que el menú abre y cierra.
-- En GitHub, el comprobador se ejecuta solo en cada pull request hacia `main` (`.github/workflows/comprobar.yml`).
+- En GitHub, el comprobador y la prueba en navegador se ejecutan solos en cada pull request (`.github/workflows/comprobar.yml`).
 
 ## Cómo se publica
 

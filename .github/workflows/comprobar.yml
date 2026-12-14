@@ -2,19 +2,35 @@ name: Comprobar web
 
 on:
   pull_request:
-    branches: [main]
 
-# Solo lee el repositorio: el comprobador no escribe nada ni necesita más permisos.
+# Solo lee el repositorio: las comprobaciones no escriben nada ni necesitan más permisos ni secretos.
 permissions:
   contents: read
 
 jobs:
   comprobar:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.3.0
         with:
           python-version: "3.12"
       - name: Comprobar docs/
         run: python3 scripts/comprobar_web.py
+
+  navegador:
+    # Prueba en navegador (scripts/prueba_navegador.js): páginas principales a 1280, 768 y 360 px.
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-node@v4.1.0
+        with:
+          node-version: "20"
+      - name: Instalar Playwright y Chromium
+        run: |
+          npm i --no-save --no-audit --no-fund playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Prueba en navegador
+        run: node scripts/prueba_navegador.js
