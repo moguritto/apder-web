@@ -317,6 +317,8 @@ def preparar_cuerpo(c, mapa, slug, tipo="", cuenta=None):
     # enlaces
     def enlace(m):
         attrs, dentro = m.group(1), m.group(2)
+        if not html.unescape(re.sub(r"<[^>]+>", "", dentro)).strip() and "<img" not in dentro:
+            return dentro  # sin texto (en el original era un logo o una plantilla): un enlace vacío no se publica
         h = re.search(r'href="([^"]*)"', attrs)
         href = html.unescape(h.group(1)) if h else ""
         if href.startswith(WIKI):
@@ -333,6 +335,9 @@ def preparar_cuerpo(c, mapa, slug, tipo="", cuenta=None):
             return '<a href="%s">%s</a>' % (href, dentro)
         return m.group(0)
     c = re.sub(r"<a\b([^>]*)>(.*?)</a>", enlace, c, flags=re.S)
+    # cursiva mal anidada del original (''[[enlace|''Nombre'']] texto''): <em><a></em>Nombre<em> texto</a></em>
+    # deja el enlace vacío; se reordena como <a><em>Nombre</em> texto</a>
+    c = re.sub(r'<em><a\b([^>]*)>(\s*)</em>((?:(?!</?(?:a|em)\b).)*?)<em>((?:(?!</?(?:a|em)\b).)*?)</a></em>', r'\2<a\1><em>\3</em>\4</a>', c, flags=re.S)
     # anclas e índice
     indice, usados = [], set()
 
@@ -355,8 +360,13 @@ def preparar_cuerpo(c, mapa, slug, tipo="", cuenta=None):
             indice.append((ident, t))
         return '<h%s id="%s">%s</h%s>' % (nivel, ident, dentro, nivel)
     c = CAB.sub(cab, c)
-    # tabindex y role: las tablas anchas se desplazan de lado y así también se pueden mover con el teclado
-    c = re.sub(r"(<table\b.*?</table>)", r'<div class="p-tabla" tabindex="0" role="region" aria-label="Tabla">\1</div>', c, flags=re.S)
+    # tabindex y role: las tablas anchas se desplazan de lado y así también se pueden mover con el teclado;
+    # si hay varias, se numeran («Tabla 1», «Tabla 2»…) para que cada región tenga un nombre distinto
+    n_tablas = len(re.findall(r"<table\b", c))
+    num = iter(range(1, n_tablas + 1))
+    c = re.sub(r"(<table\b.*?</table>)",
+               lambda m: '<div class="p-tabla" tabindex="0" role="region" aria-label="Tabla%s">%s</div>'
+               % ((" %d" % next(num)) if n_tablas > 1 else "", m.group(1)), c, flags=re.S)
     c = re.sub(r"\n{2,}", "\n", c).strip()
     return c, indice
 
