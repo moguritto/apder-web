@@ -31,7 +31,7 @@ python3 scripts/comprobar_web.py        # comprobador de docs/: debe acabar en �
 node scripts/prueba_navegador.js        # opcional: páginas principales en Chromium, escritorio y móvil
 ```
 
-- `comprobar_web.py` revisa enlaces e imágenes internas, anclas, `id` repetidos, un solo `<h1>`, descripciones, idioma (`lang="es"`), textos alternativos, recursos de terceros, enlaces `target="_blank"` sin `noopener`, JSON y restos de depuración. Sale con 1 si hay errores. Las reglas y las excepciones están en [`scripts/COMPROBADOR.md`](scripts/COMPROBADOR.md).
+- `comprobar_web.py` revisa enlaces e imágenes internas, anclas, `id` repetidos, un solo `<h1>`, descripciones, idioma (`lang="es"`), textos alternativos, enlaces vacíos, recursos de terceros, enlaces `target="_blank"` sin `noopener`, JSON y restos de depuración. Sale con 1 si hay errores. Las reglas y las excepciones están en [`scripts/COMPROBADOR.md`](scripts/COMPROBADOR.md).
 - `prueba_navegador.js` busca errores de JavaScript, recursos que no cargan, desbordes horizontales en móvil y comprueba que el menú abre y cierra.
 - En GitHub, el comprobador se ejecuta solo en cada pull request hacia `main` (`.github/workflows/comprobar.yml`).
 
