@@ -98,7 +98,27 @@ def fmt(s):
 def limpio(s):
     return re.sub(r"<[^>]+>", "", s)
 
-def pagina(ruta_rel, titulo, descripcion, cuerpo, pre, origen, extra=""):
+def datos_estructurados(ruta_rel, titulo, descripcion, url, imagen=None):
+    """JSON-LD como el de las guías de medicinas: Article (o CollectionPage en la portada) y migas."""
+    migas = [("Inicio", "https://apder.org/"), ("Enciclopedia", "https://apder.org/enciclopedia/")]
+    if ruta_rel != "enciclopedia/":
+        migas.append((titulo, url))
+    principal = {"@type": "CollectionPage" if ruta_rel == "enciclopedia/" else "Article",
+                 "@id": url + ("#pagina" if ruta_rel == "enciclopedia/" else "#articulo")}
+    principal["headline" if principal["@type"] == "Article" else "name"] = titulo
+    principal.update({
+        "description": descripcion, "inLanguage": "es-ES", "url": url,
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+        "image": imagen or "https://apder.org/img/og-apder.png",
+        "publisher": {"@type": "Organization", "@id": "https://apder.org/#organizacion", "name": "APDER",
+                      "url": "https://apder.org/", "logo": "https://apder.org/img/apder-icono.webp"},
+        "dateModified": HOY})
+    grafo = {"@context": "https://schema.org", "@graph": [principal, {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(migas, 1)]}]}
+    return '<script type="application/ld+json">' + json.dumps(grafo, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
+def pagina(ruta_rel, titulo, descripcion, cuerpo, pre, origen, extra="", imagen=None):
     cab, pie, css = marco(origen)
     url = "https://apder.org/" + ruta_rel
     assert 120 <= len(descripcion) <= 160, f"descripción de {len(descripcion)} caracteres en {ruta_rel}"
@@ -124,6 +144,7 @@ def pagina(ruta_rel, titulo, descripcion, cuerpo, pre, origen, extra=""):
 <meta property="og:image:alt" content="{titulo} · APDER">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://apder.org/img/og-apder.png">
+{datos_estructurados(ruta_rel, titulo, descripcion, url, imagen)}
 <script>document.documentElement.classList.add("js")</script>
 <link rel="icon" href="{pre}favicon.ico" sizes="32x32">
 <link rel="icon" href="{pre}img/favicon.svg" type="image/svg+xml">
@@ -305,7 +326,9 @@ def ficha(d):
     cuerpo = "\n".join(h)
     usadas = set(re.findall(r'href="#fuente-(\d+)"', cuerpo))
     assert all(1 <= int(n) <= len(d["fuentes"]) for n in usadas), f"cita sin fuente en {d['slug']}"
-    return pagina(f'enciclopedia/{d["slug"]}/', f'{d["nombre"]} ({d["cientifico"]})', d["descripcion"], cuerpo, pre, "sustancias/ayahuasca/index.html")
+    foto = f'https://apder.org/enciclopedia/img/{d["portada"]["img"]}' if d.get("portada") else None
+    return pagina(f'enciclopedia/{d["slug"]}/', f'{d["nombre"]} ({d["cientifico"]})', d["descripcion"], cuerpo, pre,
+                  "sustancias/ayahuasca/index.html", imagen=foto)
 
 # ------------------------------------------------------------------ PORTADA
 JS_PORTADA = '''<script>
