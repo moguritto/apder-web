@@ -471,3 +471,7 @@ a.bx-portada{text-decoration:none!important}
 
 /* Sinopsis de la edición (28-11-2026) */
 .lb-sin{max-width:62ch;line-height:1.65;color:inherit;margin:.4rem 0 1.2rem}
+
+/* Carga más ligera del catálogo (14-12-2026): con JavaScript, hasta que biblioteca.js pinta la primera página
+   (y pone html.bx-listo) solo se maquetan los 36 primeros libros. Sin JavaScript se ven todos, como antes. */
+html.js:not(.bx-listo) #b-lista>li:nth-child(n+37){display:none}

@@ -94,6 +94,7 @@ if(Array.from(orden.options).some(function(o){return o.value===ps.get('orden')})
 cajas.forEach(function(c){if(c.checked){var g=c.closest('.bx-grupo');if(g)g.open=true}});
 if(window.matchMedia('(max-width:900px)').matches)document.querySelectorAll('.bx-sec').forEach(function(s){s.open=false});
 pinta();
+document.documentElement.classList.add('bx-listo');
 })();
 
 /* Portada (25-11-2026): el buscador de la apertura y las entradas por tema, medicina o idioma
