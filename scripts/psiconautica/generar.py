@@ -854,7 +854,7 @@ def portada_wiki(pags):
         '<ol class="p-res" id="p-res" hidden></ol>',
         '<div id="p-resto">',
         '<nav class="wk-indices" aria-label="Índices"><b>Índices:</b> %s</nav>' % " · ".join('<a href="%s/">%s</a>' % (p["slug"], esc(p["titulo"])) for p in indices) if indices else "",
-        '<div class="wk-pgrid">%s%s</div>' % (caja("Psiconáutica", psi), caja("Onironáutica", oni)),
+        '<h2 class="p-oculto">Prácticas</h2><div class="wk-pgrid">%s%s</div>' % (caja("Psiconáutica", psi), caja("Onironáutica", oni)),
         '<section class="wk-pbloque" aria-labelledby="b-efectos"><h2 id="b-efectos">Efectos subjetivos al azar'
         ' <button type="button" class="wk-otros" id="p-otros" hidden>Otros al azar</button></h2>',
         '<div class="wk-pgrid wk-pgrid-3">%s</div>' % efectos,
