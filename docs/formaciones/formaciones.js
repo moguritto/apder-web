@@ -385,7 +385,7 @@ var globo=(function(){
   var api={listo:false,marca:function(){}};
   if(!caja||!lienzo)return api;
   var ctx=lienzo.getContext('2d'),S=0,R=0,dpr=1,proy=null,trazo=null;
-  var vista={lon:INICIO.lon,lat:INICIO.lat,zoom:1},anim=0,volando=false;
+  var vista={lon:INICIO.lon,lat:INICIO.lat,zoom:1},anim=0,volando=false,enVuelo=false;
   var tierra=null,fronteras=null,paises=[],reticula=null,reticulaFina=null,conDatos=null;
   var grupos=[],botones=[],region='',elegidos=[];
 
@@ -397,6 +397,10 @@ var globo=(function(){
   }
   function dibuja(){
     if(!proy||!S)return;
+    /* en pleno vuelo se dibuja más ligero (menos precisión, sin fronteras ni retícula interior): cada
+       fotograma cuesta mucho menos en móvil y el dibujo completo llega al parar */
+    var ligero=enVuelo;
+    proy.precision(ligero?2.5:.5);
     proy.translate([R,R]).scale(R*vista.zoom).rotate([-vista.lon,-vista.lat,0]);
     ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,S,S);
     ctx.save();ctx.beginPath();ctx.arc(R,R,R,0,7);ctx.clip();
@@ -405,9 +409,11 @@ var globo=(function(){
     ctx.beginPath();trazo(ret);ctx.strokeStyle='rgba(255,255,255,.17)';ctx.lineWidth=1;ctx.stroke();
     ctx.beginPath();trazo(tierra);ctx.fillStyle='#eee3ce';ctx.fill();
     if(conDatos){ctx.beginPath();trazo(conDatos);ctx.fillStyle='#fcf8ef';ctx.fill()}
-    ctx.save();ctx.beginPath();trazo(tierra);ctx.clip();
-    ctx.beginPath();trazo(ret);ctx.strokeStyle='rgba(150,135,105,.16)';ctx.lineWidth=1;ctx.stroke();ctx.restore();
-    ctx.beginPath();trazo(fronteras);ctx.strokeStyle='rgba(125,154,122,'+(vista.zoom<1.4?.3:.6)+')';ctx.lineWidth=vista.zoom<1.4?.6:.9;ctx.stroke();
+    if(!ligero){
+      ctx.save();ctx.beginPath();trazo(tierra);ctx.clip();
+      ctx.beginPath();trazo(ret);ctx.strokeStyle='rgba(150,135,105,.16)';ctx.lineWidth=1;ctx.stroke();ctx.restore();
+      ctx.beginPath();trazo(fronteras);ctx.strokeStyle='rgba(125,154,122,'+(vista.zoom<1.4?.3:.6)+')';ctx.lineWidth=vista.zoom<1.4?.6:.9;ctx.stroke();
+    }
     ctx.beginPath();trazo(tierra);ctx.strokeStyle='rgba(72,100,70,.5)';ctx.lineWidth=.9;ctx.stroke();
     ctx.restore();
     if(!volando)coloca();
@@ -469,17 +475,17 @@ var globo=(function(){
   function vuela(dest,ms,fin){
     cancelAnimationFrame(anim);
     dest.lat=Math.max(-72,Math.min(80,dest.lat));
-    if(reduce||!api.listo||!ms){vista.lon=dest.lon;vista.lat=dest.lat;vista.zoom=dest.zoom;volando=false;caja.classList.remove('vuela');agrupa();dibuja();botonesZoom();if(fin)fin();return}
+    if(reduce||!api.listo||!ms){enVuelo=false;vista.lon=dest.lon;vista.lat=dest.lat;vista.zoom=dest.zoom;volando=false;caja.classList.remove('vuela');agrupa();dibuja();botonesZoom();if(fin)fin();return}
     var ini={lon:vista.lon,lat:vista.lat,zoom:vista.zoom},inter=G.geoInterpolate([ini.lon,ini.lat],[dest.lon,dest.lat]),t0=null;
     var cambiaZoom=Math.abs(dest.zoom-ini.zoom)>.02;
-    volando=true;if(cambiaZoom)caja.classList.add('vuela');
+    volando=true;enVuelo=true;if(cambiaZoom)caja.classList.add('vuela');
     anim=requestAnimationFrame(function paso(t){
       if(t0==null)t0=t;
       var k=Math.min(1,(t-t0)/ms),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2,p=inter(e);
       vista.lon=p[0];vista.lat=p[1];vista.zoom=ini.zoom+(dest.zoom-ini.zoom)*e;
       if(!cambiaZoom){volando=false;dibuja();volando=true}else dibuja();
       if(k<1)anim=requestAnimationFrame(paso);
-      else{volando=false;caja.classList.remove('vuela');if(cambiaZoom)agrupa();dibuja();botonesZoom();if(fin)fin()}
+      else{volando=false;enVuelo=false;caja.classList.remove('vuela');if(cambiaZoom)agrupa();dibuja();botonesZoom();if(fin)fin()}
     });
   }
   function botonesZoom(){
@@ -559,7 +565,7 @@ var globo=(function(){
   var pulsa=null;
   mar.addEventListener('pointerdown',function(e){
     if(!api.listo||e.button>0)return;
-    cancelAnimationFrame(anim);if(volando){volando=false;caja.classList.remove('vuela');agrupa();dibuja()}
+    cancelAnimationFrame(anim);enVuelo=false;if(volando){volando=false;caja.classList.remove('vuela');agrupa();dibuja()}
     pulsa={x:e.clientX,y:e.clientY,lon:vista.lon,lat:vista.lat,mov:false,id:e.pointerId};
   });
   window.addEventListener('pointermove',function(e){
@@ -634,7 +640,8 @@ var globo=(function(){
     conDatos=fs.length?{type:'FeatureCollection',features:fs}:null;
     api.listo=true;
     agrupa();
-    var llega=!reduce&&caja.getBoundingClientRect().top<window.innerHeight;
+    /* el giro de entrada solo en pantallas anchas: en móvil costaba casi un segundo de procesador al cargar */
+    var llega=!reduce&&!window.matchMedia('(max-width:700px)').matches&&caja.getBoundingClientRect().top<window.innerHeight;
     if(llega){vista.lon=INICIO.lon-42;dibuja();caja.classList.add('listo');vuela({lon:INICIO.lon,lat:INICIO.lat,zoom:1},1700)}
     else{dibuja();caja.classList.add('listo')}
     botonesZoom();pintaNota();
