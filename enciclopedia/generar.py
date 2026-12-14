@@ -21,6 +21,37 @@ DOCS = os.path.normpath(os.path.join(AQUI, "..", "docs"))
 SALIDA = os.path.join(DOCS, "enciclopedia")
 HOY = "2026-12-08"
 
+def medida_jpeg(ruta):
+    """(ancho, alto) de un JPEG leyendo su cabecera (solo biblioteca estándar)."""
+    with open(ruta, "rb") as f:
+        datos = f.read(65536)
+    i = 2
+    while i + 9 < len(datos):
+        if datos[i] != 0xFF:
+            i += 1
+            continue
+        marca, largo = datos[i + 1], int.from_bytes(datos[i + 2:i + 4], "big")
+        if marca in (0xC0, 0xC1, 0xC2):
+            return int.from_bytes(datos[i + 7:i + 9], "big"), int.from_bytes(datos[i + 5:i + 7], "big")
+        i += 2 + largo
+    return None
+
+
+def srcset(img, nombre, proporcion, sizes):
+    """srcset con la copia reducida «-640.jpg» de una foto, si existe en docs/enciclopedia/img/.
+    proporcion = ancho/alto de la caja donde se ve la foto recortada (object-fit: cover): cada versión
+    se declara con el ancho de caja que llena sin ampliarse, para no perder nitidez en pantallas densas."""
+    base = os.path.join(SALIDA, "img")
+    red = nombre[:-4] + "-640.jpg"
+    if not nombre.endswith(".jpg") or not os.path.exists(os.path.join(base, red)):
+        return ""
+    cubre = lambda m: min(m[0], round(m[1] * proporcion))
+    m_red, m_ori = medida_jpeg(os.path.join(base, red)), medida_jpeg(os.path.join(base, nombre))
+    if not m_red or not m_ori:
+        return ""
+    return f' srcset="{img}{red} {cubre(m_red)}w, {img}{nombre} {cubre(m_ori)}w" sizes="{sizes}"'
+
+
 def leer(ruta):
     with open(ruta, encoding="utf-8") as f:
         return f.read()
@@ -311,7 +342,7 @@ def portada(L):
 <p class="e-intro">Plantas, hongos, animales y preparados que distintos pueblos llaman medicina. Una ficha para cada uno: cómo es, dónde vive, quién guarda su memoria y qué se ha estudiado.</p>
 <label class="e-busca">{ico("lupa", "ico peq")}<input type="search" id="busca" aria-label="Buscar en la enciclopedia" placeholder="Nombre, pueblo, región o principio activo"></label>
 <p class="e-atajos">Lo más buscado {atajos}</p></div>
-<figure class="e-orbitas"><div class="orb orb-1"><img src="{img}ama-joven.jpg" alt="Matamoscas joven, de sombrero rojo cubierto de verrugas blancas."></div><div class="orb orb-2"><img src="{img}aya-flores.jpg" alt="Flores rosadas de la liana de la ayahuasca."></div><div class="orb orb-3"><img src="{img}idx-loto.jpg" alt="Flor de loto azul."></div><span class="chispa a" aria-hidden="true">✧</span><span class="chispa b" aria-hidden="true">✧</span><figcaption>Matamoscas · flor de ayahuasca · loto azul</figcaption></figure>
+<figure class="e-orbitas"><div class="orb orb-1"><img src="{img}ama-joven.jpg"{srcset(img, "ama-joven.jpg", 1, "(max-width:1000px) 55vw, 360px")} alt="Matamoscas joven, de sombrero rojo cubierto de verrugas blancas."></div><div class="orb orb-2"><img src="{img}aya-flores.jpg"{srcset(img, "aya-flores.jpg", 1, "(max-width:1000px) 21vw, 140px")} alt="Flores rosadas de la liana de la ayahuasca."></div><div class="orb orb-3"><img src="{img}idx-loto.jpg"{srcset(img, "idx-loto.jpg", 1, "(max-width:1000px) 17vw, 110px")} alt="Flor de loto azul."></div><span class="chispa a" aria-hidden="true">✧</span><span class="chispa b" aria-hidden="true">✧</span><figcaption>Matamoscas · flor de ayahuasca · loto azul</figcaption></figure>
 </div></section>''')
     tiles = "".join(f'<a class="e-tipo t-{t}" href="#fichas" data-f="{t}">{ico(t)}<b>{n}</b><span>{cuenta[t]} fichas · {txt}</span></a>' for t, n, txt in L["tipos"])
     h.append(f'<section class="e-sec ancho"><div class="e-cab"><div><p class="etq">Entrar por</p><h2>Seis reinos de medicinas</h2></div><p class="nota">{total} fichas. Otras {n_otras} plantas, de efecto más leve o menos estudiado, van en <a href="otras/">una página aparte</a>.</p></div><div class="e-tipos">{tiles}</div></section>')
@@ -327,9 +358,9 @@ def portada(L):
         else:
             abre, cierra, aviso, meta = f'<div class="e-ficha" data-tipo="{c["tipo"]}">', "</div>", '<span class="aviso">En preparación</span>', c["meta"]
         if c["grande"] and c["slug"]:
-            cards += f'{abre}<figure><img src="{img}{c["img"]}" alt="{alt}">{tipo}<div class="sobre"><h3>{c["nombre"]}</h3><p class="lat">{c["cientifico"]}</p><p class="linea">{c["linea"]}</p></div></figure>{cierra}'
+            cards += f'{abre}<figure><img src="{img}{c["img"]}"{srcset(img, c["img"], 1.16, "(max-width:1000px) 92vw, 545px")} alt="{alt}">{tipo}<div class="sobre"><h3>{c["nombre"]}</h3><p class="lat">{c["cientifico"]}</p><p class="linea">{c["linea"]}</p></div></figure>{cierra}'
         else:
-            cards += f'{abre}<figure><img src="{img}{c["img"]}" alt="{alt}" loading="lazy">{tipo}{aviso}</figure><h3>{c["nombre"]}</h3><p class="lat">{c["cientifico"]}</p><p class="linea">{c["linea"]}</p><p class="meta">{meta}</p>{cierra}'
+            cards += f'{abre}<figure><img src="{img}{c["img"]}"{srcset(img, c["img"], 0.8, "(max-width:1000px) 45vw, 262px")} alt="{alt}" loading="lazy">{tipo}{aviso}</figure><h3>{c["nombre"]}</h3><p class="lat">{c["cientifico"]}</p><p class="linea">{c["linea"]}</p><p class="meta">{meta}</p>{cierra}'
     destacadas = {c["slug"] for c in L["tarjetas"] if c["slug"]}
     todas_fichas = [json.loads(leer(r)) for r in glob.glob(os.path.join(AQUI, "fichas", "*.json"))]
     # Las fichas sin tarjeta destacada: ocultas con «Todas», salen con su tipo o al buscar.

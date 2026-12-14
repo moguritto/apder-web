@@ -64,3 +64,7 @@ Las plantas de efecto leve, cotidiano o poco estudiado no llevan ficha: van en `
 - Página https://apder.org/enciclopedia/generos/: lo que recogen los libros de referencia y aún no tiene ficha ni línea en «Otras». Solo nombre, nombre científico (cuando hay certeza) y libros que lo citan.
 - `grupos`: cada uno con `id`, `titulo`, `texto`, `unidad` («géneros» o «nombres») e `items` (`nombre`, `cientifico`, `libros`, y `url` opcional relativa a `docs/`, p. ej. `psiconautica/mda/`). `libros`: la lista de la sección de fuentes (`ref` y, si existe, `biblioteca` = slug de su ficha en la Biblioteca).
 - 30-11-2026: cruzados 21 libros de la carpeta Alejandría/Psicodélicos (Rätsch, Ott, Schultes y Hofmann, Stafford, Gottlieb…). 389 nombres en 13 grupos. Se edita el JSON a mano y se vuelve a lanzar `generar.py` y después `scripts/cabecera.py`.
+
+## Copias reducidas para la portada de la Enciclopedia (14-12-2026)
+
+Las fotos grandes de la portada (órbitas de la apertura y tarjetas destacadas) tienen al lado una copia de 640 px de ancho, `img/<nombre>-640.jpg`, hecha con Pillow (JPEG calidad 85). `generar.py` la encuentra sola y escribe `srcset` y `sizes`: el navegador baja la copia en pantallas normales y el original en las de alta densidad. Cada versión se declara con el ancho de caja que llena sin ampliarse (las fotos se recortan con `object-fit: cover`), así que no se pierde nitidez. Para una foto nueva basta con crear su `-640.jpg` (solo si ahorra peso) y volver a lanzar el generador. Los créditos son los del original.
