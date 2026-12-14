@@ -299,6 +299,8 @@
   }
 
   /* ---- arranque ---- */
+  /* el hueco reservado para los resultados (buscar.css, .bq-con-busqueda) ya no hace falta */
+  function libera() { document.documentElement.classList.remove('bq-con-busqueda'); }
   function lanza() {
     clearTimeout(temporizador);
     var v = campo.value;
@@ -317,8 +319,10 @@
       datos = preparar(d);
       cargando = false;
       pinta(campo.value);
+      libera();
     }).catch(function () {
       cargando = false;
+      libera();
       recuento.textContent = 'No se ha podido cargar el índice de búsqueda. Recarga la página o prueba más tarde.';
     });
   }

@@ -42,6 +42,15 @@
     if(ab&&ancho.matches){ab.cerrar();ab.abre.focus();return}
     if(cab.classList.contains('menu-abierto')){movil(false);if(tog)tog.focus()}
   });
+  /* móvil con teclado: el menú va antes que el botón en el HTML, así que con el menú abierto el tabulador
+     recorre el botón y el menú en bucle (si no, saltaría al contenido que queda tapado detrás) */
+  document.addEventListener('keydown',function(e){
+    if(e.key!=='Tab'||ancho.matches||!menu||!tog||!cab.classList.contains('menu-abierto'))return;
+    var l=[tog].concat([].slice.call(menu.querySelectorAll('a[href],button,input,select,textarea,[tabindex]:not([tabindex="-1"])')).filter(function(el){return el.getClientRects().length>0}));
+    var i=l.indexOf(document.activeElement),n=l.length;
+    e.preventDefault();
+    l[i<0?0:(i+(e.shiftKey?n-1:1))%n].focus();
+  });
   if(menu)menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){if(!ancho.matches)movil(false)})});
   ancho.addEventListener('change',function(){movil(false);cerrarTodos(null)});
 

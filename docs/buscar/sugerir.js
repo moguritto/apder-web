@@ -40,7 +40,6 @@
   panel.appendChild(cuerpo);
   form.appendChild(panel);
   campo.setAttribute('aria-controls', 'pq-sug');
-  campo.setAttribute('aria-expanded', 'false');
 
   function norm(t) { return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
   function todos(texto, ts) { for (var i = 0; i < ts.length; i++) if (texto.indexOf(ts[i]) < 0) return false; return true; }
@@ -100,7 +99,6 @@
 
   function cierra() {
     panel.hidden = true;
-    campo.setAttribute('aria-expanded', 'false');
   }
   function enlaces() { return Array.prototype.slice.call(panel.querySelectorAll('a')); }
 
@@ -153,7 +151,6 @@
     cuerpo.appendChild(todo);
     aviso.textContent = TXT.aviso + ' «' + v + '»: ' + total + (total === 1 ? TXT.uno : TXT.varios);
     panel.hidden = false;
-    campo.setAttribute('aria-expanded', 'true');
   }
 
   function carga() {
@@ -192,5 +189,5 @@
   form.addEventListener('focusout', function () {
     setTimeout(function () { if (!form.contains(document.activeElement)) cierra(); }, 0);
   });
-  campo.addEventListener('focus', function () { if (cuerpo.firstChild) { panel.hidden = false; campo.setAttribute('aria-expanded', 'true'); } });
+  campo.addEventListener('focus', function () { if (cuerpo.firstChild) { panel.hidden = false; } });
 })();

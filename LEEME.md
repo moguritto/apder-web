@@ -5,7 +5,7 @@ Web estática de APDER (Association for Psychedelic Divulgation, Education and R
 - Cada página es un `index.html` dentro de una carpeta con el nombre de su dirección (`docs/index.html` es la portada). La versión inglesa está en `docs/en/` y la monta `scripts/ingles.py`: no se edita a mano.
 - Estilos comunes: `docs/tierra.css` (paleta Tierra, cabecera, pie) y `docs/menu.js`. Cada sección tiene además su hoja propia.
 - Cabecera, menú y pie: `python3 scripts/cabecera.py` los escribe en todas las páginas. Se lanza después de cualquier generador.
-- Antes de publicar: `python3 scripts/comprobar_web.py` (0 errores) y, si cambió texto, `python3 scripts/construir_indice.py` (buscador).
+- Antes de publicar: `python3 scripts/comprobar_web.py` (0 errores) y, si cambió texto, `python3 scripts/construir_indice.py` (buscador). Si se tocó un guion o una hoja de estilos, conviene también `node scripts/prueba_navegador.js` (errores de JavaScript, recursos rotos y menú en móvil; ver `scripts/COMPROBADOR.md`). Arranque en local y estructura: `README.md`.
 
 ## Qué genera cada sección
 

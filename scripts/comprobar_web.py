@@ -40,7 +40,23 @@ REGLAS = {
     "j-noindex-sitemap": "Páginas noindex (o inexistentes) en sitemap.xml",
     "j-almohadilla": "Enlaces a \"#\" vacíos",
     "k-hilo": "Hilo de cada medicina presente y al día (scripts/hilo.py)",
+    "l-anclas": "Enlaces a #anclas que no existen en la página de destino",
+    "m-ids": "Atributos id repetidos en la misma página",
+    "n-blank": "Enlaces target=\"_blank\" sin rel=\"noopener\" (o noreferrer)",
+    "o-json": "Archivos .json de docs/ que no se pueden leer",
+    "p-consola": "console.log / debugger olvidados en los .js de docs/",
+    "q-enlace-vacio": "Enlaces sin texto ni nombre accesible (aria-label, title o imagen con alt)",
+    "r-inyeccion": "Señales de spam o inyección: redirección a otro dominio, código ofuscado, enlaces externos ocultos",
+    "s-datos-estructurados": "Datos estructurados (JSON-LD) que no se pueden leer o sin @context de schema.org",
 }
+
+# r) inyección o spam: patrones típicos de webs comprometidas
+RE_OFUSCADO = re.compile(r"\b(eval|atob|unescape)\s*\(|String\.fromCharCode|document\.write\s*\(")
+RE_OCULTO = re.compile(
+    r'<(div|span|p|section|font)\b[^>]*style="[^"]*(display\s*:\s*none|visibility\s*:\s*hidden|font-size\s*:\s*0'
+    r'|(left|top|text-indent)\s*:\s*-\d{3,})[^"]*"[^>]*>((?:(?!</\1>).){0,2000}?)</\1>', re.I | re.S)
+RE_SCRIPT_EN_LINEA = re.compile(r"<script\b(?![^>]*\bsrc=)(?![^>]*application/ld\+json)[^>]*>(.*?)</script>", re.I | re.S)
+RE_JSONLD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 
 ATRIBUTOS_RECURSO = {
     "link": ("href",), "script": ("src",), "img": ("src", "srcset"),
@@ -74,6 +90,12 @@ class Pagina(HTMLParser):
         self.almohadillas = []
         self.pie = []
         self.css_inline = []
+        self.ids = set()
+        self.ids_repetidos = []   # (linea, id)
+        self.fragmentos = []      # (linea, url) de <a href> con #ancla
+        self.blank = []           # (linea, href) de target=_blank sin noopener
+        self.vacios = []          # (linea, href) de <a href> sin texto ni nombre accesible
+        self._enlace = None       # [linea, href, tiene_nombre] mientras estamos dentro de un <a href>
         self._pie = 0
         self._oculto = None    # 'script' o 'style' mientras estamos dentro
 
@@ -95,6 +117,9 @@ class Pagina(HTMLParser):
                 self.robots += " " + a.get("content", "").lower()
             elif prop == "og:locale":
                 self.og_locale = a.get("content", "")
+            elif (prop or nombre) in ("og:image", "og:url", "twitter:image") and a.get("content", "").strip():
+                # tarjetas para compartir: la imagen y la dirección deben existir si son de apder.org
+                self.enlaces.append((linea, prop or nombre, a["content"].strip()))
             elif a.get("http-equiv", "").lower() == "refresh":
                 self.redireccion = True
                 m = re.search(r"url\s*=\s*['\"]?([^'\"]+)", a.get("content", ""), re.I)
@@ -104,6 +129,26 @@ class Pagina(HTMLParser):
             self.imagenes.append((linea, a.get("alt")))
         elif tag in ("script", "style"):
             self._oculto = tag
+        if tag == "a" and "href" in a:
+            con_nombre = any(a.get(k, "").strip() for k in ("aria-label", "aria-labelledby", "title")) \
+                or a.get("aria-hidden") == "true"
+            self._enlace = [linea, a["href"], con_nombre]
+        elif self._enlace and ((tag == "img" and a.get("alt", "").strip())
+                               or (tag == "svg" and a.get("aria-label", "").strip())):
+            self._enlace[2] = True
+        ident = a.get("id", "").strip()
+        if tag == "a" and not ident:
+            ident = a.get("name", "").strip()
+        if ident:
+            if ident in self.ids:
+                self.ids_repetidos.append((linea, ident))
+            self.ids.add(ident)
+        if tag == "a" and a.get("target", "").strip().lower() == "_blank":
+            rels_a = set(a.get("rel", "").lower().split())
+            if not rels_a & {"noopener", "noreferrer"}:
+                self.blank.append((linea, a.get("href", "")))
+        if tag == "a" and "#" in a.get("href", "") and a["href"].strip() != "#":
+            self.fragmentos.append((linea, a["href"].strip()))
         if tag == "a" and "href" in a:
             if a["href"].strip() == "#":
                 self.almohadillas.append(linea)
@@ -126,12 +171,18 @@ class Pagina(HTMLParser):
             self.css_inline.append((linea, a["style"]))
 
     def handle_endtag(self, tag):
+        if tag == "a" and self._enlace:
+            if not self._enlace[2]:
+                self.vacios.append((self._enlace[0], self._enlace[1]))
+            self._enlace = None
         if tag == "footer" and self._pie:
             self._pie -= 1
         elif tag in ("script", "style") and self._oculto == tag:
             self._oculto = None
 
     def handle_data(self, data):
+        if self._enlace and data.strip() and self._oculto is None:
+            self._enlace[2] = True
         if self._oculto == "style":
             self.css_inline.append((self.getpos()[0], data))
         elif self._oculto is None and self._pie:
@@ -144,6 +195,7 @@ class Comprobador:
         self.hallazgos = []
         self.total_bytes = 0
         self.wp_bytes = 0
+        self.fragmentos = []   # (pagina, linea, url) para comprobar al final, con todos los id
 
     def anota(self, regla, sev, ruta, mensaje, linea=None):
         self.hallazgos.append({"regla": regla, "severidad": sev, "ruta": ruta,
@@ -286,7 +338,50 @@ class Comprobador:
         for linea in p.almohadillas:
             self.anota("j-almohadilla", "error", rel, "enlace <a href=\"#\"> vacío", linea)
 
-        return {"noindex": noindex, "redir": redir}
+        # m) id repetidos
+        for linea, ident in p.ids_repetidos:
+            self.anota("m-ids", "error", rel, f"id=\"{ident}\" repetido", linea)
+
+        # r) inyección o spam
+        m = re.search(r'http-equiv="refresh"[^>]*content="[^"]*url\s*=\s*([^"\s]+)', texto, re.I)
+        if m and urlsplit(m.group(1)).hostname and not es_interno(urlsplit(m.group(1)).hostname):
+            self.anota("r-inyeccion", "error", rel, f"redirige a otro dominio: {m.group(1)}")
+        for m in RE_SCRIPT_EN_LINEA.finditer(texto):
+            o = RE_OFUSCADO.search(m.group(1))
+            if o:
+                self.anota("r-inyeccion", "error", rel, f"guion en línea con código ofuscado ({o.group(0)})",
+                           texto.count("\n", 0, m.start()) + 1)
+        for m in RE_OCULTO.finditer(texto):
+            for u in re.findall(r'href="(https?://[^"]+)"', m.group(4)):
+                if not es_interno(urlsplit(u).hostname):
+                    self.anota("r-inyeccion", "error", rel, f"enlace externo dentro de un bloque oculto: {u}",
+                               texto.count("\n", 0, m.start()) + 1)
+
+        # s) datos estructurados
+        for m in RE_JSONLD.finditer(texto):
+            n = texto.count("\n", 0, m.start()) + 1
+            try:
+                d = json.loads(m.group(1))
+            except ValueError as e:
+                self.anota("s-datos-estructurados", "error", rel, f"JSON-LD no válido: {e}", n)
+                continue
+            if "schema.org" not in str(d.get("@context", "") if isinstance(d, dict) else ""):
+                self.anota("s-datos-estructurados", "error", rel, "JSON-LD sin @context de schema.org", n)
+
+        # q) enlaces vacíos
+        for linea, href in p.vacios:
+            self.anota("q-enlace-vacio", "error", rel, f"enlace sin texto ni nombre accesible: {href}", linea)
+
+        # n) target=_blank sin noopener
+        for linea, href in p.blank:
+            self.anota("n-blank", "error", rel, f"target=\"_blank\" sin rel=\"noopener\": {href}", linea)
+
+        # l) anclas: se guardan y se comprueban al final, cuando se conocen los id de todas las páginas
+        if not redir:
+            for linea, url in p.fragmentos:
+                self.fragmentos.append((rel, linea, url))
+
+        return {"noindex": noindex, "redir": redir, "ids": p.ids}
 
     @staticmethod
     def urls_css(css):
@@ -330,6 +425,51 @@ class Comprobador:
             if info.get(pagina, {}).get("noindex"):
                 self.anota("j-noindex-sitemap", "error", "sitemap.xml", f"{loc} es noindex ({pagina}) pero está en el sitemap")
 
+    def pagina_de(self, destino):
+        """Ruta relativa a docs -> ruta del archivo HTML que se sirve (carpeta -> index.html)."""
+        if destino in ("", "."):
+            return "index.html"
+        if (self.docs / destino).is_dir():
+            return destino.rstrip("/") + "/index.html"
+        return destino
+
+    def comprobar_anclas(self, info):
+        vistos = set()
+        for rel, linea, url in self.fragmentos:
+            ancla = unquote(urlsplit(url).fragment)
+            if not ancla or ancla == "top" or ancla.startswith(":~:"):
+                continue  # #top y los fragmentos de texto los resuelve el navegador sin id
+            if url.startswith("#"):
+                pagina = rel
+            else:
+                destino = self.resolver(rel, url)
+                if not destino and destino != "":
+                    continue  # externo, no resoluble o ya avisado en a-enlaces
+                pagina = self.pagina_de(destino)
+            datos = info.get(pagina)
+            if datos is None or datos.get("redir") or (rel, pagina, ancla) in vistos:
+                continue
+            vistos.add((rel, pagina, ancla))
+            if ancla not in datos["ids"]:
+                donde = "en la misma página" if pagina == rel else f"en {pagina}"
+                self.anota("l-anclas", "error", rel, f"ancla #{ancla} no existe {donde} ({url})", linea)
+
+    def comprobar_json(self, f):
+        try:
+            json.loads(f.read_text(encoding="utf-8"))
+        except (ValueError, UnicodeDecodeError) as e:
+            self.anota("o-json", "error", self.ruta(f), f"JSON no válido: {e}")
+
+    def comprobar_js(self, f):
+        if f.name.endswith(".min.js"):
+            return  # bibliotecas de terceros minimizadas
+        o = RE_OFUSCADO.search(f.read_text(encoding="utf-8", errors="replace"))
+        if o:
+            self.anota("r-inyeccion", "error", self.ruta(f), f"código ofuscado ({o.group(0)})")
+        for n, l in enumerate(f.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+            if re.search(r"\bconsole\.(log|debug)\s*\(|^\s*debugger\s*;?\s*$", l):
+                self.anota("p-consola", "aviso", self.ruta(f), f"depuración olvidada: {l.strip()[:80]}", n)
+
     def comprobar_hilo(self):
         """El hilo de cada medicina (scripts/hilo.py): que esté en las páginas que lo llevan y al día."""
         try:
@@ -369,7 +509,12 @@ class Comprobador:
                 info[rel] = self.comprobar_html(f)
             elif f.suffix.lower() == ".css":
                 self.comprobar_css(f)
+            elif f.suffix.lower() in (".json", ".webmanifest"):
+                self.comprobar_json(f)
+            elif f.suffix.lower() == ".js":
+                self.comprobar_js(f)
         self.comprobar_sitemap(info)
+        self.comprobar_anclas(info)
         self.comprobar_hilo()
         self.paginas = len(info)
         resto = self.total_bytes - self.wp_bytes

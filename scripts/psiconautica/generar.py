@@ -270,6 +270,43 @@ def sin_restos_wiki(c):
 MUERTES_QUITADAS = [0]
 
 
+# Sitios que sirven lo mismo por HTTPS: sus enlaces http:// del original se publican con https://.
+HTTPS_SEGUROS = {
+    "en.wikipedia.org", "www.bluelight.org", "bluelight.org", "www.legislation.gov.uk", "isomerdesign.com",
+    "www.erowid.org", "erowid.org", "www.maps.org", "maps.org", "www.emcdda.europa.eu", "eur-lex.europa.eu",
+    "ecdc.europa.eu", "www.youtube.com", "psychonautwiki.org", "www.reddit.com", "reddit.com",
+    "www.ncbi.nlm.nih.gov", "dailymed.nlm.nih.gov", "www.niaaa.nih.gov", "pubs.niaaa.nih.gov", "doi.org",
+    "dx.doi.org", "www.who.int", "apps.who.int", "www.fda.gov", "www.accessdata.fda.gov",
+}
+
+
+# Calcos del inglés en la traducción (frases exactas, para no tocar usos correctos como «castigo severo»)
+ESTILO = [
+    ("se asume que", "se supone que"),
+    ("Se asume que", "Se supone que"),
+    ("podría asumir que", "podría suponer que"),
+    ("de forma repentina y severa", "de forma repentina e intensa"),
+    ("demasiado severos", "demasiado intensos"),
+    ("más severos que los de otros", "más intensos que los de otros"),
+    ("lo bastante severa", "lo bastante grave"),
+    ("se atenúa de forma severa", "se atenúa de forma notable"),
+    ("presión arterial severa", "presión arterial muy alta"),
+]
+
+
+def estilo(c):
+    for antes, despues in ESTILO:
+        c = c.replace(antes, despues)
+    return c
+
+
+def a_https(href):
+    m = re.match(r"http://([^/?#]+)", href)
+    if m and m.group(1).lower() in HTTPS_SEGUROS:
+        return "https://" + href[len("http://"):]
+    return href
+
+
 def preparar_cuerpo(c, mapa, slug, tipo="", cuenta=None):
     """Devuelve (cuerpo limpio, [(id, título)] de los h2)."""
     cuenta = cuenta if cuenta is not None else [0]
@@ -278,7 +315,7 @@ def preparar_cuerpo(c, mapa, slug, tipo="", cuenta=None):
     # la nota de dosis puede compartir párrafo con la entrada: se quita solo la nota, nunca más allá de su </em>
     c = re.sub(r"<em>La información de dosis no se traduce(?:(?!</em>).)*</em>\s*", "", c, flags=re.S)
     c = re.sub(r"<p>\s*</p>", "", c)
-    c = re.sub(r'<div class="p-tabla">(.*?)</div>', r"\1", c, flags=re.S)              # se vuelve a poner abajo
+    c = re.sub(r'<div class="p-tabla"[^>]*>(.*?)</div>', r"\1", c, flags=re.S)              # se vuelve a poner abajo
     c = quitar_apartados(c, lambda t: bool((LEGAL.search(t) and not CON_LEGALIDAD) or AP_DOSIS.search(t)))
     if tipo == "sustancia":
         c = quitar_apartados(c, lambda t: bool(AP_ELABORA.search(t)), hijos=False)
@@ -300,6 +337,8 @@ def preparar_cuerpo(c, mapa, slug, tipo="", cuenta=None):
     # enlaces
     def enlace(m):
         attrs, dentro = m.group(1), m.group(2)
+        if not html.unescape(re.sub(r"<[^>]+>", "", dentro)).strip() and "<img" not in dentro:
+            return dentro  # sin texto (en el original era un logo o una plantilla): un enlace vacío no se publica
         h = re.search(r'href="([^"]*)"', attrs)
         href = html.unescape(h.group(1)) if h else ""
         if href.startswith(WIKI):
@@ -309,13 +348,17 @@ def preparar_cuerpo(c, mapa, slug, tipo="", cuenta=None):
             if dest == slug:
                 return dentro
         if href.startswith(("http://", "https://")):
-            return '<a class="ext" href="%s" rel="noopener">%s</a>' % (esc(href), dentro)
+            return '<a class="ext" href="%s" rel="noopener">%s</a>' % (esc(a_https(href)), dentro)
         if re.fullmatch(r"\.\./[a-z0-9-]+/", href):
             if href == "../%s/" % slug:
                 return dentro
             return '<a href="%s">%s</a>' % (href, dentro)
         return m.group(0)
     c = re.sub(r"<a\b([^>]*)>(.*?)</a>", enlace, c, flags=re.S)
+    c = estilo(c)
+    # cursiva mal anidada del original (''[[enlace|''Nombre'']] texto''): <em><a></em>Nombre<em> texto</a></em>
+    # deja el enlace vacío; se reordena como <a><em>Nombre</em> texto</a>
+    c = re.sub(r'<em><a\b([^>]*)>(\s*)</em>((?:(?!</?(?:a|em)\b).)*?)<em>((?:(?!</?(?:a|em)\b).)*?)</a></em>', r'\2<a\1><em>\3</em>\4</a>', c, flags=re.S)
     # anclas e índice
     indice, usados = [], set()
 
@@ -338,7 +381,13 @@ def preparar_cuerpo(c, mapa, slug, tipo="", cuenta=None):
             indice.append((ident, t))
         return '<h%s id="%s">%s</h%s>' % (nivel, ident, dentro, nivel)
     c = CAB.sub(cab, c)
-    c = re.sub(r"(<table\b.*?</table>)", r'<div class="p-tabla">\1</div>', c, flags=re.S)
+    # tabindex y role: las tablas anchas se desplazan de lado y así también se pueden mover con el teclado;
+    # si hay varias, se numeran («Tabla 1», «Tabla 2»…) para que cada región tenga un nombre distinto
+    n_tablas = len(re.findall(r"<table\b", c))
+    num = iter(range(1, n_tablas + 1))
+    c = re.sub(r"(<table\b.*?</table>)",
+               lambda m: '<div class="p-tabla" tabindex="0" role="region" aria-label="Tabla%s">%s</div>'
+               % ((" %d" % next(num)) if n_tablas > 1 else "", m.group(1)), c, flags=re.S)
     c = re.sub(r"\n{2,}", "\n", c).strip()
     return c, indice
 
@@ -837,7 +886,7 @@ def portada_wiki(pags):
         '<ol class="p-res" id="p-res" hidden></ol>',
         '<div id="p-resto">',
         '<nav class="wk-indices" aria-label="Índices"><b>Índices:</b> %s</nav>' % " · ".join('<a href="%s/">%s</a>' % (p["slug"], esc(p["titulo"])) for p in indices) if indices else "",
-        '<div class="wk-pgrid">%s%s</div>' % (caja("Psiconáutica", psi), caja("Onironáutica", oni)),
+        '<h2 class="p-oculto">Prácticas</h2><div class="wk-pgrid">%s%s</div>' % (caja("Psiconáutica", psi), caja("Onironáutica", oni)),
         '<section class="wk-pbloque" aria-labelledby="b-efectos"><h2 id="b-efectos">Efectos subjetivos al azar'
         ' <button type="button" class="wk-otros" id="p-otros" hidden>Otros al azar</button></h2>',
         '<div class="wk-pgrid wk-pgrid-3">%s</div>' % efectos,
