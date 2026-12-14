@@ -31,3 +31,6 @@
   .bq-ej a,.nf-foto .acciones a{min-height:44px}
 }
 @media print{.bq-fondo{display:none}.bq-portada,.guia-cuerpo .nf-foto{background:none;color:#000;padding:0}.guia-cuerpo .bq-portada h1,.guia-cuerpo .nf-foto h1{color:#000}}
+/* Con una búsqueda en la dirección (?q=…), el hueco de los resultados se reserva desde el principio:
+   si no, el pie se ve un instante arriba y salta cuando llegan los resultados (salto de maquetación). */
+.bq-con-busqueda #bq-res{min-height:70vh}
