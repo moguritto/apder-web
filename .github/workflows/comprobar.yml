@@ -4,6 +4,10 @@ on:
   pull_request:
     branches: [main]
 
+# Solo lee el repositorio: el comprobador no escribe nada ni necesita más permisos.
+permissions:
+  contents: read
+
 jobs:
   comprobar:
     runs-on: ubuntu-latest
