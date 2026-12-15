@@ -35,7 +35,7 @@ import hilo  # noqa: E402  (scripts/hilo.py: el hilo de cada medicina)
 
 RAIZ = Path(__file__).resolve().parent.parent
 DOCS = RAIZ / "docs"
-VERSION_CSS = "20261130b"   # se cambia cuando cambia tierra.css, para que el navegador no use la copia vieja
+VERSION_CSS = "20261215a"   # se cambia cuando cambia tierra.css, para que el navegador no use la copia vieja
 
 FLECHA = ('<svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4.2 6 8l4-3.8" fill="none" '
           'stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>')

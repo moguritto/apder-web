@@ -50,25 +50,28 @@ Decisión de la dirección (21-11-2026): el nombre completo va **siempre en ingl
 - Qué sección se marca: `seccion()` en el guion (Enciclopedia y Microdosis → Medicinas; `/experiencia/` y Psiconáutica → La experiencia; Formaciones e Investigación → Terapia; Quién es quién → Biblioteca).
 - El logo lleva las letras originales (`docs/img/apder-letras.webp`), no texto. El lema en inglés ya no va bajo el logo: sigue en el pie, en la portada y en el aviso legal.
 - Pie: marca, texto y contacto una sola vez, y cinco columnas de navegación (`PIE_COLUMNAS`). Conserva el ancla `#contact`.
-- Estilos: bloque «Menú por intención y pie con navegación», al final de `docs/tierra.css`. El desplegable nunca es más alto que la pantalla. Desde el 30-11-2026, lo que va dentro de los desplegables está en el bloque «Menú con la seña de cada puerta» (ver el apartado siguiente).
+- Estilos: bloque «Menú por intención y pie con navegación», al final de `docs/tierra.css`. El desplegable nunca es más alto que la pantalla. Desde el 15-12-2026, lo que va dentro de los desplegables está en el bloque «Menú a todo el ancho» (ver ese apartado).
 - **Desde el 28-11-2026, sin «Escríbenos» ni WhatsApp en la cabecera ni en el menú.** El contacto (WhatsApp, correo y teléfono) queda en el pie. En móvil y tableta (hasta 1000 px), «Buscar» y el selector de idioma van dentro del menú, en una fila al final (`.menu-pie`, con `.menu-buscar`); en la barra quedan solo el logo y «Menú». El selector de idioma está dos veces en el HTML (barra y menú, `IDIOMA` en el guion) y solo se ve uno a la vez. Sin el botón «Escríbenos», «Quiénes somos» cabe también entre 1001 y 1079 px.
 - Los generadores de la Enciclopedia y de Quién es quién copian la cabecera de una página publicada y marcan su sección; después de lanzarlos conviene lanzar `scripts/cabecera.py`.
 - Los párrafos más antiguos de este archivo que hablan del menú de cinco entradas con «Aprender» quedan como historia.
 
-## Menú con la seña de cada puerta (30-11-2026)
+## Menú a todo el ancho (15-12-2026)
 
-La dirección pidió un menú más visual y bonito. La primera versión (láminas ilustradas, casillas con letras en lugar de moléculas y emblemas en la barra) se pasaba de visual y parecía menos profesional; el mismo día se rehízo en **versión sobria**: equilibrio entre visual, funcional y serio (referencias de la dirección: ICEERS y MAPS). Lo que sigue describe la versión que queda.
+La dirección no quedó convencida del menú del 30-11-2026 («con la seña de cada puerta»: hoja flotante con caja, botones y círculos con icono) y pidió volver al de antes, mejorado. Desde el 15-12-2026 los desplegables vuelven a ser el del 25-11: **a todo el ancho, pegados a la barra, limpios y tipográficos**. Referencias de tono: ICEERS y MAPS (fácil y profesional).
 
-- **Desplegables:** hoja flotante con dos partes: a la izquierda, la entradilla (`.panel-intro`: título, texto y, en Medicinas, los atajos y la ficha de la Enciclopedia); a la derecha, los enlaces (`.panel-grupos`).
-  - **Medicinas:** cada guía con el **dibujo de su molécula** (la dirección las prefiere a las letras); los atajos (Todas las guías, Medicinas por familias, Microdosis) van como botones bien a la vista; la Enciclopedia, en verde pino con tres fotos (`.pd-fotos`).
-  - **La experiencia:** solo dos enlaces grandes (la página y Psiconáutica). Sin desglose por apartados: es una sola página.
-  - **Terapia y Biblioteca:** tres columnas, cada una con su icono (`pg-<seña>`).
-- **«Quiénes somos» ya no está en el menú** (decisión de la dirección): sigue en el pie y en la portada (`#about`), donde el apartado se amplió (ver «Portada»).
-- **Barra:** texto y flecha, sin emblemas. **Móvil y tableta:** la lista de siempre; el panel abierto va en una ficha clara. Con la página bajada, las entradas ya no salen apretadas.
-- **Dónde se toca:** marcado en `scripts/cabecera.py` (la seña de cada grupo es el segundo dato de cada grupo en `TERAPIA` y `BIBLIOTECA`; `FOTOS_ENCICLOPEDIA`; `SIMBOLOS` vive ahí pero el menú no lo usa: lo leen `scripts/guias/generar.py` y `plantilla.py`). Estilos: bloque «Menú con la seña de cada puerta», al final de `docs/tierra.css`. La mecánica sigue en el bloque «Cabecera y menú» y en `docs/menu.js`, que no cambia. Fotos: `docs/img/inicio/menu-*.webp` (`scripts/fotos_portada.py`, con su fila en `CREDITOS.md`).
-- **Regla para no romper la versión inglesa: el menú no gana texto.** `scripts/ingles.py` traduce el menú por tramos (cada enlace, con sus etiquetas dentro) y los busca en `traduccion/memoria.json`; si a un tramo se le añade o se le quita una etiqueta, deja de encontrarse y sale en español. Lo que es solo adorno va por CSS o en un elemento con `translate="no"`. Tras tocar el menú: `python3 scripts/ingles.py estado` no debe sacar la línea «Menú, pie e hilos: … segmentos».
-- **Recuento de libros:** la entradilla de Biblioteca dice «Más de 1.300 libros» (decía 800).
-- **Versión inglesa:** en `docs/en/` solo se cambia la cabecera de cada página (un `montar` completo traería texto de otras secciones a medio traducir). El texto nuevo de «Quiénes somos» de la portada queda pendiente de traducir; la portada inglesa sigue con el anterior.
+- **Solo cambia la hoja de estilos.** El marcado de `scripts/cabecera.py` es el mismo del 30-11 (así la versión inglesa reutiliza sus traducciones): bloque «Menú a todo el ancho», al final de `docs/tierra.css`, que sustituye entero al bloque «Menú con la seña de cada puerta».
+- **Desplegables:** a la izquierda, la entradilla (`.panel-intro`: título, texto y los atajos); a la derecha, tras una línea fina, los enlaces (`.panel-grupos`) en tres columnas con rótulo pequeño en versalitas.
+  - **Atajos** (`.panel-atajos`): entradas en serif con una flecha fina del color de la puerta, separadas por líneas. Es la manera de que destaquen sin volverse botones.
+  - **Medicinas:** cada guía con el **dibujo de su molécula** (la dirección las prefiere a las letras) y un punto del color de la familia en el rótulo; la Enciclopedia, en una tarjeta clara con tres fotos (`.pd-fotos`).
+  - **La experiencia:** dos entradas grandes, una junto a otra (la página y Psiconáutica). Sin desglose por apartados: es una sola página.
+  - **Terapia y Biblioteca:** tres columnas sin iconos.
+- Mientras hay un desplegable abierto, la página queda bajo un velo suave (`.cabecera::after`).
+- **Se conservan las decisiones de contenido del 30-11:** «Quiénes somos» sigue fuera del menú (está en el pie y en la portada, `#about`); «La experiencia», sin desglose; recuento «Más de 1.300 libros». Volver a poner «Quiénes somos» en la barra es una línea en `scripts/cabecera.py`.
+- **Móvil y tableta:** la lista de siempre, sin caja: atajos con flecha, la tarjeta de la Enciclopedia y los grupos con su rótulo.
+- **Dónde se toca:** marcado en `scripts/cabecera.py` (`FOTOS_ENCICLOPEDIA`; `SIMBOLOS` vive ahí pero el menú no lo usa: lo leen `scripts/guias/generar.py` y `plantilla.py`; la seña `pg-…` de cada grupo sigue en el marcado, sin estilo). La mecánica (abrir, cerrar, menú del móvil) sigue en el bloque «Cabecera y menú» y en `docs/menu.js`, que no cambia. Al tocar `tierra.css`, subir `VERSION_CSS` y lanzar `python3 scripts/cabecera.py` y `python3 scripts/ingles.py montar`.
+- **Regla para no romper la versión inglesa: el menú no gana texto.** `scripts/ingles.py` traduce el menú por tramos (cada enlace, con sus etiquetas dentro) y los busca en `traduccion/memoria.json`; si a un tramo se le añade o se le quita una etiqueta, deja de encontrarse y sale en español. Lo que sea adorno va por CSS o con `translate="no"`.
+- Comprobado: los cuatro desplegables en tres páginas (portada, una guía y la portada inglesa) a 320, 390, 768, 1000, 1001, 1100, 1180, 1280, 1440 y 1920 px, sin desbordes ni errores.
+- Historia: el menú «con la seña de cada puerta» del 30-11-2026 (primero con láminas ilustradas, casillas de letras y emblemas en la barra; el mismo día, en versión sobria) está en el historial: commits `0a4dd2f1` y `645ea072`.
 
 ## Hilo de cada medicina (28-11-2026)
 
