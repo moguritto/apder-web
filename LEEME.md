@@ -50,25 +50,28 @@ Decisión de la dirección (21-11-2026): el nombre completo va **siempre en ingl
 - Qué sección se marca: `seccion()` en el guion (Enciclopedia y Microdosis → Medicinas; `/experiencia/` y Psiconáutica → La experiencia; Formaciones e Investigación → Terapia; Quién es quién → Biblioteca).
 - El logo lleva las letras originales (`docs/img/apder-letras.webp`), no texto. El lema en inglés ya no va bajo el logo: sigue en el pie, en la portada y en el aviso legal.
 - Pie: marca, texto y contacto una sola vez, y cinco columnas de navegación (`PIE_COLUMNAS`). Conserva el ancla `#contact`.
-- Estilos: bloque «Menú por intención y pie con navegación», al final de `docs/tierra.css`. El desplegable nunca es más alto que la pantalla. Desde el 30-11-2026, lo que va dentro de los desplegables está en el bloque «Menú con la seña de cada puerta» (ver el apartado siguiente).
+- Estilos: bloque «Menú por intención y pie con navegación», al final de `docs/tierra.css`. El desplegable nunca es más alto que la pantalla. Desde el 15-12-2026, lo que va dentro de los desplegables está en el bloque «Menú a todo el ancho» (ver ese apartado).
 - **Desde el 28-11-2026, sin «Escríbenos» ni WhatsApp en la cabecera ni en el menú.** El contacto (WhatsApp, correo y teléfono) queda en el pie. En móvil y tableta (hasta 1000 px), «Buscar» y el selector de idioma van dentro del menú, en una fila al final (`.menu-pie`, con `.menu-buscar`); en la barra quedan solo el logo y «Menú». El selector de idioma está dos veces en el HTML (barra y menú, `IDIOMA` en el guion) y solo se ve uno a la vez. Sin el botón «Escríbenos», «Quiénes somos» cabe también entre 1001 y 1079 px.
 - Los generadores de la Enciclopedia y de Quién es quién copian la cabecera de una página publicada y marcan su sección; después de lanzarlos conviene lanzar `scripts/cabecera.py`.
 - Los párrafos más antiguos de este archivo que hablan del menú de cinco entradas con «Aprender» quedan como historia.
 
-## Menú con la seña de cada puerta (30-11-2026)
+## Menú a todo el ancho (15-12-2026)
 
-La dirección pidió un menú más visual y bonito. La primera versión (láminas ilustradas, casillas con letras en lugar de moléculas y emblemas en la barra) se pasaba de visual y parecía menos profesional; el mismo día se rehízo en **versión sobria**: equilibrio entre visual, funcional y serio (referencias de la dirección: ICEERS y MAPS). Lo que sigue describe la versión que queda.
+La dirección no quedó convencida del menú del 30-11-2026 («con la seña de cada puerta»: hoja flotante con caja, botones y círculos con icono) y pidió volver al de antes, mejorado. Desde el 15-12-2026 los desplegables vuelven a ser el del 25-11: **a todo el ancho, pegados a la barra, limpios y tipográficos**. Referencias de tono: ICEERS y MAPS (fácil y profesional).
 
-- **Desplegables:** hoja flotante con dos partes: a la izquierda, la entradilla (`.panel-intro`: título, texto y, en Medicinas, los atajos y la ficha de la Enciclopedia); a la derecha, los enlaces (`.panel-grupos`).
-  - **Medicinas:** cada guía con el **dibujo de su molécula** (la dirección las prefiere a las letras); los atajos (Todas las guías, Medicinas por familias, Microdosis) van como botones bien a la vista; la Enciclopedia, en verde pino con tres fotos (`.pd-fotos`).
-  - **La experiencia:** solo dos enlaces grandes (la página y Psiconáutica). Sin desglose por apartados: es una sola página.
-  - **Terapia y Biblioteca:** tres columnas, cada una con su icono (`pg-<seña>`).
-- **«Quiénes somos» ya no está en el menú** (decisión de la dirección): sigue en el pie y en la portada (`#about`), donde el apartado se amplió (ver «Portada»).
-- **Barra:** texto y flecha, sin emblemas. **Móvil y tableta:** la lista de siempre; el panel abierto va en una ficha clara. Con la página bajada, las entradas ya no salen apretadas.
-- **Dónde se toca:** marcado en `scripts/cabecera.py` (la seña de cada grupo es el segundo dato de cada grupo en `TERAPIA` y `BIBLIOTECA`; `FOTOS_ENCICLOPEDIA`; `SIMBOLOS` vive ahí pero el menú no lo usa: lo leen `scripts/guias/generar.py` y `plantilla.py`). Estilos: bloque «Menú con la seña de cada puerta», al final de `docs/tierra.css`. La mecánica sigue en el bloque «Cabecera y menú» y en `docs/menu.js`, que no cambia. Fotos: `docs/img/inicio/menu-*.webp` (`scripts/fotos_portada.py`, con su fila en `CREDITOS.md`).
-- **Regla para no romper la versión inglesa: el menú no gana texto.** `scripts/ingles.py` traduce el menú por tramos (cada enlace, con sus etiquetas dentro) y los busca en `traduccion/memoria.json`; si a un tramo se le añade o se le quita una etiqueta, deja de encontrarse y sale en español. Lo que es solo adorno va por CSS o en un elemento con `translate="no"`. Tras tocar el menú: `python3 scripts/ingles.py estado` no debe sacar la línea «Menú, pie e hilos: … segmentos».
-- **Recuento de libros:** la entradilla de Biblioteca dice «Más de 1.300 libros» (decía 800).
-- **Versión inglesa:** en `docs/en/` solo se cambia la cabecera de cada página (un `montar` completo traería texto de otras secciones a medio traducir). El texto nuevo de «Quiénes somos» de la portada queda pendiente de traducir; la portada inglesa sigue con el anterior.
+- **Solo cambia la hoja de estilos.** El marcado de `scripts/cabecera.py` es el mismo del 30-11 (así la versión inglesa reutiliza sus traducciones): bloque «Menú a todo el ancho», al final de `docs/tierra.css`, que sustituye entero al bloque «Menú con la seña de cada puerta».
+- **Desplegables:** a la izquierda, la entradilla (`.panel-intro`: título, texto y los atajos); a la derecha, tras una línea fina, los enlaces (`.panel-grupos`) en tres columnas con rótulo pequeño en versalitas.
+  - **Atajos** (`.panel-atajos`): entradas en serif con una flecha fina del color de la puerta, separadas por líneas. Es la manera de que destaquen sin volverse botones.
+  - **Medicinas:** cada guía con el **dibujo de su molécula** (la dirección las prefiere a las letras) y un punto del color de la familia en el rótulo; la Enciclopedia, en una tarjeta clara con tres fotos (`.pd-fotos`).
+  - **La experiencia:** dos entradas grandes, una junto a otra (la página y Psiconáutica). Sin desglose por apartados: es una sola página.
+  - **Terapia y Biblioteca:** tres columnas sin iconos.
+- Mientras hay un desplegable abierto, la página queda bajo un velo suave (`.cabecera::after`).
+- **Se conservan las decisiones de contenido del 30-11:** «Quiénes somos» sigue fuera del menú (está en el pie y en la portada, `#about`); «La experiencia», sin desglose; recuento «Más de 1.300 libros». Volver a poner «Quiénes somos» en la barra es una línea en `scripts/cabecera.py`.
+- **Móvil y tableta:** la lista de siempre, sin caja: atajos con flecha, la tarjeta de la Enciclopedia y los grupos con su rótulo.
+- **Dónde se toca:** marcado en `scripts/cabecera.py` (`FOTOS_ENCICLOPEDIA`; `SIMBOLOS` vive ahí pero el menú no lo usa: lo leen `scripts/guias/generar.py` y `plantilla.py`; la seña `pg-…` de cada grupo sigue en el marcado, sin estilo). La mecánica (abrir, cerrar, menú del móvil) sigue en el bloque «Cabecera y menú» y en `docs/menu.js`, que no cambia. Al tocar `tierra.css`, subir `VERSION_CSS` y lanzar `python3 scripts/cabecera.py` y `python3 scripts/ingles.py montar`.
+- **Regla para no romper la versión inglesa: el menú no gana texto.** `scripts/ingles.py` traduce el menú por tramos (cada enlace, con sus etiquetas dentro) y los busca en `traduccion/memoria.json`; si a un tramo se le añade o se le quita una etiqueta, deja de encontrarse y sale en español. Lo que sea adorno va por CSS o con `translate="no"`.
+- Comprobado: los cuatro desplegables en tres páginas (portada, una guía y la portada inglesa) a 320, 390, 768, 1000, 1001, 1100, 1180, 1280, 1440 y 1920 px, sin desbordes ni errores.
+- Historia: el menú «con la seña de cada puerta» del 30-11-2026 (primero con láminas ilustradas, casillas de letras y emblemas en la barra; el mismo día, en versión sobria) está en el historial: commits `0a4dd2f1` y `645ea072`.
 
 ## Hilo de cada medicina (28-11-2026)
 
@@ -222,11 +225,11 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 ## Guías de terapia (24-11-2026)
 
 - `docs/terapia/index.html`: portada de la puerta Terapia, rehecha a mano el 26-11-2026 (ver «Portada de Guías de terapia» más abajo).
-- `docs/terapia/<slug>/index.html`: siete guías rehechas con la plantilla y los componentes `art-*` de `/terapia-asistida-mdma/` (portada con dibujo y dos chips, «En pocas palabras», «Lo que da seguridad», menú en cuatro partes: Conocer, El proceso, Lo que se sabe y Si te interesa): `psilocibina`, `lsd`, `ketamina`, `ayahuasca`, `ibogaina`, `mescalina` y `5-meo-dmt`. Cada una con referencias numeradas, medios y libros de la Biblioteca enlazados a su ficha.
+- `docs/terapia/<slug>/index.html`: las siete guías (`psilocibina`, `lsd`, `ketamina`, `ayahuasca`, `ibogaina`, `mescalina` y `5-meo-dmt`) tienen ya el diseño editorial de la guía de MDMA (clases `tg-`): ver «Terapia con psilocibina» y «Las otras seis guías de terapia» más abajo. Cada una con referencias numeradas, medios y libros de la Biblioteca enlazados a su ficha.
 - La guía de MDMA es `/terapia-asistida-mdma/` (no se toca desde aquí). `/terapia/mdma/` redirige a ella y `/terapia/marco-comun/` redirige a la portada (el marco común está ahora en la portada).
 - Cada guía de medicina (`/sustancias/<slug>/`) enlaza a su guía de terapia (tarjeta en «guías relacionadas» y una frase antes de «Integración»).
-- Estilos: las siete guías usan los componentes `art-*` de `docs/tierra.css`. `.tg-cards` y `.tg-tabla` (al final de `tierra.css`) eran de la portada antigua y ya no los usa ninguna página: se pueden borrar la próxima vez que se cambie la versión de `tierra.css`. Tarjetas para compartir: `terapia-guias` y `terapia-<slug>` en `scripts/tarjetas_og.py`.
-- Reglas: sin cifras de dosis; sin legalidad («dónde se ofrece» solo en lenguaje clínico); sin tono alarmista; APDER no ofrece terapias (lo dicen el aviso y el descargo). Pendiente de revisión experta.
+- Estilos: las ocho guías de terapia usan `docs/terapia/guia.css` y `docs/terapia/guia.js`; de la plantilla anterior solo conservan la clase `art-pagina` del `<body>`. `.tg-cards` y `.tg-tabla` (al final de `tierra.css`) eran de la portada antigua y ya no los usa ninguna página: se pueden borrar la próxima vez que se cambie la versión de `tierra.css`. Tarjetas para compartir: `terapia-guias` y `terapia-<slug>` en `scripts/tarjetas_og.py`.
+- Reglas: sin dosis, horas ni número de sesiones; sin legalidad, requisitos ni costes; sin tono alarmista; APDER no ofrece terapias (lo dicen la portada de cada guía y la última pregunta). Pendiente de revisión experta.
 - Se generaron con un guion que vive fuera del repo: los cambios futuros se hacen sobre el HTML publicado. Las cifras de ensayos recientes (psilocibina, LSD, 5-MeO-DMT) vienen de notas de las empresas y de prensa médica especializada; hay que revisarlas cuando se publiquen los artículos.
 - Excepciones del comprobador (`revision/excepciones-comprobador.txt`): `h-wp` en ayahuasca e ibogaína, por dos PDF de ICEERS alojados en `wp-content`.
 - Desde el 30-11-2026 la de psilocibina ya no usa esta plantilla: tiene el diseño editorial de la guía de MDMA (ver «Terapia asistida con psilocibina: diseño editorial»). Las otras seis siguen como se describe aquí.
@@ -240,7 +243,7 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 - Fotos: cuatro recortes en `docs/terapia/img/portada-*.webp` (hongos, peyote, liana de ayahuasca e iboga), de fotos con licencia de la Enciclopedia, con su fila en `CREDITOS.md`.
 - Enfoque del texto (decisiones de la dirección del 25 y 26-11-2026): desde la experiencia y las raíces; la ciencia es una voz más, en pequeño, y el detalle está en Investigación terapéutica. Fuera lo que había de requisitos y de marco médico-legal: «Lo que da seguridad» (evaluación médica, profesionales, calidad farmacéutica), «Antes de dar el paso», las fases de investigación en tarjetas y tabla, la pregunta sobre España y «dónde se ofrece». La duración va en palabras, sin horas ni número de sesiones. Se mantiene, con calma, lo que protege: «Lo que cuida un buen acompañamiento» y la pregunta «¿Son para todo el mundo?».
 - Datos estructurados: `CollectionPage` con la lista de las ocho guías, migas y `FAQPage` con las siete preguntas (el mismo texto que se ve).
-- De las siete guías de `docs/terapia/<slug>/`, la de psilocibina ya está pasada al diseño editorial (30-11-2026). Las otras seis siguen con la plantilla `art-*` y el enfoque anterior: están pendientes.
+- Las siete guías de `docs/terapia/<slug>/` están ya en el diseño editorial: psilocibina (30-11-2026), LSD y ketamina (14-12-2026) y ayahuasca, ibogaína, mescalina y 5-MeO-DMT (15-12-2026).
 
 ## Terapia asistida con MDMA: diseño editorial (26-11-2026)
 
@@ -283,6 +286,22 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 - La cabecera, el hilo y el pie no se tocaron (siguen saliendo de `scripts/cabecera.py` y `scripts/hilo.py`).
 - Versión inglesa: `docs/en/terapia/psilocibina/` se volvió a montar; el texto nuevo sale en español hasta que se traduzca (regla de las 24 horas).
 - La selección de medios, voces y vídeos se revisa con la página, cada tres meses.
+
+## Las otras seis guías de terapia: diseño editorial (14-12-2026)
+
+- Desde el 14-12-2026 pasan al diseño y al enfoque de las guías de MDMA y de psilocibina: todo el cuerpo en un `<main class="tg">`, con `docs/terapia/guia.css` y `docs/terapia/guia.js` (los mismos archivos, sin cambios; se piden como `../guia.css` y `../guia.js`). Ya no usan las clases `art-*` (solo queda `art-pagina` en el `<body>`, como en las otras dos). Hechas las seis: LSD y ketamina el 14-12-2026; ayahuasca, ibogaína, mescalina y 5-MeO-DMT el 15-12-2026.
+- Mismo orden y mismas anclas que las otras dos: portada con una escena dibujada, franja de cuatro datos, tira «Lo han contado», barra de capítulos y cinco capítulos (Conocer, Vivirlo, Con cuidado, Comprender y Seguir).
+- Se montaron con un guion de la sesión (fuera del repositorio) que conserva la cabecera, el hilo y el pie de la página publicada y reutiliza las referencias, los medios y los libros que ya estaban contrastados. Desde ahora se corrigen sobre el HTML publicado, como las de MDMA y psilocibina.
+- Lo que se quitó de la versión anterior: «En pocas palabras» con «Dónde», «Lo que da seguridad», las fases y el estado regulatorio, los registros de ensayos, «háblalo con tu médico» como requisito y las cifras de notas de empresa. Reglas del texto, las de siempre: sin dosis, horas ni número de sesiones; sin legalidad, requisitos ni costes; sin tono alarmista; la ciencia es «una voz más»; APDER no ofrece terapias ni sesiones.
+- «Voces»: citas literales de menos de quince palabras, una por fuente, con su enlace; las de otros idiomas son traducción de APDER. Antes de añadir una voz hay que abrir la fuente y comprobar la cita.
+- Fuentes que se abrieron y comprobaron al escribirlas (diciembre de 2026). LSD: el estudio de Gasser, Kirchner y Passie de 2015 (PDF alojado por MAPS), The Guardian de 2017 por su copia en inkl (theguardian.com no deja leerse desde aquí; la tarjeta enlaza a inkl), Inverse y, solo por el resumen del buscador, Swissinfo de 2007 y VICE. Ketamina: Mollaahmetoglu y otros, 2021 (PMC8415567). Ayahuasca: nota de prensa de ICEERS y El Salto de 2019. Ibogaína: Brown, Noller y Denenberg, 2019 (PDF alojado por MAPS), nota de ICEERS de 2025 y PsyPost de 2024. 5-MeO-DMT: Ragnhildstveit y otros, 2023 (PMC10710141), nota de Johns Hopkins Medicine de 2019, Uthaug y otros, 2019 (PMC6695371) y Barsuglia y otros, 2018 (Frontiers in Psychology).
+- Sin cotejar con el original (pendiente): la cita de Aldous Huxley de la guía de mescalina, que es de *Las puertas de la percepción* y se puso de memoria, y las tarjetas sin cita literal que enlazan a una ficha de la Biblioteca (Claudio Naranjo, Rachel Harris, Howard Lotsof, la Iglesia Nativa Americana, el pueblo wixárika y Ralph Metzner), que resumen el libro de memoria. Si se revisan con el libro delante, se corrigen sobre el HTML.
+- En la guía de 5-MeO-DMT no entran, a propósito, las noticias cuyo titular habla de fases de ensayos (Psychiatric Times y STAT, que estaban en la versión anterior) ni el libro *The Toad of Dawn*, por las denuncias públicas contra su autor; sigue teniendo su ficha en la Biblioteca.
+- Fotos: se reutilizan las que ya estaban en el repositorio con su crédito (`portada-liana`, `mdma-rio`, `portada-iboga`, `portada-peyote`, `mdma-peregrinacion` y `medicinas/img/sapo.webp`). La única nueva es `docs/terapia/img/lsd-cornezuelo.webp`, recorte de la foto de la ficha del cornezuelo, con su fila en `CREDITOS.md` y el crédito en el pie.
+- Dibujos: SVG escritos dentro de cada página. La portadilla del capítulo 1 lleva el emblema de esa medicina de la portada de Guías de terapia; las otras cuatro son las de la guía de psilocibina.
+- Datos estructurados en el `<head>`: artículo, migas y preguntas frecuentes (el mismo texto que se ve). Si cambian las preguntas, hay que rehacer ese bloque.
+- Versión inglesa: cada página se volvió a montar; el texto nuevo sale en español hasta que se traduzca (regla de las 24 horas).
+- La selección de medios y voces se revisa con la página, cada tres meses.
 
 ## La experiencia (página propia, 27-11-2026)
 
