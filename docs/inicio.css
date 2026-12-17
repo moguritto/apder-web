@@ -172,7 +172,7 @@
 
 /* ---------- 6. Terapia e investigación: fondo claro, una mancha y tres caminos ---------- */
 .ini .i-terapia{position:relative;isolation:isolate}
-.ini .i-terapia::before{content:"";position:absolute;z-index:-1;right:-70px;top:calc(var(--aire) - 34px);width:500px;height:340px;border-radius:58% 42% 47% 53%/45% 55% 45% 55%;background:rgba(125,154,122,.17);pointer-events:none}
+.ini .i-terapia::before{content:"";position:absolute;z-index:-1;right:-70px;top:calc(var(--aire) - 34px);width:500px;height:316px;border-radius:58% 42% 47% 53%/45% 55% 45% 55%;background:rgba(125,154,122,.17);pointer-events:none}
 .ini .i-terapia-cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:24px 64px;align-items:center}
 .ini .i-terapia-cab p{margin-top:18px;max-width:31em;font-size:1.06rem;line-height:1.6;color:var(--suave)}
 .ini .i-terapia-cab img{width:100%;height:auto}
@@ -295,7 +295,7 @@
   .ini .i-ideas{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 34px;margin-top:56px}
   .ini .i-lema{grid-template-columns:minmax(0,1fr);margin-top:56px}
   .ini .i-terapia-cab{grid-template-columns:minmax(0,1fr) minmax(0,250px);gap:24px 36px}
-  .ini .i-terapia::before{right:-90px;width:400px;height:290px}
+  .ini .i-terapia::before{right:-90px;width:380px;height:246px}
   .ini .i-vias a{grid-template-columns:minmax(0,1fr) 40px;gap:8px 24px}
   .ini .i-vias b{grid-column:1}
   .ini .i-vias span{grid-column:1}
