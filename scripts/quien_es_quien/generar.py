@@ -262,13 +262,13 @@ def portada():
         if not ps:
             continue
         tarjetas = "\n".join(
-            f'<li><a href="{p["slug"]}/"><strong>{p["nombre"]}</strong>{vida(p)}<span>{p["tarjeta"]}</span></a></li>' for p in ps)
+            f'<li><a href="{p["slug"]}/"><strong>{p["nombre"]}</strong> {vida(p)} <span>{p["tarjeta"]}</span></a></li>'.replace("  ", " ") for p in ps)
         grupos.append(f'<section class="q-seccion {CLASE_TIPO[tipo]}" id="{ANCLA_TIPO[tipo]}"><h2 class="q-grupo">{tipo}</h2>\n'
                       f'<ul class="q-tarjetas">\n{tarjetas}\n</ul></section>')
     # rol de la apertura: todas las personas, por año de nacimiento (antes del 17-12-2026 era un muro de iniciales,
     # con varias repetidas: AH, RS, RD). El año solo sale si hay fecha publicada.
     orden = sorted(PERSONAS, key=lambda q: q["anio"])
-    rol = "".join(f'<li><a href="{p["slug"]}/"><span class="q-anio">{nacio(p)}</span>{html.escape(p["nombre"])}</a></li>' for p in orden)
+    rol = "".join(f'<li><a href="{p["slug"]}/"><span class="q-anio">{nacio(p)}</span> {html.escape(p["nombre"])}</a></li>' for p in orden)
     filas = (len(orden) + 1) // 2
     leyenda = "".join(f'<a class="{CLASE_TIPO[t]}" href="#{ANCLA_TIPO[t]}">{t} <small>{sum(1 for q in PERSONAS if q["tipo"] == t)}</small></a>'
                       for t in ORDEN_TIPOS)
