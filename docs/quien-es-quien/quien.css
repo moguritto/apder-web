@@ -12,7 +12,7 @@
 .guia-cuerpo .q-cab h1{font-size:clamp(2.8rem,6vw,5.2rem);line-height:.98;letter-spacing:-.015em;margin:.22em 0 .2em;color:#fdf4e4;text-wrap:balance}
 .q-cab h1 em{color:var(--oro-claro)}
 .q-cab .s-alias{font-style:italic;font-size:1.4rem;line-height:1.3;color:var(--oro-claro);margin:0 0 1.2em;max-width:26em}
-.q-cab .s-nota{max-width:560px;margin:0;padding:14px 18px;border-left:3px solid var(--oro);border-radius:0 14px 14px 0;background:rgba(255,255,255,.08);color:#f1e0cf;font-size:.98rem;line-height:1.55;box-shadow:none}
+.q-cab .s-nota{max-width:560px;margin:0;padding:14px 18px;border:1px solid rgba(255,255,255,.2);border-radius:14px;background:rgba(255,255,255,.08);color:#f1e0cf;font-size:.98rem;line-height:1.55;box-shadow:none}
 
 /* ficha de la persona: monograma, grupo y datos en líneas */
 .q-cab .s-ficha-mol.q-ficha{padding:26px 26px 14px;border-radius:26px;background:#fffdf7;color:var(--texto);text-align:left;box-shadow:0 30px 60px -30px rgba(0,0,0,.65)}

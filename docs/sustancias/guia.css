@@ -13,7 +13,14 @@
 .guia-cuerpo .s-cab-guia h1{font-size:clamp(3rem,6.6vw,5.6rem);line-height:.98;letter-spacing:-.015em;margin:.22em 0 .2em;text-wrap:balance}
 .s-cab-guia .s-alias{font-style:italic;font-size:1.5rem;line-height:1.3;color:var(--f);margin:0 0 1.3em;max-width:26em}
 .s-cab-guia .s-alias em{font-style:normal}
-.s-cab-guia .s-nota{max-width:560px;margin:0;padding:14px 18px;border-left:3px solid var(--f);border-radius:0 14px 14px 0;background:#fff;color:var(--texto);font-size:.98rem;line-height:1.55;box-shadow:0 2px 14px rgba(60,40,20,.05)}
+.s-cab-guia .s-nota{max-width:560px;margin:0;padding:14px 18px;border:1px solid color-mix(in srgb,var(--f) 26%,transparent);border-radius:14px;background:#fff;color:var(--texto);font-size:.98rem;line-height:1.55;box-shadow:0 2px 14px rgba(60,40,20,.05)}
+/* ficha editorial bajo la nota: cuánto se tarda en leer, cuándo se revisó, qué falta por revisar y las fuentes (17-12-2026) */
+.s-editorial{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;max-width:560px;margin:22px 0 0;border-bottom:1px solid var(--linea)}
+.s-editorial div{padding:10px 0 11px;border-top:1px solid var(--linea)}
+.s-editorial dt{font-size:.84rem;line-height:1.3;color:var(--suave)}
+.s-editorial dd{margin:2px 0 0;font-size:.97rem;font-weight:700;line-height:1.35;color:var(--texto)}
+.s-editorial a{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--f) 50%,transparent);text-decoration-thickness:1px;text-underline-offset:4px}
+.s-editorial a:hover{color:var(--f)}
 
 /* ficha: símbolo, molécula, fórmula y datos en líneas */
 .s-cab-guia .s-ficha-mol{position:relative;padding:26px 26px 14px;border-radius:26px;background:#fff;color:var(--texto);text-align:left;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--f) 30%,transparent),0 24px 44px -30px rgba(60,40,20,.55)}

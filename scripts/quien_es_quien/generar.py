@@ -48,7 +48,7 @@ def monograma(iniciales, nombre):
             f'font-size="{92 if len(iniciales) == 1 else 68}" fill="#9c4a26">{iniciales}</text></svg>')
 
 
-VERSION_CSS = "20261217a"   # estilos en docs/quien-es-quien/quien.css (seña: lacre; la portada es un rol de nombres)
+VERSION_CSS = "20261217b"   # estilos en docs/quien-es-quien/quien.css (seña: lacre; la portada es un rol de nombres)
 CLASE_TIPO = {"Ciencia": "t1", "Psicología y terapia": "t2", "Pensamiento y espiritualidad": "t3", "Saber tradicional": "t4"}
 ANCLA_TIPO = {"Ciencia": "ciencia", "Psicología y terapia": "terapia", "Pensamiento y espiritualidad": "pensamiento", "Saber tradicional": "tradicion"}
 

@@ -197,6 +197,27 @@ Si se rehace una página, que siga la seña de su puerta y no la de la vecina.
 - `docs/biblioteca/`: 1359 libros con buscador y filtros (807 hasta el 28-11-2026: 14 duplicados quitados y 566 fichas nuevas del barrido del 27-11-2026, con los datos de la edición tomados de la base de Alejandría); ver «Biblioteca (rehecha el 25-11-2026)».
 - `AUDITORIA.md`: fallos encontrados, propuestas y cómo evitar problemas de derechos de autor.
 
+## Revisión de diseño del 17-12-2026: que la web no parezca hecha por una máquina
+
+Se hizo a partir de una revisión externa de la web y con las guías de oficio del skill de diseño Impeccable (su lanzador no arrancó en la sesión; se aplicaron a mano y se comprobó con capturas a 1440, 768 y 390 px).
+
+- **Portada** simplificada: ver «Portada».
+- **Quién es quién**: rol de nombres en lugar del muro de iniciales: ver su apartado.
+- **Guías de medicinas** (`docs/sustancias/<guía>/`): bajo la nota de la apertura va una **ficha editorial** (`.s-editorial`, en `docs/sustancias/guia.css`) con el tiempo de lectura, la fecha de la última revisión, lo que falta de revisión experta y el número de referencias. Sale del propio texto de cada página: palabras del artículo a 200 por minuto, la línea `.s-revisado` del final y las entradas de «Referencias». Si una guía cambia mucho, hay que rehacer esos cuatro datos a mano. La línea `.s-revisado` del final se mantiene.
+- **Ayudas de lectura** (`docs/tierra.js` y el bloque «Ayudas de lectura» de `docs/tierra.css`, para todas las páginas que cargan `tierra.js`): en el móvil, «Contenido» y «Arriba» ya no son dos pastillas flotando sobre el texto, sino una barra inferior que se retira al llegar al pie; en las guías con índice, su borde marca cuánto se lleva leído. En pantallas anchas, una línea de progreso arriba del todo y el apartado en curso del índice lateral marcado por posición (vale también al llegar a media página).
+- **Detalles de toda la web** (`tierra.css`): la miga sobre el título (`.s-antetitulo`) y el rótulo «Contenido» del índice van en minúscula y sin espaciar; las notas (`.s-nota`) tienen filete entero en lugar de una barra de color a un lado; la selección de texto, el cursor de escritura, las casillas y la barra de desplazamiento llevan los colores de la casa; las tablas usan numerales tabulares.
+- **Versión inglesa**: lo que solo cambió de orden o de etiquetas se reaprovechó de la memoria de traducción (sin traducir de nuevo), y las pocas frases nuevas de interfaz se tradujeron a mano. Las seis guías de terapia rehechas el 14 y 15-12 siguen pendientes de la decisión de la dirección.
+
+Reglas para lo que se añada desde ahora (valen para cualquier página):
+
+- Ningún rótulo en mayúsculas espaciadas encima de un título: el título habla solo. Las etiquetas, pies y cabeceras de tabla van en minúscula, un punto más pequeñas.
+- Nada de cajas iguales de icono, título y texto como estructura de una página, ni cajas dentro de cajas: listas llanas con filetes, o una sola caja con peso.
+- Ninguna barra de color a un lado de una caja redondeada. Filete entero, fondo teñido o nada.
+- Sin chispas, emojis ni puntos de color de adorno. Un punto de color solo si dice algo (y nunca es lo único que lo dice).
+- Cifras y fechas, con numerales tabulares. Datos que no se tienen, no se inventan: se deja el hueco.
+- Un solo momento de animación con intención por página; todo con alternativa para quien pide menos movimiento.
+- Lo que ya gustaba se conserva: verde bosque, lacre y crema; las cursivas doradas en los titulares; las fotos en arcos; las moléculas dibujadas.
+
 ## Quién es quién (nuevo, 23-11-2026)
 
 - `docs/quien-es-quien/`: fichas de personas (30 desde el 24/11/2026: Hofmann, Grof, María Sabina, Huxley, Osmond, los Wasson, Schultes, Leary, Ram Dass, Watts, los Shulgin y Zeff; tanda 3, España y Latinoamérica: Naranjo, Roquet, Guzmán, Fericgla, Riba, Bouso, Mestre Irineu, Amaringo y Dobkin de Rios; tanda 4: Christina Grof, McKenna, Ott, Strassman, Doblin, Griffiths, Feilding, Carhart-Harris y Pollan. Sin fecha de nacimiento publicada con fuente no se pone `nacio_iso` (Fericgla, Amaringo); la ficha sin libros en la Biblioteca omite la lista; la portada las agrupa por tipo y año de nacimiento; las fichas conjuntas usan `ld_personas` y una sola inicial) y una portada con tarjetas. En el menú desde el 23/11/2026, dentro de «Aprender» (el generador marca «Aprender» como sección actual).

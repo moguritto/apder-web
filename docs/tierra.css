@@ -172,8 +172,8 @@ footer a:hover,.pilar a:hover{text-decoration:underline}
 .guia-cuerpo sup a{font-weight:700;padding:0 2px}
 
 /* nota / aviso breve */
-.s-nota{background:var(--arena);border-left:4px solid var(--tierra-osc);border-radius:0 16px 16px 0;padding:14px 20px;font-size:0.95rem;line-height:1.55;color:var(--texto)}
-.s-antetitulo{margin:0;font-size:0.75rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--tierra-osc)}
+.s-nota{background:var(--arena);border:1px solid rgba(156,74,38,.2);border-radius:16px;padding:14px 20px;font-size:0.95rem;line-height:1.55;color:var(--texto)}
+.s-antetitulo{margin:0;font-size:.92rem;line-height:1.4;font-weight:600;color:var(--tierra-osc)}
 .s-antetitulo a{text-decoration:underline;text-underline-offset:3px}
 .s-alias{font-family:var(--serif);font-size:1.4rem;color:var(--suave);margin:0 0 1.1em}
 
@@ -190,12 +190,12 @@ footer a:hover,.pilar a:hover{text-decoration:underline}
 /* índice lateral (escritorio) y colapsable (móvil) */
 .s-guia{display:grid;grid-template-columns:230px minmax(0,1fr);gap:56px;padding-bottom:70px}
 nav.s-toc{position:sticky;top:24px;align-self:start;font-size:0.95rem}
-.s-toc strong{display:block;margin:0 0 12px;font-size:0.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--tierra-osc)}
+.s-toc strong{display:block;margin:0 0 12px;font-size:.92rem;color:var(--tierra-osc)}
 .s-toc ol{list-style:none;padding:0;margin:0;border-left:2px solid var(--linea)}
 .s-toc li{margin:0}
 .s-toc a{display:block;padding:6px 0 6px 14px;margin-left:-2px;border-left:3px solid transparent;border-radius:0 12px 12px 0}
 .s-toc a:hover{background:var(--arena)}
-.s-toc a.activo{border-left-color:var(--tierra-osc);font-weight:700;color:var(--tierra-hondo)}
+.s-toc a.activo{border-left-color:var(--tierra-osc);background:rgba(156,74,38,.07);font-weight:700;color:var(--tierra-hondo)}
 .s-cuerpo{max-width:800px}
 .s-cuerpo>h2:first-child,.s-toc-movil+h2{margin-top:0}
 .s-toc-movil{display:none}
@@ -712,6 +712,32 @@ nav.art-indice{display:block;background:none;box-shadow:none;padding:0;border-ra
 .subir[hidden]{display:none}
 .subir:hover{background:var(--tierra-osc)}
 @media print{.subir{display:none!important}}
+
+/* Ayudas de lectura (17-12-2026). tierra.js mete «Contenido» y «Arriba» en .lectura-barra.
+   En el móvil es una barra inferior entera (ya no dos pastillas flotando sobre el texto) y su borde de arriba
+   marca cuánto llevas leído; se retira al llegar al pie. En pantallas anchas la caja no existe (display:contents):
+   queda el botón «Arriba» de siempre y, en las guías con índice, una línea de progreso arriba del todo. */
+.lectura-linea{display:block;height:3px;background:var(--tierra);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+@media (min-width:901px){
+  .lectura-barra{display:contents}
+  .lectura-linea{position:fixed;left:0;right:0;top:0;z-index:60}
+}
+@media (max-width:900px){
+  .lectura-barra{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;gap:6px;padding:5px 8px calc(5px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--linea,#e4d8c3);background:var(--crema);box-shadow:0 -12px 26px -20px rgba(30,25,15,.55);transform:translateY(110%);visibility:hidden;transition:transform .34s cubic-bezier(.16,1,.3,1),visibility 0s linear .34s}
+  .lectura-barra.visible{transform:none;visibility:visible;transition-delay:0s}
+  .lectura-barra .lectura-linea{position:absolute;left:0;right:0;top:-2px}
+  .lectura-barra .subir,.lectura-barra .contenido-flotante{position:static;min-height:44px;padding:0 12px;border-radius:12px;background:none;color:var(--texto);box-shadow:none}
+  .lectura-barra .subir{margin-left:auto}
+  .lectura-barra .subir:hover,.lectura-barra .contenido-flotante:hover{background:var(--arena);color:var(--texto)}
+  .lectura-barra svg{color:var(--tierra-osc)}
+}
+@media (prefers-reduced-motion:reduce){.lectura-barra{transition:none}}
+@media print{.lectura-barra{display:none!important}}
+
+/* Lo que pinta el navegador también es de la casa: selección, cursor de texto, casillas y barra de desplazamiento */
+::selection{background:#f2d98f;color:#2b2620}
+html{accent-color:var(--tierra-osc);caret-color:var(--tierra-osc);scrollbar-color:#cdbd9f transparent}
+table{font-variant-numeric:tabular-nums}
 
 
 /* portada en móvil: tarjetas de sustancias más compactas */
