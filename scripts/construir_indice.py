@@ -44,7 +44,7 @@ SECCIONES = {
     'politica-de-privacidad': 'Información legal',
 }
 # clases de bloque que no aportan al resumen
-OMITIR_CLASES = {'s-nota', 's-antetitulo', 's-formula', 's-revisado', 's-toc-movil', 's-toc', 'b-libro', 'saltar'}
+OMITIR_CLASES = {'s-nota', 's-antetitulo', 's-formula', 's-revisado', 's-editorial', 's-toc-movil', 's-toc', 'b-libro', 'saltar'}
 BLOQUES = {'p', 'li', 'td', 'th', 'h1', 'h2', 'h3', 'h4', 'summary', 'div', 'section', 'tr', 'ul', 'ol', 'details'}
 VACIAS = {'br', 'img', 'input', 'hr', 'meta', 'link'}
 
@@ -71,6 +71,7 @@ class Pagina(HTMLParser):
         self.robots = ''
         self.wp = False
         self.refresh = False
+        self.tras_cierre = False   # ¿lo último leído fue el cierre de una etiqueta?
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -92,8 +93,10 @@ class Pagina(HTMLParser):
         if not self.en_main:
             return
         clases = set((a.get('class') or '').split())
+        if self.tras_cierre and self.actual is not None:
+            self.actual.append(' ')     # dos elementos seguidos (</b><i>, </dt><dd>) no se pegan en el resumen
         if tag not in VACIAS:
-            omite = tag in ('script', 'style', 'nav', 'svg') or bool(clases & OMITIR_CLASES)
+            omite = tag in ('script', 'style', 'nav', 'svg', 'sup') or bool(clases & OMITIR_CLASES)   # sup: las llamadas a las fuentes
             self.pila.append(omite)
             if omite:
                 self.omitir += 1
@@ -110,6 +113,7 @@ class Pagina(HTMLParser):
             return
         if not self.en_main:
             return
+        self.tras_cierre = True
         if tag in ('h1', 'h2', 'h3') and self.cab and self.cab[0] == tag:
             t = limpia(''.join(self.cab[1]))
             t = re.sub(r'\s*\(\d+\)$', '', t)   # «Historia (56)» -> «Historia»
@@ -133,6 +137,8 @@ class Pagina(HTMLParser):
     def handle_data(self, d):
         if not self.en_main or self.omitir:
             return
+        if d.strip():
+            self.tras_cierre = False
         if self.cab is not None:
             self.cab[1].append(d)
         if self.actual is not None:
@@ -140,7 +146,7 @@ class Pagina(HTMLParser):
 
     def _cierra_bloque(self):
         if self.actual:
-            t = limpia(''.join(self.actual))
+            t = re.sub(r' ([.,;:])', r'\1', limpia(''.join(self.actual)))
             if t:
                 self.parrafos.append(t)
         self.actual = None
@@ -224,6 +230,10 @@ class Libros(HTMLParser):
             for c, k in (('b-tit', 'tit'), ('b-meta', 'meta'), ('b-desc', 'desc')):
                 if c in clases:
                     self.campo = k
+        elif self.libro is not None and tag == 'img' and 'img' not in self.libro:
+            m = re.search(r'portadas/[^/?#]+$', a.get('src') or '')   # la portada, para la miniatura del resultado
+            if m:
+                self.libro['img'] = m.group(0)
         elif self.libro is not None and tag == 'a' and self.campo == 'tit':
             href = a.get('href', '')
             if href and not href.startswith(('/', 'http:', 'https:', '//')) and '..' not in href.split('/'):
@@ -231,6 +241,8 @@ class Libros(HTMLParser):
 
     def handle_endtag(self, tag):
         if tag == 'p':
+            if self.libro is not None and self.campo:
+                self.libro[self.campo].append(' ')   # un libro puede tener dos párrafos de descripción: que no se peguen
             self.campo = None
         elif tag == 'li' and self.libro is not None:
             l = self.libro
@@ -247,6 +259,8 @@ class Libros(HTMLParser):
                 'descripcion': limpia(''.join(l['desc'])),
                 'url': l['url'] or 'biblioteca/',
             })
+            if l.get('img'):
+                self.libros[-1]['img'] = l['img']
             self.libro = None
 
     def handle_data(self, d):

@@ -30,4 +30,27 @@
   .bq-portada .bq-form button,.nf-foto .bq-form button{padding:0 18px}
   .bq-ej a,.nf-foto .acciones a{min-height:44px}
 }
+/* Resultados (17-12-2026): a todo el ancho, con las secciones a un lado en pantallas anchas,
+   y entradas con filete en lugar de cajas. Los libros con portada llevan su miniatura. */
+.bq-wrap #bq-res{max-width:none}
+.bq-wrap .bq-item:last-child{border-bottom:1px solid var(--linea)}
+.bq-wrap .bq-item{margin:0;padding:18px 0 20px;border-top:1px solid var(--linea);border-radius:0;background:none;box-shadow:none}
+.bq-wrap .bq-item h3{font-size:1.45rem}
+.bq-wrap .bq-item h3 a{color:var(--texto);text-decoration:none}
+.bq-wrap .bq-item h3 a:hover{color:var(--tierra-osc);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}
+.bq-wrap .bq-item p{max-width:46em}
+.bq-wrap .bq-item.con-cub{display:grid;grid-template-columns:60px minmax(0,1fr);column-gap:20px;align-items:start}
+.bq-wrap .bq-item.con-cub>*{grid-column:2}
+.bq-wrap .bq-item.con-cub>.bq-cub{grid-column:1;grid-row:1/span 5;width:60px;height:auto;margin-top:4px;border-radius:3px;box-shadow:0 8px 16px -10px rgba(40,26,12,.7)}
+.bq-wrap .bq-etiqueta{margin:0 0 .35em;padding:0;border-radius:0;background:none;color:var(--tierra-osc);font-size:.86rem;font-weight:600;letter-spacing:0;text-transform:none}
+.bq-wrap .bq-etiqueta[hidden]{display:none}
+.bq-wrap .bq-vacio{border:1px solid rgba(156,74,38,.2);border-radius:16px}
+.bq-wrap .bq-mas{margin:18px 0 0}
+@media (min-width:1000px){
+  .bq-wrap #bq-res:has(.bq-saltos){display:grid;grid-template-columns:230px minmax(0,1fr);gap:0 64px;align-items:start}
+  .bq-wrap .bq-saltos{position:sticky;top:104px;grid-row:1/span 20;flex-direction:column;flex-wrap:nowrap;gap:0;margin:8px 0 0;border-top:1px solid var(--linea)}
+  .bq-wrap .bq-saltos a{justify-content:space-between;min-height:44px;padding:0 2px;border:0;border-bottom:1px solid var(--linea);border-radius:0;background:none;color:var(--texto);font-weight:600}
+  .bq-wrap .bq-saltos a:hover{color:var(--tierra-osc)}
+  .bq-wrap .bq-grupo{grid-column:2}
+}
 @media print{.bq-fondo{display:none}.bq-portada,.guia-cuerpo .nf-foto{background:none;color:#000;padding:0}.guia-cuerpo .bq-portada h1,.guia-cuerpo .nf-foto h1{color:#000}}

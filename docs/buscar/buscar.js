@@ -120,6 +120,9 @@
     return (ini > 0 ? '… ' : '') + texto.slice(ini, fin).trim() + (fin < texto.length ? ' …' : '');
   }
 
+  /* las portadas están siempre en /biblioteca/portadas/, también desde la versión inglesa */
+  var BASE_BIB = (function () { var s = document.currentScript && document.currentScript.src; return s ? new URL('../biblioteca/', s).href : '../biblioteca/'; })();
+
   /* ---- DOM ---- */
   function el(tag, clase, texto) {
     var e = document.createElement(tag);
@@ -181,6 +184,13 @@
   }
   function itemLibro(l, ts) {
     var li = el('li', 'bq-item');
+    if (l.img) {   /* miniatura de la portada, si el libro la tiene */
+      var cub = document.createElement('img');
+      cub.className = 'bq-cub'; cub.alt = ''; cub.loading = 'lazy'; cub.decoding = 'async'; cub.width = 60; cub.height = 90;
+      cub.src = BASE_BIB + l.img;
+      li.className = 'bq-item con-cub';
+      li.appendChild(cub);
+    }
     var h = el('h3');
     h.appendChild(enlace('../' + l.url, l.titulo, ts));
     li.appendChild(h);
@@ -277,6 +287,10 @@
       function siguientes() {
         var hasta = Math.min(g.items.length, mostrados + porPagina);
         for (; mostrados < hasta; mostrados++) s._lista.appendChild(crea(g.items[mostrados], ts));
+        /* la etiqueta de sección solo aporta si en el grupo hay más de una distinta */
+        var ets = s._lista.querySelectorAll('.bq-etiqueta'), iguales = true, i;
+        for (i = 1; i < ets.length; i++) if (ets[i].textContent !== ets[0].textContent) iguales = false;
+        for (i = 0; i < ets.length; i++) ets[i].hidden = iguales;
         var resto = g.items.length - mostrados;
         envoltura.hidden = !resto;
         boton.textContent = mas + ' (' + resto + ' más)';

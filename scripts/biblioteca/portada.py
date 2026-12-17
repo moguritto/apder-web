@@ -127,10 +127,10 @@ def construir():
     principal = f"""<main id="contenido">
 <div class="enc bib">
 <section class="e-portada"><div class="ancho e-portada-in">
-<div><p class="etq oro">Biblioteca</p><h1>Libros para <em>leer a fondo</em></h1>
+<div><h1>Libros para <em>leer a fondo</em></h1>
 <p class="e-intro">{n} fichas de libros sobre medicinas psicodélicas: ciencia, terapia, historia, antropología y testimonios. Cada una con sus datos de edición y enlaces para encontrar el libro.</p>
 <form class="e-busca" id="bh-form" role="search" aria-label="Buscar en la Biblioteca" action="./">{LUPA}<input type="search" id="bh-q" name="q" aria-label="Buscar en la biblioteca" placeholder="Título, autor o tema" autocomplete="off"><button class="btn o" type="submit">Buscar</button></form>
-<p class="e-atajos">Entrar por {enlace_filtro("idioma", "español", "En español")}{enlace_filtro("cat", "Terapia y clínica", "Terapia y clínica")}{enlace_filtro("sust", "ayahuasca", "Ayahuasca")}{enlace_filtro("sust", "psilocibina", "Psilocibina")}<a href="?orden=new#catalogo-libros" data-orden="new"><span>Los más recientes</span></a></p></div>
+<p class="e-atajos">Entrar por <a href="#catalogo-libros"><span>Todo el catálogo</span></a>{enlace_filtro("idioma", "español", "En español")}{enlace_filtro("cat", "Terapia y clínica", "Terapia y clínica")}{enlace_filtro("sust", "ayahuasca", "Ayahuasca")}{enlace_filtro("sust", "psilocibina", "Psilocibina")}<a href="?orden=new#catalogo-libros" data-orden="new"><span>Los más recientes</span></a></p></div>
 <div class="bh-abanico">{abanico}</div>
 </div></section>
 
