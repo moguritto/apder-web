@@ -74,7 +74,12 @@
     "Var. <em>cebil</em> (Griseb.) Altschul"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "cebil-planta.jpg",
+   "alt": "Ramas en flor, con cabezuelas blancas y globosas.",
+   "pie": "Ramas en flor, con cabezuelas blancas y globosas.",
+   "cred": "Mateusbotanica2020 · CC BY-SA 4.0"
+  },
   "lamina": null,
   "aviso": null
  },
@@ -257,7 +262,36 @@
   "Análisis arqueométrico de parafernalia chamánica en Lípez, Bolivia. pmc.ncbi.nlm.nih.gov/articles/PMC6561276."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "cebil-g1.jpg",
+   "cls": "g5",
+   "alt": "Corteza cubierta de protuberancias espinosas.",
+   "pie": "Corteza cubierta de protuberancias espinosas.",
+   "cred": "Mateusbotanica2020 · CC BY-SA 4.0"
+  },
+  {
+   "img": "cebil-g2.jpg",
+   "cls": "g7",
+   "alt": "Una copa en plena floración.",
+   "pie": "Una copa en plena floración.",
+   "cred": "Mateusbotanica2020 · CC BY-SA 4.0"
+  },
+  {
+   "img": "cebil-g3.jpg",
+   "cls": "g7",
+   "alt": "Semillas de vilca, planas y brillantes.",
+   "pie": "Semillas de vilca, planas y brillantes.",
+   "cred": "Carlo Brescia · CC BY-SA 4.0"
+  },
+  {
+   "img": "cebil-g4.jpg",
+   "cls": "g5",
+   "alt": "Hojas finamente divididas, a contraluz.",
+   "pie": "Hojas finamente divididas, a contraluz.",
+   "cred": "Gustavo Sandres · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
   "Cawé",

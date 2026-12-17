@@ -1,60 +1,54 @@
 {
  "slug": "acacias",
  "tipo": "planta",
- "migas": "Planta · Fabáceas · Australia y otras regiones",
+ "migas": "Planta · Fabáceas · Australia, sobre todo",
  "nombre": "Acacias",
  "cientifico": "Acacia spp.",
  "autoridad": "",
- "descripcion": "Acacias (Acacia spp.): un género con casi un millar de especies australianas, algunas con DMT. Qué se sabe, qué es dudoso y por qué hay que ir despacio.",
- "entrada": "Un género enorme del que algunas especies australianas contienen DMT y otros alcaloides. Es un terreno donde abundan las afirmaciones sin fuente: conviene separar lo confirmado de lo que solo se dice.[1][2]",
- "otros": "acacias · mimosas · wattle · Acacia maidenii · Acacia phlebophylla · Acacia obtusifolia",
- "portada": {
-  "img": "acacias-hero.jpg",
-  "alt": "Fotografía: Acacia espinosa en la reserva de Makalali, Sudáfrica.",
-  "pie": "Acacia espinosa en la reserva de Makalali, Sudáfrica.",
-  "cred": "Dietmar Rabich · CC BY-SA 4.0"
- },
+ "descripcion": "Acacias (Acacia spp.): casi mil especies australianas, algunas con DMT. La ceniza del pituri, la química comprobada, los rumores y el estudio de 2025.",
+ "entrada": "Australia es la tierra de las acacias: allí crecen casi todas las especies del género. Algunas contienen DMT, su ceniza acompañaba al pituri en el desierto y a su alrededor abundan las afirmaciones sin fuente.[1][4]",
+ "otros": "acacia · wattle · wirra · Acacia maidenii · Acacia acuminata · Acacia phlebophylla",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Un género de árboles y arbustos con cientos de especies"
+   "Árboles y arbustos leguminosos; algunas especies con DMT"
   ],
   [
    "territorio",
    "Territorio",
-   "Sobre todo Australia; también África y otras regiones"
+   "Australia, con 975 especies endémicas"
   ],
   [
    "parte",
    "Parte usada",
-   "Corteza y hojas, según la especie"
+   "Corteza, hojas o ceniza, según la especie y el uso"
   ],
   [
    "activos",
    "Principios activos",
-   "Triptaminas como el DMT, betacarbolinas y otras"
+   "DMT, MMT, betacarbolinas y feniletilaminas"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Sin datos fiables fuera de estudios"
+   "Sin datos fiables en las fuentes consultadas"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Pueblos aborígenes de Australia; datos poco documentados"
+   "Pueblos aborígenes del centro de Australia, con el pituri"
   ]
  ],
  "guia": null,
  "planta": {
   "id": "la-planta",
   "etq": "Botánica",
-  "titulo": "Un género con casi mil especies australianas",
+  "titulo": "Mil especies con nombre de <em>wattle</em>",
   "parrafos": [
-   "En el mundo hay más de mil especies de <em>Acacia</em> en sentido estricto, y la gran mayoría, 975, son endémicas de Australia.[1]",
-   "En el sur de África, 44 especies y 4 subespecies se revisaron en 2011 y se pasaron a los géneros <em>Senegalia</em> y <em>Vachellia</em>.[1]",
-   "Conviene no mezclar las acacias africanas y las australianas: la química psicoactiva comprobada se refiere a especies australianas.[1]"
+   "El género <em>Acacia</em>, en sentido estricto, reúne más de mil especies de árboles y arbustos, y 975 solo crecen en Australia, donde se las llama <em>wattle</em>.[1] Son leguminosas, de la misma familia que las judías.",
+   "En 2011, el Congreso Internacional de Botánica de Melbourne aprobó pasar las especies africanas y americanas a dos géneros nuevos, <em>Senegalia</em> y <em>Vachellia</em>. Australia conservó <em>Acacia</em> para no rebautizar casi un millar de especies.[1]",
+   "La separación importa. La química psicoactiva comprobada se refiere a especies australianas, y buena parte de lo que se cuenta de las acacias africanas o americanas son rumores sin análisis detrás.[1]"
   ],
   "rasgos": [
    [
@@ -63,15 +57,15 @@
    ],
    [
     "Especies",
-    "Más de mil en sentido estricto"
+    "Más de mil; 975 australianas"
    ],
    [
-    "Endémicas de Australia",
-    "975"
-   ],
-   [
-    "Nombre inglés",
+    "Nombre en Australia",
     "<em>Wattle</em>"
+   ],
+   [
+    "Las africanas",
+    "Hoy <em>Senegalia</em> y <em>Vachellia</em>"
    ]
   ],
   "foto": null,
@@ -87,56 +81,72 @@
  "tradicion": {
   "id": "memoria",
   "etq": "Memoria y tradición",
-  "titulo": "Una memoria poco documentada",
+  "titulo": "La ceniza que acompañaba al pituri",
   "parrafos": [
-   "Las acacias aparecen en el simbolismo egipcio y se citan con frecuencia en la Biblia, aunque en las traducciones antiguas se denominan de otra manera.[1] Eso no las convierte en plantas de uso psicoactivo.",
-   "Sobre el uso de las acacias australianas en la tradición de los pueblos aborígenes, la bibliografía a mano es escasa y no permite afirmar nada concreto. Lo que circula en medios y páginas web a menudo no tiene fuente primaria.[1]",
-   "Hoy hay en Australia personas que beben preparados de acacia en un contexto contemporáneo, y se habla de una espiritualidad de las acacias psicodélicas australianas como un terreno poco explorado por la antropología.[4]"
+   "En el centro de Australia, los pueblos aborígenes mascaban pituri, un bolo de hojas de <em>Duboisia hopwoodii</em> o de tabaco silvestre mezcladas con ceniza vegetal. La ceniza preferida era la de <em>Acacia salicina</em>, aunque también se quemaban otras acacias, grevilleas y eucaliptos.[4]",
+   "El bolo se guardaba horas en la mejilla, pasaba de boca en boca y se intercambiaba con el mismo valor que lanzas, escudos u ocre.[4] La ceniza vuelve alcalina la mezcla y quizá ayude a liberar la nicotina, aunque esa explicación es de las investigadoras, no de quienes lo usaban.[4]",
+   "De un uso visionario de las acacias por los pueblos aborígenes no hay documentación suficiente. El saber ritual era secreto, y lo que circula en internet a menudo no tiene fuente primaria.[1] El uso actual es otro: en Australia hay quien prepara bebidas al modo de la ayahuasca con DMT de acacias nativas.[2]"
   ],
   "cronologia": [
    [
     "1747",
-    "Linneo ya usa el nombre <em>Acacia</em> para el género.[1]"
+    "Linneo ya usa <em>Acacia</em> como nombre de género; Miller lo formaliza en 1754.[1]"
+   ],
+   [
+    "1861",
+    "El diario de Wills, en la expedición de Burke y Wills, anota el pituri como «pedgery».[4]"
    ],
    [
     "1965",
-    "Fitzgerald y Sioumis publican datos de <em>Acacia maidenii</em>.[3]"
+    "Fitzgerald y Sioumis publican el análisis de <em>Acacia maidenii</em>.[3]"
+   ],
+   [
+    "1967",
+    "Rovelli y Vaughan describen DMT en <em>Acacia phlebophylla</em>.[5]"
    ],
    [
     "2011",
-    "Las acacias de África se reorganizan en <em>Senegalia</em> y <em>Vachellia</em>.[1]"
+    "Las acacias africanas y americanas pasan a <em>Senegalia</em> y <em>Vachellia</em>.[1]"
    ],
    [
     "2025",
-    "Primer estudio exploratorio con voluntarios sanos de formulaciones a base de acacia.[2]"
+    "Primer estudio con voluntarios de preparados de DMT de acacia, en Melbourne.[2]"
    ]
   ],
   "nombres": [
    [
     "acacia",
-    "género; el nombre se usa desde el siglo XIV"
+    "castellano y latín botánico"
    ],
    [
     "<em>wattle</em>",
-    "nombre inglés de las acacias australianas"
+    "inglés de Australia"
+   ],
+   [
+    "<em>wirra</em>",
+    "lago Eyre, para <em>Acacia salicina</em>"
+   ],
+   [
+    "<em>pitcheri</em>",
+    "lago Eyre; también se llamaba así a la <em>wirra</em>"
    ]
   ],
-  "nota_nombres": "En Australia se conserva el nombre <em>Acacia</em> aunque en África se cambió.[1]",
+  "nota_nombres": "Los nombres aborígenes se anotaron con grafías muy distintas y casi nunca con la lengua de origen.[4]",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
   "etq": "Territorio y cuidado",
-  "titulo": "Árboles de un territorio frágil",
+  "titulo": "Del desierto rojo a los bosques del este",
   "parrafos": [
-   "La mayor parte de las especies crece en Australia.[1]",
-   "Hay conversación entre quienes las usan sobre la conservación de las acacias frente a la recolección silvestre.[4]"
+   "Casi todas las especies del género son australianas, desde los desiertos del centro, donde se quemaba la <em>Acacia salicina</em> para el pituri, hasta los bosques del sureste.[1][4] Varias especies plantadas fuera de Australia se han vuelto invasoras en América y en Sudáfrica.[1]",
+   "La química cambia de un lugar a otro dentro de una misma especie.[1] Y en el estudio de 2025 una de las dos acacias no se nombró, para no animar a recolectarla en el monte.[2]"
   ],
   "uicn": null,
   "ayuda": [
-   "Preguntarse por el origen de cualquier material que circule como «acacia».",
-   "No arrancar ni descortezar árboles silvestres.",
-   "Respetar el vínculo de los pueblos aborígenes con estas plantas y con su tierra."
+   "No descortezar ni talar árboles silvestres.",
+   "Desconfiar de las listas que atribuyen DMT a una especie sin un análisis publicado.",
+   "Respetar el vínculo de los pueblos aborígenes con su tierra y la reserva de su saber ritual."
   ],
   "foto": {
    "img": "acacias-territorio.jpg",
@@ -159,55 +169,51 @@
  "quimica": {
   "id": "quimica",
   "etq": "Qué contiene",
-  "titulo": "Triptaminas, betacarbolinas y más",
+  "titulo": "Lo comprobado y lo que solo se repite",
   "parrafos": [
-   "Los análisis químicos han demostrado de forma inequívoca la presencia de triptaminas, como el DMT, betacarbolinas, histaminas y feniletilaminas en especies australianas.[1]",
-   "En la mayoría de los casos en que aparece DMT en una acacia aparece también MMT, un compuesto relacionado.[3] Algunas especies llevan además betacarbolinas, que podrían explicar efectos raros y distintos.[3]"
+   "Los análisis han confirmado en especies australianas triptaminas como el DMT, betacarbolinas, feniletilaminas e histaminas. Un cribado del CSIRO de 1990 halló alcaloides en 79 de 127 especies, pero solo unas pocas se estudiaron a fondo.[1]",
+   "La fuente confirmada más rica en DMT es <em>Acacia maidenii</em>, y <em>A. linearis</em> destaca por la beta-metilfeniletilamina.[1] De otras, como <em>A. obtusifolia</em>, circulan datos de aportaciones anónimas sin verificar.[1]"
   ],
   "moleculas": [
    {
     "nombre": "DMT",
     "clase": "Triptamina",
     "img": "dmt.svg",
-    "texto": "Triptamina presente en algunas especies australianas.[1]"
+    "texto": "Confirmada en <em>A. maidenii</em> y <em>A. phlebophylla</em>, entre otras.[1][5]"
    },
    {
     "nombre": "MMT",
     "clase": "Triptamina",
     "img": "mmt.svg",
-    "texto": "Suele acompañar al DMT en las acacias.[3]"
+    "texto": "La N-metiltriptamina suele acompañar al DMT en las acacias que lo contienen.[3]"
    },
    {
-    "nombre": "Betacarbolinas",
-    "clase": "Alcaloides",
+    "nombre": "N-metiltetrahidroharmano",
+    "clase": "Betacarbolina",
     "img": null,
-    "texto": "Presentes en algunas especies australianas.[1]"
+    "texto": "Hallada en <em>A. complanata</em> en 1966. Es de la misma familia química que las harmalas de la ayahuasca.[6]"
    }
   ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Lo que se ha estudiado",
+  "titulo": "Lo poco que se ha medido",
   "parrafos": [
-   "En 2025 se publicó un estudio clínico exploratorio con nueve voluntarios sanos con experiencia previa de ayahuasca. Probó tres formulaciones purificadas de DMT procedente de dos especies australianas de <em>Acacia</em>, combinadas con alcaloides de <em>Peganum harmala</em>.[2]",
-   "Su objetivo era valorar la seguridad, la tolerabilidad y los efectos psicodélicos.[2] Es un estudio pequeño y exploratorio.",
-   "Fuera de ese estudio, lo que se cuenta de la experiencia viene de relatos, no de mediciones."
+   "Fuera de los relatos, hay un solo estudio. En 2025, en Melbourne, nueve voluntarios sanos con experiencia previa de ayahuasca probaron tres preparados con DMT de dos acacias australianas, una de ellas <em>A. acuminata</em>, junto a alcaloides de ruda siria.[2] Los efectos adversos más comunes fueron las náuseas y el dolor de cabeza; dos personas vomitaron y no hubo efectos graves.[2]",
+   "Los participantes la compararon con la ayahuasca: los dos primeros preparados, más suaves; el tercero, igual de intenso o más, y con la dosis alta aumentó el miedo.[2] El estudio no da tiempos de inicio ni de duración."
   ],
   "tiempo": {
-   "horas": 6,
-   "tramos": [
-    [
-     "a",
-     0,
-     6,
-     "Sin datos fiables fuera de estudios"
-    ]
-   ],
+   "horas": 0,
+   "tramos": [],
    "res": [
     [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
      "Dura",
-     "sin datos fiables"
+     "Sin datos fiables"
     ]
    ]
   }
@@ -216,12 +222,12 @@
   "id": "investigacion",
   "etq": "Investigación",
   "titulo": "Qué se ha estudiado",
-  "nivel": 2,
+  "nivel": 3,
   "parrafos": [
-   "En 2022 se publicó una revisión de las especies de acacia con posible uso psicoactivo, donde se separa lo confirmado en la bibliografía de lo que solo aparece en los medios.[1]",
-   "Esa revisión señala, por ejemplo, que algunas especies figuran como psicoactivas en fuentes ya caducadas de internet o que se afirma que contienen DMT sin que haya fuente primaria que lo confirme.[1]"
+   "La revisión de Sadgrove, de 2022, separa lo verificado de lo que solo se repite: a algunas especies se les atribuye DMT en páginas caducadas o anónimas, sin ningún análisis detrás.[1]",
+   "El estudio de 2025 fue abierto, pequeño y sin análisis estadístico. Sus autores lo ven como un primer paso para usar acacias australianas en lugar de plantas amazónicas presionadas por la recolección.[2]"
   ],
-  "alcance": "Hay química bien establecida para algunas especies australianas y un único estudio clínico pequeño. No hay estudios de efectos a largo plazo ni de riesgos."
+  "alcance": "Química sólida en unas pocas especies y un único estudio piloto con nueve personas. No hay datos de seguridad a largo plazo."
  },
  "cuidado": {
   "id": "cuidado",
@@ -230,45 +236,80 @@
   "tarjetas": [
    [
     "Lo más delicado",
-    "Muchas afirmaciones sobre acacias son de internet y no tienen fuente primaria; no se puede saber qué especie ni qué contenido tiene un material.[1]"
-   ],
-   [
-    "Mezclar especies",
-    "Las acacias australianas y las africanas no son equivalentes.[1]"
+    "No se puede saber qué especie ni cuánto alcaloide lleva un material que circula como «acacia»; la química cambia incluso dentro de una especie.[1]"
    ],
    [
     "Combinaciones",
-    "El estudio de 2025 combinó el DMT con alcaloides de otra planta; no es algo que deba improvisarse.[2]"
+    "En el estudio de 2025, el DMT se tomó con harmalas de ruda siria y con control médico. No es algo para improvisar.[2]"
+   ],
+   [
+    "El cuerpo",
+    "Náuseas, dolor de cabeza y algún vómito fueron los efectos adversos más comunes en ese estudio.[2]"
    ],
    [
     "Lo que no se sabe",
-    "Faltan estudios de seguridad a largo plazo y de contenido por especie."
+    "Faltan estudios de seguridad a largo plazo y de contenido por especie.[1]"
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "Ayahuasca Analogues",
+   "autor": "Jonathan Ott · 1994",
+   "img": "biblioteca/portadas/libro-369.jpg",
+   "url": "biblioteca/ayahuasca-analogues/"
+  },
+  {
+   "titulo": "The Garden of Eden",
+   "autor": "Snu Voogelbreinder · 2009",
+   "img": null,
+   "url": "biblioteca/the-garden-of-eden/"
+  },
+  {
+   "titulo": "Ayahuasca Analogues and Plant-Based Tryptamines",
+   "autor": "Jim DeKorne; David Aardvark; K. Trout · 2000",
+   "img": null,
+   "url": "biblioteca/ayahuasca-analogues-and-plant-based-tryptamines/"
+  }
+ ],
  "parientes": [
   [
    "planta",
-   "Ayahuasca",
-   "Banisteriopsis caapi y Psychotria viridis",
-   "Comparte el DMT, pero con una tradición amazónica documentada.",
-   "enciclopedia/ayahuasca/"
+   "Jurema",
+   "Mimosa tenuiflora",
+   "Otra leguminosa con DMT, con una tradición viva en Brasil.",
+   "enciclopedia/jurema/"
+  ],
+  [
+   "preparado",
+   "Pituri",
+   "Duboisia hopwoodii y Nicotiana spp.",
+   "El bolo del desierto al que se añadía ceniza de acacia.",
+   "enciclopedia/pituri/"
+  ],
+  [
+   "planta",
+   "Ruda siria",
+   "Peganum harmala",
+   "Sus harmalas acompañaron al DMT de acacia en el estudio de 2025.",
+   "enciclopedia/ruda-siria/"
   ],
   [
    "molecula",
    "DMT",
-   "Triptamina",
-   "La molécula que une a ambas.",
-   "sustancias/dmt/"
+   "N,N-dimetiltriptamina",
+   "La molécula que une a las acacias con la ayahuasca.",
+   "enciclopedia/dmt/"
   ]
  ],
  "fuentes": [
-  "Plants (Basel). 2022;11(23):3356. Revisión de las acacias con posible uso psicoactivo. pubmed.gov/36501395 · mdpi.com/2223-7747/11/23/3356.",
-  "Bonomo YA, Norman AF, Collins L, Ross M, Dwyer J, Perkins D, Sarris J. DMT and harmala alkaloids: an exploratory study of oral Acacia based formulations in healthy volunteers. Front Psychiatry. 2025;16:1545915. doi:10.3389/fpsyt.2025.1545915.",
-  "Erowid. Ayahuasca: alkaloids, plants y analogs, sección 3. erowid.org/books_online/ayahuasca_apa.",
-  "Psychedelic Café, n.º 5: Drinking the psychedelic acacias (pódcast). jameswjesso.libsyn.com."
+  "Sadgrove NJ. Rumors of psychedelics, psychotropics and related derivatives in <em>Vachellia</em> and <em>Senegalia</em> in contrast with verified records in Australian <em>Acacia</em>. Plants (Basel). 2022;11(23):3356. doi:10.3390/plants11233356. mdpi.com/2223-7747/11/23/3356",
+  "Bonomo YA, Norman AF, Collins L, Ross M, Dwyer J, Perkins D, Sarris J. DMT and harmala alkaloids: an exploratory study of oral <em>Acacia</em> based formulations in healthy volunteers. Front Psychiatry. 2025;16:1545915. doi:10.3389/fpsyt.2025.1545915. frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1545915/full",
+  "Trout K. Ayahuasca: Alkaloids, Plants &amp; Analogs, sección 3. Erowid. erowid.org/books_online/ayahuasca_apa",
+  "Ratsch A, Steadman KJ, Bogossian F. The pituri story: a review of the historical literature surrounding traditional Australian Aboriginal use of nicotine in Central Australia. J Ethnobiol Ethnomed. 2010;6:26. doi:10.1186/1746-4269-6-26. link.springer.com/doi/10.1186/1746-4269-6-26",
+  "Rovelli B, Vaughan GN. Aust J Chem. 1967;20:1299-1300, citado en Sadgrove 2022. mdpi.com/2223-7747/11/23/3356",
+  "Johns SR, Lamberton JA, Sioumis AA. Aust J Chem. 1966;19:1539-1540, citado en Sadgrove 2022. mdpi.com/2223-7747/11/23/3356"
  ],
  "tipo_txt": "Planta",
  "galeria": [
@@ -301,7 +342,7 @@
    "cred": "John Robert McPherson · CC0"
   }
  ],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "5-MeO-DMT",
   "5-meo-dmt"
@@ -309,5 +350,11 @@
  "siguiente": [
   "Achuma",
   "achuma"
- ]
+ ],
+ "portada": {
+  "img": "acacias-hero.jpg",
+  "alt": "Fotografía: Acacia espinosa en la reserva de Makalali, Sudáfrica.",
+  "pie": "Acacia espinosa en la reserva de Makalali, Sudáfrica.",
+  "cred": "Dietmar Rabich · CC BY-SA 4.0"
+ }
 }

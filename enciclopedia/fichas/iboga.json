@@ -79,7 +79,12 @@
     "Alargado, anaranjado al madurar"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "iboga-planta.jpg",
+   "alt": "Hojas jóvenes de Tabernanthe iboga en el jardín botánico de Meise (Bélgica).",
+   "pie": "Hojas jóvenes de <em>Tabernanthe iboga</em> en el jardín botánico de Meise (Bélgica).",
+   "cred": "Ji-Elle · CC BY-SA 4.0"
+  },
   "lamina": null,
   "aviso": null
  },
@@ -168,7 +173,12 @@
    "Preguntar por el origen de cualquier extracto o raíz antes de dar por buena su procedencia.",
    "Apoyar a las comunidades que la cuidan y su participación en cualquier comercio."
   ],
-  "foto": null
+  "foto": {
+   "img": "iboga-territorio.jpg",
+   "alt": "Un arbusto de iboga a la sombra, en el jardín botánico de Limbe (Camerún).",
+   "pie": "Un arbusto de iboga a la sombra, en el jardín botánico de Limbe (Camerún).",
+   "cred": "Hiobson · CC BY-SA 4.0"
+  }
  },
  "quimica": {
   "id": "quimica",
@@ -268,7 +278,36 @@
   ],
   "parecidos": null
  },
- "galeria": [],
+ "galeria": [
+  {
+   "img": "iboga-g1.jpg",
+   "cls": "g5",
+   "alt": "Hojas grandes y brillantes, en Limbe (Camerún).",
+   "pie": "Hojas grandes y brillantes, en Limbe (Camerún).",
+   "cred": "Hiobson · CC BY-SA 4.0"
+  },
+  {
+   "img": "iboga-g2.jpg",
+   "cls": "g7",
+   "alt": "Planta joven en el jardín botánico de Meise.",
+   "pie": "Planta joven en el jardín botánico de Meise.",
+   "cred": "Ji-Elle · CC BY-SA 4.0"
+  },
+  {
+   "img": "iboga-g3.jpg",
+   "cls": "g7",
+   "alt": "Trozos de corteza seca.",
+   "pie": "Trozos de corteza seca.",
+   "cred": "Kim Gjerstad · CC BY-SA 3.0"
+  },
+  {
+   "img": "iboga-g4.jpg",
+   "cls": "g5",
+   "alt": "Corteza desmenuzada hasta quedar en polvo.",
+   "pie": "Corteza desmenuzada hasta quedar en polvo.",
+   "cred": "Kgjerstad · CC BY-SA 3.0"
+  }
+ ],
  "libros": [
   {
    "titulo": "Bwiti",

@@ -1,39 +1,33 @@
 {
  "slug": "gymnopilus",
  "tipo": "hongo",
- "migas": "Hongo · Hymenogastráceas · Cosmopolita",
+ "migas": "Hongo · Hymenogastráceas · Bosques templados de varios continentes",
  "nombre": "Gymnopilus",
  "cientifico": "Gymnopilus junonius",
  "autoridad": "(Fr.) P.D.Orton",
- "descripcion": "Gymnopilus (Gymnopilus junonius): gran hongo anaranjado de troncos, el «waraitake» japonés; solo algunas poblaciones contienen psilocibina.",
- "entrada": "Un hongo grande de color naranja que crece en densos racimos sobre troncos y bases de árboles. Se le conoce como «laughing gym» y en Japón como waraitake, «hongo de la risa». Algunas poblaciones contienen psilocibina y otras no, y los trabajos anteriores a 2020 podrían referirse a varias especies distintas.[1][2][3]",
- "otros": "gymnopilus · laughing gym · laughing Jim · spectacular rustgill · Gymnopilus spectabilis · waraitake · ōwaraitake",
- "portada": {
-  "img": "gymnopilus-hero.jpg",
-  "alt": "Fotografía: Gymnopilus (Gymnopilus junonius).",
-  "pie": "Gymnopilus (<em>Gymnopilus junonius</em>).",
-  "cred": "Tony Wills · CC BY 2.5"
- },
+ "descripcion": "Gymnopilus (Gymnopilus junonius): el gran hongo naranja de los tocones, el «hongo de la risa» japonés. Qué es, qué contiene y por qué confunde.",
+ "entrada": "Es un hongo grande y anaranjado que crece en racimos sobre tocones y troncos caídos. Su nombre arrastra una confusión: bajo él se escondían varias especies, y solo algunas contienen psilocibina.[1][2]",
+ "otros": "gymnopilus · spectacular rustgill · big laughing gym · laughing Jim · ōwaraitake · Gymnopilus spectabilis",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Hongo grande, naranja, que crece sobre madera"
+   "Hongo grande y naranja que crece en racimos sobre madera"
   ],
   [
    "territorio",
    "Territorio",
-   "Muy amplio, en varios continentes"
+   "Europa, Australasia y Sudamérica; parientes en Norteamérica"
   ],
   [
    "parte",
    "Parte usada",
-   "Cuerpo fructífero"
+   "Ninguna tradicional documentada"
   ],
   [
    "activos",
    "Principios activos",
-   "Psilocibina en algunas poblaciones; gimnopilina y pironas"
+   "Pironas y gimnopilinas; psilocibina solo en especies afines"
   ],
   [
    "tiempo",
@@ -43,64 +37,96 @@
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Sin uso ritual documentado en las fuentes consultadas"
+   "Sin tradición documentada; fama de «hongo de la risa» en Japón"
   ]
  ],
  "guia": null,
  "planta": {
   "id": "la-planta",
-  "etq": "Botánica",
-  "titulo": "El gran hongo de racimo",
+  "etq": "Micología",
+  "titulo": "Un incendio naranja en el tocón",
   "parrafos": [
-   "<em>Gymnopilus junonius</em> (sinónimo, <em>G. spectabilis</em>) es un hongo grande y de color naranja que crece en densos racimos sobre troncos, tocones y bases de árboles; vive en maderas muertas de frondosas y coníferas.[1][4]",
-   "Su sombrero mide de 5 a 40 cm y es convexo, extendiéndose con la edad hasta casi plano.[1]",
-   "La esporada es naranja herrumbre, el sabor amargo, y con KOH se tiñe de rojo.[5]",
-   "Es muy extenso en su distribución y se menciona en Australasia y Sudamérica.[2]",
-   "Se confunde a menudo con <em>Gymnopilus ventricosus</em>, que no contiene psilocibina.[1][2]"
+   "Fries lo describió en 1821 como <em>Agaricus junonius</em>, y P. D. Orton lo pasó en 1960 a <em>Gymnopilus</em>. Durante décadas se llamó también <em>G. spectabilis</em>, el nombre que aparece en la literatura antigua.[1][4]",
+   "Es grande: el sombrero mide de 5 a 30 centímetros, amarillo anaranjado de joven y pardo rojizo de viejo, seco y escamoso. La carne es amarilla y amarga, el anillo es frágil y se cubre de esporas color óxido, y el pie, de hasta 25 centímetros, se estrecha hacia la base.[1]",
+   "Crece en racimos densos sobre tocones y troncos de frondosas y coníferas, sobre todo en bosques húmedos cerca de los ríos. Su carne no se vuelve azul, aunque los ejemplares pequeños a veces se manchan.[1]"
   ],
   "rasgos": [
    [
     "Familia",
-    "Hymenogastráceas (antes Cortinariáceas)"
+    "Hymenogastraceae"
+   ],
+   [
+    "Forma de vida",
+    "Saprótrofo de madera muerta"
    ],
    [
     "Sombrero",
-    "5–40 cm"
+    "Naranja, de 5 a 30 cm"
    ],
    [
     "Esporada",
-    "Naranja herrumbre"
-   ],
-   [
-    "Hábitat",
-    "Madera muerta, en racimos"
+    "Pardo óxido"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Esta ficha no es una guía de identificación."
+  "aviso": "<b>Esto no es una clave de identificación.</b> Los hongos de tocón se parecen entre sí y algunos son mortales. Ante la duda, no se come ninguno."
  },
  "tradicion": {
   "id": "memoria",
   "etq": "Memoria y tradición",
-  "titulo": "El hongo de la risa",
+  "titulo": "El gran hongo de la risa",
   "parrafos": [
-   "En Japón se le llama waraitake, «hongo de la risa»; existen dos hongos con nombres parecidos: el waraitake (<em>Panaeolus papilionaceus</em>) y el ōwaraitake, «gran hongo de la risa» (<em>Gymnopilus</em> spp.).[6][4]",
-   "Las fuentes consultadas no recogen un uso ritual tradicional bien documentado."
+   "No se conoce un uso ritual de este hongo. Su fama viene de Japón: el micólogo Henri Romagnesi recogió en 1964 que allí se le tenía por alucinógeno, y más tarde se le relacionó con el llamado «gran hongo de la risa».[2]",
+   "En Occidente, la pista llegó por un accidente. En octubre de 1976, dos personas de Dearborn Heights, en Michigan, comieron <em>Gymnopilus validipes</em> creyendo que era la seta de miel, y pasaron horas con visiones vívidas, ansiedad y el tiempo alterado. A raíz de aquello, Hatfield, Valdés y Smith hallaron psilocibina en el género por primera vez.[2]",
+   "En su análisis, solo cuatro de trece colecciones de <em>G. spectabilis</em> la tenían. En 2020, Thorn y sus colegas mostraron que bajo ese nombre había un grupo de especies: el <em>G. junonius</em> propiamente dicho no tiene psilocibina, y sí la tienen parientes norteamericanos como <em>G. luteus</em> y <em>G. subspectabilis</em>.[1][2][4]"
   ],
-  "cronologia": [],
+  "cronologia": [
+   [
+    "1821",
+    "Fries lo describe como <em>Agaricus junonius</em>.[1]"
+   ],
+   [
+    "1960",
+    "P. D. Orton lo sitúa en el género <em>Gymnopilus</em>.[1]"
+   ],
+   [
+    "1964",
+    "Romagnesi recoge que en Japón se le considera alucinógeno.[2]"
+   ],
+   [
+    "1969",
+    "Hatfield y Brady encuentran en él pironas emparentadas con las de la kava.[1]"
+   ],
+   [
+    "1976",
+    "Una intoxicación en Michigan con <em>G. validipes</em> lleva a buscar psilocibina en el género.[2]"
+   ],
+   [
+    "1978",
+    "Hatfield, Valdés y Smith publican la primera psilocibina hallada en <em>Gymnopilus</em>.[2]"
+   ],
+   [
+    "2020",
+    "Thorn y sus colegas describen especies nuevas en el grupo de <em>G. junonius</em>.[1][4]"
+   ]
+  ],
   "nombres": [
    [
-    "laughing gym, laughing Jim",
+    "spectacular rustgill",
     "inglés"
    ],
    [
-    "waraitake, ōwaraitake",
+    "big laughing gym, laughing Jim",
+    "inglés"
+   ],
+   [
+    "ōwaraitake, «gran hongo de la risa»",
     "japonés"
    ],
    [
-    "spectacular rustgill",
-    "nombre en inglés de la especie"
+    "Gymnopilus spectabilis",
+    "nombre científico antiguo"
    ]
   ],
   "nota_nombres": "",
@@ -109,16 +135,15 @@
  "territorio": {
   "id": "territorio",
   "etq": "Territorio y cuidado",
-  "titulo": "Muy extendido",
+  "titulo": "Tocones de medio mundo",
   "parrafos": [
-   "Los ejemplares del este de Estados Unidos o de Japón tienen más probabilidad de contener psilocibina que los del oeste de Estados Unidos o de Europa.[4]",
-   "Los grandes gimnopilos del noreste de Estados Unidos fructifican sobre todo en otoño.[6]"
+   "En sentido estricto vive en Europa, Australasia y Sudamérica, y no en Norteamérica, donde crecen parientes muy parecidos que se confunden con él.[1][4] Hatfield ya sospechaba en 1978 que las formas con psilocibina eran más frecuentes en el este de Norteamérica.[2]"
   ],
   "uicn": null,
   "ayuda": [
-   "No recolectarlo sin un experto local.",
-   "Cuidar la madera muerta del bosque.",
-   "No dar por hecho que un ejemplar contiene psilocibina."
+   "Dejar la madera muerta en el bosque: es la casa de este y de muchos otros hongos.",
+   "No dar por hecho que un ejemplar contiene psilocibina: para saber de qué especie es hace falta un microscopio o un análisis de ADN.[4]",
+   "No recogerlo para comer: es amargo y lleva neurotoxinas.[1]"
   ],
   "foto": null,
   "mapa": {
@@ -136,42 +161,51 @@
  "quimica": {
   "id": "quimica",
   "etq": "Qué contiene",
-  "titulo": "Un complejo de especies",
+  "titulo": "Una psilocibina esquiva",
   "parrafos": [
-   "Se han hallado psilocibina, psilocina, baeocistina y norbaeocistina en parte de las poblaciones, pero no en todas.[1][6]",
-   "Cuatro de trece muestras de <em>G. junonius</em> dieron positivo a psilocibina, y las referencias anteriores a 2020 probablemente describen varias especies de <em>Gymnopilus</em>.[7]",
-   "Hatfield, Valdés y Smith detectaron psilocibina en <em>Gymnopilus validipes</em> tras un caso accidental de intoxicación, y su aparición en <em>G. spectabilis</em> resultó inconsistente.[8]",
-   "Contiene también gimnopilina, un oligoisoprenoide neurotóxico, y bis-noryangonina e hispidina, pironas relacionadas con las de la kava.[2][4]"
+   "Lleva bis-noryangonina e hispidina, unas pironas de estructura parecida a las de la kava. Hatfield comprobó que la bis-noryangonina no tenía efecto en ratas, y que estas sustancias dan con el reactivo de Ehrlich un color parecido al de los indoles, lo que pudo confundir a análisis antiguos.[1][2]",
+   "Contiene además gimnopilinas, compuestos neurotóxicos.[1] La psilocibina aparece en especies cercanas, como <em>G. validipes</em>, <em>G. aeruginosus</em> o <em>G. luteus</em>, pero no en el <em>G. junonius</em> en sentido estricto.[1][2]"
   ],
   "moleculas": [
    {
-    "nombre": "Gimnopilina",
-    "clase": "oligoisoprenoide",
-    "img": null,
-    "texto": "Compuesto neurotóxico presente en algunas poblaciones.[2]"
+    "nombre": "Psilocibina",
+    "clase": "Triptamina · profármaco",
+    "img": "psilocibina.svg",
+    "texto": "Presente en parientes del grupo; ausente en <em>G. junonius</em> en sentido estricto.[1][2]"
    },
    {
-    "nombre": "Psilocibina",
-    "clase": "triptamina",
-    "img": "psilocibina.svg",
-    "texto": "Presente en algunas poblaciones y ausente en otras.[1][7]"
+    "nombre": "Hispidina",
+    "clase": "Estirilpirona",
+    "img": null,
+    "texto": "Prima de las pironas de la kava. No se le conoce efecto psicoactivo.[1]"
+   },
+   {
+    "nombre": "Gimnopilina",
+    "clase": "Oligoisoprenoide",
+    "img": null,
+    "texto": "Compuesto neurotóxico descrito en 1993 por Tanaka y sus colegas.[1]"
    }
   ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Sin datos fiables",
+  "titulo": "Lo que se sabe viene de un accidente",
   "parrafos": [
-   "Las fuentes consultadas no ofrecen datos fiables de aparición ni de duración, y señalan que la búsqueda de psilocibina en este hongo sigue siendo elusiva.[7]"
+   "No hay relatos fiables de la experiencia con <em>G. junonius</em>, que en sentido estricto no lleva psilocibina.[1] El caso mejor descrito es el de Michigan, con un pariente: en menos de una hora llegaron el mareo, la ansiedad, las visiones y la dificultad para expresar ideas.[2]",
+   "Las dos personas recibieron atención y se recuperaron en menos de dieciocho horas. Es un solo caso, con otra especie, y no permite describir unos tiempos fiables.[2]"
   ],
   "tiempo": {
    "horas": 0,
    "tramos": [],
    "res": [
     [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
      "Dura",
-     "sin datos fiables"
+     "Sin datos fiables"
     ]
    ]
   }
@@ -182,10 +216,10 @@
   "titulo": "Qué se ha estudiado",
   "nivel": 2,
   "parrafos": [
-   "La presencia de psilocibina en <em>Gymnopilus</em> se estudió desde el trabajo de Hatfield, Valdés y Smith.[8]",
-   "Quedan pendientes estudios que aclaren si hay en realidad dos grupos, uno activo y otro no.[1]"
+   "La investigación sobre este grupo es química y taxonómica: la búsqueda de psilocibina desde 1978, el estudio de sus pironas y el análisis de su ADN, que ha separado varias especies bajo un mismo nombre.[1][2]",
+   "En Corea se aislaron sus componentes químicos y se midió su actividad antioxidante en el laboratorio. Es química básica, no un uso terapéutico.[3]"
   ],
-  "alcance": "Estudios químicos y taxonómicos; muchas dudas de identidad."
+  "alcance": "Muchas citas antiguas mezclan especies distintas. Lo publicado antes de 2020 hay que leerlo con cautela."
  },
  "cuidado": {
   "id": "cuidado",
@@ -194,42 +228,83 @@
   "tarjetas": [
    [
     "Identidad",
-    "Es un complejo de especies; no se puede dar por hecho qué contiene un ejemplar.[7]"
+    "Es un grupo de especies parecidas: a simple vista no se puede saber qué es ni qué contiene un ejemplar.[2][4]"
    ],
    [
     "Neurotoxinas",
-    "Contiene gimnopilina, un compuesto neurotóxico.[2]"
+    "Lleva gimnopilinas, compuestos neurotóxicos, y es amargo: no es comestible.[1]"
+   ],
+   [
+    "Confusiones",
+    "Se parece a la seta de miel y a otros hongos de tocón. Algunas setas silvestres causan un daño de hígado mortal.[1][5]"
    ],
    [
     "Lo que no se sabe",
-    "Faltan datos tradicionales y clínicos propios."
+    "No hay datos de su experiencia ni de sus tiempos, ni estudios en personas."
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "Psilocybin Mushrooms of the World",
+   "autor": "Paul Stamets · 1996",
+   "img": "biblioteca/portadas/libro-024.jpg",
+   "url": "biblioteca/psilocybin-mushrooms-of-the-world/"
+  },
+  {
+   "titulo": "Magic Mushrooms Around the World",
+   "autor": "Jochen Gartz · 1996",
+   "img": "biblioteca/portadas/libro-090.jpg",
+   "url": "biblioteca/magic-mushrooms-around-the-world/"
+  },
+  {
+   "titulo": "Narrenschwämme",
+   "autor": "Jochen Gartz · 1993",
+   "img": null,
+   "url": "biblioteca/narrenschwamme/"
+  }
+ ],
  "parientes": [
   [
    "hongo",
-   "Copelandia",
-   "Panaeolus cyanescens",
-   "Otro hongo con psilocibina, de pastos cálidos.",
-   "enciclopedia/copelandia/"
+   "Psilocibe azulado",
+   "Psilocybe cyanescens",
+   "Otro hongo de madera, este sí con psilocibina.",
+   "enciclopedia/psilocibe-azulado/"
+  ],
+  [
+   "hongo",
+   "Pluteus salicinus",
+   "Pluteus salicinus",
+   "Un hongo europeo de madera muerta con psilocibina.",
+   "enciclopedia/pluteus-salicinus/"
+  ],
+  [
+   "planta",
+   "Kava",
+   "Piper methysticum",
+   "Sus pironas son primas de las de este hongo.",
+   "enciclopedia/kava/"
+  ],
+  [
+   "hongo",
+   "Inocybe aeruginascens",
+   "Inocybe aeruginascens",
+   "Otro hongo inesperado con triptaminas.",
+   "enciclopedia/inocybe-aeruginascens/"
   ]
  ],
  "fuentes": [
-  "iNaturalist. <em>Gymnopilus junonius</em>. inaturalist.org/guide_taxa/636077.",
-  "Wikipedia. <em>Gymnopilus junonius</em>. en.wikipedia.org/wiki/Gymnopilus_junonius.",
-  "Wikipedia. <em>Gymnopilus junonius</em> (descripción). en.wikipedia.com/wiki/Gymnopilus_junonius.",
-  "ChemEurope. <em>Gymnopilus spectabilis</em>. chemeurope.com/en/encyclopedia/Gymnopilus_spectabilis.html.",
-  "ChemEurope. <em>Gymnopilus junonius</em>. chemeurope.com/en/encyclopedia/Gymnopilus_junonius.html.",
-  "Mushroom Monday. <em>Big laughing gyms</em>. mushroommonday.substack.com/p/toadstool-tuesday-06c.",
-  "Double Blind Mag. <em>Gymnopilus junonius: A Quick Guide to Big Laughing Gym</em>. doubleblindmag.com/gymnopilus-junonius-big-laughing-gym/.",
-  "Hatfield, G. M., Valdés, L. J. y Smith, A. H. <em>The Occurrence of Psilocybin in Gymnopilus Species</em>. bibliography.maps.org/resources/download/13611."
+  "Wikipedia. <em>Gymnopilus junonius</em>. en.wikipedia.org/wiki/Gymnopilus_junonius. Cita a Thorn RG, Malloch DW, Saar I, et al. New species in the <em>Gymnopilus junonius</em> group. Botany. 2020;98(6):293-315; Hatfield GM, Brady LR, 1969; y Tanaka M, et al., Phytochemistry, 1993.",
+  "Hatfield GM, Valdés LJ, Smith AH. The occurrence of psilocybin in <em>Gymnopilus</em> species. Lloydia. 1978;41(2):140-144. bibliography.maps.org/resources/download/13611",
+  "Lee IK, Cho SM, Seok SJ, Yun BS. Chemical constituents of <em>Gymnopilus spectabilis</em> and their antioxidant activity. Mycobiology. 2008;36(1):55-59. doi:10.4489/MYCO.2008.36.1.055",
+  "Maryland Biodiversity Project. Big Laughing Gym (<em>Gymnopilus junonius</em>). marylandbiodiversity.com/view/15711",
+  "APDER. Setas de psilocibina: guía completa. 2026. apder.org/sustancias/psilocibina/"
  ],
  "tipo_txt": "Hongo",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Guayusa",
   "guayusa"
@@ -237,5 +312,11 @@
  "siguiente": [
   "Hachís",
   "hachis"
- ]
+ ],
+ "portada": {
+  "img": "gymnopilus-hero.jpg",
+  "alt": "Fotografía: Gymnopilus (Gymnopilus junonius).",
+  "pie": "Gymnopilus (<em>Gymnopilus junonius</em>).",
+  "cred": "Tony Wills · CC BY 2.5"
+ }
 }

@@ -74,7 +74,12 @@
     "Hojas secas"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "hierba-de-los-suenos-planta.jpg",
+   "alt": "Una planta joven de Calea ternifolia en maceta.",
+   "pie": "Una planta joven de <em>Calea ternifolia</em> en maceta.",
+   "cred": "GreenZeb · CC BY-SA 3.0"
+  },
   "lamina": null,
   "aviso": null
  },

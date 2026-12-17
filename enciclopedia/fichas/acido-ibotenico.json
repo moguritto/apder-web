@@ -1,113 +1,163 @@
 {
  "slug": "acido-ibotenico",
  "tipo": "molecula",
- "migas": "Molécula · Psicoactivo",
+ "migas": "Molécula · Isoxazoles · Hongos del género Amanita",
  "nombre": "Ácido iboténico",
  "cientifico": "ácido (S)-2-amino-2-(3-hidroxiisoxazol-5-il)acético",
  "autoridad": "",
- "descripcion": "Ácido iboténico: aminoácido de la amanita muscaria, agonista del glutamato que actúa como profármaco del muscimol; se usa en neurociencia como lesionante.",
- "entrada": "El ácido iboténico es un aminoácido natural de la amanita muscaria y especies cercanas. Es agonista del receptor de glutamato y, al descarboxilarse, da muscimol. En laboratorio se usa como agente lesionante del cerebro; en el hongo, su papel psicoactivo y su toxicidad se debaten.[1][2][4]",
- "otros": "ibotenato · premuscimol",
- "portada": {
-  "img": "acido-ibotenico-hero.jpg",
-  "alt": "Dibujo de la estructura química de Ácido iboténico.",
-  "pie": "Estructura química de Ácido iboténico (ácido (S)-2-amino-2-(3-hidroxiisoxazol-5-il)acético).",
-  "cred": "Dibujo de APDER"
- },
+ "descripcion": "Ácido iboténico: el aminoácido de la matamoscas que imita al glutamato. Qué es, su historia, cómo actúa, para qué lo usa la neurociencia y sus riesgos.",
+ "entrada": "Es el aminoácido que la matamoscas y la amanita pantera fabrican a partir del glutamato. Excita el sistema nervioso, al secar o calentar la seta se transforma en muscimol y la neurociencia lo usa para lesionar tejido cerebral.[1][5]",
+ "otros": "ibotenato · premuscimol · ibotenic acid",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Aminoácido psicoactivo natural"
+   "Aminoácido isoxazólico; imita al glutamato"
   ],
   [
    "territorio",
    "Territorio",
-   "Hongos Amanita de zonas templadas"
+   "Bosques del hemisferio norte, con las amanitas"
   ],
   [
    "parte",
-   "Fuente",
-   "Amanita muscaria y afines"
+   "Parte usada",
+   "El sombrero de la seta, sobre todo bajo la piel"
   ],
   [
    "activos",
-   "Mecanismo",
-   "Agonista de receptores de glutamato"
+   "Principios activos",
+   "Ácido iboténico; se descarboxila a muscimol"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "No aplica"
+   "En la seta: 30 min – 3 h · 5–24 horas"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Micología y neurociencia"
+   "La micología japonesa y la neurociencia"
   ]
  ],
  "guia": null,
  "planta": {
   "id": "la-planta",
-  "etq": "La sustancia",
-  "titulo": "Un aminoácido que imita al glutamato",
+  "etq": "Química",
+  "titulo": "Un gemelo torcido del glutamato",
   "parrafos": [
-   "Es un análogo del neurotransmisor glutamato, con restricción conformacional, y se encuentra en <em>Amanita muscaria</em> y otras Amanita.[1][2]",
-   "Se conoce también como premuscimol, porque actúa como precursor del muscimol.[2][5]",
-   "La biosíntesis se supuso hace cincuenta años a partir del 3-hidroxiglutamato, y en 2019 se identificó una glutamato hidroxilasa del hongo.[4]"
+   "El glutamato es el principal acelerador del cerebro. El ácido iboténico se le parece tanto que ocupa su sitio: es un aminoácido isoxazólico, un análogo del glutamato con la molécula rígida, incapaz de doblarse como ella.[5][2]",
+   "Lo fabrican hongos del género <em>Amanita</em>, sobre todo el matamoscas y la pantera, aunque se ha detectado en al menos dieciséis especies del género.[5][8] La cantidad cambia mucho de una seta a otra, de un lugar a otro y de una estación a otra.[1]",
+   "Es además un profármaco inestable: al secar o calentar la seta pierde una molécula de dióxido de carbono y se convierte en muscimol, y en disolución se descompone en muscimol sin que haga falta ninguna enzima.[5] Según Ott, solo una fracción se transforma.[10]"
   ],
   "rasgos": [
    [
-    "Tipo",
-    "Aminoácido"
+    "Familia química",
+    "Aminoácido isoxazólico"
    ],
    [
-    "Hongos",
-    "Amanita muscaria, A. pantherina"
+    "Fórmula",
+    "C₅H₆N₂O₄"
    ],
    [
-    "Derivado",
-    "Muscimol"
+    "Origen",
+    "Hongos del género Amanita"
    ],
    [
-    "Uso en ciencia",
-    "Lesión experimental"
+    "Descubierta",
+    "1964, por Takemoto y su equipo en Japón"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha descriptiva: sin preparación del hongo."
+  "aviso": "<b>Esto no es una clave de identificación ni una guía de preparación.</b> En el género <em>Amanita</em> hay setas mortales. Ante la duda, no se come ninguna."
  },
  "tradicion": {
   "id": "memoria",
-  "etq": "Memoria e historia",
-  "titulo": "Del hongo al laboratorio",
+  "etq": "Memoria y tradición",
+  "titulo": "Cómo se supo qué llevaba la seta roja",
   "parrafos": [
-   "Ott resume cómo se aclaró la química de la amanita: el ácido iboténico resultó ser un aminoácido isoxazólico y el muscimol su producto de descarboxilación.[3]",
-   "En neurociencia se emplea por inyección craneal como agente que destruye zonas cerebrales de forma controlada.[1]"
+   "Durante siglos se supo que la matamoscas embriaga, pero no qué lo hacía. La primera candidata fue la muscarina, que le dio nombre, y resultó estar en cantidades demasiado pequeñas para explicar nada.[1] La respuesta llegó a mediados de los años sesenta y llegó por triplicado.",
+   "En 1964, Takemoto, Nakajima y Sakuma aislaron el ácido iboténico en Japón, a partir del <em>benitengutake</em> y del <em>tengutake</em>, los nombres japoneses del matamoscas y de la pantera.[4] Al año siguiente se publicó su síntesis, y en Zúrich el grupo de Eugster y en el Reino Unido el de Bowden y Drysdale trabajaban sobre la misma química.[3][5]",
+   "Entenderlo del todo costó medio siglo más. Eugster y su equipo propusieron en 1969 que nacía del 3-hidroxiglutamato, y en 2020 Obermaier y Müller confirmaron esa intuición: identificaron la enzima IboH, que hidroxila el glutamato libre, y el grupo de genes completo, presente en las tres amanitas que lo producen y ausente en ocho especies que no.[3]",
+   "Mientras tanto, el laboratorio le había encontrado otro oficio. Desde los trabajos de Schwarcz en 1979 y de Jarrard en 1989, inyectado en un punto concreto del cerebro destruye los cuerpos de las neuronas y deja intactas las fibras que pasan de largo, y por eso se convirtió en una de las herramientas más usadas para estudiar qué hace cada zona.[5][7]"
   ],
   "cronologia": [
    [
-    "Años 1960",
-    "Se identifican ácido iboténico y muscimol"
+    "1964",
+    "Takemoto, Nakajima y Sakuma lo aíslan del matamoscas y de la pantera, en Japón.[4]"
+   ],
+   [
+    "1965",
+    "Se publica su síntesis y aparecen los trabajos de Eugster, en Zúrich, y de Bowden y Drysdale.[3][5]"
+   ],
+   [
+    "1969",
+    "Eugster y su equipo proponen que nace del 3-hidroxiglutamato.[3]"
+   ],
+   [
+    "1979",
+    "Schwarcz y su equipo describen la neurodegeneración que provoca inyectado en el cerebro.[5]"
+   ],
+   [
+    "1989",
+    "Jarrard lo consolida como herramienta para lesionar partes concretas del hipocampo.[7]"
+   ],
+   [
+    "2020",
+    "Obermaier y Müller identifican la enzima IboH y el grupo de genes de su biosíntesis.[3]"
+   ],
+   [
+    "2026",
+    "Un repaso del género lo detecta en al menos dieciséis especies de <em>Amanita</em>.[8]"
    ]
   ],
-  "nombres": [],
+  "nombres": [
+   [
+    "ácido iboténico",
+    "castellano"
+   ],
+   [
+    "ibotenic acid",
+    "inglés"
+   ],
+   [
+    "ibotenato",
+    "su forma salina"
+   ],
+   [
+    "premuscimol",
+    "nombre descriptivo, por ser precursor"
+   ],
+   [
+    "benitengutake (ベニテングタケ)",
+    "japonés: el matamoscas, del que se aisló"
+   ],
+   [
+    "tengutake (テングタケ)",
+    "japonés: la amanita pantera, la otra fuente"
+   ],
+   [
+    "ácido (S)-2-amino-2-(3-hidroxiisoxazol-5-il)acético",
+    "nombre químico"
+   ]
+  ],
   "nota_nombres": "",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
-  "etq": "Contexto y cuidado",
-  "titulo": "Origen y contexto",
+  "etq": "Territorio y cuidado",
+  "titulo": "El territorio es el de sus setas",
   "parrafos": [
-   "Ott resume cómo se aclaró la química de la amanita: el ácido iboténico resultó ser un aminoácido isoxazólico y el muscimol su producto de descarboxilación.[3]"
+   "El ácido iboténico no tiene territorio propio: tiene el de las amanitas que lo fabrican. El grupo de genes que lo produce aparece en <em>Amanita muscaria</em>, <em>A. pantherina</em> y <em>A. crenulata</em>, todas de la misma sección del género,[3] y esas setas viven unidas a las raíces de abedules, pinos y robles de los bosques templados y fríos del hemisferio norte.[1]"
   ],
   "uicn": null,
   "ayuda": [
-   "Informarse en fuentes fiables.",
-   "Distinguir investigación, experiencia y uso regulado.",
-   "Respetar los marcos legales y clínicos."
+   "Recoger sin remover el suelo: la seta vive unida a las raíces del árbol.",
+   "No fiarse de la cantidad: cambia de una seta a otra, de un lugar a otro y de una estación a otra.[1]",
+   "No confiar en las etiquetas de gominolas y extractos «de amanita»: no son fiables.[1]",
+   "Tener presente que secar la seta cambia su química, no la vuelve inofensiva.[5]"
   ],
   "foto": null,
   "mapa": {
@@ -128,31 +178,65 @@
  },
  "quimica": {
   "id": "quimica",
-  "etq": "Química y mecanismo",
-  "titulo": "Glutamato, NMDA y descarboxilación",
+  "etq": "Qué contiene",
+  "titulo": "Un acelerador que acaba de freno",
   "parrafos": [
-   "Es un agonista potente de receptores NMDA y de los metabotrópicos de grupos I y II, y débil de AMPA y kainato.[1]",
-   "Por descarboxilación se convierte en muscimol, agonista GABA-A.[5]",
-   "A dosis altas puede ser una potente neurotoxina, con efectos relacionados con la dosis; los riesgos por consumo del hongo son poco claros.[1]",
-   "Un trabajo señala que es menos tóxico de lo que se suele suponer.[4]"
+   "Al parecerse al glutamato, activa sus receptores: es un agonista potente de los receptores NMDA y de los metabotrópicos de los grupos I y II, débil sobre AMPA y kainato, e inactivo sobre los del grupo III.[5] De ahí viene la parte excitada de la intoxicación por amanita: agitación, alucinaciones y, a veces, convulsiones.[1]",
+   "Esa misma puerta explica su toxicidad. Al sobreactivar los receptores NMDA entra calcio en la neurona y se produce un daño oxidativo que puede matarla; bloquear el receptor evita el efecto.[5][6] El giro curioso es el otro: al secarse o calentarse se convierte en muscimol, que hace justo lo contrario, frenar.[5]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "Ácido iboténico",
+    "clase": "Aminoácido isoxazólico",
+    "img": "acido-ibotenico.svg",
+    "texto": "Agonista de los receptores NMDA y de los metabotrópicos de glutamato; es el más tóxico de los dos.[5][1]"
+   },
+   {
+    "nombre": "Muscimol",
+    "clase": "Isoxazol, análogo del GABA",
+    "img": "amanita.svg",
+    "texto": "En lo que se convierte al perder una molécula de dióxido de carbono: el freno, no el acelerador.[5]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Lo que se describe",
+  "titulo": "No se toma solo: se come dentro de la seta",
   "parrafos": [
-   "Sus efectos psicoactivos en la intoxicación por amanita proceden de la similitud estructural con glutamato y, por su derivado, con GABA.[4]",
-   "El cuadro por consumo del hongo corresponde a la ficha de la amanita muscaria."
+   "Nadie lo toma aislado, y no hay datos fiables de su efecto por separado en personas. Lo que se conoce es el cuadro de la seta entera: primero náuseas y vómitos, después confusión, euforia o agitación, alucinaciones, y al final un sueño muy profundo. Empieza entre la media hora y las tres horas y puede durar de cinco a veinticuatro.[1]",
+   "Su parte en esa mezcla es la excitada, y la del muscimol la sedante; como las proporciones cambian de una seta a otra, el resultado es imprevisible y con frecuencia desagradable.[1] La intoxicación a veces exige atención hospitalaria.[1][9]"
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 24,
+   "tramos": [
+    [
+     "a",
+     0.5,
+     3,
+     "Sube"
+    ],
+    [
+     "b",
+     3,
+     10,
+     "Efecto pleno"
+    ],
+    [
+     "c",
+     10,
+     24,
+     "Sueño y bajada"
+    ]
+   ],
    "res": [
     [
-     "Duración",
-     "no aplica"
+     "Empieza",
+     "30 min – 3 h, comido en la seta"
+    ],
+    [
+     "Dura",
+     "5–24 h"
     ]
    ]
   }
@@ -163,10 +247,10 @@
   "titulo": "Qué se ha estudiado",
   "nivel": 2,
   "parrafos": [
-   "Se emplea como herramienta en investigación animal y como lesionante.[1][2]",
-   "No hay uso clínico establecido."
+   "No tiene ningún uso terapéutico, ni se le busca: lo que se estudia de él es su capacidad de dañar. En la amanita no hay usos terapéuticos demostrados y la investigación clínica es escasa.[1]",
+   "Su carrera científica es la de una herramienta. Inyectado en un punto del cerebro de un animal destruye los cuerpos neuronales y respeta las fibras de paso, lo que permite preguntarle a cada zona qué hace; Jarrard lo describió como uno de los agentes más específicos para eso.[7][5]"
   ],
-  "alcance": "Investigación básica de laboratorio."
+  "alcance": "Herramienta de laboratorio en animales. Ningún uso clínico ni ensayo en personas."
  },
  "cuidado": {
   "id": "cuidado",
@@ -174,54 +258,89 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Neurotoxicidad",
-    "A dosis altas es neurotóxico en modelos experimentales.[1]"
+    "Lo más delicado",
+    "Confundir la seta. En el mismo género está la oronja verde (<em>Amanita phalloides</em>), la más peligrosa de Europa.[1]"
    ],
    [
-    "Descarboxilación",
-    "Se transforma en muscimol al secar o ingerir el hongo.[5]"
+    "Por qué es tóxico",
+    "Sobreactiva los receptores NMDA: entra calcio en la neurona y aparece daño oxidativo. Es el más tóxico de los dos compuestos.[5][6]"
    ],
    [
-    "Contexto",
-    "Esta ficha no es una guía de consumo de hongos."
+    "La seta entera",
+    "La intoxicación es imprevisible y a veces necesita atención en un hospital.[1][9]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Alcohol, benzodiacepinas, opioides y otros sedantes: con el muscimol sus efectos se suman.[1]"
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "Pharmacotheon",
+   "autor": "Jonathan Ott · 1993",
+   "img": "biblioteca/portadas/libro-368.jpg",
+   "url": "biblioteca/pharmacotheon/"
+  },
+  {
+   "titulo": "Fly Agaric",
+   "autor": "Kevin Feeney (eds.) · 2020",
+   "img": null,
+   "url": "biblioteca/fly-agaric/"
+  },
+  {
+   "titulo": "El hongo y la génesis de las culturas",
+   "autor": "Josep Maria Fericgla · 1994",
+   "img": "biblioteca/portadas/libro-084.jpg",
+   "url": "biblioteca/el-hongo-y-la-genesis-de-las-culturas/"
+  }
+ ],
  "parientes": [
   [
+   "molecula",
+   "Muscimol",
+   "Análogo del GABA",
+   "En lo que se convierte al secar o calentar la seta.",
+   "enciclopedia/muscimol/"
+  ],
+  [
    "hongo",
+   "Matamoscas",
    "Amanita muscaria",
-   "Amanita muscaria",
-   "Su principal fuente.",
+   "La seta que lo fabrica, la roja de los cuentos.",
    "enciclopedia/amanita-muscaria/"
   ],
   [
    "hongo",
    "Amanita pantera",
    "Amanita pantherina",
-   "Otra fuente.",
+   "La otra fuente principal, de intoxicaciones más intensas.",
    "enciclopedia/amanita-pantera/"
   ],
   [
    "molecula",
-   "Muscimol",
-   "Derivado GABAérgico",
-   "Su producto de descarboxilación.",
-   "enciclopedia/muscimol/"
+   "Psilocibina",
+   "Triptamina de los hongos",
+   "La molécula que la matamoscas no tiene.",
+   "enciclopedia/psilocibina/"
   ]
  ],
  "fuentes": [
-  "Wikipedia. <em>Ibotenic acid</em>. en.wikipedia.com/wiki/Ibotenic_acid.",
-  "Wikiwand. <em>Ibotenic acid</em>. wikiwand.com/en/articles/Ibotenic_Acid.",
-  "Ott, J. <em>Pharmacotheon</em> (Amanitas). erowid.org/amanitas/amanitas_info_ott.shtml.",
-  "bioRxiv. Biosíntesis de ácido iboténico y muscimol en <em>Amanita muscaria</em>. biorxiv.org/content/10.1101/846857v1.full-text.",
-  "Wikipedia. <em>Muscimol</em>. wikipedia.com/wiki/Muscimol."
+  "APDER. Guía completa: Amanita muscaria. 2026. apder.org/sustancias/amanita-muscaria/",
+  "Michelot D, Melendez-Howell LM. <em>Amanita muscaria</em>: chemistry, biology, toxicology and ethnomycology. Mycol Res. 2003;107(2):131-146. Citado en la guía de APDER y en Wikipedia, «Ibotenic acid». en.wikipedia.org/wiki/Ibotenic_acid",
+  "Obermaier S, Müller M. Ibotenic acid biosynthesis in the fly agaric is initiated by glutamate hydroxylation. Angew Chem Int Ed. 2020;59(30):12432-12435. pmc.ncbi.nlm.nih.gov/articles/PMC7383597",
+  "Takemoto T, Nakajima T, Sakuma R. <em>Yakugaku Zasshi</em>. 1964;84:1233-1234. Citado en Wikipedia, «Ibotenic acid», y en Obermaier y Müller 2020. en.wikipedia.org/wiki/Ibotenic_acid",
+  "Wikipedia. Ibotenic acid: química, farmacología, neurotoxicidad y uso en neurociencia. en.wikipedia.org/wiki/Ibotenic_acid",
+  "Stebelska K. Fungal hallucinogens psilocin, ibotenic acid and muscimol: analytical methods and biologic activities. Ther Drug Monit. 2013;35(4):420-442. Citado en Wikipedia, «Ibotenic acid». en.wikipedia.org/wiki/Ibotenic_acid",
+  "Jarrard LE. On the use of ibotenic acid to lesion selectively different components of the hippocampal formation. J Neurosci Methods. 1989;29(3):251-259. Citado en Wikipedia, «Ibotenic acid». en.wikipedia.org/wiki/Ibotenic_acid",
+  "Su Y, et al. <em>IMA Fungus</em>. 2026;17:e175874. Citado en Wikipedia, «Ibotenic acid». en.wikipedia.org/wiki/Ibotenic_acid",
+  "Moss MJ, Hendrickson RG. Toxicity of muscimol and ibotenic acid containing mushrooms reported to a regional poison control center from 2002-2016. Clin Toxicol (Phila). 2019. Citado en la guía de APDER. apder.org/sustancias/amanita-muscaria/",
+  "Ott J. <em>Pharmacotheon</em>, capítulo «Ibotenic Acid-Muscimol». 2.ª ed., 1996. Citado en Wikipedia, «Muscimol». en.wikipedia.org/wiki/Muscimol"
  ],
  "tipo_txt": "Molécula",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Achuma",
   "achuma"
@@ -229,5 +348,11 @@
  "siguiente": [
   "Acónito",
   "aconito"
- ]
+ ],
+ "portada": {
+  "img": "acido-ibotenico-hero.jpg",
+  "alt": "Dibujo de la estructura química de Ácido iboténico.",
+  "pie": "Estructura química de Ácido iboténico (ácido (S)-2-amino-2-(3-hidroxiisoxazol-5-il)acético).",
+  "cred": "Dibujo de APDER"
+ }
 }

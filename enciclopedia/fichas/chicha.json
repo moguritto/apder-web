@@ -68,7 +68,12 @@
     "Suave: casi siempre menos del 5 %[2]"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "chicha-planta.jpg",
+   "alt": "Jora: maíz germinado y seco, en un mercado de Perú.",
+   "pie": "Jora: maíz germinado y seco, en un mercado de Perú.",
+   "cred": "Carlo Brescia · CC BY-SA 4.0"
+  },
   "lamina": null,
   "aviso": null
  },
@@ -311,7 +316,36 @@
   "Mugits J. The persistence of chicha. American Indian Magazine (NMAI). 2018;19(2). americanindianmagazine.org/story/persistence-chicha"
  ],
  "tipo_txt": "Preparado",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "chicha-g1.jpg",
+   "cls": "g5",
+   "alt": "Chicha de jora en vaso, en Huancayo (Perú).",
+   "pie": "Chicha de jora en vaso, en Huancayo (Perú).",
+   "cred": "Dtarazona · dominio público"
+  },
+  {
+   "img": "chicha-g2.jpg",
+   "cls": "g7",
+   "alt": "Clarito servido en un poto, junto a la jarra, en Catacaos.",
+   "pie": "Clarito servido en un poto, junto a la jarra, en Catacaos.",
+   "cred": "Dtarazona · dominio público"
+  },
+  {
+   "img": "chicha-g3.jpg",
+   "cls": "g7",
+   "alt": "Un vaso de chicha de maíz en Cobija (Bolivia).",
+   "pie": "Un vaso de chicha de maíz en Cobija (Bolivia).",
+   "cred": "Carlillasa · CC BY-SA 4.0"
+  },
+  {
+   "img": "chicha-g4.jpg",
+   "cls": "g5",
+   "alt": "Chicha en un cuenco decorado.",
+   "pie": "Chicha en un cuenco decorado.",
+   "cred": "JARB-UNMSM · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Chautle",
@@ -320,5 +354,11 @@
  "siguiente": [
   "Chiric sanango",
   "chiric-sanango"
- ]
+ ],
+ "portada": {
+  "img": "chicha-hero.jpg",
+  "alt": "Fotografía: Chicha en un cuenco, en la Fiesta del Huán de Boyacá (Colombia).",
+  "pie": "Chicha en un cuenco, en la Fiesta del Huán de Boyacá (Colombia).",
+  "cred": "Tisquesusa · CC BY 4.0"
+ }
 }

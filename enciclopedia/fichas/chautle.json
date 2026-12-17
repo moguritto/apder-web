@@ -68,7 +68,12 @@
     "Lomas calizas y pedregosas"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "chautle-planta.jpg",
+   "alt": "La flor, blanca, con el centro amarillo.",
+   "pie": "La flor, blanca, con el centro amarillo.",
+   "cred": "C T Johansson · CC BY-SA 3.0"
+  },
   "lamina": null,
   "aviso": null
  },
@@ -150,7 +155,12 @@
    "Comprar solo plantas de vivero con origen documentado.",
    "Respetar lo que el tsuwiri significa para los wixárika: no es un sustituto del híkuri."
   ],
-  "foto": null,
+  "foto": {
+   "img": "chautle-territorio.jpg",
+   "alt": "Entre hierbas secas en Huizache, San Luis Potosí (México).",
+   "pie": "Entre hierbas secas en Huizache, San Luis Potosí (México).",
+   "cred": "Amante Darmanin · CC BY 2.0"
+  },
   "mapa": {
    "img": "mapa-chautle.svg",
    "alt": "Mapa del noreste de México con el área del chautle en el desierto chihuahuense, de Coahuila a San Luis Potosí.",
@@ -302,7 +312,36 @@
   "Bruhn JG, Bruhn C. Alkaloids and ethnobotany of Mexican peyote cacti and related species. Econ Bot. 1973;27:241-251 (cita a Furst, 1971, y a Bravo, 1937). bibliography.maps.org/resources/download/12011."
  ],
  "tipo_txt": "Cactus",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "chautle-g1.jpg",
+   "cls": "g5",
+   "alt": "En flor entre piedras, en México.",
+   "pie": "En flor entre piedras, en México.",
+   "cred": "Francisco Martínez González · CC BY-SA 4.0"
+  },
+  {
+   "img": "chautle-g2.jpg",
+   "cls": "g7",
+   "alt": "Una flor abierta sobre los tubérculos triangulares.",
+   "pie": "Una flor abierta sobre los tubérculos triangulares.",
+   "cred": "H · CC BY-SA 3.0"
+  },
+  {
+   "img": "chautle-g3.jpg",
+   "cls": "g7",
+   "alt": "Casi a ras de suelo, entre piedras, en México.",
+   "pie": "Casi a ras de suelo, entre piedras, en México.",
+   "cred": "Leticia Jiménez Hernández · CC BY-SA 4.0"
+  },
+  {
+   "img": "chautle-g4.jpg",
+   "cls": "g5",
+   "alt": "Dos ejemplares entre matas de hierba.",
+   "pie": "Dos ejemplares entre matas de hierba.",
+   "cred": "Andrés Zapata · CC BY 4.0"
+  }
+ ],
  "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Changa",
@@ -311,5 +350,11 @@
  "siguiente": [
   "Chicha",
   "chicha"
- ]
+ ],
+ "portada": {
+  "img": "chautle-hero.jpg",
+  "alt": "Fotografía: Chautle (Ariocarpus retusus), una roseta de tubérculos con lana en el centro.",
+  "pie": "Chautle (<em>Ariocarpus retusus</em>), una roseta de tubérculos con lana en el centro.",
+  "cred": "Agnieszka Kwiecień, Nova · CC BY-SA 4.0"
+ }
 }

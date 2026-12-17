@@ -68,7 +68,12 @@
     "Las hojas"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "chacruna-amazonica-planta.jpg",
+   "alt": "Frutos pequeños, amarillos al madurar.",
+   "pie": "Frutos pequeños, amarillos al madurar.",
+   "cred": "Andrés González · CC BY-SA 4.0"
+  },
   "lamina": null,
   "aviso": null
  },
@@ -147,7 +152,12 @@
    "No arrancar arbustos silvestres para probarlos.",
    "Dar crédito a los pueblos que la conocían antes que la ciencia."
   ],
-  "foto": null,
+  "foto": {
+   "img": "chacruna-amazonica-territorio.jpg",
+   "alt": "En el sotobosque ribereño del río Uruguay, en Soriano (Uruguay).",
+   "pie": "En el sotobosque ribereño del río Uruguay, en Soriano (Uruguay).",
+   "cred": "Andrés González · CC BY-SA 4.0"
+  },
   "mapa": {
    "img": "mapa-chacruna-amazonica.svg",
    "alt": "Mapa de América tropical: en color oscuro, el área aproximada de la chacruna amazónica, del sur de México y el Caribe al norte de Argentina y Uruguay; dos puntos marcan Tarapoto y el alto Purús.",
@@ -301,7 +311,22 @@
   "Nascimento GCZ, et al. Acetylcholinesterase inhibitory potential and lack of toxicity of <em>Psychotria carthagenensis</em> infusions. Res Soc Dev. 2021;10(4)."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "chacruna-amazonica-g1.jpg",
+   "cls": "g5",
+   "alt": "Rama con hojas brillantes y frutos jóvenes.",
+   "pie": "Rama con hojas brillantes y frutos jóvenes.",
+   "cred": "Andrés González · CC BY-SA 4.0"
+  },
+  {
+   "img": "chacruna-amazonica-g2.jpg",
+   "cls": "g7",
+   "alt": "Detalle del tallo, con las estípulas entre las hojas.",
+   "pie": "Detalle del tallo, con las estípulas entre las hojas.",
+   "cred": "Andrés González · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Chacruna",
@@ -310,5 +335,11 @@
  "siguiente": [
   "Chaliponga",
   "chaliponga"
- ]
+ ],
+ "portada": {
+  "img": "chacruna-amazonica-hero.jpg",
+  "alt": "Fotografía: Chacruna amazónica (Psychotria carthagenensis) con un ramillete de flores blancas.",
+  "pie": "Chacruna amazónica (<em>Psychotria carthagenensis</em>) con un ramillete de flores blancas.",
+  "cred": "Romi Galeota Lencina · CC BY 4.0"
+ }
 }
