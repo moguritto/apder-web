@@ -32,8 +32,7 @@
 <link rel="preload" href="fuentes/dm-serif-display-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/inicio/peyote.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="stylesheet" href="tierra.css?v=20261217a">
-<link rel="stylesheet" href="enciclopedia/enciclopedia.css?v=20261125">
-<link rel="stylesheet" href="inicio.css?v=20261217a">
+<link rel="stylesheet" href="inicio.css?v=20261217b">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -150,126 +149,139 @@
   </div>
 </header>
 
-<main id="contenido" class="enc ini">
-<section class="e-portada i-portada">
-  <div class="ancho e-portada-in">
-    <div>
+<main id="contenido" class="ini">
+<section class="i-apertura">
+  <div class="ancho i-apertura-in">
+    <div class="i-apertura-txt">
       <h1>Plantas, moléculas y conciencia, <em>explicadas con cuidado</em></h1>
-      <p class="e-intro">APDER es la <span class="i-sigla" lang="en"><b>A</b>ssociation for <b>P</b>sychedelic <b>D</b>ivulgation, <b>E</b>ducation and <b>R</b>esearch</span>: una asociación sin ánimo de lucro que explica qué son las medicinas psicodélicas, cómo actúan y cómo cuidarse.</p>
+      <p class="i-intro">APDER es la <span class="i-sigla" lang="en"><b>A</b>ssociation for <b>P</b>sychedelic <b>D</b>ivulgation, <b>E</b>ducation and <b>R</b>esearch</span>: una asociación sin ánimo de lucro que explica qué son las medicinas psicodélicas, cómo actúan y cómo cuidarse.</p>
       <form class="i-busca" action="buscar/" method="get" role="search">
-        <svg class="ico peq" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4 4"></path></svg>
+        <svg class="i-lupa" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4 4"></path></svg>
         <label class="solo-lectores" for="pq">Buscar en APDER</label>
         <input id="pq" type="search" name="q" placeholder="Medicina, libro, persona…" autocomplete="off" enterkeyhint="search">
         <button type="submit">Buscar</button>
       </form>
-      <p class="e-atajos">Por ejemplo <a href="sustancias/psilocibina/">Setas de psilocibina</a><a href="sustancias/mdma/">MDMA</a><a href="sustancias/ayahuasca/">Ayahuasca</a><a href="sustancias/microdosis/">Microdosis</a></p>
+      <p class="i-atajos">Por ejemplo <a href="sustancias/psilocibina/">Setas de psilocibina</a><a href="sustancias/mdma/">MDMA</a><a href="sustancias/ayahuasca/">Ayahuasca</a><a href="sustancias/microdosis/">Microdosis</a></p>
     </div>
     <figure class="i-retablo">
       <div class="i-arco i-arco-1"><img src="img/inicio/peyote.webp" alt="Flor de peyote, de pétalos rosa pálido, vista de cerca." width="600" height="902" fetchpriority="high"></div>
-      <div class="i-arco i-arco-2"><img src="img/inicio/mongui.webp" alt="Tres monguis de sombrero puntiagudo sobre tallos finos." width="400" height="640"></div>
-      <div class="i-arco i-arco-3"><img src="img/inicio/gloria.webp" alt="Flor azul de la gloria de la mañana." width="340" height="472"></div>
+      <div class="i-arco i-arco-2 i-noche"><svg viewBox="0 0 100 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><defs><linearGradient id="i-n1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141834"/><stop offset=".58" stop-color="#1b2042"/><stop offset="1" stop-color="#3a3160"/></linearGradient><radialGradient id="i-n2" cx=".5" cy="1.08" r=".72"><stop offset="0" stop-color="#eaa56b" stop-opacity=".85"/><stop offset=".55" stop-color="#eaa56b" stop-opacity=".22"/><stop offset="1" stop-color="#eaa56b" stop-opacity="0"/></radialGradient><radialGradient id="i-n3"><stop offset="0" stop-color="#f7f1e6" stop-opacity=".55"/><stop offset=".5" stop-color="#b9b5e0" stop-opacity=".18"/><stop offset="1" stop-color="#b9b5e0" stop-opacity="0"/></radialGradient></defs><rect width="100" height="160" fill="url(#i-n1)"/><rect width="100" height="160" fill="url(#i-n2)"/><path d="M-8 156Q50 -42 108 156" fill="none" stroke="#f7f1e6" stroke-opacity=".8" stroke-width="1.3" stroke-linecap="round" stroke-dasharray=".1 4.6"/><circle cx="50" cy="57" r="25" fill="url(#i-n3)"/><circle cx="50" cy="57" r="10.5" fill="#f4efe2"/><circle cx="46.8" cy="54.2" r="2.1" fill="#e4ddcb"/><circle cx="53.8" cy="60.4" r="1.5" fill="#e4ddcb"/><g fill="#f7f1e6"><circle cx="27" cy="36" r=".9"/><circle cx="74" cy="29" r="1.1"/><circle cx="19" cy="84" r=".7"/><circle cx="83" cy="80" r=".8"/><circle cx="35" cy="108" r=".7"/><circle cx="69" cy="116" r=".6" opacity=".7"/><circle cx="13" cy="122" r=".8" opacity=".8"/></g></svg></div>
+      <div class="i-arco i-arco-3 i-papel"><img src="sustancias/moleculas/mescalina.svg" alt="" width="260" height="200"></div>
+      <figcaption>El peyote, su molécula y la noche</figcaption>
     </figure>
   </div>
 </section>
 
 <nav class="ancho i-puertas" aria-label="Secciones principales">
   <ul>
-    <li><a href="enciclopedia/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14 0 9-4 14-12 14"></path><path d="M5 19c3-5 6-8 10-10"></path></svg><b>Enciclopedia</b> <span>Las plantas</span></a></li>
-    <li><a href="sustancias/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l5 2.9v5.8L9 15.600 4 12.700V6.900z"></path><path d="M14 12.700l4 2.300v3"></path><circle cx="18" cy="19.500" r="1.500"></circle></svg><b>Medicinas</b> <span>Las guías</span></a></li>
-    <li><a href="psiconautica/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"></circle><path d="M15.500 8.500l-2.100 4.900-4.900 2.100 2.100-4.900z"></path></svg><b>Psiconáutica</b> <span>La experiencia</span></a></li>
-    <li><a href="terapia/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.500" cy="8" r="3"></circle><path d="M3 19c.5-3.300 2.600-5.200 5.500-5.200s5 1.900 5.500 5.200"></path><circle cx="16.800" cy="9" r="2.300"></circle><path d="M16.300 13.900c2.500.2 4.100 1.800 4.700 4.600"></path></svg><b>Guías de terapia</b> <span>En terapia</span></a></li>
-    <li><a href="investigacion-terapeutica/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.500h6"></path><path d="M10 3.500v5.700l-4.700 8.300a2 2 0 0 0 1.700 3h10a2 2 0 0 0 1.700-3L14 9.200V3.500"></path><path d="M7.600 14.500h8.800"></path></svg><b>Investigación</b> <span>Lo que se sabe</span></a></li>
-    <li><a href="biblioteca/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.500C10 5 7 4.600 4 5v13c3-.4 6 0 8 1.500 2-1.500 5-1.900 8-1.500V5c-3-.4-6 0-8 1.500z"></path><path d="M12 6.500v13"></path></svg><b>Biblioteca</b> <span>Para leer</span></a></li>
+    <li><a class="p-enc" href="enciclopedia/"><svg class="i-marca" aria-hidden="true" focusable="false"></svg><b>Enciclopedia</b> <span>Las plantas</span></a></li>
+    <li><a class="p-guia" href="sustancias/"><svg class="i-marca" aria-hidden="true" focusable="false"></svg><b>Medicinas</b> <span>Las guías</span></a></li>
+    <li><a class="p-psi" href="psiconautica/"><svg class="i-marca" aria-hidden="true" focusable="false"></svg><b>Psiconáutica</b> <span>La experiencia</span></a></li>
+    <li><a class="p-terapia" href="terapia/"><svg class="i-marca" aria-hidden="true" focusable="false"></svg><b>Guías de terapia</b> <span>En terapia</span></a></li>
+    <li><a class="p-terapia" href="investigacion-terapeutica/"><svg class="i-marca" aria-hidden="true" focusable="false"></svg><b>Investigación</b> <span>Lo que se sabe</span></a></li>
+    <li><a class="p-libros" href="biblioteca/"><svg class="i-marca" aria-hidden="true" focusable="false"></svg><b>Biblioteca</b> <span>Para leer</span></a></li>
   </ul>
   <p class="i-extras"><span>Y además</span><a href="quien-es-quien/">Quién es quién</a><a href="formaciones/">Dónde formarse</a><a href="medicinas/">Medicinas por familias</a><a href="sustancias/microdosis/">Microdosis</a></p>
 </nav>
 
-<section class="e-sec ancho" id="enciclopedia">
-  <div class="e-cab">
-    <div><h2>Enciclopedia de medicinas</h2></div>
-    <p class="nota">Plantas, hongos, animales y preparados que distintos pueblos llaman medicina. Cada ficha cuenta cómo es, dónde vive, quién guarda su memoria y qué se ha estudiado.</p>
+<section class="ancho i-sec i-enc" id="enciclopedia">
+  <div class="i-cab">
+    <h2>Enciclopedia de medicinas</h2>
+    <p>Plantas, hongos, animales y preparados que distintos pueblos llaman medicina. Cada ficha cuenta cómo es, dónde vive, quién guarda su memoria y qué se ha estudiado.</p>
   </div>
-  <div class="e-rejilla i-rejilla">
-    <a class="e-ficha grande" href="enciclopedia/ayahuasca/"><figure><img src="img/inicio/ayahuasca.webp" alt="Tallo retorcido de la liana de la ayahuasca." loading="lazy" width="1100" height="887"><span class="tipo t-preparado">Preparado</span><div class="sobre"><h3>Ayahuasca</h3><p class="lat">Banisteriopsis caapi</p><p class="linea">La «soga de los espíritus»: una liana y la bebida que decenas de pueblos amazónicos cuecen con ella.</p></div></figure></a>
-    <a class="e-ficha" href="enciclopedia/amanita-muscaria/"><figure><img src="img/inicio/matamoscas.webp" alt="Matamoscas joven, de sombrero rojo cubierto de verrugas blancas." loading="lazy" width="560" height="700"><span class="tipo t-hongo">Hongo</span></figure><h3>Matamoscas</h3><p class="lat">Amanita muscaria</p><p class="linea">La seta roja de los cuentos. Tóxica, sedante y sin psilocibina.</p><p class="meta">Hemisferio norte · Muscimol</p></a>
-    <a class="e-ficha" href="enciclopedia/cacao/"><figure><img src="img/inicio/cacao.webp" alt="Fruto de cacao abierto, con la pulpa blanca a la vista." loading="lazy" width="560" height="700"><span class="tipo t-planta">Planta</span></figure><h3>Cacao</h3><p class="lat">Theobroma cacao</p><p class="linea">Bebida ritual de Mesoamérica antes que alimento.</p><p class="meta">Mesoamérica · Teobromina</p></a>
+  <div class="i-fichas">
+    <a class="i-ficha i-ficha-g" href="enciclopedia/ayahuasca/"><figure><img src="img/inicio/ayahuasca.webp" alt="Tallo retorcido de la liana de la ayahuasca." loading="lazy" width="1100" height="887"><span class="i-tipo t-preparado">Preparado</span><div class="i-sobre"><h3>Ayahuasca</h3><p class="i-lat">Banisteriopsis caapi</p><p class="i-linea">La «soga de los espíritus»: una liana y la bebida que decenas de pueblos amazónicos cuecen con ella.</p></div></figure></a>
+    <a class="i-ficha" href="enciclopedia/amanita-muscaria/"><figure><img src="img/inicio/matamoscas.webp" alt="Matamoscas joven, de sombrero rojo cubierto de verrugas blancas." loading="lazy" width="560" height="700"><span class="i-tipo t-hongo">Hongo</span></figure><h3>Matamoscas</h3><p class="i-lat">Amanita muscaria</p><p class="i-linea">La seta roja de los cuentos. Tóxica, sedante y sin psilocibina.</p><p class="i-meta">Hemisferio norte · Muscimol</p></a>
+    <a class="i-ficha" href="enciclopedia/cacao/"><figure><img src="img/inicio/cacao.webp" alt="Fruto de cacao abierto, con la pulpa blanca a la vista." loading="lazy" width="560" height="700"><span class="i-tipo t-planta">Planta</span></figure><h3>Cacao</h3><p class="i-lat">Theobroma cacao</p><p class="i-linea">Bebida ritual de Mesoamérica antes que alimento.</p><p class="i-meta">Mesoamérica · Teobromina</p></a>
   </div>
-  <p class="e-mas"><a href="enciclopedia/">Abrir la Enciclopedia</a></p>
+  <p class="i-mas"><a href="enciclopedia/">Abrir la Enciclopedia</a></p>
 </section>
 
-<section class="e-mapa i-guias" id="sustancias">
-  <div class="ancho e-mapa-in">
-    <div>
+<section class="i-guias" id="sustancias">
+  <div class="ancho i-guias-in">
+    <div class="i-guias-txt">
       <h2>Guías de medicinas</h2>
       <p>Qué es cada una, cómo actúa, cuánto dura, con qué no conviene mezclarla y cómo reducir riesgos. Todas siguen la misma estructura, para poder compararlas.</p>
-      <p class="i-guias-ir"><a class="btn o" href="sustancias/">Ver las 19 guías</a></p>
+      <p class="i-ir"><a class="i-btn" href="sustancias/">Ver las 19 guías</a></p>
     </div>
     <ul class="i-moleculas">
-        <li><a href="sustancias/psilocibina/"><img src="sustancias/moleculas/psilocibina.svg" alt="" width="108" height="84" loading="lazy" decoding="async"><b>Setas de psilocibina</b></a></li>
-        <li><a href="sustancias/lsd/"><img src="sustancias/moleculas/lsd.svg" alt="" width="108" height="84" loading="lazy" decoding="async"><b>LSD</b></a></li>
-        <li><a href="sustancias/mdma/"><img src="sustancias/moleculas/mdma.svg" alt="" width="108" height="84" loading="lazy" decoding="async"><b>MDMA</b></a></li>
-        <li><a href="sustancias/ayahuasca/"><img src="sustancias/moleculas/ayahuasca.svg" alt="" width="108" height="84" loading="lazy" decoding="async"><b>Ayahuasca</b></a></li>
-        <li><a href="sustancias/ketamina/"><img src="sustancias/moleculas/ketamina.svg" alt="" width="108" height="84" loading="lazy" decoding="async"><b>Ketamina</b></a></li>
-        <li><a href="sustancias/dmt/"><img src="sustancias/moleculas/dmt.svg" alt="" width="108" height="84" loading="lazy" decoding="async"><b>DMT</b></a></li>
+      <li><a class="f1" href="sustancias/psilocibina/"><img src="sustancias/moleculas/psilocibina.svg" alt="" width="108" height="84" loading="lazy" decoding="async"><b>Setas de psilocibina</b></a></li>
+      <li><a class="f1" href="sustancias/lsd/"><img src="sustancias/moleculas/lsd.svg" alt="" width="108" height="84" loading="lazy" decoding="async"><b>LSD</b></a></li>
+      <li><a class="f2" href="sustancias/mdma/"><img src="sustancias/moleculas/mdma.svg" alt="" width="108" height="84" loading="lazy" decoding="async"><b>MDMA</b></a></li>
+      <li><a class="f1" href="sustancias/ayahuasca/"><img src="sustancias/moleculas/ayahuasca.svg" alt="" width="108" height="84" loading="lazy" decoding="async"><b>Ayahuasca</b></a></li>
+      <li><a class="f2" href="sustancias/ketamina/"><img src="sustancias/moleculas/ketamina.svg" alt="" width="108" height="84" loading="lazy" decoding="async"><b>Ketamina</b></a></li>
+      <li><a class="f1" href="sustancias/dmt/"><img src="sustancias/moleculas/dmt.svg" alt="" width="108" height="84" loading="lazy" decoding="async"><b>DMT</b></a></li>
     </ul>
   </div>
 </section>
 
-<section class="e-sec ancho" id="experiencia">
-  <div class="e-cab">
-    <div><h2>La experiencia, con cuidado</h2></div>
-    <p class="nota">Lo que pasa antes, durante y después cuenta tanto como la sustancia. Cuatro ideas para empezar.</p>
-  </div>
-  <div class="i-cuidar">
-    <div class="e-caja o i-lema">
-      <h3>Informarse es cuidarse</h3>
-      <p>No animamos a nadie a consumir. Creemos que informarse cuida, y que muchos problemas nacen de la desinformación y del miedo.</p>
-      <div class="i-aire"></div>
-      <a class="btn" href="medicinas/#reduccion-de-riesgos">Cómo reducir riesgos</a>
+<section class="i-exp" id="experiencia">
+  <svg class="i-cielo" viewBox="0 0 640 360" aria-hidden="true" focusable="false"><defs><radialGradient id="i-halo"><stop offset="0" stop-color="#f7f1e6" stop-opacity=".5"/><stop offset=".45" stop-color="#b9b5e0" stop-opacity=".18"/><stop offset="1" stop-color="#b9b5e0" stop-opacity="0"/></radialGradient></defs><path d="M-20 400Q320 -260 660 400" fill="none" stroke="#f7f1e6" stroke-opacity=".8" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="1.5 9"/><path d="M40 400Q320 -150 600 400" fill="none" stroke="#eaa56b" stroke-opacity=".7" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 10"/><circle cx="320" cy="70" r="66" fill="url(#i-halo)"/><circle cx="320" cy="70" r="21" fill="#f4efe2"/><circle cx="313.5" cy="65" r="4.4" fill="#e4ddcb"/><circle cx="327.5" cy="76.5" r="3" fill="#e4ddcb"/><g fill="#f7f1e6"><circle cx="64" cy="58" r="1.6"/><circle cx="150" cy="24" r="1.1"/><circle cx="214" cy="120" r="1.3" opacity=".8"/><circle cx="452" cy="30" r="1.4"/><circle cx="528" cy="96" r="1.7"/><circle cx="596" cy="38" r="1.1" opacity=".8"/><circle cx="430" cy="150" r="1" opacity=".7"/><circle cx="110" cy="150" r="1" opacity=".7"/></g></svg>
+  <div class="ancho i-exp-in">
+    <div class="i-exp-cab">
+      <h2>La experiencia, con cuidado</h2>
+      <p>Lo que pasa antes, durante y después cuenta tanto como la sustancia. Cuatro ideas para empezar.</p>
     </div>
-    <div class="i-cuidado-col">
-      <ul class="i-cuidado">
-        <li><a href="psiconautica/set-y-setting/"><b>Set y setting</b> <span>Cómo llegas y dónde estás pesan tanto como la sustancia.</span></a></li>
-        <li><a href="medicinas/#reduccion-de-riesgos"><b>Analiza</b> <span>Un servicio de análisis te dice qué hay de verdad y en qué cantidad.</span></a></li>
-        <li><a href="medicinas/#reduccion-de-riesgos"><b>Mezclas</b> <span>El litio, algunos antidepresivos o los IMAO pueden dar problemas al combinarse. Revisa antes las interacciones.</span></a></li>
-        <li><a href="psiconautica/acompanante/"><b>Compañía</b> <span>Tener cerca a alguien sobrio y de confianza hace todo más seguro.</span></a></li>
-      </ul>
-      <p class="i-seguir"><a href="experiencia/">La experiencia, de principio a fin</a></p>
+    <ul class="i-ideas">
+      <li><a href="psiconautica/set-y-setting/"><b>Set y setting</b> <span>Cómo llegas y dónde estás pesan tanto como la sustancia.</span></a></li>
+      <li><a href="medicinas/#reduccion-de-riesgos"><b>Analiza</b> <span>Un servicio de análisis te dice qué hay de verdad y en qué cantidad.</span></a></li>
+      <li><a href="medicinas/#reduccion-de-riesgos"><b>Mezclas</b> <span>El litio, algunos antidepresivos o los IMAO pueden dar problemas al combinarse. Revisa antes las interacciones.</span></a></li>
+      <li><a href="psiconautica/acompanante/"><b>Compañía</b> <span>Tener cerca a alguien sobrio y de confianza hace todo más seguro.</span></a></li>
+    </ul>
+    <div class="i-lema">
+      <div class="i-lema-txt">
+        <h3>Informarse es cuidarse</h3>
+        <p>No animamos a nadie a consumir. Creemos que informarse cuida, y que muchos problemas nacen de la desinformación y del miedo.</p>
+      </div>
+      <div class="i-lema-ir">
+        <p><a class="i-btn" href="medicinas/#reduccion-de-riesgos">Cómo reducir riesgos</a></p>
+        <p class="i-seguir"><a href="experiencia/">La experiencia, de principio a fin</a></p>
+      </div>
     </div>
   </div>
-  <div class="i-sub" id="terapia">
-    <h3>Terapia e investigación</h3>
-    <p>Qué se sabe del uso terapéutico de estas medicinas y qué falta todavía por saber. APDER no ofrece sesiones ni terapias.</p>
+</section>
+
+<section class="ancho i-sec i-terapia" id="terapia">
+  <div class="i-terapia-cab">
+    <div>
+      <h2>Terapia e investigación</h2>
+      <p>Qué se sabe del uso terapéutico de estas medicinas y qué falta todavía por saber. APDER no ofrece sesiones ni terapias.</p>
+    </div>
+    <img src="img/inicio/terapia.svg" alt="" width="640" height="520" loading="lazy" decoding="async">
   </div>
-  <ul class="i-tres">
+  <ul class="i-vias">
     <li><a href="terapia/"><b>Guías de terapia</b> <span>Cómo se plantea el trabajo terapéutico con cada medicina: preparación, sesión e integración.</span></a></li>
     <li><a href="investigacion-terapeutica/"><b>Investigación terapéutica</b> <span>Qué se ha estudiado, para qué problemas de salud y cómo participar en un ensayo clínico con garantías.</span></a></li>
     <li><a href="formaciones/"><b>Dónde formarse</b> <span>Directorio independiente de formaciones en terapia asistida, acompañamiento, integración e investigación.</span></a></li>
   </ul>
 </section>
 
-<section class="ancho e-doble i-leer" id="leer">
-  <div class="e-caja b">
-    <h2>Más de 1.300 libros para leer a fondo</h2>
-    <p>De la etnobotánica a la clínica, en varios idiomas, con buscador y filtros por tema, sustancia e idioma.</p>
-    <div class="i-balda">
-      <a href="biblioteca/vida-de-maria-sabina/"><img src="biblioteca/portadas/libro-061.jpg" alt="«Vida de María Sabina: la sabia de los hongos», de Álvaro Estrada" loading="lazy" width="299" height="458"></a>
-      <a href="biblioteca/historia-general-de-las-drogas/"><img src="biblioteca/portadas/libro-234.jpg" alt="«Historia general de las drogas», de Antonio Escohotado" loading="lazy" width="360" height="551"></a>
-      <a href="biblioteca/el-hongo-y-la-genesis-de-las-culturas/"><img src="biblioteca/portadas/libro-084.jpg" alt="«El hongo y la génesis de las culturas», de Josep Maria Fericgla" loading="lazy" width="299" height="434"></a>
-      <a href="biblioteca/psicodelicos-y-salud-mental/"><img src="biblioteca/portadas/libro-163.jpg" alt="«Psicodélicos y salud mental», de Irene de Caso" loading="lazy" width="299" height="450"></a>
-      <a href="biblioteca/en-la-tierra-magica-del-peyote/"><img src="biblioteca/portadas/libro-052.jpg" alt="«En la tierra mágica del peyote», de Fernando Benítez" loading="lazy" width="180" height="307"></a>
+<section class="i-lacre" id="leer">
+  <div class="ancho i-lacre-in">
+    <div class="i-libros">
+      <h2>Más de 1.300 libros para leer a fondo</h2>
+      <p>De la etnobotánica a la clínica, en varios idiomas, con buscador y filtros por tema, sustancia e idioma.</p>
+      <p class="i-ir"><a class="i-btn" href="biblioteca/">Ir a la Biblioteca</a></p>
     </div>
-    <a class="btn t" href="biblioteca/">Ir a la Biblioteca</a>
-  </div>
-  <div class="e-caja o">
-    <h2>Las personas que abrieron el camino</h2>
-    <ul class="i-personas">
-      <li><a href="quien-es-quien/maria-sabina/"><span><b>María Sabina</b> Sabia mazateca de Huautla. Curaba con los niños santos.</span></a></li>
-      <li><a href="quien-es-quien/albert-hofmann/"><span><b>Albert Hofmann</b> Químico suizo. Descubrió el LSD y aisló la psilocibina.</span></a></li>
-      <li><a href="quien-es-quien/stanislav-grof/"><span><b>Stanislav Grof</b> Psiquiatra checo. Cofundador de la psicología transpersonal.</span></a></li>
-      <li><a href="quien-es-quien/richard-evans-schultes/"><span><b>Richard Evans Schultes</b> Botánico de Harvard. Recopiló miles de plantas en la Amazonía.</span></a></li>
-    </ul>
-    <a class="btn" href="quien-es-quien/">Ir a Quién es quién</a>
+    <div class="i-abanico">
+      <a class="a1" href="biblioteca/vida-de-maria-sabina/"><img src="biblioteca/portadas/libro-061.jpg" alt="«Vida de María Sabina: la sabia de los hongos», de Álvaro Estrada" loading="lazy" width="299" height="458"></a>
+      <a class="a2" href="biblioteca/historia-general-de-las-drogas/"><img src="biblioteca/portadas/libro-234.jpg" alt="«Historia general de las drogas», de Antonio Escohotado" loading="lazy" width="360" height="551"></a>
+      <a class="a3" href="biblioteca/el-hongo-y-la-genesis-de-las-culturas/"><img src="biblioteca/portadas/libro-084.jpg" alt="«El hongo y la génesis de las culturas», de Josep Maria Fericgla" loading="lazy" width="299" height="434"></a>
+      <a class="a4" href="biblioteca/psicodelicos-y-salud-mental/"><img src="biblioteca/portadas/libro-163.jpg" alt="«Psicodélicos y salud mental», de Irene de Caso" loading="lazy" width="299" height="450"></a>
+      <a class="a5" href="biblioteca/en-la-tierra-magica-del-peyote/"><img src="biblioteca/portadas/libro-052.jpg" alt="«En la tierra mágica del peyote», de Fernando Benítez" loading="lazy" width="180" height="307"></a>
+    </div>
+    <div class="i-gente">
+      <div class="i-gente-cab">
+        <h2>Las personas que abrieron el camino</h2>
+        <p class="i-ir"><a class="i-btn" href="quien-es-quien/">Ir a Quién es quién</a></p>
+      </div>
+      <ul class="i-personas">
+        <li><a href="quien-es-quien/maria-sabina/"><span><b>María Sabina</b> Sabia mazateca de Huautla. Curaba con los niños santos.</span></a></li>
+        <li><a href="quien-es-quien/albert-hofmann/"><span><b>Albert Hofmann</b> Químico suizo. Descubrió el LSD y aisló la psilocibina.</span></a></li>
+        <li><a href="quien-es-quien/stanislav-grof/"><span><b>Stanislav Grof</b> Psiquiatra checo. Cofundador de la psicología transpersonal.</span></a></li>
+        <li><a href="quien-es-quien/richard-evans-schultes/"><span><b>Richard Evans Schultes</b> Botánico de Harvard. Recopiló miles de plantas en la Amazonía.</span></a></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -279,36 +291,34 @@
 </section>
 
 <section class="ancho i-somos" id="about">
-  <div class="e-caja b">
-    <div class="i-somos-cab">
-      <div><h2>Una asociación para informar con rigor</h2></div>
-      <p>APDER (<span lang="en">Association for Psychedelic Divulgation, Education and Research</span>) es una asociación sin ánimo de lucro fundada en 2021.</p>
-    </div>
-    <div class="i-somos-txt">
-      <p>Nacimos para que cualquier persona pueda llegar a información fiable sobre las medicinas psicodélicas: qué son, cómo actúan, qué riesgos tienen y qué dice la investigación sobre su uso terapéutico. Hay mucho interés, mucho ruido y poca información cuidada en español; ese es el hueco que queremos cubrir.</p>
-      <p>Reunimos lo que se sabe, en la investigación publicada, en los libros y en las tradiciones que usan estas plantas desde hace siglos; lo contrastamos y lo contamos con claridad, sin alarmismo y sin idealizarlo. No vendemos nada ni ofrecemos sesiones o terapias: nuestro trabajo es informar.</p>
-    </div>
-    <ul class="i-cifras">
-      <li><b>2021</b> <span>Año de fundación</span></li>
-      <li><b>19</b> <span>Guías de medicinas</span></li>
-      <li><b>+1.300</b> <span>Libros en la Biblioteca</span></li>
-      <li><b>2</b> <span>Idiomas: español e inglés</span></li>
-    </ul>
-    <h3 class="i-somos-sub">Tres líneas de trabajo</h3>
-    <div class="i-raices">
-      <div id="divulgation"><div class="i-raiz-cab"><span class="i-letra" aria-hidden="true">D</span><h3>Divulgación</h3><p class="i-raiz-en" lang="en">Divulgation</p></div><p>Guías y artículos en español para entender qué hace cada medicina, qué riesgos tiene y con qué no conviene mezclarla. Sin alarmismo y sin idealizarlas.</p><a href="sustancias/">Leer las guías</a></div>
-      <div id="education"><div class="i-raiz-cab"><span class="i-letra" aria-hidden="true">E</span><h3>Educación</h3><p class="i-raiz-en" lang="en">Education</p></div><p>Reunimos lecturas y materiales para aprender con rigor: una biblioteca de más de 1.300 libros y guías ordenadas para quien quiere profundizar.</p><a href="biblioteca/">Ir a la Biblioteca</a></div>
-      <div id="research"><div class="i-raiz-cab"><span class="i-letra" aria-hidden="true">R</span><h3>Investigación</h3><p class="i-raiz-en" lang="en">Research</p></div><p>De cientos de plantas y compuestos apenas se sabe nada. Seguimos lo que se investiga sobre su posible uso terapéutico y lo contamos con claridad.</p><a href="investigacion-terapeutica/">Ver la investigación</a></div>
-    </div>
-    <h3 class="i-somos-sub">Cómo trabajamos</h3>
-    <ul class="i-principios">
-      <li><b>Fuentes a la vista</b> <span>Cada guía cita los estudios y los libros en los que se apoya, para que puedas comprobarlo.</span></li>
-      <li><b>Reducción de riesgos</b> <span>No animamos a consumir. Si alguien decide hacerlo, queremos que sepa bien qué implica y cómo cuidarse.</span></li>
-      <li><b>Ciencia y tradición</b> <span>Estas medicinas tienen una historia larga y pueblos que guardan su memoria. La contamos junto a lo que aporta la investigación.</span></li>
-      <li><b>Sin ánimo de lucro</b> <span>Una web de acceso libre y sin publicidad. No ofrecemos sesiones, terapias ni productos.</span></li>
-    </ul>
-    <p class="i-escribe" id="contacto">Si tienes una duda sobre una guía, ves un error o te gustaría colaborar, escríbenos a <a href="mailto:info@apder.org">info@apder.org</a> o por <a href="https://wa.me/447916618725">WhatsApp</a>.</p>
+  <div class="i-somos-cab">
+    <h2>Una asociación para informar con rigor</h2>
+    <p>APDER (<span lang="en">Association for Psychedelic Divulgation, Education and Research</span>) es una asociación sin ánimo de lucro fundada en 2021.</p>
   </div>
+  <div class="i-somos-txt">
+    <p>Nacimos para que cualquier persona pueda llegar a información fiable sobre las medicinas psicodélicas: qué son, cómo actúan, qué riesgos tienen y qué dice la investigación sobre su uso terapéutico. Hay mucho interés, mucho ruido y poca información cuidada en español; ese es el hueco que queremos cubrir.</p>
+    <p>Reunimos lo que se sabe, en la investigación publicada, en los libros y en las tradiciones que usan estas plantas desde hace siglos; lo contrastamos y lo contamos con claridad, sin alarmismo y sin idealizarlo. No vendemos nada ni ofrecemos sesiones o terapias: nuestro trabajo es informar.</p>
+  </div>
+  <ul class="i-cifras">
+    <li><b>2021</b> <span>Año de fundación</span></li>
+    <li><b>19</b> <span>Guías de medicinas</span></li>
+    <li><b>+1.300</b> <span>Libros en la Biblioteca</span></li>
+    <li><b>2</b> <span>Idiomas: español e inglés</span></li>
+  </ul>
+  <h3 class="i-sub">Tres líneas de trabajo</h3>
+  <div class="i-raices">
+    <div id="divulgation"><div class="i-raiz-cab"><span class="i-letra" aria-hidden="true">D</span><h3>Divulgación</h3><p class="i-raiz-en" lang="en">Divulgation</p></div><p>Guías y artículos en español para entender qué hace cada medicina, qué riesgos tiene y con qué no conviene mezclarla. Sin alarmismo y sin idealizarlas.</p><a href="sustancias/">Leer las guías</a></div>
+    <div id="education"><div class="i-raiz-cab"><span class="i-letra" aria-hidden="true">E</span><h3>Educación</h3><p class="i-raiz-en" lang="en">Education</p></div><p>Reunimos lecturas y materiales para aprender con rigor: una biblioteca de más de 1.300 libros y guías ordenadas para quien quiere profundizar.</p><a href="biblioteca/">Ir a la Biblioteca</a></div>
+    <div id="research"><div class="i-raiz-cab"><span class="i-letra" aria-hidden="true">R</span><h3>Investigación</h3><p class="i-raiz-en" lang="en">Research</p></div><p>De cientos de plantas y compuestos apenas se sabe nada. Seguimos lo que se investiga sobre su posible uso terapéutico y lo contamos con claridad.</p><a href="investigacion-terapeutica/">Ver la investigación</a></div>
+  </div>
+  <h3 class="i-sub">Cómo trabajamos</h3>
+  <ul class="i-principios">
+    <li><b>Fuentes a la vista</b> <span>Cada guía cita los estudios y los libros en los que se apoya, para que puedas comprobarlo.</span></li>
+    <li><b>Reducción de riesgos</b> <span>No animamos a consumir. Si alguien decide hacerlo, queremos que sepa bien qué implica y cómo cuidarse.</span></li>
+    <li><b>Ciencia y tradición</b> <span>Estas medicinas tienen una historia larga y pueblos que guardan su memoria. La contamos junto a lo que aporta la investigación.</span></li>
+    <li><b>Sin ánimo de lucro</b> <span>Una web de acceso libre y sin publicidad. No ofrecemos sesiones, terapias ni productos.</span></li>
+  </ul>
+  <p class="i-escribe" id="contacto">Si tienes una duda sobre una guía, ves un error o te gustaría colaborar, escríbenos a <a href="mailto:info@apder.org">info@apder.org</a> o por <a href="https://wa.me/447916618725">WhatsApp</a>.</p>
 </section>
 </main>
 
