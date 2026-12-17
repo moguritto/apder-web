@@ -148,10 +148,10 @@
   "mapa": {
    "img": "mapa-estramonio.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre México y América Central.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Posible origen (discutido); hoy es cosmopolita"
     ]
    ]
@@ -169,13 +169,13 @@
    {
     "nombre": "Atropina",
     "clase": "Alcaloide tropánico · anticolinérgico",
-    "img": null,
+    "img": "atropina.svg",
     "texto": "Se aisló del estramonio en 1833.[6]"
    },
    {
     "nombre": "Escopolamina",
     "clase": "Alcaloide tropánico · anticolinérgico",
-    "img": null,
+    "img": "datura.svg",
     "texto": "Causa buena parte del delirio y de la pérdida de memoria.[1][2]"
    }
   ]

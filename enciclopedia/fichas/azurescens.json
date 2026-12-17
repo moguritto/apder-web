@@ -1,0 +1,330 @@
+{
+ "slug": "azurescens",
+ "tipo": "hongo",
+ "migas": "Hongo · Hymenogastráceas · Costa del Pacífico norte, EE. UU.",
+ "nombre": "Azurescens",
+ "cientifico": "Psilocybe azurescens",
+ "autoridad": "Stamets & Gartz",
+ "descripcion": "Azurescens (Psilocybe azurescens): el hongo de las dunas de Oregón y Washington. Cómo es, dónde vive, qué contiene, qué se sabe y sus cuidados.",
+ "entrada": "Es un hongo de costa, alto y de sombrero castaño, que brota entre dunas y astillas de madera en el noroeste del Pacífico. Destaca por su contenido en psilocibina y psilocina, de los más altos medidos en el género.[1]",
+ "otros": "azurescens · flying saucer mushroom · blue angel · hongo azul de las dunas",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hongo de madera y dunas, con psilocibina"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Pequeño tramo de costa, de Oregón a Washington"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El cuerpo fructífero, fresco o seco"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Psilocibina, psilocina y baeocistina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Sin tradición ritual documentada; descripción científica reciente"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Micología",
+  "titulo": "Un gigante azul entre la arena",
+  "parrafos": [
+   "El sombrero mide entre 3 y 10 centímetros, es castaño a color caramelo y se mancha de azul oscuro o casi negro donde se toca. El pie es largo, de 9 a 20 centímetros, blanco y hueco con la edad.[5]",
+   "Las láminas son pardas y se ennegrecen si se dañan. La esporada es de un púrpura oscuro. Su sabor es muy amargo.[5]",
+   "Come madera muerta, sobre todo astillas de planifolios y suelos arenosos con restos leñosos, y le gustan las gramíneas de las dunas. Fructifica entre finales de septiembre y principios de enero.[5]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Hymenogastraceae"
+   ],
+   [
+    "Forma de vida",
+    "Saprótrofo de madera y astillas"
+   ],
+   [
+    "Sombrero",
+    "Castaño, con zonas azul oscuro"
+   ],
+   [
+    "Temporada",
+    "Otoño y comienzo del invierno"
+   ]
+  ],
+  "foto": {
+   "img": "azurescens-planta.jpg",
+   "alt": "Dos ejemplares, uno de ellos tumbado, entre la hojarasca.",
+   "pie": "Dos ejemplares, uno de ellos tumbado, entre la hojarasca.",
+   "cred": "user zaca at Mushroom Observer, a source for mycologic · CC BY-SA 3.0"
+  },
+  "lamina": null,
+  "aviso": "<b>Esto no es una clave de identificación.</b> Los hongos pardos de madera se parecen entre sí y algunos son mortales. Ante la duda, no se come ninguno."
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Un recién llegado a la ciencia",
+  "parrafos": [
+   "No hay un uso ritual antiguo que se conozca de esta especie. Los pueblos que viven en la costa del noroeste no la mencionan en las fuentes consultadas, y su descripción científica es muy reciente.",
+   "Paul Stamets y Jochen Gartz la publicaron como especie nueva en 1995, con ejemplares de la costa de Oregón. Stamets la incluyó un año después en su guía de hongos psilocibios del mundo.[4][5]",
+   "Desde entonces se ha encontrado también fuera de su zona. En Alemania hay poblaciones asilvestradas en varias ciudades, entre ellas Leipzig y Rostock.[1][5]"
+  ],
+  "cronologia": [
+   [
+    "1991",
+    "Se recogen en Astoria (Oregón) los ejemplares más antiguos que cita la literatura científica sobre la especie.[1]"
+   ],
+   [
+    "1995",
+    "Stamets y Gartz describen <em>Psilocybe azurescens</em> como especie nueva.[5]"
+   ],
+   [
+    "1996",
+    "Stamets la incluye en <em>Psilocybin Mushrooms of the World</em>.[4]"
+   ],
+   [
+    "1998",
+    "Guzmán, Allen y Gartz la recogen en un mapa mundial de hongos neurotrópicos.[3]"
+   ],
+   [
+    "2015",
+    "Gartz y Wiedemann la usan como referencia al describir <em>Psilocybe germanica</em>, hallada en Alemania.[1]"
+   ]
+  ],
+  "nombres": [
+   [
+    "azurescens",
+    "nombre científico"
+   ],
+   [
+    "flying saucer mushroom",
+    "inglés"
+   ],
+   [
+    "blue angel",
+    "inglés"
+   ],
+   [
+    "hongo azul de las dunas",
+    "castellano, uso moderno"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Un trozo de costa muy pequeño",
+  "parrafos": [
+   "Es nativa de una franja corta del Pacífico norte, desde Depoe Bay, en Oregón, hasta el condado de Grays Harbor, en Washington. Su localidad tipo es Hammond, en Oregón, y hay mucha población cerca de la desembocadura del río Columbia.[5]",
+   "Fuera de allí se ha citado asilvestrada en Alemania y se ha cultivado en varios países europeos y en Nueva Zelanda.[1][5]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Recoger sin remover las astillas ni dañar la duna: las raíces de las gramíneas la sujetan.",
+   "No pisotear el micelio, que forma una trama densa bajo la madera.",
+   "No llevarla a otros lugares: una especie de costa puede cambiar el equilibrio de un parque o un jardín."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-azurescens.svg",
+   "alt": "Mapa del mundo con una franja de color en la costa del Pacífico de Oregón y Washington, donde la especie es nativa.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Nativa"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "De los más cargados del género",
+  "parrafos": [
+   "Como otros hongos psilocibios, produce psilocibina, que el cuerpo transforma en psilocina. Destaca porque lleva también bastante psilocina ya formada, además de baeocistina.[1]",
+   "En la bibliografía, la psilocibina de esta especie va de 1,17 a 1,78 % del peso seco, y la psilocina de 0,19 a 0,49 %. Es más que en otros hongos de madera como <em>P. cyanescens</em>.[1] Un estudio de 2025 con cultivos de referencia midió un promedio de 1,33 % de psilocibina, con mucha variación entre muestras.[6]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Psilocibina",
+    "clase": "Triptamina, profármaco",
+    "img": "psilocibina.svg",
+    "texto": "Se transforma en el cuerpo en psilocina, que activa receptores de serotonina y causa los efectos psicodélicos.[2]"
+   },
+   {
+    "nombre": "Baeocistina",
+    "clase": "Triptamina parecida a la psilocibina",
+    "img": "baeocistina.svg",
+    "texto": "Está presente en cantidades menores. No se sabe bien qué aporta a la experiencia.[1]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Poco escrito, mucha cautela",
+  "parrafos": [
+   "Las fuentes consultadas no recogen relatos de uso fiables ni describen los tiempos. Sí se sabe que contiene mucha psilocibina y psilocina, pero eso no basta para describir lo que se vive al tomarla.[1]",
+   "Hay un efecto raro que se cita: parálisis o debilidad temporal de las piernas unas horas después de comerla. Se conoce como «parálisis del amante de la madera» y solo está descrita de forma anecdótica.[2]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 1,
+  "parrafos": [
+   "No hay ensayos clínicos con <em>Psilocybe azurescens</em>. Lo que se estudia en personas es la psilocibina pura, no esta especie.",
+   "Los trabajos sobre el hongo son de micología y de química: describirlo, mapear dónde vive y medir lo que contiene en cultivos de referencia.[1][6]"
+  ],
+  "alcance": "Es un campo de taxonomía y análisis, no de efectos en personas. Lo que se sabe de la experiencia viene de relatos."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Confundirlo con otro hongo pardo de madera. En ese ambiente crecen especies tóxicas, entre ellas especies mortales."
+   ],
+   [
+    "Una especie fuerte",
+    "Su contenido de psilocibina y psilocina es alto, así que la variación entre ejemplares importa mucho.[1][6]"
+   ],
+   [
+    "La parálisis temporal",
+    "Se ha descrito debilidad de piernas horas después de comerla. Es anecdótica, no se entiende bien y asusta.[2]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Medicamentos que actúan sobre la serotonina o el ánimo. Conviene consultarlo con un profesional de la salud."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Psilocybin Mushrooms of the World",
+   "autor": "Paul Stamets · 1996",
+   "img": "biblioteca/portadas/libro-024.jpg",
+   "url": "biblioteca/psilocybin-mushrooms-of-the-world/"
+  },
+  {
+   "titulo": "Psilocybe Mushrooms & Their Allies",
+   "autor": "Paul Stamets · 1978",
+   "img": null,
+   "url": "biblioteca/psilocybe-mushrooms-their-allies/"
+  },
+  {
+   "titulo": "Shroom",
+   "autor": "Andy Letcher · 2006",
+   "img": "biblioteca/portadas/libro-249.jpg",
+   "url": "biblioteca/shroom/"
+  }
+ ],
+ "parientes": [
+  [
+   "hongo",
+   "Psilocibe azulado",
+   "Psilocybe cyanescens",
+   "Otro hongo de astillas con psilocibina y psilocina.",
+   "enciclopedia/psilocibe-azulado/"
+  ],
+  [
+   "hongo",
+   "Mongui",
+   "Psilocybe semilanceata",
+   "El hongo europeo de los prados húmedos.",
+   "enciclopedia/mongui/"
+  ],
+  [
+   "hongo",
+   "San Isidro",
+   "Psilocybe cubensis",
+   "El hongo psicodélico más extendido del mundo.",
+   "enciclopedia/san-isidro/"
+  ],
+  [
+   "molecula",
+   "Psilocibina",
+   "Fosfato de 4-hidroxi-DMT",
+   "La molécula central de todos estos hongos.",
+   "enciclopedia/psilocibina/"
+  ]
+ ],
+ "fuentes": [
+  "Gartz J, Wiedemann G. Discovery of a new caerulescent <em>Psilocybe</em> mushroom in Germany: <em>Psilocybe germanica</em> sp. nov. Drug Test Anal. 2015;7(9):853-857. doi:10.1002/dta.1795.",
+  "Van Court RC, Wiseman MS, Meyer KW, et al. Diversity, biology, and history of psilocybin-containing fungi: suggestions for research and technological development. Fungal Biol. 2022;126(4):308-319.",
+  "Guzmán G, Allen JW, Gartz J. A worldwide geographical distribution of the neurotropic fungi, an analysis and discussion. Annali del Museo Civico di Rovereto. 1998;14.",
+  "Stamets P. Psilocybin Mushrooms of the World. Berkeley: Ten Speed Press; 1996.",
+  "Wikipedia. <em>Psilocybe azurescens</em>. en.wikipedia.org/wiki/Psilocybe_azurescens",
+  "Windsor C, Kreynes AE, Chilton JS, et al. Development of <em>Psilocybe</em> mushroom species reference material: cultivation parameters and chemical profiles. J AOAC Int. 2025;109(1):37-50."
+ ],
+ "tipo_txt": "Hongo",
+ "galeria": [
+  {
+   "img": "azurescens-g1.jpg",
+   "cls": "g5",
+   "alt": "Un ejemplar entre ramitas y hojarasca.",
+   "pie": "Un ejemplar entre ramitas y hojarasca.",
+   "cred": "user zaca at Mushroom Observer, a source for mycologic · CC BY-SA 3.0"
+  },
+  {
+   "img": "azurescens-g2.jpg",
+   "cls": "g7",
+   "alt": "El sombrero, visto desde arriba.",
+   "pie": "El sombrero, visto desde arriba.",
+   "cred": "user zaca at Mushroom Observer, a source for mycologic · CC BY-SA 3.0"
+  }
+ ],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Ayahuasca",
+  "ayahuasca"
+ ],
+ "siguiente": [
+  "Balché",
+  "balche"
+ ],
+ "portada": {
+  "img": "azurescens-hero.jpg",
+  "alt": "Fotografía: Un grupo de azurescens (Psilocybe azurescens) entre agujas secas.",
+  "pie": "Un grupo de azurescens (<em>Psilocybe azurescens</em>) entre agujas secas.",
+  "cred": "user Caleb Brown · CC BY-SA 3.0"
+ }
+}

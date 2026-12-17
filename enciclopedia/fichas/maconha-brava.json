@@ -1,0 +1,318 @@
+{
+ "slug": "maconha-brava",
+ "tipo": "planta",
+ "migas": "Planta · Fabáceas · Sabanas de Sudamérica",
+ "nombre": "Maconha brava",
+ "cientifico": "Zornia latifolia",
+ "autoridad": "Sm.",
+ "descripcion": "Maconha brava (Zornia latifolia): la leguminosa brasileña fumada como «marihuana falsa». Qué es, qué contiene y lo poco que se sabe.",
+ "entrada": "Es una hierba rastrera de flores amarillas de las sabanas de Sudamérica. En Brasil se ha fumado en lugar de la marihuana, y de ahí su nombre. Se sabe muy poco de ella, y lo que se vende como tal a menudo es otra planta.[2][3]",
+ "otros": "zórnia · tencilla · barba de burro · caminadora · koemataballi · white marijuana",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hierba leguminosa rastrera, fumada como sustituto del cannabis"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Sabanas de Sudamérica; asilvestrada en África occidental"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Las hojas secas, fumadas"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Flavonas: genisteína, apigenina y sizalterina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Pueblos indígenas de Brasil, según notas etnobotánicas breves"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Dos hojitas y una espiga amarilla",
+  "parrafos": [
+   "Es una hierba perenne de raíz pivotante. Sus tallos, de veinte a cincuenta centímetros, se tienden por el suelo y se ramifican mucho. Cada hoja tiene solo dos folíolos, de uno a cuatro centímetros.[1][3]",
+   "Las flores, amarillas, salen en espigas y se abren solo unas horas. La vaina se divide en segmentos espinosos y peludos, con una semilla en cada uno.[1][3]",
+   "Como buena leguminosa, es un pasto nutritivo que el ganado come con gusto. Algunos de sus nombres se le aplican por confusión con una pariente, <em>Zornia diphylla</em>.[1][3]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Fabaceae"
+   ],
+   [
+    "Forma de vida",
+    "Hierba perenne rastrera"
+   ],
+   [
+    "Hoja",
+    "Dos folíolos"
+   ],
+   [
+    "Flor",
+    "Amarilla, en espigas"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Una marihuana del monte",
+  "parrafos": [
+   "En portugués de Brasil, <em>maconha</em> es la marihuana, y <em>brava</em>, la silvestre. El nombre viene, según las fichas de forrajes tropicales, de que algunos pueblos indígenas de Brasil la usaban como sustituto alucinógeno del cannabis.[3] En 1982, Von Reis y Lipp anotaron que en Rondônia sus hojas se secaban y se fumaban con ese fin.[2][5]",
+   "Ahí se acaba lo documentado. Las fuentes consultadas no dicen qué pueblo la usaba, en qué contexto ni desde cuándo. Schultes la incluyó entre las plantas a las que se atribuyen efectos alucinógenos, sin más detalle.[2]",
+   "Tiene otros usos medicinales: los otomíes de México la emplean contra los espasmos, y se usa también en la India y en la Guayana Francesa.[2] Ya en este siglo empezó a venderse por internet como «maconha brava» o «white marijuana», y como ingrediente de mezclas para fumar.[1][2][4]"
+  ],
+  "cronologia": [
+   [
+    "1979",
+    "Schultes y Hofmann la incluyen en <em>Plantas de los dioses</em>.[2]"
+   ],
+   [
+    "1980",
+    "Schultes y Farnsworth la citan entre las plantas que se dicen alucinógenas.[2]"
+   ],
+   [
+    "1982",
+    "Von Reis y Lipp recogen en Rondônia que sus hojas se secan y se fuman en lugar del cannabis.[2][5]"
+   ],
+   [
+    "2011",
+    "Una revisión la cita entre las hierbas de las mezclas «Spice», cuyo efecto venía de cannabinoides sintéticos.[1][4]"
+   ],
+   [
+    "2018",
+    "Un análisis muestra que lo vendido en internet como <em>Zornia</em> era otra leguminosa.[2]"
+   ],
+   [
+    "2022",
+    "Un extracto frena la actividad de neuronas de rata en cultivo; la sizalterina explica buena parte del efecto.[6]"
+   ]
+  ],
+  "nombres": [
+   [
+    "maconha brava, zórnia",
+    "portugués de Brasil"
+   ],
+   [
+    "tencilla, barba de burro, caminadora",
+    "castellano"
+   ],
+   [
+    "koemataballi",
+    "Surinam"
+   ],
+   [
+    "emu",
+    "yoruba"
+   ],
+   [
+    "white marijuana",
+    "inglés, en el comercio"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Sabanas de suelos pobres",
+  "parrafos": [
+   "Es nativa de buena parte de Sudamérica: de Venezuela y las Guayanas a Uruguay y el norte de Argentina, pasando por Colombia, Ecuador, Perú, Bolivia, Brasil y Paraguay.[3] Se ha asilvestrado en el África occidental tropical, donde crece como mala hierba en céspedes y cunetas.[1][3]",
+   "Vive en sabanas de suelos ácidos y pobres. Aguanta la sequía, pero no el frío ni la sombra.[1][3]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Desconfiar de lo que se vende como maconha brava: a menudo es otra planta.",
+   "Si se recoge, dejar la raíz: es perenne y rebrota.",
+   "Recordar que su fama se apoya en notas etnobotánicas breves, no en una tradición bien conocida."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-maconha-brava.svg",
+   "alt": "Mapa de Sudamérica: en color oscuro, el área nativa aproximada de la maconha brava, de Venezuela al norte de Argentina, con Rondônia señalado.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área nativa aproximada"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Flavonas, no cannabinoides",
+  "parrafos": [
+   "No lleva cannabinoides. Hasta 2018 no se había aislado de ella ningún compuesto psicoactivo; lo que sí tiene son flavonoides, sobre todo derivados de la luteolina, la apigenina y la genisteína.[2]",
+   "En 2022, una fracción de su extracto rica en flavonas frenó la actividad eléctrica de neuronas de rata en cultivo, de forma comparable a un hachís rico en THC. La apigenina y la genisteína solas no lo lograban; la sizalterina, una flavona menor, sí.[6]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Sizalterina",
+    "clase": "Flavona (6,8-dimetilapigenina)",
+    "img": null,
+    "texto": "Componente menor que reproduce casi todo el efecto del extracto sobre neuronas de rata.[6]"
+   },
+   {
+    "nombre": "Apigenina",
+    "clase": "Flavona",
+    "img": "apigenina.svg",
+    "texto": "Abunda en la fracción activa, pero sola no reproduce el efecto.[6]"
+   },
+   {
+    "nombre": "Genisteína",
+    "clase": "Isoflavona",
+    "img": null,
+    "texto": "La otra gran flavona del extracto. Tampoco actúa sola.[6]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Un efecto que nadie ha descrito bien",
+  "parrafos": [
+   "Las fuentes hablan de un sustituto alucinógeno del cannabis y de usos populares contra la ansiedad y los espasmos, pero no hay descripciones modernas y fiables de su efecto en personas.[2][3]",
+   "Lo que muchos fumaron con su nombre en las mezclas «Spice» debía su efecto a cannabinoides sintéticos, no a la planta.[1][4] No hay datos fiables de inicio ni de duración."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Hay dos trabajos, de un mismo grupo de investigadores. El primero analizó productos comprados por internet: las tres muestras eran <em>Stylosanthes guianensis</em>, otra leguminosa con otra química.[2]",
+   "El segundo probó un extracto en neuronas de rata y propuso a la sizalterina como responsable. Los propios autores creen que la apigenina o la genisteína podrían explicar su uso popular contra la ansiedad y los espasmos.[2][6]"
+  ],
+  "alcance": "Laboratorio y análisis de productos. Ningún estudio en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo que se vende",
+    "En un análisis, todas las muestras compradas por internet eran otra planta. La etiqueta no garantiza nada.[2]"
+   ],
+   [
+    "Mezclas para fumar",
+    "Algunas mezclas con su nombre llevaban cannabinoides sintéticos: el efecto era de ellos, no de la planta.[1][4]"
+   ],
+   [
+    "Lo desconocido",
+    "No se conocen bien ni su efecto ni su composición. Quienes la analizaron desaconsejan usarla como alternativa al cannabis.[2]"
+   ],
+   [
+    "Embarazo",
+    "Se ha visto actividad estrogénica en hojas enfermas. Mejor evitarla en el embarazo y la lactancia.[3]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Plants of the Gods",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1979",
+   "img": null,
+   "url": "biblioteca/plants-of-the-gods/"
+  },
+  {
+   "titulo": "The Botany and Chemistry of Hallucinogens",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1973",
+   "img": "biblioteca/portadas/apder-adicional-362.jpg",
+   "url": "biblioteca/the-botany-and-chemistry-of-hallucinogens/"
+  },
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Cannabis",
+   "Cannabis sativa",
+   "La planta a la que intenta sustituir.",
+   "enciclopedia/cannabis/"
+  ],
+  [
+   "planta",
+   "Marihuanilla",
+   "Leonurus sibiricus",
+   "Otra «marihuana pequeña» que se fuma en su lugar.",
+   "enciclopedia/marihuanilla/"
+  ],
+  [
+   "planta",
+   "Cola de león",
+   "Leonotis leonurus",
+   "La «dagga silvestre» africana, otro sustituto para la pipa.",
+   "enciclopedia/cola-de-leon/"
+  ],
+  [
+   "planta",
+   "Mucuna",
+   "Mucuna pruriens",
+   "Otra leguminosa tropical con fama psicoactiva.",
+   "enciclopedia/mucuna/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Zornia latifolia</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Zornia_latifolia",
+  "Cornara L, Fortuna-Perez AP, Bruni I, Salis A, Damonte G, Borghesi B, Clericuzio M. <em>Zornia latifolia</em>: a smart drug being adulterated by <em>Stylosanthes guianensis</em>. International Journal of Legal Medicine. 2018;132:1321-1331. repositorio.unesp.br/bitstream/11449/164509/1/WOS000441286500013.pdf",
+  "Tropical Forages. <em>Zornia latifolia</em> Sm. Ficha técnica. apps.lucidcentral.org/tropical_forages/pdf/zornia_latifolia.pdf",
+  "Fattore L, Fratta W. Revisión sobre los cannabinoides sintéticos. Frontiers in Behavioral Neuroscience. 2011, citado en Wikipedia. en.wikipedia.org/wiki/Zornia_latifolia",
+  "Von Reis S, Lipp FJ. 1982, citado en Cornara et al. 2018. repositorio.unesp.br/bitstream/11449/164509/1/WOS000441286500013.pdf",
+  "Alloisio S, Clericuzio M, Nobile M, Salis A, Damonte G, Canali C, Fortuna-Perez AP, Cornara L, Burlando B. Cannabis-like activity of <em>Zornia latifolia</em> Sm. detected in vitro on rat cortical neurons: major role of the flavone syzalterin. Drug and Chemical Toxicology. 2022;45(2):919-931. research.uniupo.it/it/publications/cannabis-like-activity-of-zornia-latifolia-sm-detected-invitro-on/"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "LSD",
+  "lsd"
+ ],
+ "siguiente": [
+  "Manacá",
+  "manaca"
+ ]
+}

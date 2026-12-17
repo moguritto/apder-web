@@ -1,0 +1,320 @@
+{
+ "slug": "vino-de-palma",
+ "tipo": "preparado",
+ "migas": "Preparado · Bebida fermentada · Trópicos de África, Asia y América",
+ "nombre": "Vino de palma",
+ "cientifico": "Savia de palmera fermentada",
+ "autoridad": "",
+ "descripcion": "Vino de palma: la savia de palmera que fermenta sola. Qué es, su papel en bodas y libaciones de África occidental, qué contiene y qué saber.",
+ "entrada": "Es la savia dulce de una palmera, que empieza a fermentar en cuanto sale del árbol. En África occidental abre bodas y encuentros con una libación a los antepasados, y en Asia se llama toddy, tuba o tuak.[1]",
+ "otros": "emu · nkwu · nsafufuo · toddy · kallu · tuba · tuak · mnazi",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Savia de palmera fermentada de forma espontánea"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Trópicos de África, sur y sudeste de Asia, y México"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Savia de la flor o del tronco"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Alcohol, casi siempre suave"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Sangradores de aldea; igbo, yoruba y muchos otros pueblos"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Qué es",
+  "titulo": "Savia que fermenta sola",
+  "parrafos": [
+   "Es la savia de varias palmeras fermentada: palma aceitera, rafia, cocotero, palmira, datilera o nipa.[1][2] Se recoge cortando el tallo de la flor y atando un recipiente; a veces se tala el árbol entero.[1] Hay métodos que matan la palmera, al herir su yema, y otros que no, al cortar solo la inflorescencia.[4]",
+   "La savia fresca es un jarabe dulce y transparente.[2] Fermenta sola, con las levaduras del aire, y en unas dos horas puede tener ya alcohol.[1]",
+   "Se vuelve lechosa y con burbujas.[2] Aguanta uno o dos días; si sigue fermentando, acaba en vinagre, y destilada da aguardientes como el <em>ogogoro</em> o el arak.[1][4]"
+  ],
+  "rasgos": [
+   [
+    "Base",
+    "Savia de palmera"
+   ],
+   [
+    "Elaboración",
+    "Sangrado y fermentación espontánea"
+   ],
+   [
+    "Quién lo hace",
+    "Sangradores de cada aldea"
+   ],
+   [
+    "Alcohol",
+    "Casi siempre del 4 al 8 %[1]"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Un vino que se comparte con los antepasados",
+  "parrafos": [
+   "La afición es antigua, y no solo humana. En la selva de Malasia, la musaraña arborícola de cola de pluma bebe a menudo el néctar fermentado de la palmera bertam, que llega a tener tanto alcohol como una cerveza. Esa relación entre palmeras y mamíferos podría tener más de 55 millones de años.[5]",
+   "En Nigeria se sirve en bodas, nacimientos, funerales y fiestas. Entre los igbo, el hombre lleva vino de palma la primera vez que visita a la familia de su prometida, y las rondas empiezan derramando un poco en el suelo para los antepasados.[1]",
+   "En la boda igbo, la novia cruza la multitud con una copa de vino de palma buscando al novio. Cuando lo encuentra, se arrodilla y se la ofrece; si él bebe, la unión queda sellada ante todos.[3]",
+   "Chinua Achebe en <em>Todo se desmorona</em> y Amos Tutuola en <em>El bebedor de vino de palma</em> lo llevaron a la literatura.[1] En el otro extremo del mundo, en 1619 un capitán español se quejaba de que la <em>tuba</em> de los colonos filipinos de Nueva España perjudicaba el negocio de los exportadores de alcohol.[1]"
+  ],
+  "cronologia": [
+   [
+    "Hace más de 55 millones de años",
+    "Quizá empieza la relación entre las palmeras y los mamíferos que beben su néctar.[5]"
+   ],
+   [
+    "1619",
+    "La <em>tuba</em> filipina ya se elabora en Nueva España.[1]"
+   ],
+   [
+    "2008",
+    "Un estudio describe a las musarañas arborícolas que beben néctar fermentado de palmera.[5]"
+   ],
+   [
+    "2024",
+    "Una revisión reúne 47 estudios de 14 países sobre su fermentación.[4]"
+   ]
+  ],
+  "nombres": [
+   [
+    "vino de palma",
+    "castellano"
+   ],
+   [
+    "emu",
+    "yoruba, Nigeria"
+   ],
+   [
+    "mmanya ngwo, nkwu",
+    "igbo"
+   ],
+   [
+    "nsafufuo",
+    "Ghana"
+   ],
+   [
+    "kallu, toddy",
+    "India"
+   ],
+   [
+    "tuba",
+    "Filipinas y México"
+   ],
+   [
+    "tuak",
+    "Indonesia y Malasia"
+   ],
+   [
+    "mnazi",
+    "costa de Kenia"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Una franja tropical",
+  "parrafos": [
+   "Se sangra en todos los trópicos: Nigeria, Ghana, Camerún, Costa de Marfil, Burkina Faso, India, Sri Lanka, Malasia o México.[2] La mayoría de los estudios vienen de África, sobre todo de Burkina Faso, y después de la India. El trabajo lo hacen las comunidades locales y sostiene la economía de muchas aldeas.[4]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Preferir el sangrado de la flor, que no mata la palmera.",
+   "Comprarlo a los sangradores del lugar y beberlo fresco, donde se hace.",
+   "Proteger el recipiente de murciélagos e insectos.",
+   "Valorar el saber tradicional frente a los fermentos industriales."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-vino-de-palma.svg",
+   "alt": "Mapa del mundo: en color oscuro, el África occidental y central, el sur de la India, Sri Lanka, Malasia y Filipinas, con tradiciones de vino de palma; en color claro, la costa del Pacífico de México, adonde llegó la tuba filipina.",
+   "mundo": true,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Grandes tradiciones del vino de palma"
+    ],
+    [
+     "#e3a98b",
+     "Llegó con colonos filipinos"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Azúcar, levadura y prisa",
+  "parrafos": [
+   "La savia tiene un 10–12 % de azúcar, sobre todo sacarosa, que en un día se parte en glucosa y fructosa. La fermentación pasa por tres fases: láctica, alcohólica y acética.[2] Domina la levadura <em>Saccharomyces cerevisiae</em>, con bacterias lácticas y acéticas.[4]",
+   "Suele quedarse en un 4–6 % de alcohol, frente al 11–15 % del vino de uva.[4] Lleva también vitaminas del grupo B, potasio, cinc y hierro.[2]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Etanol",
+    "clase": "Alcohol",
+    "img": null,
+    "texto": "Lo producen sobre todo las levaduras. Es su principio activo.[4]"
+   },
+   {
+    "nombre": "Ácido acético",
+    "clase": "Ácido orgánico",
+    "img": null,
+    "texto": "Lo fabrican bacterias cuando el vino sigue fermentando; por él se agria y acaba en vinagre.[2]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Fresco, dulce y de un día",
+  "parrafos": [
+   "Es un alcohol suave, que se toma como bebida refrescante, también después de comer.[2] Cambia con las horas: recién sangrado es dulce; al cabo de un día, ácido.[1]",
+   "Las fuentes consultadas no dan tiempos fiables de inicio ni de duración del efecto."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Se ha estudiado sobre todo su microbiología: qué levaduras y bacterias lo fermentan y cómo cambia con el tiempo.[2][4]",
+   "Hay trabajos de laboratorio y en ratas sobre el vino de rafia y su efecto en el azúcar de la sangre, y sobre la actividad antibacteriana del toddy; los propios autores piden más estudios.[2]"
+  ],
+  "alcance": "Microbiología y ensayos en animales. No demuestran beneficios en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Es alcohol",
+    "Con un uso intenso daña el hígado, y no conviene durante el embarazo.[2]"
+   ],
+   [
+    "Murciélagos",
+    "Los murciélagos que beben la savia pueden contaminarla con virus como el Nipah.[1][2] El recipiente se protege."
+   ],
+   [
+    "Aguardientes caseros",
+    "Los destilados de palma hechos sin control pueden llevar metanol, muy tóxico.[1]"
+   ],
+   [
+    "Azúcar",
+    "Lleva azúcares: cuenta para quien vive con diabetes.[2]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Uncorking the Past",
+   "autor": "Patrick E. McGovern · 2009",
+   "img": null,
+   "url": "biblioteca/uncorking-the-past/"
+  },
+  {
+   "titulo": "Drunk",
+   "autor": "Edward Slingerland · 2021",
+   "img": null,
+   "url": "biblioteca/drunk/"
+  },
+  {
+   "titulo": "Intoxication",
+   "autor": "Ronald K. Siegel · 1989",
+   "img": null,
+   "url": "biblioteca/intoxication/"
+  }
+ ],
+ "parientes": [
+  [
+   "preparado",
+   "Pulque",
+   "Savia fermentada de maguey",
+   "Otra savia fermentada, la del maguey mexicano.",
+   "enciclopedia/otras/#pulque"
+  ],
+  [
+   "preparado",
+   "Hidromiel",
+   "Miel y agua fermentadas",
+   "Otra bebida antigua que fermenta con lo que da la naturaleza.",
+   "enciclopedia/hidromiel/"
+  ],
+  [
+   "preparado",
+   "Chicha",
+   "Bebida de maíz fermentado",
+   "La cerveza de maíz de los Andes.",
+   "enciclopedia/chicha/"
+  ],
+  [
+   "planta",
+   "Nuez de cola",
+   "Cola nitida",
+   "La otra planta que se comparte en los encuentros de África occidental.",
+   "enciclopedia/otras/#nuez-de-cola"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Palm wine</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Palm_wine",
+  "Oluwole O, Kosoko S, Familola O, et al. Fermented traditional wine from palm trees: microbial, nutritional attributes and health impacts. Frontiers in Food Science and Technology. 2023;3:1225762. doi.org/10.3389/frfst.2023.1225762",
+  "USC Digital Folklore Archives. Igbo wedding wine-carrying ceremony. folklore.usc.edu/?p=85796",
+  "Varios autores. The forgotten wine: understanding the ecology and composition of palm wine fermentation. bioRxiv (preimpresión). 2024. biorxiv.org/content/10.1101/2024.04.26.591403",
+  "Wiens F, Zitzmann A, Lachance MA, et al. Chronic intake of fermented floral nectar by wild treeshrews. PNAS. 2008;105(30):10426-10431. pmc.ncbi.nlm.nih.gov/articles/PMC2492458"
+ ],
+ "tipo_txt": "Preparado",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Vino de jurema",
+  "vino-de-jurema"
+ ],
+ "siguiente": [
+  "Voacanga",
+  "voacanga"
+ ]
+}

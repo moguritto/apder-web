@@ -132,10 +132,10 @@
   "mapa": {
    "img": "mapa-frijolillo.svg",
    "alt": "Mapa con una zona sombreada en ocre del suroeste de Estados Unidos al centro de México.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del frijolillo"
     ]
    ]
@@ -155,7 +155,7 @@
    {
     "nombre": "Citisina",
     "clase": "Alcaloide quinolizidínico",
-    "img": null,
+    "img": "citisina.svg",
     "texto": "Alcaloide principal de la semilla; emparentado con la nicotina.[1][3]"
    },
    {
@@ -245,7 +245,7 @@
   "floripondio"
  ],
  "siguiente": [
-  "Gloria de la mañana",
-  "gloria-de-la-manana"
+  "Galphimia",
+  "galphimia"
  ]
 }

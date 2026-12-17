@@ -148,10 +148,10 @@
   "mapa": {
    "img": "mapa-rosa-lisergica.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre el subcontinente indio.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área nativa aproximada de la rosa lisérgica"
     ]
    ]
@@ -172,7 +172,7 @@
    {
     "nombre": "Ergina (LSA)",
     "clase": "Ergolina",
-    "img": null,
+    "img": "ergina.svg",
     "texto": "Alcaloide principal de las semillas.[1][8]"
    },
    {
@@ -184,7 +184,7 @@
    {
     "nombre": "Ergometrina",
     "clase": "Ergolina",
-    "img": null,
+    "img": "ergometrina.svg",
     "texto": "Hallada en estudios más recientes.[5]"
    }
   ]
@@ -275,11 +275,11 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Rapé",
-  "rape"
+  "Rododendro del Ponto (miel loca)",
+  "rododendro-del-ponto"
  ],
  "siguiente": [
-  "Ruda siria",
-  "ruda-siria"
+  "Rosita de cacao",
+  "rosita-de-cacao"
  ]
 }

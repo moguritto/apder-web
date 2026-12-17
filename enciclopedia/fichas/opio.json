@@ -1,0 +1,326 @@
+{
+ "slug": "opio",
+ "tipo": "preparado",
+ "migas": "Preparado · Látex de adormidera · Del Mediterráneo a Asia",
+ "nombre": "Opio",
+ "cientifico": "Látex seco de Papaver somniferum",
+ "autoridad": "",
+ "descripcion": "Opio: el látex seco de la adormidera. Qué es, su larga historia de Sumeria a las guerras del opio, sus alcaloides, qué se sabe y sus riesgos.",
+ "entrada": "Es el látex seco de la cápsula verde de la adormidera. Fue durante milenios uno de los pocos remedios contra el dolor, desató dos guerras en China y de él salieron la morfina y la codeína.[1][3]",
+ "otros": "opium · láudano · opium thebaicum · madak · hul gil",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Látex seco de la cápsula de la adormidera"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Del Mediterráneo y Oriente Próximo a India y China"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El látex de la cápsula aún verde"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Morfina, codeína, tebaína, papaverina y noscapina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Médicos antiguos y árabes; hoy, campesinos de Afganistán y Birmania"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Qué es",
+  "titulo": "Lágrimas de una cápsula verde",
+  "parrafos": [
+   "El opio es el látex seco de la adormidera (<em>Papaver somniferum</em>). Se hacen cortes en la cápsula aún verde; el jugo blanco que brota se seca al aire en una masa pegajosa y oscura, que se raspa.[1]",
+   "Se ha tomado comido, bebido en tinturas como el láudano, que lo disuelve en alcohol, o fumado.[1][3] Hoy se consume sobre todo crudo o poco procesado, y la mayor parte en Irán, Afganistán y Pakistán.[4]",
+   "No es la planta: es lo que se obtiene de ella. Para la adormidera misma, su botánica y su historia más antigua, véase su ficha."
+  ],
+  "rasgos": [
+   [
+    "Base",
+    "Látex de la cápsula de la adormidera"
+   ],
+   [
+    "Elaboración",
+    "Cápsula verde rajada; látex secado al aire"
+   ],
+   [
+    "Formas",
+    "Crudo, en tintura (láudano) o fumado"
+   ],
+   [
+    "Morfina",
+    "Entre el 10 y el 16 %[1]"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "De la tablilla sumeria a las guerras del opio",
+  "parrafos": [
+   "Una tablilla sumeria de hacia 2100 a. C., de las listas de recetas médicas más antiguas, parece citarlo. El papiro Ebers, de 1552 a. C., recoge una mezcla con opio para calmar a los niños. Teofrasto habló del jugo de la adormidera en el siglo III a. C., y Galeno lo difundió en Roma y advirtió de su abuso.[2]",
+   "Comerciantes de Oriente Próximo lo llevaron a la India y a China en el siglo VIII.[2] Al-Razi, al-Zahrawi y Avicena lo usaron en su medicina; Avicena, contra la diarrea y las enfermedades de los ojos.[1][2] Paracelso lo llevó a Europa en forma de láudano en 1527, y Sydenham lo recomendaba hacia 1660.[1]",
+   "En China se empezó a fumar mezclado con tabaco, el <em>madak</em>.[1] La Compañía Británica de las Indias Orientales lo introducía de contrabando desde la India; cuando China quiso cortar ese comercio, el Reino Unido le hizo dos guerras, en 1839–1842 y 1856–1860, le impuso una indemnización y se quedó con Hong Kong.[3]",
+   "En Europa fue también el opio de los poetas: De Quincey publicó sus <em>Confesiones</em> en 1821 y Coleridge contó que «Kubla Khan» nació de un sueño de opio.[3]"
+  ],
+  "cronologia": [
+   [
+    "Hacia 4200 a. C.",
+    "Cápsulas de adormidera en un enterramiento de la Cueva de los Murciélagos, en España.[1]"
+   ],
+   [
+    "1552 a. C.",
+    "El papiro Ebers recoge una mezcla con opio para calmar a los niños.[2]"
+   ],
+   [
+    "Hacia el año 1000",
+    "Avicena lo recomienda contra la diarrea y las enfermedades de los ojos.[2]"
+   ],
+   [
+    "1527",
+    "Paracelso lleva el láudano a la medicina europea.[1]"
+   ],
+   [
+    "Hacia 1805",
+    "Sertürner obtiene la morfina; la publica en 1817.[1][2]"
+   ],
+   [
+    "1839–1860",
+    "Las dos guerras del opio entre el Reino Unido y China.[3]"
+   ],
+   [
+    "2020",
+    "La IARC clasifica el consumo de opio como cancerígeno para los humanos.[4]"
+   ]
+  ],
+  "nombres": [
+   [
+    "opio",
+    "castellano"
+   ],
+   [
+    "opium",
+    "latín e inglés"
+   ],
+   [
+    "opium thebaicum",
+    "latín: el de Tebas, en Egipto"
+   ],
+   [
+    "láudano",
+    "tintura de opio en alcohol"
+   ],
+   [
+    "madak",
+    "chino: mezcla con tabaco"
+   ],
+   [
+    "hul gil",
+    "sumerio, según una lectura atribuida"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del Nilo al Triángulo de Oro",
+  "parrafos": [
+   "La adormidera se cultivó primero en el Mediterráneo, y el opio viajó con ella hacia Egipto, Persia, la India y China.[1][2] Durante décadas Afganistán fue el gran productor; en 2023 su cultivo cayó más de un 95 % y Birmania pasó a encabezar la producción mundial.[1]",
+   "Irán, Afganistán y Pakistán son los países donde más opio crudo se consume por habitante; Irán suma más del 40 % del consumo mundial.[4]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Separar el opio crudo de los medicamentos opioides: no son lo mismo ni se usan igual.",
+   "Recordar su historia colonial: el opio también fue un negocio impuesto por la fuerza.",
+   "Escuchar a las comunidades campesinas que lo cultivan, a menudo pobres, antes de juzgarlas."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-opio.svg",
+   "alt": "Mapa de Eurasia y el norte de África: en color, Afganistán y Birmania, grandes productores actuales de opio; con puntos, la Cueva de los Murciélagos, Tebas y Cantón.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Grandes productores actuales"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Un cóctel de alcaloides",
+  "parrafos": [
+   "La morfina es la protagonista: entre el 10 y el 16 % del opio. La acompañan la codeína y la tebaína, y otras dos, la papaverina y la noscapina, que no calman el dolor.[1] Todas vienen de la misma cápsula, pero no hacen lo mismo.",
+   "En los años setenta se entendió por qué actúa: el cerebro tiene receptores opioides y fabrica sus propias moléculas parecidas, las encefalinas, descritas en 1975.[2]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Morfina",
+    "clase": "Alcaloide opioide",
+    "img": "morfina.svg",
+    "texto": "La principal. Calma el dolor y da sueño; Sertürner, que la aisló hacia 1805, confirmó esas dos propiedades.[2]"
+   },
+   {
+    "nombre": "Codeína",
+    "clase": "Alcaloide opioide",
+    "img": "codeina.svg",
+    "texto": "Robiquet la aisló en 1832.[3] También actúa sobre los receptores opioides.[5]"
+   },
+   {
+    "nombre": "Papaverina",
+    "clase": "Alcaloide no analgésico",
+    "img": "papaverina.svg",
+    "texto": "Viene del mismo látex, pero no calma el dolor.[1][3]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Alivio, sueño y una trampa lenta",
+  "parrafos": [
+   "Calma el dolor y da sueño, y puede dar euforia, una de las razones de su uso no médico.[5] En 1701 John Jones ya describía también el lado oscuro: mente extraviada, pérdida de memoria, sudores fríos y vómitos.[2]",
+   "Con el uso repetido aparecen la tolerancia y el síndrome de abstinencia, rasgos de la dependencia.[5] Las fuentes consultadas no dan tiempos fiables de inicio ni de duración para el opio crudo."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 5,
+  "parrafos": [
+   "De él salieron medicamentos que se usan cada día, como la morfina y la codeína.[5] Su estudio llevó a descubrir los receptores opioides y las encefalinas del propio cuerpo.[2]",
+   "Sobre el opio crudo, la gran evaluación reciente es la de la IARC en 2020: la mayoría de los estudios se hicieron en Irán y concluyeron que su consumo causa cáncer en humanos.[4]"
+  ],
+  "alcance": "Los medicamentos aprobados son sus alcaloides purificados, no el opio crudo."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "La respiración",
+    "Los opioides frenan la respiración. Pupilas muy pequeñas, inconsciencia y respiración difícil piden ayuda urgente; la naloxona lo revierte si llega a tiempo.[5]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Alcohol, benzodiacepinas, barbitúricos y otros sedantes: con ellos el freno de la respiración se suma.[5]"
+   ],
+   [
+    "Dependencia",
+    "Crea tolerancia y abstinencia. Volver a tomar tras un tiempo sin hacerlo es un momento de especial riesgo.[5]"
+   ],
+   [
+    "Cáncer",
+    "La IARC clasificó en 2020 el consumo de opio como cancerígeno para los humanos.[4]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Opium",
+   "autor": "Martin Booth · 1996",
+   "img": null,
+   "url": "biblioteca/opium/"
+  },
+  {
+   "titulo": "This Is Your Mind on Plants",
+   "autor": "Michael Pollan · 2021",
+   "img": "biblioteca/portadas/libro-156.jpg",
+   "url": "biblioteca/this-is-your-mind-on-plants/"
+  },
+  {
+   "titulo": "Confessions of an English Opium-Eater",
+   "autor": "Thomas De Quincey · 1821",
+   "img": null,
+   "url": "biblioteca/confessions-of-an-english-opium-eater/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Adormidera",
+   "Papaver somniferum",
+   "La planta de cuya cápsula sale el opio.",
+   "enciclopedia/adormidera/"
+  ],
+  [
+   "planta",
+   "Lechuga silvestre",
+   "Lactuca virosa",
+   "Su látex se llamó «opio de lechuga».",
+   "enciclopedia/lechuga-silvestre/"
+  ],
+  [
+   "planta",
+   "Kratom",
+   "Mitragyna speciosa",
+   "Otra planta con alcaloides que actúan en los receptores opioides.",
+   "enciclopedia/kratom/"
+  ],
+  [
+   "planta",
+   "Amapola de California",
+   "Eschscholzia californica",
+   "Una prima sedante de la misma familia.",
+   "enciclopedia/otras/#amapola-de-california"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Opium</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Opium",
+  "Stefano GB, Pilonis N, Ptacek R, Kream RM. Reciprocal evolution of opiate science from medical and cultural perspectives. Med Sci Monit. 2017;23:2890-2896. doi.org/10.12659/MSM.905167",
+  "Hektoen International. Opium and its derivatives. 2023. hekint.org/2023/09/28/opium-and-its-derivatives/",
+  "IARC (OMS). IARC Monographs evaluate the carcinogenicity of opium consumption (vol. 126). 2020. iarc.who.int/faq/iarc-monographs-evaluate-the-carcinogenicity-of-opium-consumption",
+  "Organización Mundial de la Salud. Opioid overdose. Nota descriptiva. 2025. who.int/news-room/fact-sheets/detail/opioid-overdose"
+ ],
+ "tipo_txt": "Preparado",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Ololiuqui",
+  "ololiuqui"
+ ],
+ "siguiente": [
+  "Pajarito zapoteca",
+  "pajarito-zapoteca"
+ ]
+}

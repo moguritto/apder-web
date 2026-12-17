@@ -1,34 +1,28 @@
 {
  "slug": "amanita-pantera",
  "tipo": "hongo",
- "migas": "Hongo · Amanitáceas · Eurasia",
+ "migas": "Hongo · Amanitáceas · Bosques de Europa y Asia occidental",
  "nombre": "Amanita pantera",
  "cientifico": "Amanita pantherina",
  "autoridad": "(DC.) Krombh.",
- "descripcion": "Amanita pantera (Amanita pantherina): hongo de Eurasia emparentado con la muscaria, con ácido iboténico y muscimol; potencia variable y mal acotada.",
- "entrada": "Un hongo de Eurasia de la misma sección que la amanita muscaria, con la que comparte ácido iboténico y muscimol. Se le llama «panther cap» y «false blusher» por su parecido con otro hongo comestible, la amanita rojiza. Se le considera venenoso y psicoactivo a la vez.[1][2][3]",
- "otros": "amanita pantera · panther cap · panther amanita · false blusher",
- "portada": {
-  "img": "amanita-pantera-hero.jpg",
-  "alt": "Fotografía: Amanita pantera (Amanita pantherina).",
-  "pie": "Amanita pantera (<em>Amanita pantherina</em>).",
-  "cred": "Dominio público"
- },
+ "descripcion": "Amanita pantera (Amanita pantherina): la prima parda del matamoscas. Cómo es, dónde vive, qué contiene, por qué intoxica más y sus riesgos.",
+ "entrada": "Es la prima parda del matamoscas: un sombrero castaño salpicado de copos blancos, en hayedos y robledales de Europa. Tiene las mismas sustancias, a menudo en mayor cantidad, y sus intoxicaciones suelen ser más intensas.[2][8]",
+ "otros": "amanita pantera · oronja pantera · falso gallipierno · panther cap · false blusher · panterfluesopp",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Hongo de sombrero y anillo, de la sección de la muscaria"
+   "Seta de bosque, venenosa y embriagante"
   ],
   [
    "territorio",
    "Territorio",
-   "Eurasia, con introducciones en otros lugares"
+   "Europa y Asia occidental; introducida en Sudáfrica"
   ],
   [
    "parte",
    "Parte usada",
-   "Cuerpo fructífero"
+   "Ninguna tradicional; se conoce por intoxicaciones"
   ],
   [
    "activos",
@@ -38,65 +32,107 @@
   [
    "tiempo",
    "Empieza y dura",
-   "Sin datos fiables en las fuentes consultadas"
+   "30–120 min · 6–10 horas, a veces más"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Sin uso ritual documentado en las fuentes consultadas"
+   "Sin pueblo propio; comparte historia con el matamoscas"
   ]
  ],
- "guia": null,
+ "guia": {
+  "titulo": "Guía completa de la Amanita muscaria",
+  "texto": "La pantera tiene las mismas sustancias: cómo actúan, interacciones y qué hacer ante una intoxicación.",
+  "url": "sustancias/amanita-muscaria/"
+ },
  "planta": {
   "id": "la-planta",
-  "etq": "Botánica",
-  "titulo": "Un pariente de la muscaria",
+  "etq": "Micología",
+  "titulo": "Un sombrero pardo con copos de nieve",
   "parrafos": [
-   "<em>Amanita pantherina</em> es un hongo de Eurasia llamado «panther cap», «false blusher» y «panther amanita» por su semejanza con la amanita rojiza (<em>Amanita rubescens</em>).[2]",
-   "Pertenece a la sección <em>Amanita</em>, junto a <em>A. muscaria</em> y sus parientes cercanos como <em>A. gemmata</em>, <em>A. farinosa</em> y <em>A. xanthocephala</em>.[1]",
-   "Sus rasgos incluyen láminas libres, anillo y volva en el pie y esporada blanca; es micorrícico.[2]",
-   "Se cree que llegó a África del Sur junto con árboles importados de Europa y Asia.[2]"
+   "Augustin Pyramus de Candolle la describió en 1815 como <em>Agaricus pantherinus</em>, y hoy se acepta como <em>Amanita pantherina</em>, la combinación de Krombholz de 1846.[5][6] El nombre viene del sombrero, pardo y moteado de blanco como la piel de una pantera.[5]",
+   "El sombrero mide de 5 a 18 centímetros y va del ocre pálido al pardo muy oscuro, con el borde finamente estriado. Las verrugas blancas son restos del velo y la lluvia puede lavarlas. El pie es blanco, lleva un anillo colgante y acaba en un bulbo ceñido por uno o dos rodetes estrechos.[4][5]",
+   "Vive unida a las raíces de los árboles, sobre todo hayas y robles, y con menos frecuencia coníferas. En Gran Bretaña sale de agosto a noviembre; en el sur de Europa, a veces hasta tres meses más tarde.[4][5]"
   ],
   "rasgos": [
    [
     "Familia",
-    "Amanitáceas"
+    "Amanitaceae"
    ],
    [
-    "Esporada",
-    "Blanca"
+    "Forma de vida",
+    "Micorriza con hayas y robles"
    ],
    [
-    "Ecología",
-    "Micorrícico"
+    "Sombrero",
+    "Pardo, con copos blancos"
    ],
    [
-    "Distribución",
-    "Eurasia"
+    "Temporada",
+    "Final del verano y otoño"
    ]
   ],
   "foto": null,
-  "lamina": null,
-  "aviso": "Esta ficha no es una guía de identificación: varias amanitas son tóxicas y se confunden entre sí."
+  "lamina": {
+   "img": "amanita-pantera-lamina.jpg",
+   "alt": "Lámina antigua: Jacob Christian Schäffer, Fungorum qui in Bavaria et Palatinatu… icones, lámina 90. Ratisbona, 1762-1774.",
+   "titulo": "Agaricus maculatus",
+   "pie": "Jacob Christian Schäffer, <em>Fungorum qui in Bavaria et Palatinatu… icones</em>, lámina 90. Ratisbona, 1762-1774.",
+   "cred": "Dominio público"
+  },
+  "aviso": "<b>Esto no es una clave de identificación.</b> Se parece a amanitas comestibles y en el mismo género hay setas mortales. Ante la duda, no se come ninguna."
  },
  "tradicion": {
   "id": "memoria",
   "etq": "Memoria y tradición",
-  "titulo": "A la sombra de la muscaria",
+  "titulo": "A la sombra de la seta roja",
   "parrafos": [
-   "Las fuentes consultadas no documentan un uso ritual específico de este hongo por un pueblo determinado; la tradición escrita gira en torno a <em>Amanita muscaria</em>, usada ritualmente por chamanes de Siberia desde al menos los siglos XVII a XIX.[4]",
-   "Erowid agrupa a las dos como los amanitas psicoactivos más comunes y señala que su inebriación es muy distinta de la de los hongos de psilocibina.[5]",
-   "Hoy se comercializa en el sector del bienestar y de etnobotánica, con un estatus legal que cambia de un país a otro; las fuentes divulgativas lo mencionan sin garantías.[6]"
+   "Ningún pueblo la ha hecho suya en sus ritos, al menos en las fuentes consultadas. La tradición documentada de las amanitas embriagantes es la del matamoscas en Siberia, y la pantera aparece siempre a su lado, como pariente de química parecida.[1][4]",
+   "Su historia escrita es sobre todo de intoxicaciones, muchas por confusión. En España se la llama falso gallipierno, y una guía de setas de la Comunidad de Madrid la pone junto a la oronja vinosa y la oronja de pie grueso, dos amanitas que se comen bien cocinadas y con las que se puede confundir.[7]",
+   "Hoy hay quien la busca como embriagante, mucho menos que el matamoscas: cuesta más reconocerla y es más fuerte.[4]"
   ],
-  "cronologia": [],
+  "cronologia": [
+   [
+    "1815",
+    "Augustin Pyramus de Candolle la describe como <em>Agaricus pantherinus</em>.[5]"
+   ],
+   [
+    "1846",
+    "Krombholz la sitúa en el género <em>Amanita</em>, con el nombre que se acepta hoy.[6]"
+   ],
+   [
+    "1990",
+    "Una monografía del Programa Internacional de Seguridad Química describe la intoxicación por matamoscas y pantera; se revisa en 2000.[1]"
+   ],
+   [
+    "2014",
+    "Vendramin y Brvar observan que la pantera lleva más a menudo al coma, y el matamoscas a la confusión y la agitación.[3]"
+   ],
+   [
+    "2019",
+    "Una serie de un centro toxicológico de Estados Unidos halla más síntomas con la pantera que con el matamoscas.[2]"
+   ]
+  ],
   "nombres": [
    [
-    "amanita pantera",
+    "amanita pantera, oronja pantera",
     "castellano"
    ],
    [
-    "<em>panther cap</em>, <em>false blusher</em>",
+    "falso gallipierno",
+    "castellano"
+   ],
+   [
+    "panther cap, panther amanita",
     "inglés"
+   ],
+   [
+    "false blusher",
+    "inglés"
+   ],
+   [
+    "panterfluesopp",
+    "noruego"
    ]
   ],
   "nota_nombres": "",
@@ -105,25 +141,30 @@
  "territorio": {
   "id": "territorio",
   "etq": "Territorio y cuidado",
-  "titulo": "Bosques de Eurasia",
+  "titulo": "Hayedos y robledales",
   "parrafos": [
-   "Se encuentra en Eurasia.[2] Sus variedades norteamericanas, como la variedad <em>pantherinoides</em>, se consideran incomestibles y posiblemente venenosas.[2]",
-   "Vive asociada a árboles por micorriza.[2]"
+   "Crece en bosques caducifolios de toda Europa y de Asia occidental, y más rara vez en pinares. Es escasa en Gran Bretaña y mucho más común en el sur de Europa; en Noruega vive en la costa, hasta Stavanger.[4][5][8]",
+   "Se ha encontrado también en Sudáfrica, adonde probablemente llegó por accidente con árboles importados.[4]"
   ],
   "uicn": null,
   "ayuda": [
-   "No identificarlo sin un experto micólogo local.",
-   "Conocer el riesgo de confusión con hongos comestibles.",
-   "No recolectar en espacios protegidos."
+   "No arrancarla ni remover el suelo: vive unida a las raíces del árbol.",
+   "Dejarla en el bosque y no mezclarla nunca en la cesta con setas para comer.",
+   "Llevar las dudas a una sociedad micológica antes de probar cualquier amanita."
   ],
-  "foto": null,
+  "foto": {
+   "img": "amanita-pantera-territorio.jpg",
+   "alt": "Varios ejemplares en el sotobosque.",
+   "pie": "Varios ejemplares en el sotobosque.",
+   "cred": "Tomasz Sobczak · CC BY-SA 4.0"
+  },
   "mapa": {
    "img": "mapa-amanita-pantera.svg",
    "alt": "Mapa con Eurasia templada sombreada.",
    "mundo": true,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la amanita pantera"
     ]
    ]
@@ -132,44 +173,64 @@
  "quimica": {
   "id": "quimica",
   "etq": "Qué contiene",
-  "titulo": "Ácido iboténico y muscimol",
+  "titulo": "Las mismas piezas, más cargadas",
   "parrafos": [
-   "Contiene ácido iboténico y muscimol, dos compuestos psicoactivos; el ácido iboténico se considera responsable de su toxicidad.[3]",
-   "Ambos se aislaron también de <em>A. strobiliformis</em> y de <em>A. pantherina</em>.[7]",
-   "Del ácido iboténico, al secarse o calentarse, deriva el muscimol por descarboxilación.[7][6]",
-   "En <em>A. pantherina</em> se han aislado además el ácido estizolóbico y el estizolobínico, de farmacología poco conocida.[7]",
-   "Erowid indica que en Norteamérica la potencia media de <em>A. pantherina</em> es mayor que la de <em>A. muscaria</em>, aunque con datos limitados.[5]"
+   "Tiene las mismas sustancias que el matamoscas. El ácido iboténico se parece al glutamato y excita el sistema nervioso; en el cuerpo se transforma con rapidez en muscimol, que se parece al GABA y lo frena. El calor de la cocina no las destruye.[1]",
+   "Las fuentes le atribuyen niveles tan altos o más altos que los de su pariente roja, y los ejemplares más oscuros tendrían más ácido iboténico.[3][4][8]"
   ],
   "moleculas": [
    {
     "nombre": "Muscimol",
-    "clase": "isoxazol",
-    "img": null,
-    "texto": "Producto de descarboxilación del ácido iboténico; señalado como principal responsable de los efectos psicoactivos.[6]"
+    "clase": "Se parece al GABA",
+    "img": "amanita.svg",
+    "texto": "Actúa sobre los receptores del GABA, el freno del cerebro: sopor, torpeza y sueño profundo.[1]"
    },
    {
     "nombre": "Ácido iboténico",
-    "clase": "aminoácido",
-    "img": null,
-    "texto": "Compuesto atribuido a la toxicidad del hongo; precursor del muscimol.[3]"
+    "clase": "Se parece al glutamato",
+    "img": "acido-ibotenico.svg",
+    "texto": "Excita el sistema nervioso y es el más tóxico de los dos. Se convierte en muscimol.[1]"
    }
   ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Una inebriación distinta",
+  "titulo": "Un sopor más hondo",
   "parrafos": [
-   "Erowid señala que la intoxicación por amanitas es muy distinta de la de los hongos de psilocibina.[5]",
-   "No hay datos fiables de aparición ni de duración en las fuentes consultadas."
+   "El cuadro alterna excitación y sopor. Tras la somnolencia llegan confusión, torpeza, mareo y euforia; puede haber agitación y sacudidas musculares, y al final un sueño profundo. Al día siguiente es frecuente la resaca.[1]",
+   "Con la pantera todo suele ser más intenso. En una serie de un centro toxicológico de Estados Unidos, quienes la habían comido tuvieron más molestias digestivas, más sedación y más agitación que quienes tomaron matamoscas, y otros autores la asocian más a menudo con el coma.[2][3]"
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 12,
+   "tramos": [
+    [
+     "a",
+     0.5,
+     2,
+     "Sube"
+    ],
+    [
+     "b",
+     2,
+     6,
+     "Efecto pleno"
+    ],
+    [
+     "c",
+     6,
+     10,
+     "Sueño profundo"
+    ]
+   ],
    "res": [
     [
+     "Empieza",
+     "30–120 min"
+    ],
+    [
      "Dura",
-     "sin datos fiables"
+     "6–10 h, a veces bastante más"
     ]
    ]
   }
@@ -180,10 +241,10 @@
   "titulo": "Qué se ha estudiado",
   "nivel": 2,
   "parrafos": [
-   "Se han estudiado desde los años sesenta la química y la farmacología del ácido iboténico y el muscimol.[7][8]",
-   "Los estudios sobre el uso humano se refieren sobre todo a <em>A. muscaria</em>."
+   "No hay ensayos ni usos terapéuticos de esta seta. Lo que se ha estudiado son sus intoxicaciones: series de casos, análisis de las toxinas en la orina y revisiones clínicas.[2][3]",
+   "El ácido iboténico se usa en el laboratorio para dañar zonas concretas del cerebro de animales. Es una herramienta, no un tratamiento.[4]"
   ],
-  "alcance": "Química y farmacología; sin ensayos clínicos específicos."
+  "alcance": "Son estudios de personas intoxicadas que llegaron al hospital. No dicen nada a favor de tomarla."
  },
  "cuidado": {
   "id": "cuidado",
@@ -192,46 +253,115 @@
   "tarjetas": [
    [
     "Lo más delicado",
-    "Es venenoso y psicoactivo a la vez; el ácido iboténico se asocia a su toxicidad.[3]"
+    "Intoxica más que el matamoscas: más vómitos, más sedación y más agitación. A veces hace falta ingreso y ayuda para respirar.[2]"
    ],
    [
-    "Confusión",
-    "Su parecido con un hongo comestible ha dado nombre a «false blusher».[2]"
+    "Confusiones",
+    "Se confunde con amanitas comestibles, como la oronja vinosa.[7] Y en el mismo género está la oronja verde (<em>Amanita phalloides</em>), mortal."
    ],
    [
-    "Variabilidad",
-    "Su potencia varía y los datos son limitados.[5]"
+    "Lo que no se mezcla",
+    "Alcohol, tranquilizantes, opioides y otros sedantes: suman sedación y ponen en riesgo la respiración."
    ],
    [
-    "Lo que no se sabe",
-    "Faltan datos tradicionales y clínicos propios."
+    "Niños",
+    "En los niños la intoxicación es más grave, y en ellos se describen sobre todo las convulsiones.[1]"
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "Pharmacotheon",
+   "autor": "Jonathan Ott · 1993",
+   "img": "biblioteca/portadas/libro-368.jpg",
+   "url": "biblioteca/pharmacotheon/"
+  },
+  {
+   "titulo": "Fly Agaric",
+   "autor": "Kevin Feeney (eds.) · 2020",
+   "img": null,
+   "url": "biblioteca/fly-agaric/"
+  },
+  {
+   "titulo": "Mushrooms",
+   "autor": "Denis R. Benjamin · 1995",
+   "img": null,
+   "url": "biblioteca/mushrooms/"
+  }
+ ],
  "parientes": [
   [
    "hongo",
+   "Matamoscas",
    "Amanita muscaria",
-   "Amanita muscaria",
-   "El pariente más conocido, con uso ritual siberiano.",
+   "Su pariente roja, con la misma química y una larga historia siberiana.",
    "enciclopedia/amanita-muscaria/"
+  ],
+  [
+   "molecula",
+   "Muscimol",
+   "Derivado del isoxazol",
+   "La sustancia del sopor y los sueños.",
+   "enciclopedia/muscimol/"
+  ],
+  [
+   "molecula",
+   "Ácido iboténico",
+   "Aminoácido del isoxazol",
+   "El precursor excitante y más tóxico.",
+   "enciclopedia/acido-ibotenico/"
+  ],
+  [
+   "hongo",
+   "Mongui",
+   "Psilocybe semilanceata",
+   "Otra seta embriagante de Europa, con otra química.",
+   "enciclopedia/mongui/"
   ]
  ],
  "fuentes": [
-  "Wikipedia. <em>Amanita muscaria</em> (sección <em>Amanita</em>). wikipedia.org/wiki/Fly_agaric.",
-  "Wikipedia. <em>Amanita pantherina</em>. wikipedia.org/wiki/Panther_cap.",
-  "Wikipedia. <em>Amanita pantherina</em> (compuestos y toxicidad). en.wikipedia.org/wiki/Amanita_pantherina.",
-  "Hartmann, M. y otros. Uso accidental de <em>Amanita</em> psicotrópicas (historia de <em>A. muscaria</em> en Siberia). bibliography.maps.org/resources/download/20545.",
-  "Erowid. <em>Psychoactive Amanita: Basics</em>. erowid.org/amanitas/amanitas_basics.shtml.",
-  "Rentry. <em>Panther Fly Agaric: Botanical Profile and Psychoactive Chemistry</em> (fuente divulgativa). rentry.co/kegck9u7.",
-  "Ott, J. <em>Pharmacotheon</em> (extracto). erowid.org/amanitas/amanitas_info_ott.shtml.",
-  "Catalfomo, P. y Eugster, C. H. <em>Bulletin on Narcotics</em>. unodc.org/unodc/en/data-and-analysis/bulletin/bulletin_1970-01-01_4_page005.html."
+  "Piqueras J (rev. Groszek B). <em>Amanita muscaria</em>, <em>Amanita pantherina</em> and others. Poisons Information Monograph G026. IPCS INCHEM. 1990, revisada en 2000. inchem.org/documents/pims/fungi/pimg026.htm",
+  "Moss MJ, Hendrickson RG. Toxicity of muscimol and ibotenic acid containing mushrooms reported to a regional poison control center from 2002–2016. Clin Toxicol (Phila). 2019. qxmd.com/r/30073844",
+  "Stoeva-Grigorova S, Yarabanova I, Radeva-Ilieva M, et al. Acute <em>Amanita muscaria</em> toxicity: a literature review and two case reports in elderly spouses following home preparation. Toxins. 2025;17(12):570. doi:10.3390/toxins17120570. Cita a Vendramin A, Brvar M. Toxicon. 2014;90:269-272.",
+  "Wikipedia. <em>Amanita pantherina</em> (Panther cap). en.wikipedia.org/wiki/Panther_cap (consultada en wikiwand.com).",
+  "First Nature. <em>Amanita pantherina</em> – Panthercap. first-nature.com/fungi/amanita-pantherina.php",
+  "Muséum national d’Histoire naturelle. INPN: <em>Amanita pantherina</em> (DC.) Krombh., 1846. inpn.mnhn.fr/espece/cd_nom/39099/tab/taxo",
+  "Comunidad de Madrid. Guía de setas, parte D (especies que no pueden comercializarse): <em>Amanita pantherina</em>, <em>A. rubescens</em> y <em>A. excelsa</em>. 2022. comunidad.madrid",
+  "Høiland K. Panterfluesopp. Store norske leksikon. 2026. snl.no/panterfluesopp"
  ],
  "tipo_txt": "Hongo",
- "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "galeria": [
+  {
+   "img": "amanita-pantera-g1.jpg",
+   "cls": "g5",
+   "alt": "Un ejemplar joven, todavía cerrado, con el sombrero moteado.",
+   "pie": "Un ejemplar joven, todavía cerrado, con el sombrero moteado.",
+   "cred": "Björn S · CC BY-SA 2.0"
+  },
+  {
+   "img": "amanita-pantera-g2.jpg",
+   "cls": "g7",
+   "alt": "Un ejemplar adulto entre la hierba, en Eslovenia.",
+   "pie": "Un ejemplar adulto entre la hierba, en Eslovenia.",
+   "cred": "Matej Frančeškin · CC BY 4.0"
+  },
+  {
+   "img": "amanita-pantera-g3.jpg",
+   "cls": "g7",
+   "alt": "Un grupo de sombreros abiertos sobre la hierba.",
+   "pie": "Un grupo de sombreros abiertos sobre la hierba.",
+   "cred": "Σ64 · CC BY 3.0"
+  },
+  {
+   "img": "amanita-pantera-g4.jpg",
+   "cls": "g5",
+   "alt": "Entre el musgo y la hojarasca, en el Aveyron (Francia).",
+   "pie": "Entre el musgo y la hojarasca, en el Aveyron (Francia).",
+   "cred": "Krzysztof Golik · CC BY-SA 4.0"
+  }
+ ],
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Ajenjo",
   "ajenjo"
@@ -239,5 +369,11 @@
  "siguiente": [
   "Antorcha peruana",
   "antorcha-peruana"
- ]
+ ],
+ "portada": {
+  "img": "amanita-pantera-hero.jpg",
+  "alt": "Fotografía: Amanita pantera (Amanita pantherina).",
+  "pie": "Amanita pantera (<em>Amanita pantherina</em>).",
+  "cred": "Dominio público"
+ }
 }

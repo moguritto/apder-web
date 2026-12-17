@@ -1,0 +1,387 @@
+{
+ "slug": "achuma",
+ "tipo": "cactus",
+ "migas": "Cactus · Cactáceas · Valles andinos de Bolivia",
+ "nombre": "Achuma",
+ "cientifico": "Echinopsis lageniformis",
+ "autoridad": "(C.F.Först.) H.Friedrich & G.D.Rowley",
+ "descripcion": "Achuma (Echinopsis lageniformis, antes Trichocereus bridgesii): el cactus de mescalina de Bolivia. Cómo es, su nombre, su historia y sus riesgos.",
+ "entrada": "Un cactus columnar de los valles andinos de Bolivia, de flores blancas que se abren de noche. En La Paz, achuma es su nombre propio; en buena parte de los Andes, la misma palabra designa al San Pedro. Contiene mescalina.[1][2][3]",
+ "otros": "Trichocereus bridgesii · Cereus lageniformis · wachuma · Abuelo San Pedro · Bolivian torch",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Cactus columnar ramificado, de flores nocturnas"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Valles andinos de La Paz, Cochabamba, Chuquisaca y Tarija"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El tallo"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Mescalina, en cantidad muy variable"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Los de la mescalina: 45–90 min · 8–12 h"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Comunidades andinas de Bolivia; hoy, círculos urbanos de La Paz"
+  ]
+ ],
+ "guia": {
+  "titulo": "Guía completa de la mescalina",
+  "texto": "Interacciones, quién no debería tomarla y qué hacer si algo va mal.",
+  "url": "sustancias/mescalina/"
+ },
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una antorcha de flores nocturnas",
+  "parrafos": [
+   "Es un cactus arbustivo o casi arbóreo de dos a cinco metros, con tallos de 15 a 20 centímetros de grosor, verde claro o azulado, de cuatro a ocho costillas. Las espinas, color miel o pardas, pueden medir siete centímetros.[2]",
+   "Las flores son blancas, perfumadas y en forma de embudo, de hasta veinte centímetros, y se abren de noche. El fruto es redondo y peludo.[2]",
+   "Förster la describió en 1861 como <em>Cereus lageniformis</em>. Durante décadas se llamó <em>Trichocereus bridgesii</em>, y Kew la acepta hoy como <em>Echinopsis lageniformis</em>.[1]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Cactaceae"
+   ],
+   [
+    "Altura",
+    "De 2 a 5 m"
+   ],
+   [
+    "Flor",
+    "Blanca, nocturna y perfumada"
+   ],
+   [
+    "Costillas",
+    "De 4 a 8"
+   ]
+  ],
+  "foto": {
+   "img": "achuma-planta.jpg",
+   "alt": "La flor, grande y blanca, con el centro verdoso.",
+   "pie": "La flor, grande y blanca, con el centro verdoso.",
+   "cred": "Santamarcanda · CC BY-SA 4.0"
+  },
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Una palabra para varios cactus",
+  "parrafos": [
+   "<em>Achuma</em> es una palabra andina antigua; el Diccionario histórico del español la da como quechua y recoge <em>achumarse</em>, «emborracharse».[4] En el Perú, <em>wachuma</em> o <em>huachuma</em> agrupa a media docena de cactus, con el San Pedro como el clásico.[5] Donde domina este cactus, como en La Paz, <em>achuma</em> lo nombra solo a él.[2]",
+   "Los cronistas la conocían. Hacia 1600, el cronista Oliva habla en su <em>Historia del Perú</em> de un agua hecha con el jugo de unos cardones gruesos y lisos de los valles cálidos. En 1653 Bernabé Cobo llama a la achuma «cierta especie de cardón», y los jesuitas predicaban contra «una bebida que llaman Achuma».[4][5]",
+   "En el altiplano, una tesis de 2014 propone que la figura del monolito Bennett de Tiwanaku sostiene un vaso para un cactus del grupo del San Pedro y una tableta para la vilca; es una interpretación, no un hecho probado.[7] Hoy, en La Paz, hay quien la toma en ceremonias urbanas y la llama «Abuelo San Pedro»: un maestro que despierta la conciencia.[6]"
+  ],
+  "cronologia": [
+   [
+    "1598–1631",
+    "El cronista Oliva describe un agua del jugo de cardones de los valles cálidos.[4]"
+   ],
+   [
+    "s. XVII",
+    "Los jesuitas predican contra «una bebida que llaman Achuma».[5]"
+   ],
+   [
+    "1653",
+    "Bernabé Cobo llama a la achuma «cierta especie de cardón».[4]"
+   ],
+   [
+    "1861",
+    "Förster describe <em>Cereus lageniformis</em>.[1]"
+   ],
+   [
+    "1920",
+    "Britton y Rose la llaman <em>Trichocereus bridgesii</em>.[1]"
+   ],
+   [
+    "2010",
+    "Un estudio mide la mescalina de dos ejemplares de esta especie.[3]"
+   ],
+   [
+    "2016",
+    "Una tesis describe su uso ritual en la ciudad de La Paz.[6]"
+   ]
+  ],
+  "nombres": [
+   [
+    "achuma",
+    "Bolivia; voz quechua según el DHLE"
+   ],
+   [
+    "wachuma, huachuma",
+    "Andes; también el San Pedro"
+   ],
+   [
+    "Abuelo San Pedro",
+    "La Paz"
+   ],
+   [
+    "San Pedro",
+    "castellano andino"
+   ],
+   [
+    "Bolivian torch",
+    "inglés"
+   ]
+  ],
+  "nota_nombres": "Achuma, wachuma y San Pedro se aplican también a <em>Echinopsis pachanoi</em> y a <em>E. peruviana</em>; el nombre por sí solo no dice de qué especie se habla.[2][3]",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Entre los 1000 y los 3300 metros",
+  "parrafos": [
+   "Es nativa de Bolivia, en los valles andinos de La Paz, Cochabamba, Chuquisaca y Tarija, entre los 1000 y los 3300 metros. Vive en matorral seco.[1][2] Se cultiva como ornamental, y Kew la da por introducida en Canarias.[1]",
+   "Según Wikipedia, que cita la evaluación de la UICN de 2010, es de preocupación menor.[2]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "No arrancar ni cortar cactus silvestres.",
+   "Preferir plantas de vivero o esquejes con origen claro.",
+   "Respetar el sentido que el cactus tiene para quienes lo usan en los Andes."
+  ],
+  "foto": {
+   "img": "achuma-territorio.jpg",
+   "alt": "Matas de achuma en una ladera seca de Bolivia.",
+   "pie": "Matas de achuma en una ladera seca de Bolivia.",
+   "cred": "Thomaz Ricardo Favreto Sinani · CC BY 4.0"
+  },
+  "mapa": {
+   "img": "mapa-achuma.svg",
+   "alt": "Mapa de Bolivia con una zona de color en los valles andinos de La Paz, Cochabamba, Chuquisaca y Tarija, donde la achuma es nativa.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la achuma"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Mescalina, pero repartida a su manera",
+  "parrafos": [
+   "Su alcaloide principal es la mescalina, la misma fenetilamina del peyote y del San Pedro. Tiene además tiramina, 3-metoxitiramina y 3,4-dimetoxifenetilamina.[3][9]",
+   "La cantidad cambia mucho. Un estudio de 2010 midió un 0,18 % y un 0,48 % del peso seco en dos ejemplares; otros trabajos dan desde un 0,005 % hasta un 0,56 %. La mescalina, además, no se reparte igual por toda la planta.[2][3]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Mescalina",
+    "clase": "Fenetilamina · alcaloide principal",
+    "img": "mescalina.svg",
+    "texto": "Activa el receptor de serotonina 5-HT2A, como la psilocibina y el LSD.[8]"
+   },
+   {
+    "nombre": "Tiramina",
+    "clase": "Fenetilamina · alcaloide menor",
+    "img": "tiramina.svg",
+    "texto": "Frecuente en cactus y en muchos alimentos; no es visionaria.[9]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Un día largo, como el del San Pedro",
+  "parrafos": [
+   "No hay estudios ni descripciones fiables con esta especie. Por su mescalina, cabe esperar los tiempos de esa molécula: empieza a notarse entre los 45 y los 90 minutos y dura de ocho a doce horas, a veces catorce.[8]",
+   "Con los cactus son frecuentes las náuseas y los vómitos. Como el contenido varía tanto entre plantas, la intensidad es difícil de prever.[3][8]"
+  ],
+  "tiempo": {
+   "horas": 14,
+   "tramos": [
+    [
+     "a",
+     0.75,
+     2,
+     "Sube"
+    ],
+    [
+     "b",
+     2,
+     6,
+     "Máximo"
+    ],
+    [
+     "c",
+     6,
+     12,
+     "Se apaga"
+    ]
+   ],
+   "res": [
+    [
+     "Empieza",
+     "45–90 min"
+    ],
+    [
+     "Dura",
+     "8–12 h, a veces hasta 14"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Se ha estudiado sobre todo su química: varios análisis, desde 1969, miden cuánta mescalina tiene.[3] Los ensayos modernos en personas usan mescalina pura, no este cactus.[8]",
+   "En lo social, hay etnografía reciente sobre su uso ritual urbano en La Paz.[6]"
+  ],
+  "alcance": "Análisis químicos y etnografía. Ningún estudio clínico con esta especie."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Cuánto lleva",
+    "No hay forma de saberlo a simple vista: la mescalina varía mucho entre plantas y dentro de cada una.[3]"
+   ],
+   [
+    "El corazón",
+    "La mescalina sube la tensión y el pulso durante horas. Con problemas cardíacos, no conviene.[8]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Litio, tramadol, IMAO y estimulantes: la guía de la mescalina de APDER explica por qué.[8]"
+   ],
+   [
+    "La mente",
+    "Con antecedentes propios o familiares de psicosis o trastorno bipolar, no es una medicina para tomar.[8]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Trout's Notes on San Pedro & Related Trichocereus Species",
+   "autor": "K. Trout · 2005",
+   "img": null,
+   "url": "biblioteca/trout-s-notes-on-san-pedro-related-trichocereus-species/"
+  },
+  {
+   "titulo": "Mescaline",
+   "autor": "Mike Jay · 2019",
+   "img": "biblioteca/portadas/libro-271.jpg",
+   "url": "biblioteca/mescaline/"
+  },
+  {
+   "titulo": "San Pedro Huachuma",
+   "autor": "Javier Regueiro",
+   "img": null,
+   "url": "biblioteca/san-pedro-huachuma-596/"
+  }
+ ],
+ "parientes": [
+  [
+   "cactus",
+   "San Pedro",
+   "Echinopsis pachanoi",
+   "El cactus del norte del Perú que comparte su nombre.",
+   "enciclopedia/san-pedro/"
+  ],
+  [
+   "cactus",
+   "Antorcha peruana",
+   "Echinopsis peruviana",
+   "Otra columna andina con mescalina variable.",
+   "enciclopedia/antorcha-peruana/"
+  ],
+  [
+   "cactus",
+   "Peyote",
+   "Lophophora williamsii",
+   "La misma molécula en un cactus pequeño de México.",
+   "enciclopedia/peyote/"
+  ],
+  [
+   "molecula",
+   "Mescalina",
+   "3,4,5-trimetoxifenetilamina",
+   "Su principio activo, con guía propia.",
+   "sustancias/mescalina/"
+  ]
+ ],
+ "fuentes": [
+  "Royal Botanic Gardens, Kew. Plants of the World Online: <em>Echinopsis lageniformis</em> (C.F.Först.) H.Friedrich & G.D.Rowley. powo.science.kew.org/taxon/132706-1.",
+  "Wikipedia. «<em>Echinopsis lageniformis</em>» (descripción, distribución, nombres y estado en la Lista Roja de la UICN, evaluación de 2010). en.wikipedia.org/wiki/Echinopsis_lageniformis.",
+  "Ogunbodede O, McCombs D, Trout K, Daley P, Terry M. New mescaline concentrations from 14 taxa/cultivars of <em>Echinopsis</em> spp. (Cactaceae) («San Pedro») and their relevance to shamanic practice. J Ethnopharmacol. 2010;131(2):356-362. doi:10.1016/j.jep.2010.07.021.",
+  "Real Academia Española. Diccionario histórico de la lengua española (1960-1996), entradas «achuma» y «achumarse». rae.es/tdhle/achuma.",
+  "Feldman Gracia L. Coca y wachuma: sus prácticas y significados en la cultura andina y en Lima. Tesis doctoral. Universidad Nacional Mayor de San Marcos, Lima; 2011 (cita a Polia Meconi, 1996). core.ac.uk/download/323341539.pdf.",
+  "Pinto Alzerreca AC. «Abuelo San Pedro». Universidad Mayor de San Andrés, La Paz; 2016. repositorio.umsa.bo/handle/123456789/8386.",
+  "Gross KS. The Plant Teachers: <em>Trichocereus</em> and <em>Anadenanthera</em> in the Imagery of Tiwanaku's Bennett Monolith. Tesis de honores. Emory University; 2014. etd.library.emory.edu/concern/etds/c247ds30f.",
+  "APDER. Mescalina: guía (tiempos, efectos, interacciones y riesgos; cita a Ley et al. 2023 y Klaiber et al. 2024). apder.org/sustancias/mescalina/.",
+  "Erowid. Visionary Cactus Guide: <em>Trichocereus</em>. erowid.org/plants/cacti/cacti_guide/cacti_guide_trichoce.shtml."
+ ],
+ "tipo_txt": "Cactus",
+ "galeria": [
+  {
+   "img": "achuma-g1.jpg",
+   "cls": "g5",
+   "alt": "Una mata de tallos columnares, en Bolivia.",
+   "pie": "Una mata de tallos columnares, en Bolivia.",
+   "cred": "Alfredo F · CC0"
+  },
+  {
+   "img": "achuma-g2.jpg",
+   "cls": "g7",
+   "alt": "Un capullo a punto de abrirse.",
+   "pie": "Un capullo a punto de abrirse.",
+   "cred": "Santamarcanda · CC BY-SA 4.0"
+  },
+  {
+   "img": "achuma-g3.jpg",
+   "cls": "g7",
+   "alt": "Varios tallos en flor a la vez.",
+   "pie": "Varios tallos en flor a la vez.",
+   "cred": "Alfredo F · CC0"
+  },
+  {
+   "img": "achuma-g4.jpg",
+   "cls": "g5",
+   "alt": "Tallos erguidos entre el matorral, en Bolivia.",
+   "pie": "Tallos erguidos entre el matorral, en Bolivia.",
+   "cred": "Alfredo F · CC0"
+  }
+ ],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Acacias",
+  "acacias"
+ ],
+ "siguiente": [
+  "Ácido iboténico",
+  "acido-ibotenico"
+ ],
+ "portada": {
+  "img": "achuma-hero.jpg",
+  "alt": "Fotografía: Achuma (Echinopsis lageniformis) con una flor blanca abierta.",
+  "pie": "Achuma (<em>Echinopsis lageniformis</em>) con una flor blanca abierta.",
+  "cred": "NatashaG on Pixabay\n\n1 · CC0"
+ }
+}

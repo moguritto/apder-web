@@ -1,0 +1,328 @@
+{
+ "slug": "yaupon",
+ "tipo": "planta",
+ "migas": "Planta · Aquifoliáceas · Sureste de Norteamérica",
+ "nombre": "Yaupón",
+ "cientifico": "Ilex vomitoria",
+ "autoridad": "Aiton",
+ "descripcion": "Yaupón (Ilex vomitoria): el acebo con cafeína del sureste de Norteamérica. Cómo es, su historia de té sagrado y olvidado, qué contiene y qué saber.",
+ "entrada": "Es un acebo de hojas pequeñas que crece entre las dunas del sureste de Norteamérica. Sus hojas tostadas daban la bebida negra de los pueblos nativos, fueron el té de los colonos y hoy vuelven a las tazas.[1][5]",
+ "otros": "yaupon · cassina · cacina · Carolina tea · South Sea tea · apalachine · yaupon holly",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Acebo perenne cuyas hojas tienen cafeína"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Llanura costera del sureste de EE. UU., Cuba y Chiapas"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Hojas y ramitas tiernas, tostadas"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Cafeína y teobromina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Pueblos del sureste: muskogee, chikasha, yuchi, timucua…"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Un acebo entre las dunas",
+  "parrafos": [
+   "Es un arbusto o arbolito siempre verde, de 5 a 9 metros, con la corteza gris y lisa. Sus hojas son pequeñas, de 1 a 4,5 centímetros, brillantes y de borde ondulado; las flores, blancas y de cuatro lóbulos; los frutos, unas bolitas rojas, a veces amarillas, que dispersan los pájaros.[1]",
+   "Vive sobre todo cerca del mar, en suelos de arena que drenan bien: dunas, bordes de marismas, bosques costeros y pinares.[1]",
+   "Es la planta con más cafeína de la flora nativa de Norteamérica. Su pariente <em>Ilex cassine</em> también la tiene, pero mucho menos.[1][3]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Aquifoliaceae, la de los acebos"
+   ],
+   [
+    "Forma de vida",
+    "Arbusto o arbolito siempre verde"
+   ],
+   [
+    "Fruto",
+    "Drupa roja, a veces amarilla"
+   ],
+   [
+    "Hábitat",
+    "Dunas, marismas y bosques costeros"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Un té sagrado, olvidado y vuelto",
+  "parrafos": [
+   "Los pueblos del sureste tostaban sus hojas y ramitas para preparar la bebida negra, con la que se purificaban antes de consejos, juegos de pelota o guerras.[6] En Cahokia, junto al Misisipi, unas jarras de hace casi mil años guardan sus huellas químicas, a 500–650 kilómetros del yaupón más cercano: llegaba por comercio.[6]",
+   "Los colonos lo adoptaron pronto. Hacia 1615 los españoles de Florida ya lo bebían a diario, y a finales del siglo XVIII era más común en los desayunos de Carolina del Norte que el té de China. Se vendía en París como <em>apalachine</em> y en Londres como «té de Carolina».[5]",
+   "En 1789 William Aiton lo bautizó <em>Ilex vomitoria</em>, como si hiciera vomitar. No es así: el vómito era parte de un rito, no un efecto de la planta.[1][7] A comienzos del siglo XX quedó asociado a los pobres del campo y a la población negra del Sur, y casi desapareció.[5]",
+   "Desde comienzos de este siglo, pequeños productores de Florida, Georgia y Texas lo recolectan y venden de nuevo.[5]"
+  ],
+  "cronologia": [
+   [
+    "1050–1250",
+    "Las jarras de Cahokia guardan cafeína, teobromina y ácido ursólico, la huella del acebo.[6]"
+   ],
+   [
+    "Hacia 1615",
+    "Los colonos españoles de Florida lo beben a diario.[5]"
+   ],
+   [
+    "1789",
+    "Aiton lo publica como <em>Ilex vomitoria</em> en el catálogo de los jardines de Kew.[2]"
+   ],
+   [
+    "1861–1865",
+    "Durante la guerra civil, sustituye al café y al té en el Sur bloqueado.[5]"
+   ],
+   [
+    "1928",
+    "Solo se toma a diario en Knotts Island, en Carolina del Norte.[5]"
+   ],
+   [
+    "2018",
+    "Nace una asociación de productores que impulsa su vuelta.[5]"
+   ]
+  ],
+  "nombres": [
+   [
+    "yaupón",
+    "castellano"
+   ],
+   [
+    "yaupon",
+    "inglés, del catawba"
+   ],
+   [
+    "cacina, cassina",
+    "timucua"
+   ],
+   [
+    "apalachine",
+    "francés, siglo XVIII"
+   ],
+   [
+    "Carolina tea, South Sea tea",
+    "inglés colonial"
+   ],
+   [
+    "beloved drink, white drink",
+    "nombres de su bebida en inglés"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "De la costa de Virginia a Chiapas",
+  "parrafos": [
+   "Es nativo del sureste de Estados Unidos, desde la costa oriental de Virginia hasta Florida y, hacia el oeste, hasta Oklahoma y Texas. También crece en Cuba y, separada del resto, hay una población en Chiapas, México, que se describe como subespecie propia.[1][2] Se ha introducido en las Bermudas.[2]",
+   "Es muy común en jardines. Las poblaciones silvestres varían mucho en su química, y por eso se las considera la mejor reserva para el futuro del cultivo.[4]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Cosechar hojas y ramas tiernas sin arrancar ni dañar las plantas silvestres.",
+   "Cuidar las dunas y los bosques costeros donde vive.",
+   "Recordar que, antes que un producto, fue una planta sagrada de los pueblos del sureste."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-yaupon.svg",
+   "alt": "Mapa del sureste de Norteamérica: en color, la franja costera de Estados Unidos, Cuba y un área de Chiapas donde el yaupón es nativo; un punto marca Cahokia.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Nativo"
+    ],
+    [
+     "#e3a98b",
+     "Introducido"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "La cafeína de la flora norteamericana",
+  "parrafos": [
+   "Sus hojas tienen tres metilxantinas, la familia de la cafeína: cafeína, teobromina y teofilina. La principal es la cafeína.[3] La cantidad cambia mucho de una planta a otra; el abono con nitrógeno la aumenta, y entre las variedades de jardín la que más tiene es la llorona.[4]",
+   "Apenas tiene taninos, por eso su infusión no amarga aunque repose mucho.[5]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Cafeína",
+    "clase": "Metilxantina",
+    "img": "cafeina.svg",
+    "texto": "Su alcaloide principal.[3] Bloquea la señal química del cansancio, la adenosina, y despierta."
+   },
+   {
+    "nombre": "Teobromina",
+    "clase": "Metilxantina",
+    "img": "cacao.svg",
+    "texto": "La misma del cacao. Aparece junto a la cafeína en las hojas y en los residuos de las jarras antiguas.[3][6]"
+   },
+   {
+    "nombre": "Ácido ursólico",
+    "clase": "Triterpeno",
+    "img": null,
+    "texto": "No es psicoactivo. A los arqueólogos les sirve de huella del acebo en las vasijas.[6]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Un té que despierta sin amargar",
+  "parrafos": [
+   "Como infusión, es un estimulante: despierta como el café o el té.[3][4] Ya hacia 1615 un botánico describió en los colonos de Florida algo parecido a la dependencia de la cafeína.[5]",
+   "La planta no hace vomitar; la literatura médica la etiquetó así durante mucho tiempo por error.[7] Las fuentes consultadas no dan tiempos fiables de inicio ni de duración."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Se ha estudiado su química: un trabajo de 2005 comparó el yaupón con <em>Ilex cassine</em> y concluyó que el yaupón, con más metilxantinas, es la fuente más probable de la bebida negra.[3]",
+   "En 2009 otro estudio midió cómo el abono y la luz cambian su cafeína y sus antioxidantes, y lo propuso como fuente local de cafeína para el sureste.[4]"
+  ],
+  "alcance": "Química y cultivo. Las fuentes consultadas no recogen ensayos en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Es cafeína",
+    "Lleva la misma cafeína que el café o el té.[3] Quien deba evitarla por salud, también debe evitar el yaupón."
+   ],
+   [
+    "Lo que se suma",
+    "Café, té, mate, guayusa o bebidas energéticas: toda la cafeína cuenta."
+   ],
+   [
+    "Los frutos",
+    "Las bolitas rojas no forman parte del té. Las fuentes consultadas no dan datos fiables sobre ellas: mejor no comerlas."
+   ],
+   [
+    "Un nombre engañoso",
+    "Aunque se llame <em>vomitoria</em>, la planta no es emética.[1][7] El vómito de la bebida negra era ritual."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Pharmako/Dynamis",
+   "autor": "Dale Pendell · 2002",
+   "img": "biblioteca/portadas/libro-030.jpg",
+   "url": "biblioteca/pharmako-dynamis/"
+  },
+  {
+   "titulo": "This Is Your Mind on Plants",
+   "autor": "Michael Pollan · 2021",
+   "img": "biblioteca/portadas/libro-156.jpg",
+   "url": "biblioteca/this-is-your-mind-on-plants/"
+  },
+  {
+   "titulo": "Das Paradies, der Geschmack und die Vernunft (Tastes of Paradise)",
+   "autor": "Wolfgang Schivelbusch · 1980",
+   "img": null,
+   "url": "biblioteca/das-paradies-der-geschmack-und-die-vernunft/"
+  }
+ ],
+ "parientes": [
+  [
+   "preparado",
+   "Bebida negra",
+   "Infusión ritual de yaupón",
+   "La bebida de purificación que se hace con sus hojas.",
+   "enciclopedia/bebida-negra/"
+  ],
+  [
+   "planta",
+   "Guayusa",
+   "Ilex guayusa",
+   "Otro acebo con cafeína, de la Amazonia.",
+   "enciclopedia/guayusa/"
+  ],
+  [
+   "planta",
+   "Yerba mate",
+   "Ilex paraguariensis",
+   "El acebo con cafeína del sur de Sudamérica.",
+   "enciclopedia/otras/#yerba-mate"
+  ],
+  [
+   "planta",
+   "Cacao",
+   "Theobroma cacao",
+   "Comparte con él la teobromina.",
+   "enciclopedia/cacao/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Ilex vomitoria</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Ilex_vomitoria",
+  "Royal Botanic Gardens, Kew. <em>Ilex vomitoria</em> Aiton, Hortus Kew. 1: 170 (1789). Plants of the World Online. powo.science.kew.org/taxon/urn:lsid:ipni.org:names:83863-1",
+  "Edwards AL, Bennett BC. Diversity of methylxanthine content in <em>Ilex cassine</em> L. and <em>Ilex vomitoria</em> Ait.: assessing sources of the North American stimulant cassina. Economic Botany. 2005;59(3):275-285.",
+  "Palumbo MJ, Talcott ST, Putz FE. <em>Ilex vomitoria</em> Ait. (yaupon): a native North American source of a caffeinated and antioxidant-rich tea. Economic Botany. 2009;63:130-137. doi.org/10.1007/s12231-009-9078-3",
+  "Wikipedia. <em>Yaupon tea</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Yaupon_tea",
+  "Crown PL, Emerson TE, Gu J, Hurst WJ, Pauketat TR, Ward T. Ritual Black Drink consumption at Cahokia. PNAS. 2012;109(35):13944-13949. pmc.ncbi.nlm.nih.gov/articles/PMC3435207",
+  "Folch C. Ceremony, medicine, caffeinated tea: unearthing the forgotten faces of the North American stimulant yaupon (<em>Ilex vomitoria</em>). Comparative Studies in Society and History. 2021;63(2):464-498. doi.org/10.1017/S0010417521000116"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Voacanga",
+  "voacanga"
+ ],
+ "siguiente": [
+  "Yopo",
+  "yopo"
+ ]
+}

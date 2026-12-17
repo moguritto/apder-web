@@ -1,0 +1,310 @@
+{
+ "slug": "muira-puama",
+ "tipo": "planta",
+ "migas": "Planta · Olacáceas · Guayanas y norte de Brasil",
+ "nombre": "Muira puama",
+ "cientifico": "Ptychopetalum olacoides",
+ "autoridad": "Benth.",
+ "descripcion": "Muira puama (Ptychopetalum olacoides): el «palo de potencia» amazónico. Cómo es, dónde vive, su uso como tónico, qué contiene y qué se ha estudiado.",
+ "entrada": "Es un arbolito amazónico cuya raíz se toma desde hace siglos como tónico de los nervios y del vigor sexual. No es una planta visionaria: su fama es la de un reconstituyente.[1][7]",
+ "otros": "muirapuama · marapuama · mirantã · palo de potencia · potency wood · <em>Acanthea virilis</em>",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Arbolito amazónico, tónico tradicional"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Las Guayanas y el norte de Brasil"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "La raíz y, a veces, la corteza"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Taninos, flavonoides y terpenoides; alcaloides dudosos"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "No es una planta visionaria; sin datos de tiempos"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Comunidades amazónicas de Brasil y las Guayanas"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Un arbolito de raíz dura",
+  "parrafos": [
+   "Es un arbusto o un arbolito de la selva húmeda.[2] Los de su género no pasan de unos cuatro metros. Las hojas son verde claro por arriba y pardo oscuro por debajo, y las flores salen en racimos cortos.[3]",
+   "La raíz, que es la parte más usada, es dura y fibrosa, de olor débil y sabor algo salado y acre.[3]",
+   "George Bentham la describió en 1843 dentro de la familia de las olacáceas.[2]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Olacaceae"
+   ],
+   [
+    "Forma de vida",
+    "Arbusto o arbolito"
+   ],
+   [
+    "Parte usada",
+    "Raíz y corteza"
+   ],
+   [
+    "Hoja",
+    "Verde claro, pardo oscuro debajo"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "El palo que da fuerza",
+  "parrafos": [
+   "Su nombre suele traducirse como «palo de potencia».[3] En la Amazonía se usa la raíz, y a veces la corteza, en cocimiento, en tintura o macerada en alcohol, para distintos males del sistema nervioso y del envejecimiento.[1][5]",
+   "La lista de usos es larga: cansancio, decaimiento nervioso, impotencia, reumatismo, problemas digestivos, temblores y parálisis. Por fuera se aplica en baños y cataplasmas, y también contra la caída del pelo.[7]",
+   "En Europa se vende desde los años treinta del siglo XX como estimulante sexual masculino.[6] En Brasil forma parte del tónico catuama, junto al guaraná, el jengibre y la catuaba.[6][7]"
+  ],
+  "cronologia": [
+   [
+    "1843",
+    "George Bentham la describe como <em>Ptychopetalum olacoides</em>.[2]"
+   ],
+   [
+    "1895",
+    "Rebourgeon la llama <em>Acanthea virilis</em> en una obra titulada «Moyrapuama».[2]"
+   ],
+   [
+    "1921",
+    "Youngken publica sus observaciones sobre la muira puama en una revista de farmacia.[3]"
+   ],
+   [
+    "Años treinta",
+    "Empieza a venderse en Europa como estimulante sexual.[6]"
+   ],
+   [
+    "2003",
+    "Se describe que su extracto inhibe la acetilcolinesterasa en el cerebro de roedores.[4]"
+   ],
+   [
+    "2004",
+    "Un estudio en ratones jóvenes y viejos describe una mejora del recuerdo.[5]"
+   ]
+  ],
+  "nombres": [
+   [
+    "muira puama, muirapuama",
+    "lengua general amazónica"
+   ],
+   [
+    "marapuama",
+    "portugués de Brasil"
+   ],
+   [
+    "mirantã",
+    "portugués de Brasil"
+   ],
+   [
+    "palo de potencia",
+    "castellano"
+   ],
+   [
+    "potency wood",
+    "inglés"
+   ],
+   [
+    "<em>Acanthea virilis</em>",
+    "sinónimo botánico de 1895"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Entre el escudo guayanés y el Amazonas",
+  "parrafos": [
+   "Es nativa del norte de Brasil, la Guayana Francesa, Guyana y Surinam, en selva tropical húmeda.[2]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Preferir productos de origen conocido y recolección cuidadosa.",
+   "Recordar que el nombre comercial puede cubrir más de una especie.",
+   "Reconocer el saber amazónico del que viene su uso."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-muira-puama.svg",
+   "alt": "Mapa del norte de Sudamérica: en color oscuro, el área aproximada de la muira puama, de las Guayanas al norte de Brasil.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la muira puama"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Una raíz sin molécula estrella",
+  "parrafos": [
+   "La raíz contiene taninos, flavonoides y varios terpenoides. No está claro que tenga alcaloides.[1]",
+   "Casi todos los estudios han usado extractos de la raíz en alcohol, sin aislar una sustancia responsable de sus efectos.[1]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Terpenoides",
+    "clase": "Varias sustancias de la raíz",
+    "img": null,
+    "texto": "Son el grupo químico más citado, pero ninguno se ha señalado como el principio activo.[1]"
+   },
+   {
+    "nombre": "Taninos y flavonoides",
+    "clase": "Polifenoles",
+    "img": null,
+    "texto": "Comunes en cortezas y raíces; dan el sabor astringente.[1]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Un tónico, no un viaje",
+  "parrafos": [
+   "No produce visiones ni cambios fuertes de conciencia. Quien la toma busca más vigor, ánimo o memoria, como en su uso tradicional de tónico de los nervios.[1][4]",
+   "No hay datos fiables sobre cuándo empieza a notarse ni cuánto dura su efecto."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "En roedores, sus extractos inhiben la acetilcolinesterasa en zonas del cerebro ligadas a la memoria y mejoran el recuerdo en ratones viejos.[4][5] Otros estudios en animales describen efectos antiestrés, antidepresivos y protectores de las neuronas.[1][7]",
+   "En personas solo hay pruebas de seguridad de mezclas comerciales y una evidencia escasa sobre la función sexual.[6]"
+  ],
+  "alcance": "Faltan ensayos clínicos que confirmen en personas lo visto en animales.[1]"
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Su seguridad apenas se ha estudiado. En embarazo y lactancia no hay datos fiables.[7]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Fármacos para la memoria que inhiben la acetilcolinesterasa: en animales actúa sobre la misma enzima.[4]"
+   ],
+   [
+    "Problemas de erección",
+    "Conviene consultarlos con un profesional antes de recurrir a ella: pueden tener causas que requieren atención.[7]"
+   ],
+   [
+    "Productos comerciales",
+    "Cápsulas y mezclas con etiquetas poco precisas; el nombre se aplica a más de una especie.[6]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "The Encyclopedia of Aphrodisiacs",
+   "autor": "Christian Rätsch; Claudia Müller-Ebeling · 2003",
+   "img": null,
+   "url": "biblioteca/the-encyclopedia-of-aphrodisiacs/"
+  },
+  {
+   "titulo": "Plantas psicoactivas : 69 plantas con efectos estimulantes, eufóricos, calmantes, afrodisíacos",
+   "autor": "Círculo Sociocultural De Castellar De La Frontera",
+   "img": null,
+   "url": "biblioteca/plantas-psicoactivas-69-plantas-con-efectos-estimulantes-euforicos-calma-565/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Damiana",
+   "Turnera diffusa",
+   "Otra planta americana con fama de afrodisiaca.",
+   "enciclopedia/damiana/"
+  ],
+  [
+   "planta",
+   "Yohimbe",
+   "Pausinystalia johimbe",
+   "La corteza africana de fama parecida.",
+   "enciclopedia/otras/#yohimbe"
+  ],
+  [
+   "planta",
+   "Guaraná",
+   "Paullinia cupana",
+   "Su compañera en el tónico catuama.",
+   "enciclopedia/otras/#guarana"
+  ],
+  [
+   "planta",
+   "Guayusa",
+   "Ilex guayusa",
+   "Otro tónico amazónico, en este caso con cafeína.",
+   "enciclopedia/guayusa/"
+  ]
+ ],
+ "fuentes": [
+  "dos Reis LF, Mendes FR. <em>Ptychopetalum olacoides</em> Benth. En: Albuquerque U, Patil U, Máthé Á, eds. Medicinal and Aromatic Plants of South America. Dordrecht: Springer; 2018. doi.org/10.1007/978-94-024-1552-0_36",
+  "Royal Botanic Gardens, Kew. <em>Ptychopetalum olacoides</em> Benth. Plants of the World Online. powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608273-1",
+  "Wikipedia. «Ptychopetalum». en.wikipedia.org/wiki/Ptychopetalum_olacoides (consultada el 13-12-2026).",
+  "Siqueira IR, Fochesatto C, da Silva AL, et al. <em>Ptychopetalum olacoides</em>, a traditional Amazonian «nerve tonic», possesses anticholinesterase activity. Pharmacol Biochem Behav. 2003;75(3):645-650. pubmed.ncbi.nlm.nih.gov/12895682",
+  "da Silva AL, et al. Memory retrieval improvement by <em>Ptychopetalum olacoides</em> in young and aging mice. J Ethnopharmacol. 2004;95(2-3):199-203. pubmed.ncbi.nlm.nih.gov/15507336",
+  "Drugs.com. Muira puama. Review of Natural Products. 2015. drugs.com/npc/muira-puama.html",
+  "University of Texas at El Paso. Herbal Safety: muira puama. www.utep.edu/herbal-safety/herbal-facts/herbal%20facts%20sheet/muira-puama.html (consultada el 13-12-2026)."
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Mucuna",
+  "mucuna"
+ ],
+ "siguiente": [
+  "Mulungu",
+  "mulungu"
+ ]
+}

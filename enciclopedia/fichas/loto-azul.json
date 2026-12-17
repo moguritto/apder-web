@@ -144,10 +144,10 @@
   "mapa": {
    "img": "mapa-loto-azul.svg",
    "alt": "Mapa con una franja sombreada en ocre a lo largo del valle del Nilo.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Valle del Nilo (zona asociada al loto azul)"
     ]
    ]
@@ -165,13 +165,13 @@
    {
     "nombre": "Apomorfina",
     "clase": "Aporfina · discutida",
-    "img": null,
+    "img": "apomorfina.svg",
     "texto": "Se aisló de nenúfares y se propuso como base de su uso antiguo, pero no apareció en el extracto auténtico analizado en 2023.[1][2]"
    },
    {
     "nombre": "Nuciferina",
     "clase": "Aporfina · discutida",
-    "img": null,
+    "img": "nuciferina.svg",
     "texto": "También ausente, casi del todo, en el extracto auténtico analizado.[2]"
    }
   ]
@@ -264,11 +264,11 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Lechuga silvestre",
-  "lechuga-silvestre"
+  "Lobelia",
+  "lobelia"
  ],
  "siguiente": [
-  "LSA",
-  "lsa"
+  "Loto sagrado",
+  "loto-sagrado"
  ]
 }

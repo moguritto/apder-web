@@ -1,0 +1,320 @@
+{
+ "slug": "mulungu",
+ "tipo": "planta",
+ "migas": "Planta · Fabáceas · Centro y este de Brasil",
+ "nombre": "Mulungu",
+ "cientifico": "Erythrina mulungu",
+ "autoridad": "Mart.",
+ "descripcion": "Mulungu (Erythrina mulungu, hoy E. verna): el árbol de corteza calmante de Brasil. Botánica, usos populares, alcaloides, estudios y riesgos.",
+ "entrada": "Es un árbol de flores anaranjadas del centro y el este de Brasil. El cocimiento de su corteza es un calmante popular para el insomnio y la ansiedad. Sus alcaloides calman a ratones en el laboratorio; en personas, apenas se ha probado.[1][2]",
+ "otros": "mulungu-coral · corticeira · amansa-senhor · capa-homem · suinã · sapatinho-de-judeu · murungu · sananduva",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Árbol de corteza calmante, de la medicina popular brasileña"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Centro y este de Brasil; también Bolivia"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "La corteza, en cocimiento; a veces hojas o flores"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Alcaloides eritrínicos: eritravina, 11-hidroxieritravina, eritralina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Medicina popular, indígena y afrobrasileña de Brasil"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Un coral que florece desnudo",
+  "parrafos": [
+   "Es un árbol de hoja caduca que puede pasar de quince metros. Tiene el tronco recto, la corteza gruesa y agrietada y las ramas armadas de espinas triangulares. Cada hoja lleva tres folíolos lisos y coriáceos.[1][2]",
+   "Florece cuando ya ha perdido las hojas: grandes racimos de flores amarillas o anaranjadas que polinizan sobre todo los colibríes. Las vainas son planas, leñosas y pardas, y las aves dispersan sus semillas.[2]",
+   "El nombre más antiguo es <em>Erythrina verna</em>, de Vellozo; <em>Erythrina mulungu</em>, el que usan la farmacia y la medicina popular, pasa por sinónimo.[2][3]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Fabaceae"
+   ],
+   [
+    "Forma de vida",
+    "Árbol caducifolio, hasta 17 m"
+   ],
+   [
+    "Flor",
+    "Amarilla o anaranjada, sin hojas"
+   ],
+   [
+    "Polinizadores",
+    "Colibríes"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "La corteza que amansa",
+  "parrafos": [
+   "En la medicina popular brasileña, el cocimiento de la corteza se toma para el insomnio, la agitación y la ansiedad, y también para el dolor, la migraña o la fiebre. Las hojas se usan en tintura y las flores en extractos.[1] La ficha forestal de Embrapa la describe como un sedante e hipnótico suave.[2]",
+   "La monografía oficial brasileña recoge que los pueblos indígenas de Brasil la empleaban con fines parecidos, y que los afrobrasileños tomaban la corteza como tranquilizante de los nervios y para dormir.[1] Uno de sus nombres, <em>amansa-senhor</em>, significa «amansa al señor».[1][2]",
+   "En las farmacias brasileñas se venden preparados con mulungu, poco conocidos en Europa y Norteamérica.[3]"
+  ],
+  "cronologia": [
+   [
+    "1825",
+    "Vellozo publica <em>Erythrina verna</em> en su flora de Río de Janeiro.[2]"
+   ],
+   [
+    "1859",
+    "Martius la nombra <em>Erythrina mulungu</em>.[2]"
+   ],
+   [
+    "2006",
+    "Un ensayo con 96 pacientes compara una mezcla calmante con mulungu con otra sin él: no hay diferencias.[1][6]"
+   ],
+   [
+    "2007",
+    "Se describe el efecto ansiolítico de sus alcaloides en ratones.[4]"
+   ],
+   [
+    "2010",
+    "La agencia sanitaria de Brasil reconoce el cocimiento de su corteza como remedio tradicional; la norma ya está derogada.[1]"
+   ],
+   [
+    "2013",
+    "Se ve que sus alcaloides bloquean receptores nicotínicos del cerebro.[1][5]"
+   ],
+   [
+    "2015",
+    "El Ministerio de Salud de Brasil publica una monografía de la especie.[1]"
+   ]
+  ],
+  "nombres": [
+   [
+    "mulungu, murungu",
+    "portugués de Brasil"
+   ],
+   [
+    "mulungu-coral, flor-de-coral",
+    "portugués de Brasil"
+   ],
+   [
+    "corticeira",
+    "portugués de Bahía"
+   ],
+   [
+    "amansa-senhor, capa-homem",
+    "portugués de Brasil"
+   ],
+   [
+    "suinã, sananduva",
+    "portugués de Brasil"
+   ],
+   [
+    "sapatinho-de-judeu, bico-de-papagaio",
+    "portugués de Brasil"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del Tocantins a São Paulo",
+  "parrafos": [
+   "Crece en Bahía, Tocantins, Goiás, el Distrito Federal, Minas Gerais, Río de Janeiro, São Paulo y Mato Grosso do Sul, entre los 13 y los 21 grados de latitud sur y desde casi el nivel del mar hasta unos 1100 metros.[2] La monografía oficial añade otros estados y la cita también en Bolivia y Perú.[1]",
+   "Vive en los bosques estacionales de la Mata Atlántica, en el Pantanal y en el Chaco. Es pionera: aparece en bosques en regeneración, orillas de ríos y laderas, a menudo sobre suelos calizos, y no soporta las heladas.[2]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Comprar corteza de árboles cultivados: descortezar árboles silvestres los debilita.",
+   "Plantarlo: es pionero y sirve para restaurar bosques, además de adornar parques.",
+   "Recordar que es un remedio de la medicina popular brasileña, con su propia historia, antes que un suplemento."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-mulungu.svg",
+   "alt": "Mapa de Sudamérica: en color oscuro, el área aproximada del mulungu en el centro y el este de Brasil y en el este de Bolivia.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada del mulungu"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Alcaloides que frenan un receptor",
+  "parrafos": [
+   "Su química la definen los alcaloides eritrínicos. En la corteza hay eritralina, eritravina y otros; en las flores, eritravina y 11-alfa-hidroxieritravina. Lleva además flavonoides, triterpenos y fitosteroles.[1][3]",
+   "Esos alcaloides bloquean receptores nicotínicos de las neuronas, sobre todo un tipo llamado alfa4-beta2, y lo hacen a concentraciones muy bajas. Es la explicación propuesta para su efecto calmante.[1][5]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Eritravina",
+    "clase": "Alcaloide eritrínico",
+    "img": null,
+    "texto": "Está en flores y corteza. Calma a ratones en pruebas de ansiedad y bloquea receptores nicotínicos.[1][4][5]"
+   },
+   {
+    "nombre": "11-alfa-hidroxieritravina",
+    "clase": "Alcaloide eritrínico",
+    "img": null,
+    "texto": "Otro alcaloide de las flores, de efecto parecido en ratones.[1][4]"
+   },
+   {
+    "nombre": "Eritralina",
+    "clase": "Alcaloide eritrínico",
+    "img": null,
+    "texto": "Aislada de la corteza del tronco.[1]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Calma y sueño, sin visiones",
+  "parrafos": [
+   "Quien la usa busca calma y sueño. Las fuentes consultadas no le atribuyen visiones ni cambios de la percepción.[1][2]",
+   "En el único ensayo en personas, los efectos adversos fueron somnolencia, diarrea, náuseas y ganas de orinar, casi siempre leves.[1][6] No hay datos fiables de cuándo empieza ni de cuánto dura su efecto."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 3,
+  "parrafos": [
+   "En roedores, sus extractos y alcaloides reducen la ansiedad, frenan convulsiones, sedan y alivian el dolor; no se vio efecto antidepresivo.[1][4]",
+   "En personas solo hay un ensayo, con 96 pacientes ansiosos, y de una mezcla: mulungu con pasiflora y espino blanco frente a otra mezcla sin mulungu. No hubo diferencias entre grupos, y ningún estudio clínico ha demostrado su eficacia.[1][6]"
+  ],
+  "alcance": "Mucho laboratorio y un solo ensayo, de una mezcla. Su eficacia en personas no está demostrada."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Embarazo",
+    "En ratas preñadas, el extracto de corteza dañó la gestación. Se desaconseja en el embarazo y la lactancia.[1]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Psicofármacos, antihistamínicos, betabloqueantes y antidiabéticos: conviene vigilar su uso conjunto.[1]"
+   ],
+   [
+    "Somnolencia",
+    "Puede dar sueño, náuseas o diarrea. Cuidado al conducir y con el alcohol u otros sedantes.[1][6]"
+   ],
+   [
+    "Otras eritrinas",
+    "Con el mismo nombre popular se vende <em>Erythrina velutina</em>; no siempre se sabe qué especie se compra.[1]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  },
+  {
+   "titulo": "Plants of the Gods",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1979",
+   "img": null,
+   "url": "biblioteca/plants-of-the-gods/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Colorín",
+   "Erythrina americana",
+   "Su pariente mexicana, otra eritrina con alcaloides.",
+   "enciclopedia/colorin/"
+  ],
+  [
+   "planta",
+   "Pasionaria",
+   "Passiflora incarnata",
+   "Su compañera en las mezclas calmantes brasileñas.",
+   "enciclopedia/otras/#pasionaria"
+  ],
+  [
+   "planta",
+   "Valeriana",
+   "Valeriana officinalis",
+   "El gran sedante popular de Europa.",
+   "enciclopedia/otras/#valeriana"
+  ],
+  [
+   "planta",
+   "Kava",
+   "Piper methysticum",
+   "Otra raíz calmante, del Pacífico, mucho más estudiada.",
+   "enciclopedia/kava/"
+  ]
+ ],
+ "fuentes": [
+  "Ministério da Saúde; Anvisa. Monografia da espécie <em>Erythrina mulungu</em> (mulungu). Brasília. 2015. gov.br/saude/pt-br/acesso-a-informacao/participacao-social/consultas-publicas/2017/arquivos/MonografiaErythrina.pdf",
+  "Embrapa. Espécies arbóreas brasileiras, vol. 5: mulungu-coral (<em>Erythrina verna</em>). alice.cnptia.embrapa.br/alice/bitstream/doc/1140563/1/Especies-Arboreas-Brasileiras-vol-5-Mulungu-Coral.pdf",
+  "Wikipedia. <em>Erythrina mulungu</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Erythrina_mulungu",
+  "Flausino Jr et al. Anxiolytic effects of erythrinian alkaloids from <em>Erythrina mulungu</em>. Biological & Pharmaceutical Bulletin. 2007;30(2):375-378. jstage.jst.go.jp/article/bpb/30/2/30_2_375/_article/-char/en",
+  "Setti-Perdigão P et al. Sobre los alcaloides de <em>Erythrina mulungu</em> y los receptores nicotínicos. PLoS ONE. 2013, citado en Ministério da Saúde 2015. gov.br/saude/pt-br/acesso-a-informacao/participacao-social/consultas-publicas/2017/arquivos/MonografiaErythrina.pdf",
+  "Fiss et al. Ensayo de fase IV con una mezcla de <em>Passiflora alata</em>, <em>Crataegus oxyacantha</em> y <em>Erythrina mulungu</em>. 2006, citado en Ministério da Saúde 2015. gov.br/saude/pt-br/acesso-a-informacao/participacao-social/consultas-publicas/2017/arquivos/MonografiaErythrina.pdf"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Muira puama",
+  "muira-puama"
+ ],
+ "siguiente": [
+  "Muscimol",
+  "muscimol"
+ ]
+}

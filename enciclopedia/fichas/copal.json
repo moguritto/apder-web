@@ -1,0 +1,323 @@
+{
+ "slug": "copal",
+ "tipo": "preparado",
+ "migas": "Preparado · Resina aromática · Mesoamérica",
+ "nombre": "Copal",
+ "cientifico": "Resina aromática mesoamericana",
+ "autoridad": "",
+ "descripcion": "Copal: la resina que mayas y mexicas queman como incienso. De qué árboles sale, sus ritos, su química y por qué no es un psicoactivo.",
+ "entrada": "Es la resina aromática de varios árboles de México y Centroamérica, sobre todo de <em>Bursera</em>. Quemada en brasas, perfuma altares y ofrendas desde hace siglos. No es una planta psicoactiva: su humo acompaña el rito.[1][2]",
+ "otros": "copalli · pom · copal santo · copal chino · copal blanco · copal de piedra",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Resina aromática que se quema como incienso; no psicoactiva"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Mesoamérica: centro y sur de México y Centroamérica"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "La resina, quemada sobre brasas"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Triterpenos (amirinas, lupeol) y terpenos volátiles"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Pueblos mayas, nahuas, zapotecos y otros de Mesoamérica"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Qué es",
+  "titulo": "Lágrimas de árbol",
+  "parrafos": [
+   "El copal es la resina que brota cuando se hiere la corteza de ciertos árboles. Casi siempre sale de especies de <em>Bursera</em>; los mayas usan también la de <em>Protium copal</em>, y en algunas zonas se llama copal a resinas de pino o de <em>Hymenaea</em>.[1]",
+   "Se vende en lágrimas, bolas, panes y astillas de corteza. En los mercados mexicanos se distinguen el copal blanco, el más común, el oro, el negro, el de lágrima y el de piedra.[3]",
+   "Los lacandones recogían la resina de pino en hojas, la machacaban hasta hacer una pasta y la guardaban en jícaras.[1]"
+  ],
+  "rasgos": [
+   [
+    "Árboles",
+    "<em>Bursera</em> y <em>Protium</em>"
+   ],
+   [
+    "Familia principal",
+    "Burseráceas"
+   ],
+   [
+    "Formas",
+    "Lágrimas, bolas, panes, astillas"
+   ],
+   [
+    "Tipos de mercado",
+    "Blanco, oro, negro, de piedra"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "El humo que alimenta a los dioses",
+  "parrafos": [
+   "En Tenochtitlan se ofrecía copal con fuego varias veces al día, en los templos y en los altares de las casas. Se quemaba para recibir a los guerreros, antes de que los jueces dictaran sentencia, en el juego de pelota y al bendecir semillas y aperos.[2][7] Llegaba como tributo, en pellas, desde la cuenca del Balsas.[2]",
+   "Los mayas lo llaman <em>pom</em>. En el cenote sagrado de Chichén Itzá se arrojaron bolas de copal pintadas de azul verdoso, algunas con jade dentro.[1][2] Para los lacandones, el humo del <em>pom</em> se convierte en tortillas para los dioses; chortís, mames e ixiles modelaban con él mazorcas y «tortillas» de ofrenda.[1]",
+   "Sigue vivo. Se quema en la fiesta de la Santa Cruz, en los ritos de la milpa y en el Día de Muertos.[2] En Zinacantán, los tzotziles distinguen el «incienso verdadero» del «incienso de barro», según la especie de árbol. En Mitla, los curanderos zapotecos lo quemaban sobre agua para reconocer el susto.[1]"
+  ],
+  "cronologia": [
+   [
+    "Preclásico tardío",
+    "En una tumba de Apatzingán, en Michoacán, se deposita copal.[1]"
+   ],
+   [
+    "Periodo clásico",
+    "Los pintores de Bonampak usan resina de copal para fijar los colores de los murales.[1]"
+   ],
+   [
+    "Hace unos 500 años",
+    "Las ofrendas del Templo Mayor guardan resina, corteza y hojas de <em>Bursera bipinnata</em>.[2]"
+   ],
+   [
+    "Siglo XVI",
+    "Los cronistas, de Sahagún a Durán, describen el copal en los altares mexicas.[2][7]"
+   ],
+   [
+    "Siglo XX",
+    "Los etnógrafos lo encuentran entre chortís, tzotziles, lacandones y zapotecos.[1]"
+   ],
+   [
+    "2018",
+    "Un estudio en ratas describe un efecto ansiolítico del humo del copal maya.[4]"
+   ]
+  ],
+  "nombres": [
+   [
+    "copal",
+    "castellano, del náhuatl"
+   ],
+   [
+    "copalli",
+    "náhuatl"
+   ],
+   [
+    "copalquáhuitl, el árbol",
+    "náhuatl"
+   ],
+   [
+    "pom",
+    "lenguas mayas"
+   ],
+   [
+    "copal santo, copal chino",
+    "castellano de México, <em>Bursera bipinnata</em>"
+   ],
+   [
+    "mirra",
+    "castellano de México, las astillas de corteza"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del Balsas a las tierras mayas",
+  "parrafos": [
+   "El copal del Templo Mayor venía, según su especie y los registros de tributo, de la cuenca alta del Balsas: Puebla, Morelos, Guerrero, el Estado de México y Tlaxcala. Allí se siguen sangrando hoy <em>Bursera copallifera</em> y otras especies.[2]",
+   "En las tierras mayas de Chiapas, Yucatán y Guatemala se usa además la resina de <em>Protium copal</em>.[1][4]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Saber que las astillas de corteza salen del propio árbol: mejor la resina recogida con cuidado.",
+   "Comprar a copaleros y mercados locales, que conocen el árbol y su temporada.",
+   "Recordar que para muchos pueblos es una ofrenda, no un ambientador."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-copal.svg",
+   "alt": "Mapa de México y Centroamérica: en color oscuro, Mesoamérica, el área de uso tradicional del copal, con el Templo Mayor, Zinacantán y Chichén Itzá señalados.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Mesoamérica, área aproximada de uso del copal"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Triterpenos y aroma",
+  "parrafos": [
+   "La resina es sobre todo una mezcla de triterpenos. En la de <em>Bursera</em> domina el lupeol; en la de <em>Protium</em>, las amirinas. El olor de la resina fresca viene de terpenos volátiles como el alfa-pineno y el limoneno.[3]",
+   "En el laboratorio, el copal maya y sus amirinas frenan una enzima que degrada un endocannabinoide, una de las señales propias del cerebro. Los autores lo proponen como posible explicación de su efecto calmante.[4]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Alfa- y beta-amirina",
+    "clase": "Triterpenos",
+    "img": null,
+    "texto": "Abundan en el copal de <em>Protium</em> y en su humo. Frenan en el laboratorio la enzima MAGL.[3][4]"
+   },
+   {
+    "nombre": "Lupeol",
+    "clase": "Triterpeno",
+    "img": null,
+    "texto": "El componente típico de las resinas de <em>Bursera</em>.[3]"
+   },
+   {
+    "nombre": "Limoneno y alfa-pineno",
+    "clase": "Terpenos volátiles",
+    "img": null,
+    "texto": "Dan el aroma de la resina fresca.[3]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Un humo que acompaña, no un viaje",
+  "parrafos": [
+   "El copal no se toma para alterar la conciencia. Se quema para perfumar, purificar y llevar la ofrenda a los dioses, al sol, a la tierra, al agua y al viento.[2] Entre los mayas tiene fama de calmar, aunque solo de palabra.[4]",
+   "Hubo quien propuso que su humo ayudaba al trance de los sacerdotes mayas, o que un árbol de copal intervenía en los sacrificios mexicas. Son hipótesis sin comprobar.[1][6] No hay datos fiables de inicio ni de duración de un efecto."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Hay muy pocos estudios sobre su actividad biológica.[3] El más directo expuso a ratas al humo de copal maya: se mostraron menos ansiosas en dos de tres pruebas, y el efecto desaparecía con fármacos que bloquean los receptores de las benzodiacepinas o los cannabinoides.[4]",
+   "La medicina popular lo usa para el dolor de cabeza, el estómago, las heridas y los dientes, y el de <em>Protium</em> para el susto y el mareo. No se ha probado en personas.[1][3]"
+  ],
+  "alcance": "Un estudio en ratas y pruebas de laboratorio. Ninguno en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "El humo",
+    "Todo humo irrita las vías respiratorias. Mejor en lugares ventilados, y con más cuidado si hay asma, bebés o embarazo."
+   ],
+   [
+    "Copal de mercado",
+    "Sale de varias especies de árbol, y la etiqueta rara vez dice cuál.[3][5]"
+   ],
+   [
+    "Lo que no promete",
+    "El efecto calmante solo se ha visto en ratas. No es un tratamiento para la ansiedad.[4]"
+   ],
+   [
+    "Una ofrenda viva",
+    "Para mayas, nahuas y zapotecos es parte de sus ritos. Usarlo como adorno exótico vacía su sentido."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "The Wondrous Mushroom",
+   "autor": "R. Gordon Wasson · 1980",
+   "img": "biblioteca/portadas/libro-068.jpg",
+   "url": "biblioteca/the-wondrous-mushroom/"
+  },
+  {
+   "titulo": "Sacred Plants and Fungi of the Americas",
+   "autor": "Center for the Study of World Religions, Harvard (ed.)",
+   "img": null,
+   "url": "biblioteca/sacred-plants-and-fungi-of-the-americas/"
+  },
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Incienso",
+   "Boswellia spp.",
+   "La resina sagrada del Viejo Mundo, pariente de familia.",
+   "enciclopedia/otras/#incienso"
+  ],
+  [
+   "planta",
+   "Tabaco",
+   "Nicotiana tabacum",
+   "Otro humo de ofrenda en la América indígena.",
+   "enciclopedia/tabaco/"
+  ],
+  [
+   "preparado",
+   "Balché",
+   "Lonchocarpus longistylus y miel",
+   "La bebida ritual maya que comparte altar con el copal.",
+   "enciclopedia/balche/"
+  ],
+  [
+   "planta",
+   "Cacao",
+   "Theobroma cacao",
+   "Otra ofrenda mesoamericana para los dioses.",
+   "enciclopedia/cacao/"
+  ]
+ ],
+ "fuentes": [
+  "Stross B. Copal. U Mut Maya. 1997;6:177-186. Copia en Pl@ntUse. uses.plantnet-project.org/en/Copal_(Stross)",
+  "Montúfar López A. Identidad y simbolismo del copal prehispánico y reciente. Arqueología (INAH). 2004;33:60-71. revistas.inah.gob.mx/index.php/arqueologia/article/download/6278/7110/12346",
+  "Gigliarelli G, Becerra JX, Curini M, Marcotullio MC. Chemical composition and biological activities of fragrant Mexican copal (<em>Bursera</em> spp.). Molecules. 2015;20(12):22383-22394. mdpi.com/1420-3049/20/12/19849",
+  "Merali Z, Cayer C, Kent P, Liu R, Cal V, Harris CS, Arnason JT. Sacred Maya incense, copal (<em>Protium copal</em> – Burseraceae), has antianxiety effects in animal models. Journal of Ethnopharmacology. 2018;216:63-70. pesquisa.bvsalud.org/portal/resource/en/mdl-29414121",
+  "Case et al. Sobre los copales comerciales de Norteamérica. Economic Botany. 2003, citado en Gigliarelli et al. 2015. doi.org/10.1663/0013-0001(2003)057[0189:CAEOCI]2.0.CO;2",
+  "Garza-Valdes 1991 y Emboden 1979 (<em>Narcotic Plants</em>), citados en Stross 1997. uses.plantnet-project.org/en/Copal_(Stross)",
+  "Sahagún, Durán y otros cronistas del siglo XVI, citados en Montúfar López 2004. revistas.inah.gob.mx/index.php/arqueologia/article/download/6278/7110/12346"
+ ],
+ "tipo_txt": "Preparado",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Copa de oro",
+  "copa-de-oro"
+ ],
+ "siguiente": [
+  "Copelandia",
+  "copelandia"
+ ]
+}

@@ -130,10 +130,10 @@
   "mapa": {
    "img": "mapa-lsa.svg",
    "alt": "Mapa de México.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Región de uso tradicional"
     ]
    ]
@@ -238,8 +238,8 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Loto azul",
-  "loto-azul"
+  "Loto sagrado",
+  "loto-sagrado"
  ],
  "siguiente": [
   "LSD",

@@ -158,10 +158,10 @@
   "mapa": {
    "img": "mapa-mongui.svg",
    "alt": "Mapa de Europa occidental y central con una zona sombreada en ocre que cubre las Islas Británicas, el norte de la península ibérica, Francia, Europa central y Escandinavia.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada en Europa"
     ]
    ]
@@ -357,7 +357,7 @@
   "mitraginina"
  ],
  "siguiente": [
-  "Muscimol",
-  "muscimol"
+  "Mucuna",
+  "mucuna"
  ]
 }

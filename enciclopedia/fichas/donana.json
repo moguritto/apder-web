@@ -1,0 +1,361 @@
+{
+ "slug": "donana",
+ "tipo": "cactus",
+ "migas": "Cactus · Cactáceas · Desierto chihuahuense",
+ "nombre": "Donana",
+ "cientifico": "Coryphantha macromeris",
+ "autoridad": "(Engelm.) Lem.",
+ "descripcion": "Donana (Coryphantha macromeris): un cactus del desierto chihuahuense sin mescalina. Cómo es, qué contiene y qué falta por demostrar de su uso.",
+ "entrada": "Un cactus de montículo, con tubérculos largos y flores magenta, del desierto chihuahuense. Tiene fama de visionario por la macromerina, pero no contiene mescalina, su uso indígena no está documentado y un estudio en ratas no le halló efecto.[2][4][6]",
+ "otros": "Doña Ana · doñana · biznaga partida · nipple beehive cactus · Pelecyphora macromeris",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Cactus bajo en montículos, de tubérculos largos y blandos"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Desierto chihuahuense: Nuevo México, Texas y norte de México"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "No consta un uso tradicional documentado"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Macromerina, normacromerina y otras fenetilaminas; sin mescalina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Sin pueblo documentado; los rarámuri usan otra Coryphantha"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Un montículo de pezones largos",
+  "parrafos": [
+   "Forma montículos bajos de hasta un metro de ancho. Los tallos, casi enterrados, asoman cubiertos de tubérculos grandes y blandos, de carne mucilaginosa, con espinas claras y otras centrales, oscuras y largas.[2]",
+   "Las flores son de un rosa intenso o magenta, con anteras amarillas, y salen de febrero a septiembre. El fruto es verde oscuro. Suele crecer a la sombra de arbustos más grandes.[1][2]",
+   "George Engelmann la describió en 1848 como <em>Mammillaria macromeris</em>; el nombre viene del griego «parte grande». Lemaire la pasó a <em>Coryphantha</em>, y en 2022 un estudio genético la llevó a <em>Pelecyphora</em>, el género del peyotillo.[1]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Cactaceae"
+   ],
+   [
+    "Forma",
+    "Montículos de hasta 1 m"
+   ],
+   [
+    "Flor",
+    "Rosa intenso o magenta"
+   ],
+   [
+    "Floración",
+    "De febrero a septiembre"
+   ]
+  ],
+  "foto": null,
+  "lamina": {
+   "img": "donana-lamina.jpg",
+   "alt": "Lámina antigua: George Engelmann, Cactaceae of the Boundary, lámina 14. Washington, 1859.",
+   "titulo": "Mammillaria macromeris",
+   "pie": "George Engelmann, <em>Cactaceae of the Boundary</em>, lámina 14. Washington, 1859.",
+   "cred": "Dominio público"
+  },
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Más fama que tradición",
+  "parrafos": [
+   "En el norte de México la llaman Doña Ana o doñana.[3] Su fama de cactus visionario no viene de un pueblo, sino del laboratorio: en los años sesenta se halló en ella la macromerina, y un primer informe dijo que causaba alucinaciones en animales de ensayo.[4]",
+   "Hacia 1972, el farmacognosta sueco Jan G. Bruhn buscó cactus alucinógenos en México y no halló ningún uso indígena de esta especie; sí, manuales de la contracultura que la ofrecían como alternativa «natural» al peyote.[4]",
+   "Una ficha de coleccionistas dice que quizá los rarámuri la usen en ceremonias.[3] Pero en el estudio más detallado de sus plantas visionarias, el de Robert Bye en 1979, la <em>Coryphantha</em> que aparece es otra: <em>C. compacta</em>, la <em>bakana</em>, que los chamanes usan como medicina poderosa y algunos temen como una forma de <em>híkuri</em>.[5] El uso de la donana en Chihuahua sigue sin confirmar."
+  ],
+  "cronologia": [
+   [
+    "1848",
+    "Engelmann la describe como <em>Mammillaria macromeris</em>.[1][2]"
+   ],
+   [
+    "1868",
+    "Lemaire la sitúa en el género <em>Coryphantha</em>.[2]"
+   ],
+   [
+    "1967",
+    "Se comunica la macromerina y su supuesto efecto en animales.[4]"
+   ],
+   [
+    "1972",
+    "Brown, Hodgkins y Reinecke aíslan la macromerina y describen su estructura.[8]"
+   ],
+   [
+    "1973",
+    "Bruhn no halla uso indígena, y un estudio en ratas no encuentra efecto psicoactivo.[4][6]"
+   ],
+   [
+    "2022",
+    "Pasa al género <em>Pelecyphora</em>.[1]"
+   ]
+  ],
+  "nombres": [
+   [
+    "Doña Ana, doñana",
+    "castellano del norte de México"
+   ],
+   [
+    "biznaga partida",
+    "castellano"
+   ],
+   [
+    "nipple beehive cactus",
+    "inglés"
+   ],
+   [
+    "long mamma, big needle cactus",
+    "inglés"
+   ]
+  ],
+  "nota_nombres": "LLIFLE recoge también <em>dona-ra</em> como nombre tarahumara; ninguna de las fuentes etnográficas consultadas lo confirma.[3][5]",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "A la sombra de los arbustos del desierto",
+  "parrafos": [
+   "Vive en el matorral del desierto chihuahuense y del tamaulipeco: sur de Nuevo México y Texas, Chihuahua, Coahuila, Durango y Zacatecas, y quizá San Luis Potosí y Tamaulipas. Crece entre los 30 y los 1700 metros, sobre yeso, grava, arena o arcilla.[2][3]",
+   "La variedad <em>runyonii</em> es propia del valle bajo del río Bravo, en Texas.[7] Según Wikipedia y LLIFLE, que citan la evaluación de la UICN de 2013, es de preocupación menor por su área amplia y sus poblaciones grandes.[1][3]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "No arrancar plantas silvestres, aunque no esté amenazada.",
+   "Preferir plantas de vivero con origen claro.",
+   "No presentarla como sustituto del peyote ni como planta sagrada sin pruebas."
+  ],
+  "foto": {
+   "img": "donana-territorio.jpg",
+   "alt": "Desierto chihuahuense al pie de los montes Doña Ana, en Nuevo México.",
+   "pie": "Desierto chihuahuense al pie de los montes Doña Ana, en Nuevo México.",
+   "cred": "Patrick Alexander · CC0"
+  },
+  "mapa": {
+   "img": "mapa-donana.svg",
+   "alt": "Mapa del norte de México y el sur de Estados Unidos con el área de la donana en el desierto chihuahuense.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la donana"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Parientes de la noradrenalina, no de la mescalina",
+  "parrafos": [
+   "Su alcaloide más conocido es la macromerina, una fenetilamina derivada de la noradrenalina, una de las señales del sistema nervioso. No es la mescalina del peyote.[6][8]",
+   "En la variedad <em>runyonii</em> se han descrito una docena de fenetilaminas. Abunda más la normacromerina, en torno al 0,08 % del peso, que la macromerina, en un 0,003 %.[7]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Macromerina",
+    "clase": "Fenetilamina · derivada de la noradrenalina",
+    "img": null,
+    "texto": "Descrita en 1972. En ratas no alteró la conducta estudiada.[6][8]"
+   },
+   {
+    "nombre": "Normacromerina",
+    "clase": "Fenetilamina · la más abundante",
+    "img": null,
+    "texto": "LLIFLE la presenta como posible alucinógeno; el mismo estudio en ratas no le halló efecto.[3][6]"
+   },
+   {
+    "nombre": "Hordenina",
+    "clase": "Fenetilamina · común en cactus",
+    "img": "hordenina.svg",
+    "texto": "Aparece en la variedad <em>runyonii</em>, como en otros muchos cactus. No es visionaria.[7]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Una experiencia que nadie ha descrito bien",
+  "parrafos": [
+   "Las fuentes consultadas no describen de forma fiable su efecto en personas ni dan tiempos de inicio o duración. Erowid dice que muchos chamanes la respetan, sin nombrar a ninguno ni describir una experiencia.[7]",
+   "Lo único medido es un estudio de 1973: en ratas, la macromerina y sus parientes llegaron al cerebro en cantidades mayores que las de alucinógenos conocidos y no cambiaron la conducta.[6]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Entre 1967 y 1973 se aislaron sus fenetilaminas, sobre todo en la variedad <em>runyonii</em>.[7][8] Los autores del ensayo en ratas concluyeron que probablemente no son psicoactivas, o lo son mucho menos que los alucinógenos conocidos.[6] No hay estudios en personas."
+  ],
+  "alcance": "Química y un ensayo en animales de 1973. Ningún estudio en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "No es peyote",
+    "No contiene mescalina. Sus fenetilaminas se parecen a la noradrenalina y no tienen efecto visionario demostrado.[6][8]"
+   ],
+   [
+    "Lo que no se sabe",
+    "No hay datos de seguridad en personas. Su fama en foros y manuales no sustituye a un estudio."
+   ],
+   [
+    "Nombres que confunden",
+    "La <em>bakana</em> rarámuri es otra <em>Coryphantha</em>, con su propia historia. No conviene mezclar sus usos.[5]"
+   ],
+   [
+    "En el desierto, quieta",
+    "Crece en colonias a la sombra de arbustos. Mejor dejarla donde está.[2]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Peyote and Other Psychoactive Cacti",
+   "autor": "Adam Gottlieb · 1977",
+   "img": "biblioteca/portadas/libro-365.jpg",
+   "url": "biblioteca/peyote-and-other-psychoactive-cacti/"
+  },
+  {
+   "titulo": "Pharmacotheon",
+   "autor": "Jonathan Ott · 1993",
+   "img": "biblioteca/portadas/libro-368.jpg",
+   "url": "biblioteca/pharmacotheon/"
+  },
+  {
+   "titulo": "Plants of the Gods",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1979",
+   "img": null,
+   "url": "biblioteca/plants-of-the-gods/"
+  }
+ ],
+ "parientes": [
+  [
+   "cactus",
+   "Peyotillo",
+   "Pelecyphora aselliformis",
+   "Desde 2022, del mismo género que la donana.",
+   "enciclopedia/peyotillo/"
+  ],
+  [
+   "cactus",
+   "Peyote",
+   "Lophophora williamsii",
+   "El cactus de mescalina con el que se la ha querido comparar.",
+   "enciclopedia/peyote/"
+  ],
+  [
+   "cactus",
+   "Falso peyote",
+   "Ariocarpus fissuratus",
+   "Otro cactus del mismo desierto, el <em>sunami</em> rarámuri.",
+   "enciclopedia/falso-peyote/"
+  ],
+  [
+   "molecula",
+   "Mescalina",
+   "3,4,5-trimetoxifenetilamina",
+   "La molécula que la donana no tiene.",
+   "sustancias/mescalina/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. «<em>Pelecyphora macromeris</em>» (taxonomía, descripción y estado de conservación). en.wikipedia.org/wiki/Pelecyphora_macromeris.",
+  "Flora of North America Editorial Committee. <em>Coryphantha macromeris</em> (Engelmann) Lemaire. Flora of North America, vol. 4. floranorthamerica.org/Coryphantha_macromeris.",
+  "LLIFLE, Encyclopedia of Living Forms. <em>Cactus macromeris</em> (nombres comunes, distribución y conservación). llifle.net/Encyclopedia/CACTI/Family/Cactaceae/10270/Cactus_macromeris.",
+  "Bruhn JG. Ethnobotanical search for hallucinogenic cacti. Planta Med. 1973;24(4). bibliography.maps.org/resources/download/12884.",
+  "Bye RA Jr. Hallucinogenic plants of the Tarahumara. J Ethnopharmacol. 1979;1(1):23-48.",
+  "Vogel WH, Evans BD, Bonnem EM, Fischer JE, McLaughlin JL. Macromerine, normacromerine and bisnormacromerine: non-psychoactive methylated derivatives of norepinephrine. Psychopharmacologia. 1973;30(2):145-151. doi:10.1007/BF00421429.",
+  "Erowid. Visionary Cactus Guide: <em>Coryphantha</em>. erowid.org/plants/cacti/cacti_guide/cacti_guide_coryphan.shtml.",
+  "Wikipedia. «Macromerine» (cita a Brown, Hodgkins y Reinecke, J Org Chem. 1972;37(5):773-775). en.wikipedia.org/wiki/Macromerine."
+ ],
+ "tipo_txt": "Cactus",
+ "galeria": [
+  {
+   "img": "donana-g1.jpg",
+   "cls": "g5",
+   "alt": "La flor, de un magenta intenso.",
+   "pie": "La flor, de un magenta intenso.",
+   "cred": "Patrick Alexander · CC0"
+  },
+  {
+   "img": "donana-g2.jpg",
+   "cls": "g7",
+   "alt": "En flor sobre el suelo agrietado del desierto.",
+   "pie": "En flor sobre el suelo agrietado del desierto.",
+   "cred": "Ulises Pinedo · CC BY 4.0"
+  },
+  {
+   "img": "donana-g3.jpg",
+   "cls": "g7",
+   "alt": "Un montículo de tubérculos largos.",
+   "pie": "Un montículo de tubérculos largos.",
+   "cred": "Amante Darmanin · CC BY 2.0"
+  },
+  {
+   "img": "donana-g4.jpg",
+   "cls": "g5",
+   "alt": "Su paisaje: matorral del desierto chihuahuense.",
+   "pie": "Su paisaje: matorral del desierto chihuahuense.",
+   "cred": "Patrick Alexander · CC0"
+  }
+ ],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "DMT",
+  "dmt"
+ ],
+ "siguiente": [
+  "Efedra",
+  "efedra"
+ ],
+ "portada": {
+  "img": "donana-hero.jpg",
+  "alt": "Fotografía: Donana (Coryphantha macromeris) entre piedras del desierto.",
+  "pie": "Donana (<em>Coryphantha macromeris</em>) entre piedras del desierto.",
+  "cred": "Susan Barnum · CC BY-SA 4.0"
+ }
+}

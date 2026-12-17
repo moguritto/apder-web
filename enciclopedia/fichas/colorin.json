@@ -136,10 +136,10 @@
   "mapa": {
    "img": "mapa-colorin.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre México.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del colorín (México)"
     ]
    ]
@@ -255,7 +255,7 @@
   "cola-de-leon"
  ],
  "siguiente": [
-  "Copa de oro",
-  "copa-de-oro"
+  "Conocybe",
+  "conocybe"
  ]
 }

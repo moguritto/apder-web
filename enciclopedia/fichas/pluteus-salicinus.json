@@ -1,0 +1,303 @@
+{
+ "slug": "pluteus-salicinus",
+ "tipo": "hongo",
+ "migas": "Hongo · Pluteáceas · Madera muerta de planifolios, Europa y Siberia",
+ "nombre": "Pluteus salicinus",
+ "cientifico": "Pluteus salicinus",
+ "autoridad": "(Pers.) P. Kumm.",
+ "descripcion": "Pluteus salicinus: un hongo gris de madera muerta, con psilocibina. Cómo es, dónde vive, cómo se nombra, qué contiene y qué se sabe.",
+ "entrada": "Es un hongo grisáceo de madera muerta, de esporas rosadas, que vive en Europa y Siberia. Contiene psilocibina y psilocina, aunque es muy distinto de los <em>Psilocybe</em>.[1][2]",
+ "otros": "willow shield · knackers crumpet · Agaricus salicinus · Rhodosporus salicinus",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hongo de madera muerta, con psilocibina"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Europa occidental y Siberia"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El cuerpo fructífero entero"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Psilocibina y psilocina, en cantidades variables"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Sin tradición ritual documentada"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Micología",
+  "titulo": "Un escudo gris con esporas rosadas",
+  "parrafos": [
+   "El sombrero mide entre 2 y 5 centímetros, a veces más. Es convexo y luego plano, gris plateado a pardo grisáceo, con tonos azulados o verdosos con la edad.[1]",
+   "Las láminas son apretadas, libres, blancas al principio y rosadas después. El pie, de 3 a 5 centímetros, no lleva anillo y su carne se vuelve gris azulada o verdosa hacia la base. La esporada es rosa.[1]",
+   "Crece sobre madera de planifolios, en tocones, ramas caídas o madera enterrada, de forma solitaria o en grupos, en bosques húmedos de ribera. Fructifica en verano y otoño.[1][3]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Pluteaceae"
+   ],
+   [
+    "Forma de vida",
+    "Saprótrofo de madera muerta"
+   ],
+   [
+    "Sombrero",
+    "Gris plata, con tonos azulados"
+   ],
+   [
+    "Esporada",
+    "Rosa"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": "<b>Esto no es una clave de identificación.</b> Los hongos grises de madera se parecen entre sí y algunos son tóxicos. Ante la duda, no se come ninguno."
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "El escudo del sauce",
+  "parrafos": [
+   "No hay un uso ritual que se conozca de este hongo. Las fuentes consultadas no recogen tradición de ningún pueblo ni relatos de uso, solo descripciones científicas y de campo.",
+   "Persoon lo describió en 1798 como <em>Agaricus salicinus</em> y Kummer lo llevó en 1871 al género <em>Pluteus</em>, donde sigue. En inglés se llama <em>willow shield</em>, «escudo del sauce». En el norte de Inglaterra tiene un apodo popular, <em>knackers crumpet</em>.[1][3]",
+   "Su fama psicoactiva es de laboratorio. En los años ochenta se midió psilocibina en <em>Pluteus</em> de Noruega y de Finlandia. Algunas guías de campo lo cuentan como comestible y otras lo desaconsejan por contener psilocibina.[1][3]"
+  ],
+  "cronologia": [
+   [
+    "1798",
+    "Persoon lo describe como <em>Agaricus salicinus</em>.[1]"
+   ],
+   [
+    "1871",
+    "Kummer lo traslada al género <em>Pluteus</em>.[1]"
+   ],
+   [
+    "1984",
+    "Christiansen, Rasmussen y Høiland detectan psilocibina y psilocina en <em>Pluteus</em> noruegos.[1][4]"
+   ],
+   [
+    "1987",
+    "Ohenoja y su equipo la miden en hongos de Finlandia.[1][5]"
+   ],
+   [
+    "2022",
+    "Gotvaldová y su equipo analizan sus triptaminas con técnicas modernas.[2]"
+   ]
+  ],
+  "nombres": [
+   [
+    "Pluteus salicinus",
+    "nombre científico"
+   ],
+   [
+    "willow shield",
+    "inglés"
+   ],
+   [
+    "knackers crumpet",
+    "inglés, norte de Inglaterra"
+   ],
+   [
+    "Agaricus salicinus",
+    "basónimo"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Bosques húmedos de ribera",
+  "parrafos": [
+   "Se describe como una especie muy extendida por Europa occidental y Siberia. En las islas británicas es amplia pero poco común.[1][3]",
+   "Crece sobre madera muerta de planifolios, sobre todo de sauce y, menos a menudo, de aliso. El mapa muestra el área de forma aproximada.[3]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Recoger sin remover la madera caída ni el suelo de la ribera.",
+   "No pisotear el borde de ríos y arroyos, donde el suelo es frágil.",
+   "Dejar la madera muerta en su sitio: es el hogar de muchas otras especies."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-pluteus-salicinus.svg",
+   "alt": "Mapa de Europa y el norte de Asia con áreas de color en Europa occidental y en Siberia, donde se describe la especie.",
+   "mundo": true,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Psilocibina en un hongo de otra familia",
+  "parrafos": [
+   "No es un <em>Psilocybe</em>, pero hace psilocibina. En muestras secas se han medido entre el 0,21 y el 0,35 % de psilocibina y entre el 0,011 y el 0,05 % de psilocina.[1]",
+   "Un estudio de 2022 confirma la presencia de psilocibina, psilocina y baeocistina, y encuentra poca aeruginascina y poca norbaeocistina.[2]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Psilocibina",
+    "clase": "Triptamina, profármaco",
+    "img": "psilocibina.svg",
+    "texto": "Se transforma en el cuerpo en psilocina, que activa receptores de serotonina y causa los efectos psicodélicos.[2]"
+   },
+   {
+    "nombre": "Baeocistina",
+    "clase": "Triptamina parecida a la psilocibina",
+    "img": "baeocistina.svg",
+    "texto": "Está presente en cantidades menores. No se sabe bien qué aporta a la experiencia.[2]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Poco escrito, mucha cautela",
+  "parrafos": [
+   "Las fuentes consultadas no recogen relatos fiables de uso ni describen los tiempos. Sí se sabe que contiene psilocibina, pero eso no basta para describir lo que se vive.[1][2]",
+   "Conviene recordar que las cifras de las triptaminas varían mucho de un hongo a otro, también entre los del género <em>Pluteus</em>.[2]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "No hay ensayos clínicos con <em>Pluteus salicinus</em>. Lo que se estudia en personas es la psilocibina pura, no esta especie.",
+   "Los trabajos sobre el hongo son de taxonomía y de química: detectar sus triptaminas y medir cuánto contienen.[2][4][5]"
+  ],
+  "alcance": "Es un campo de laboratorio, no de efectos en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Confundirlo con otro hongo gris de madera. En los mismos ambientes crecen especies tóxicas, algunas mortales."
+   ],
+   [
+    "Comestible o no",
+    "Las fuentes discrepan. Algunas lo dan por comestible y otras lo desaconsejan, por la psilocibina que contiene.[1][3]"
+   ],
+   [
+    "Un contenido variable",
+    "Las cantidades medidas cambian mucho entre estudios, y no hay una cifra segura.[1][2]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Medicamentos que actúan sobre la serotonina o el ánimo. Conviene consultarlo con un profesional de la salud."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Narrenschwämme",
+   "autor": "Jochen Gartz · 1993",
+   "img": null,
+   "url": "biblioteca/narrenschwamme/"
+  },
+  {
+   "titulo": "Psilocybin Mushrooms of the World",
+   "autor": "Paul Stamets · 1996",
+   "img": "biblioteca/portadas/libro-024.jpg",
+   "url": "biblioteca/psilocybin-mushrooms-of-the-world/"
+  },
+  {
+   "titulo": "Funghi allucinogeni",
+   "autor": "Giorgio Samorini · 2001",
+   "img": null,
+   "url": "biblioteca/funghi-allucinogeni/"
+  }
+ ],
+ "parientes": [
+  [
+   "hongo",
+   "Gymnopilus",
+   "Gymnopilus spp.",
+   "Otro grupo de hongos de madera con psilocibina.",
+   "enciclopedia/gymnopilus/"
+  ],
+  [
+   "hongo",
+   "Mongui",
+   "Psilocybe semilanceata",
+   "El hongo europeo de los prados húmedos.",
+   "enciclopedia/mongui/"
+  ],
+  [
+   "hongo",
+   "Psilocibe azulado",
+   "Psilocybe cyanescens",
+   "Otro hongo de astillas con psilocibina y psilocina.",
+   "enciclopedia/psilocibe-azulado/"
+  ],
+  [
+   "molecula",
+   "Psilocibina",
+   "Fosfato de 4-hidroxi-DMT",
+   "La molécula central de todos estos hongos.",
+   "enciclopedia/psilocibina/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Pluteus salicinus</em>. en.wikipedia.org/wiki/Pluteus_salicinus",
+  "Gotvaldová K, Borovička J, Hájková K, Cihlářová P, Rockefeller A, Kuchař M. Extensive collection of psychotropic mushrooms with determination of their tryptamine alkaloids. Int J Mol Sci. 2022;23(22):14068. doi:10.3390/ijms232214068",
+  "First Nature. <em>Pluteus salicinus</em> (Pers.) P. Kumm. - Willow Shield. first-nature.com/fungi/pluteus-salicinus.php",
+  "Christiansen AL, Rasmussen KE, Høiland K. Detection of psilocybin and psilocin in Norwegian species of <em>Pluteus</em> and <em>Conocybe</em>. Planta Med. 1984;50(4):341-343. doi:10.1055/s-2007-969726",
+  "Ohenoja E, Jokiranta J, Mäkinen T, Kaikkonen A, Airaksinen MM. The occurrence of psilocybin and psilocin in Finnish fungi. J Nat Prod. 1987;50(4):741-744. doi:10.1021/np50052a030"
+ ],
+ "tipo_txt": "Hongo",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Pituri",
+  "pituri"
+ ],
+ "siguiente": [
+  "Psilocibe azulado",
+  "psilocibe-azulado"
+ ]
+}

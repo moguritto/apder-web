@@ -1,0 +1,314 @@
+{
+ "slug": "manaca",
+ "tipo": "planta",
+ "migas": "Planta · Solanáceas · Brasil y norte de Sudamérica",
+ "nombre": "Manacá",
+ "cientifico": "Brunfelsia uniflora",
+ "autoridad": "(Pohl) D.Don",
+ "descripcion": "Manacá (Brunfelsia uniflora): el arbusto brasileño de flores de tres colores. Su raíz medicinal, su química, su toxicidad y sus parientes amazónicos.",
+ "entrada": "Es un arbusto de jardín y de bosque, con flores blancas, lilas y violetas en la misma mata. Su raíz fue remedio popular en Brasil contra la sífilis y el reumatismo, y la planta es tóxica.[1][3]",
+ "otros": "manacá-de-cheiro · manaca · vegetable mercury · Brunfelsia hopeana · Franciscea uniflora",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Arbusto siempre verde, tóxico y medicinal"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Brasil, Guyana, Venezuela y noroeste de Argentina"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "La raíz, sobre todo; a veces la hoja"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Escopoletina, saponinas y compuestos poco definidos"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "La medicina popular brasileña"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Tres colores en la misma mata",
+  "parrafos": [
+   "Es un arbusto de la familia de la belladona y del tabaco. Mide de medio metro a tres metros y no pierde las hojas en invierno.[2] Pohl lo describió como <em>Franciscea uniflora</em> y David Don lo llevó después al género <em>Brunfelsia</em>.[2]",
+   "Tiene hojas simples y alternas. En la misma planta conviven flores blancas, lilas y azuladas, porque cambian de color con los días, y todas desprenden un aroma dulce.[7] Por eso se cultiva como ornamental.[2]",
+   "Ha tenido muchos nombres botánicos. En los libros antiguos aparece a menudo como <em>Brunfelsia hopeana</em>, y con ese nombre se cita también entre los ingredientes de la ayahuasca.[2]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Solanaceae"
+   ],
+   [
+    "Forma de vida",
+    "Arbusto siempre verde"
+   ],
+   [
+    "Flores",
+    "Blancas, lilas y violetas"
+   ],
+   [
+    "Parte usada",
+    "La raíz y, a veces, la hoja"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Un mercurio que crece en el monte",
+  "parrafos": [
+   "En el Brasil popular, el manacá ha sido sobre todo una medicina de raíz. Se le atribuían efectos diuréticos, purgantes, eméticos y abortivos, y se tomaba contra la sífilis. Las hojas frescas se tenían por más suaves que la raíz.[1]",
+   "Con las hojas se han tratado también la artritis, el reumatismo, las mordeduras de serpiente y la fiebre amarilla.[6] En inglés llegó a llamarse <em>vegetable mercury</em>, «mercurio vegetal»,[2] un apodo que la emparenta con el remedio clásico de la sífilis.",
+   "Más al oeste, en la Amazonía alta, otras especies del género tienen una vida ritual más clara. Los pueblos a'i cofán, siona, secoya, waorani, shuar, kichwa y tsa'chi las usan para diagnosticar enfermedades, para la suerte en la caza o como aditivo del yagé.[5] Esa historia tiene ficha propia: el chiric sanango.",
+   "En 1968, junto al río Guamués, en el Putumayo colombiano, el botánico Timothy Plowman tomó una bebida de corteza de <em>B. chiricaspi</em> preparada por un curaca cofán. Contó hormigueo, oleadas de frío, vértigo, náuseas y dos días de debilidad.[1]"
+  ],
+  "cronologia": [
+   [
+    "1911",
+    "Pammel cita alcaloides de tipo tropano en el manacá; nadie lo ha confirmado después.[1]"
+   ],
+   [
+    "1968",
+    "Plowman prueba una bebida de <em>B. chiricaspi</em> con un curaca cofán en el Putumayo.[1]"
+   ],
+   [
+    "1977",
+    "Plowman publica su gran revisión de <em>Brunfelsia</em> en la etnomedicina.[1]"
+   ],
+   [
+    "1985",
+    "Se describe la brunfelsamidina, un compuesto convulsivo del género.[5]"
+   ],
+   [
+    "2018",
+    "Un estudio con ovejas y burros en Piauí confirma la toxicidad de sus hojas.[3]"
+   ]
+  ],
+  "nombres": [
+   [
+    "manacá",
+    "portugués de Brasil"
+   ],
+   [
+    "manacá-de-cheiro",
+    "portugués de Brasil, «manacá de olor»"
+   ],
+   [
+    "manaca",
+    "inglés de jardinería"
+   ],
+   [
+    "<em>vegetable mercury</em>",
+    "inglés, «mercurio vegetal»"
+   ],
+   [
+    "<em>Brunfelsia hopeana</em>",
+    "nombre botánico antiguo"
+   ],
+   [
+    "<em>Franciscea uniflora</em>",
+    "primer nombre, de Pohl"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del bosque atlántico al norte argentino",
+  "parrafos": [
+   "Es nativa de Brasil, Guyana, Venezuela, el noroeste de Argentina y la isla de Monos, en Trinidad y Tobago.[2] En Brasil crece en la Mata Atlántica, el bosque de la costa, y también en el nordeste, donde el ganado la come en los pastos.[6][3]",
+   "Como ornamental ha viajado lejos, y se ha asentado en el este de África, Reunión, Mauricio y la India.[2]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Plantarla sabiendo que es tóxica para niños, perros y ganado.",
+   "Reconocer que su saber es de la gente del campo brasileño y de los pueblos amazónicos.",
+   "No confundir el manacá de jardín con el chiric sanango de los curanderos."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-manaca.svg",
+   "alt": "Mapa del norte y el este de Sudamérica: en color oscuro, el área aproximada del manacá en Brasil, Guyana, Venezuela y el noroeste de Argentina.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada del manacá"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Una luz azul y nombres sin molécula",
+  "parrafos": [
+   "La sustancia mejor conocida es la escopoletina, una cumarina que brilla azul bajo la luz ultravioleta y está en toda la planta. Plowman advertía en 1977 que no se le conocía actividad en personas.[1] En el laboratorio se le han descrito efectos antiinflamatorios y espasmolíticos.[5]",
+   "La «manacina» y la «manaceína» de los textos antiguos nunca se aislaron puras: eran polvos sin estructura clara.[1] En las hojas hay saponinas, alcaloides y flavonoides, y en ratones las saponinas fueron la parte más tóxica.[4]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Escopoletina",
+    "clase": "Cumarina",
+    "img": "escopoletina.svg",
+    "texto": "Está en toda la planta y es fluorescente. No tiene un efecto psicoactivo demostrado en personas.[1]"
+   },
+   {
+    "nombre": "Brunfelsamidina",
+    "clase": "Compuesto nitrogenado del género",
+    "img": null,
+    "texto": "Descrita en <em>Brunfelsia</em> como convulsivante.[5] Podría explicar parte de su toxicidad, pero es una hipótesis."
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Frío, hormigueo y vértigo",
+  "parrafos": [
+   "Las fuentes describen sobre todo efectos tóxicos. A la raíz se le atribuyen hormigueos, temblores, delirio, vértigo y visión nublada.[1]",
+   "No hay relatos fiables de una experiencia buscada con el manacá brasileño, ni datos de cuándo empieza o cuánto dura. Los testimonios mejor descritos son de las especies amazónicas, y hablan más de malestar que de visiones.[1]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Lo estudiado es de laboratorio y de veterinaria. En Piauí, hojas cogidas al empezar las lluvias, cuando florece, causaron convulsiones fuertes y diarrea en ovejas y en un burro; las cogidas en abril no causaron síntomas.[3]",
+   "En ratones, los extractos de hoja provocaron temblores y convulsiones, y las saponinas fueron mortales.[4] Un extracto de hoja no frenó el crecimiento de dos bacterias comunes.[6]"
+  ],
+  "alcance": "No hay ensayos en personas. Lo que se sabe describe su toxicidad, no su valor como medicina."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Es una planta tóxica. En el ganado causa temblores y convulsiones, sobre todo al empezar las lluvias, cuando florece.[3]"
+   ],
+   [
+    "La raíz",
+    "Era la parte más fuerte y la más usada, y se le atribuían efectos abortivos.[1] Nada de ella en el embarazo."
+   ],
+   [
+    "En casa",
+    "Es común en jardines. Que niños y animales no mastiquen sus hojas, flores ni frutos."
+   ],
+   [
+    "Lo que no se mezcla",
+    "Ayahuasca y otras plantas de acción nerviosa. Las especies amazónicas se añaden al yagé para reforzarlo.[5]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Plants of the Gods",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1979",
+   "img": null,
+   "url": "biblioteca/plants-of-the-gods/"
+  },
+  {
+   "titulo": "Vine of the Soul",
+   "autor": "Richard Evans Schultes y Robert F. Raffauf · 1992",
+   "img": "biblioteca/portadas/apder-adicional-080.jpg",
+   "url": "biblioteca/vine-of-the-soul/"
+  },
+  {
+   "titulo": "Ayahuasca Analogues",
+   "autor": "Jonathan Ott · 1994",
+   "img": "biblioteca/portadas/libro-369.jpg",
+   "url": "biblioteca/ayahuasca-analogues/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Chiric sanango",
+   "Brunfelsia grandiflora",
+   "Su hermana amazónica, aditivo del yagé.",
+   "enciclopedia/chiric-sanango/"
+  ],
+  [
+   "preparado",
+   "Ayahuasca",
+   "Banisteriopsis caapi",
+   "La bebida a la que se añaden las <em>Brunfelsia</em> de la selva.",
+   "enciclopedia/ayahuasca/"
+  ],
+  [
+   "planta",
+   "Latué",
+   "Latua pubiflora",
+   "Otra solanácea sudamericana tóxica, del sur de Chile.",
+   "enciclopedia/latue/"
+  ],
+  [
+   "planta",
+   "Mulungu",
+   "Erythrina mulungu",
+   "Otro remedio popular de Brasil para los nervios.",
+   null
+  ]
+ ],
+ "fuentes": [
+  "Plowman T. <em>Brunfelsia</em> in ethnomedicine. Bot Mus Leafl Harv Univ. 1977;25(10):289-320. Consultado a través de notas de lectura: www.cs.cmu.edu/~eli/bio/brunfelsia.html",
+  "Wikipedia. «Brunfelsia uniflora». en.wikipedia.org/wiki/Brunfelsia_uniflora (consultada el 13-12-2026).",
+  "Mello GW, Riet-Correa F, Batista MC, et al. Poisoning by <em>Brunfelsia uniflora</em> in sheep and donkeys. J Vet Diagn Invest. 2018;30(3):476-478. doi.org/10.1177/1040638718757581",
+  "Carvalho CJS, Melo MM, Michell AFRM, et al. Diferentes extratos das folhas de <em>Brunfelsia uniflora</em> em camundongos. Ciênc Rural. 2018;48(1):e20170246. doi.org/10.1590/0103-8478cr20170246",
+  "Luzuriaga-Quichimbo CX, Hernández del Barco M, Blanco-Salas J, Cerón-Martínez CE, Ruiz-Téllez T. Chiricaspi (<em>Brunfelsia grandiflora</em>, Solanaceae), a pharmacologically promising plant. Plants. 2018;7(3):67. doi.org/10.3390/plants7030067",
+  "Martins MBG, Graf RR, Cavalheiro AJ, Rodrigues SD. Anatomical, chemical and antibacterial characterization of leaves of <em>Brunfelsia uniflora</em> (manacá) in the Atlantic Rainforest. Rev Bras Farmacogn. 2009;19(1a):106-114. doi.org/10.1590/S0102-695X2009000100020",
+  "Conde van den Broek AV, Leite MP, Cardoso JC. Micropropagation of «manacá-de-cheiro» (<em>Brunfelsia uniflora</em>), an ornamental species native to Brazil. Int J Plant Biol. 2025;16(2):69. doi.org/10.3390/ijpb16020069"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Maconha brava",
+  "maconha-brava"
+ ],
+ "siguiente": [
+  "Mandrágora",
+  "mandragora"
+ ]
+}

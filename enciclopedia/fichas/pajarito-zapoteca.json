@@ -1,0 +1,311 @@
+{
+ "slug": "pajarito-zapoteca",
+ "tipo": "hongo",
+ "migas": "Hongo · Hymenogastráceas · Bosques de niebla, de México a Argentina",
+ "nombre": "Pajarito zapoteca",
+ "cientifico": "Psilocybe zapotecorum",
+ "autoridad": "R. Heim",
+ "descripcion": "Pajarito zapoteca (Psilocybe zapotecorum): un hongo alto de ribera y bosque de niebla. Cómo es, dónde vive, su memoria en Oaxaca, qué contiene y qué se sabe.",
+ "entrada": "Es un hongo alto y esbelto que crece en grupos junto a arroyos y barrancos de los bosques de niebla. Heim y Wasson lo recogieron en Oaxaca en 1956. Contiene psilocibina en buena cantidad.[1][3]",
+ "otros": "corona de Cristo · badao zoo · Psilocybe zapotecorum · Zapotec mushroom",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hongo alto de ribera, con psilocibina"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Bosques de niebla de México a Argentina"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El cuerpo fructífero entero"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Psilocibina, psilocina y baeocistina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Pueblos de Oaxaca; su uso ritual está citado, poco detallado"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Micología",
+  "titulo": "Un hongo alto que vive junto al agua",
+  "parrafos": [
+   "El sombrero mide entre 2 y 13 centímetros, es de color pardo amarillento a canela y se aclara con la edad. Las láminas son crema de jóvenes y pardo violáceas de adultas.[3]",
+   "El pie es largo, de 3 a 26 centímetros, hueco y con escamas blancas. Donde se toca o se corta se vuelve azul y luego casi negro. La esporada es pardo violácea oscura.[3]",
+   "Brota solo o en grupos de hasta unos cincuenta, cerca de ríos, arroyos y barrancos, a veces sobre paredes musgosas. Vive en bosques de niebla y de encino y pino, a menudo entre alisos y magnolios.[3]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Hymenogastraceae"
+   ],
+   [
+    "Forma de vida",
+    "Saprótrofo del suelo húmedo"
+   ],
+   [
+    "Sombrero",
+    "Pardo amarillento, azulea al tocarlo"
+   ],
+   [
+    "Hábitat",
+    "Barrancos y riberas de bosque de niebla"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": "<b>Esto no es una clave de identificación.</b> Los hongos pardos de bosque húmedo se parecen entre sí y algunos son mortales. Ante la duda, no se come ninguno."
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "La corona de espinas de Yaitepec",
+  "parrafos": [
+   "Roger Heim y R. Gordon Wasson recogieron el ejemplar tipo en agosto de 1956 en Santiago Yaitepec, en la sierra zapoteca de Oaxaca. Heim lo publicó entre 1956 y 1958 y Wasson lo dio a conocer al gran público en la revista <em>Life</em>.[2][3][4]",
+   "El nombre científico recuerda a los zapotecos, que en su zona lo llaman, según las fuentes, «corona de Cristo». Schultes recogió otra versión del nombre zapoteco, que se traduce como «corona de espinas». Orijel da <em>badao zoo</em> y lo traduce como «hongo borracho».[2][3][5]",
+   "Un estudio de 2025 en una comunidad zapoteca de los Valles Centrales lo describe como medio para adivinar y curar, incluso males como el susto o el mal de ojo. Se le habla y se quema copal antes de comerlo, casi siempre de noche.[6]"
+  ],
+  "cronologia": [
+   [
+    "1956",
+    "Heim y Wasson recogen el ejemplar tipo en Santiago Yaitepec, Oaxaca.[2][3]"
+   ],
+   [
+    "1957",
+    "Heim publica la diagnosis latina y Wasson da a conocer el hongo en <em>Life</em>.[2][3]"
+   ],
+   [
+    "1958",
+    "Heim y Wasson lo incluyen en su monografía de los hongos alucinógenos de México.[2][4]"
+   ],
+   [
+    "1978",
+    "Guzmán redefine la especie, que luego recoge decenas de sinónimos en muchos países.[2][3]"
+   ],
+   [
+    "2024",
+    "Un equipo de investigación publica su cultivo, su genoma y su perfil de triptaminas.[1]"
+   ],
+   [
+    "2025",
+    "Haro-Luna y su equipo describen su uso actual en una comunidad zapoteca de Oaxaca.[6]"
+   ]
+  ],
+  "nombres": [
+   [
+    "corona de Cristo",
+    "castellano, zona zapoteca"
+   ],
+   [
+    "corona de espinas",
+    "traducción de un nombre zapoteco"
+   ],
+   [
+    "badao zoo",
+    "zapoteco, «hongo borracho»"
+   ],
+   [
+    "Zapotec mushroom",
+    "inglés"
+   ],
+   [
+    "pajarito zapoteca",
+    "castellano, uso moderno"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "De los barrancos de Oaxaca a los Andes",
+  "parrafos": [
+   "Se ha citado en México, Guatemala, El Salvador, Nicaragua, Colombia, Venezuela, Ecuador, Perú, Brasil, Argentina y Chile. En México crece en bosques de niebla de montaña, sobre todo entre unos 900 y 2000 metros. En el sur llega a tierras bajas cercanas al nivel del mar.[2][3]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Recoger sin remover el suelo ni las paredes musgosas de los barrancos.",
+   "No pisotear las orillas de los arroyos, donde la tierra es blanda y frágil.",
+   "Respetar los lugares de uso ritual de los pueblos de la zona; no son un paisaje para visitar."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-pajarito-zapoteca.svg",
+   "alt": "Mapa de América Latina con áreas de color en las montañas del sur de México, América Central y los Andes, donde se ha citado la especie.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Áreas donde se ha citado"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Una de las más cargadas",
+  "parrafos": [
+   "Como otros hongos psilocibios, produce psilocibina, que el cuerpo transforma en psilocina. Un análisis de siete cuerpos fructíferos dio de media cerca del 1,8 % del peso en psilocibina, con un rango amplio entre muestras.[1]",
+   "Además hay psilocina, baeocistina, norbaeocistina, norpsilocina, aeruginascina y otras triptaminas en cantidades menores. El trabajo es un preprint y la publicación final no se ha comparado aquí con él.[1]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Psilocibina",
+    "clase": "Triptamina, profármaco",
+    "img": "psilocibina.svg",
+    "texto": "Se transforma en el cuerpo en psilocina, que activa receptores de serotonina y causa los efectos psicodélicos.[1]"
+   },
+   {
+    "nombre": "Baeocistina",
+    "clase": "Triptamina parecida a la psilocibina",
+    "img": "baeocistina.svg",
+    "texto": "Está presente en cantidades menores. No se sabe bien qué aporta a la experiencia.[1]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Sin relatos fiables en la literatura",
+  "parrafos": [
+   "Las fuentes consultadas no recogen relatos de uso ni describen los tiempos. Se sabe que contiene mucha psilocibina, pero eso no basta para saber lo que se vive.[1]",
+   "Lo que sí consta es que en Oaxaca se usa de noche, con copal y hablándole al hongo, y que la tradición no separa el efecto de la ocasión ni de quien acompaña.[6]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "No hay ensayos clínicos con <em>Psilocybe zapotecorum</em>. Lo que se estudia en personas es la psilocibina pura, no esta especie.",
+   "El trabajo más reciente es de laboratorio: un equipo describió cómo cultivarlo, secuenció su genoma, incluida la agrupación de genes de la psilocibina, y midió sus triptaminas. Se propone el genoma como referencia para su rama del género.[1]"
+  ],
+  "alcance": "Es un campo de taxonomía, genética y química, no de efectos en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Confundirlo con otro hongo pardo de bosque húmedo. En esos ambientes crecen especies tóxicas, entre ellas mortales."
+   ],
+   [
+    "Una especie rica en psilocibina",
+    "Su contenido es alto y varía entre ejemplares, así que no se puede prever el efecto.[1]"
+   ],
+   [
+    "Un uso con dueños",
+    "Su memoria pertenece a pueblos concretos de Oaxaca y de otras zonas. Conviene hablar de ella con respeto."
+   ],
+   [
+    "Lo que no se mezcla",
+    "Medicamentos que actúan sobre la serotonina o el ánimo. Conviene consultarlo con un profesional de la salud."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Les champignons hallucinogènes du Mexique",
+   "autor": "Roger Heim y R. Gordon Wasson · 1958",
+   "img": null,
+   "url": "biblioteca/les-champignons-hallucinogenes-du-mexique/"
+  },
+  {
+   "titulo": "The Genus Psilocybe",
+   "autor": "Gastón Guzmán · 1983",
+   "img": null,
+   "url": "biblioteca/the-genus-psilocybe/"
+  },
+  {
+   "titulo": "Psilocybin Mushrooms of the World",
+   "autor": "Paul Stamets · 1996",
+   "img": "biblioteca/portadas/libro-024.jpg",
+   "url": "biblioteca/psilocybin-mushrooms-of-the-world/"
+  }
+ ],
+ "parientes": [
+  [
+   "hongo",
+   "Pajaritos",
+   "Psilocybe mexicana",
+   "Otro hongo ritual de México, más pequeño.",
+   "enciclopedia/pajaritos/"
+  ],
+  [
+   "hongo",
+   "Derrumbe",
+   "Psilocybe caerulescens",
+   "Otro psilocibio de Oaxaca, de tierras removidas.",
+   "enciclopedia/derrumbe/"
+  ],
+  [
+   "hongo",
+   "San Isidro",
+   "Psilocybe cubensis",
+   "El hongo psicodélico más extendido del mundo.",
+   "enciclopedia/san-isidro/"
+  ],
+  [
+   "molecula",
+   "Psilocibina",
+   "Fosfato de 4-hidroxi-DMT",
+   "La molécula central de todos estos hongos.",
+   "enciclopedia/psilocibina/"
+  ]
+ ],
+ "fuentes": [
+  "Miller DR, Jacobs JT, Rockefeller A, et al. Cultivation, chemistry, and genome of <em>Psilocybe zapotecorum</em>. J Psychedelic Stud. 2024;8(1):63-81. doi:10.1556/2054.2023.00332 (preprint en bioRxiv 2023.11.01.564784).",
+  "Guzmán G. New taxonomical and ethnomycological observations on <em>Psilocybe</em> s.s. from Mexico, Africa and Spain. Acta Bot Mex. 2012;100:79-106. doi:10.21829/abm100.2012.32",
+  "Wikipedia. <em>Psilocybe zapotecorum</em>. en.wikipedia.org/wiki/Psilocybe_zapotecorum",
+  "Heim R, Wasson RG. Les champignons hallucinogènes du Mexique. Paris: Muséum national d'Histoire naturelle; 1958.",
+  "Orijel RG. Los nombres zapotecos de los hongos. Rev Mex Micol. 2009;30.",
+  "Haro-Luna MX, Ruan-Soto F, Ramírez-Cruz V, Amaya-Pérez J, Guzmán-Dávalos L. Current use of holy mushrooms of the genus <em>Psilocybe</em> in a Zapotec community in Oaxaca, Mexico. IMA Fungus. 2025;16:e148070."
+ ],
+ "tipo_txt": "Hongo",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Opio",
+  "opio"
+ ],
+ "siguiente": [
+  "Pajaritos",
+  "pajaritos"
+ ]
+}

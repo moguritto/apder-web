@@ -1,133 +1,176 @@
 {
  "slug": "bufotenina",
  "tipo": "molecula",
- "migas": "Molécula · Psicoactivo",
+ "migas": "Molécula · Triptaminas · Semillas, sapos y el propio cuerpo",
  "nombre": "Bufotenina",
  "cientifico": "5-hidroxi-N,N-dimetiltriptamina (5-HO-DMT)",
  "autoridad": "",
- "descripcion": "Bufotenina: triptamina emparentada con la serotonina, hallada en sapos, hongos y plantas como Anadenanthera; su psicoactividad humana es discutida.",
- "entrada": "La bufotenina es una triptamina derivada de la serotonina que aparece en la piel de algunos sapos, en ciertos hongos y en plantas como las Anadenanthera, con larga historia de uso enteógeno en Sudamérica. Su psicoactividad en humanos se discute, y el sapo del Colorado es otra cosa: su secreción es rica sobre todo en 5-MeO-DMT.[1][3][4]",
- "otros": "5-HO-DMT · dimetilserotonina · cebilcina · mapina",
- "portada": {
-  "img": "bufotenina-hero.jpg",
-  "alt": "Dibujo de la estructura química de Bufotenina.",
-  "pie": "Estructura química de Bufotenina (5-hidroxi-N,N-dimetiltriptamina (5-HO-DMT)).",
-  "cred": "Dibujo de APDER"
- },
+ "descripcion": "Bufotenina: la triptamina de los rapés andinos y de la piel de los sapos. Qué es, de dónde sale, su historia, cómo actúa y por qué su efecto se discute.",
+ "entrada": "Es la serotonina con dos metilos de más. Está en las semillas que los pueblos andinos muelen para rapé desde hace milenios, en la piel de algunos sapos y, en trazas, en el cuerpo humano. Su efecto se discute desde hace setenta años.[1][2]",
+ "otros": "5-HO-DMT · dimetilserotonina · vilca · cebil · yopo · cohoba",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Triptamina natural"
+   "Triptamina emparentada con la serotonina"
   ],
   [
    "territorio",
    "Territorio",
-   "Sudamérica, México y otros"
+   "Sudamérica andina; también sapos y hongos"
   ],
   [
    "parte",
-   "Fuente",
-   "Sapos, semillas de Anadenanthera, hongos"
+   "Parte usada",
+   "Semillas de Anadenanthera, molidas para rapé"
   ],
   [
    "activos",
-   "Mecanismo",
-   "Serotoninérgico (5-HT2A)"
+   "Principios activos",
+   "Bufotenina; en los rapés, junto a DMT y 5-MeO-DMT"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Varía según la vía"
+   "Sin datos fiables en las fuentes consultadas"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Tradiciones de rapés sudamericanos"
+   "Pueblos andinos y circumpuneños; piaroa del Orinoco"
   ]
  ],
  "guia": null,
  "planta": {
   "id": "la-planta",
-  "etq": "La sustancia",
-  "titulo": "Una triptamina emparentada con la serotonina",
+  "etq": "Química",
+  "titulo": "La serotonina con dos metilos",
   "parrafos": [
-   "Es un derivado de la DMT y del neurotransmisor serotonina; un alcaloide hallado en algunos sapos, hongos y plantas, y presente en pequeñas cantidades en el cuerpo humano.[7]",
-   "El nombre procede del género de sapos <em>Bufo</em>, y se encuentra en piel y huevos de varias especies.[1][7]",
-   "Las semillas de <em>Anadenanthera colubrina</em> y <em>A. peregrina</em> la contienen, y parecen tener una larga historia de uso enteógeno en Sudamérica.[4][7]"
+   "La bufotenina es una triptamina: la propia serotonina con dos grupos metilo añadidos al nitrógeno. Es prima hermana de la psilocina y de la 5-MeO-DMT, y el cuerpo humano la fabrica en trazas a partir de la serotonina con una enzima llamada INMT.[1][9]",
+   "Su fuente principal son las semillas de <em>Anadenanthera colubrina</em> y <em>A. peregrina</em>, los árboles del cebil y del yopo.[1][2] También aparece en el látex del takini, en semillas de <em>Mucuna pruriens</em>, en algunas amanitas y en la piel de sapos del género <em>Bufo</em> y de ranas arbóreas del género <em>Osteocephalus</em>.[1]",
+   "De ahí viene su nombre, y también un malentendido tenaz. El sapo del Colorado (<em>Incilius alvarius</em>) es el que más bufotenina contiene, pero lo que hace efecto en su secreción es otra molécula, la 5-MeO-DMT.[1]"
   ],
   "rasgos": [
    [
-    "Clase",
-    "Triptamina"
+    "Familia química",
+    "Triptamina (5-hidroxi-DMT)"
    ],
    [
-    "Fuentes",
-    "Sapos, plantas, hongos"
+    "Fórmula",
+    "C₁₂H₁₆N₂O"
    ],
    [
-    "Pariente",
-    "5-MeO-DMT"
+    "Origen",
+    "Semillas de Anadenanthera, sapos, hongos y el propio cuerpo"
    ],
    [
-    "Aislamiento",
-    "Siglo XX"
+    "Descubierta",
+    "1893, en secreciones de sapo; purificada en 1920"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha descriptiva: sin extracción ni dosis."
+  "aviso": "<b>No es una guía de preparación.</b> La secreción de los sapos lleva además glucósidos cardiacos parecidos a la digoxina: comerla o beberla puede detener el corazón.[1]"
  },
  "tradicion": {
   "id": "memoria",
-  "etq": "Memoria e historia",
-  "titulo": "De los sapos del siglo XX al rapé sudamericano",
+  "etq": "Memoria y tradición",
+  "titulo": "Cuatro mil años de polvo para la nariz",
   "parrafos": [
-   "Se aisló por primera vez de la piel de sapo durante la Primera Guerra Mundial, a cargo del químico austriaco Handovsky, en la Universidad de Praga.[2][6]",
-   "Su estructura se confirmó en 1934 en el laboratorio de Heinrich Wieland, en Múnich.[6]",
-   "Extractos de veneno de sapo con bufotenina se han usado en medicinas tradicionales, como el ch'an su chino.[1]",
-   "El sapo se representó de forma recurrente en el arte mesoamericano, aunque la hipótesis de su uso ritual necesita evidencia etnohistórica.[1][6]",
-   "En 1983 Albert Most publicó un folleto sobre el sapo del desierto de Sonora que difundió su uso recreativo.[6]"
+   "Su memoria más antigua no está en ningún laboratorio, sino en el polvo de un rapé. Hay pruebas arqueológicas del uso de semillas de <em>Anadenanthera</em> de más de cuatro mil años.[1][6] En los Andes se molían para inhalarlas, se mezclaban en chicha o se usaban en enemas, y las bandejas y tubos de rapé de la época Tiwanaku se asocian a esa planta.[2]",
+   "Dos hallazgos lo dejan claro. En momias del valle de Azapa, en el norte de Chile, de entre el 500 y el 1100 de nuestra era, se encontró bufotenina en el pelo de dos personas; y en 2019, en un paquete ritual de hace unos mil años de la Cueva del Chileno, en los Lípez bolivianos, la bolsa de piel de zorro guardaba bufotenina junto a otras sustancias.[2] Esa tradición circumpuneña siguió viva tras el derrumbe de Tiwanaku.[2]",
+   "Más al norte, los piaroa del sur de Venezuela hacían su rapé con semillas de <em>A. peregrina</em>, a veces con brotes de la liana de la ayahuasca.[7] En China, extractos de veneno de sapo se usaron siglos en el <em>ch'an su</em>.[1]",
+   "La molécula, en cambio, entró en la ciencia por la puerta del sapo: Phisalix y Bertrand la obtuvieron en 1893 de sus secreciones, Handovsky la purificó en 1920, el laboratorio de Wieland confirmó su estructura en 1934 y Hoshino y Shimodaira la sintetizaron en 1935. Solo en 1954 se estableció que era también el componente principal de los rapés de yopo y cohoba.[1]"
   ],
   "cronologia": [
    [
-    "Primera Guerra Mundial",
-    "Handovsky la aísla"
+    "Hace más de 4.000 años",
+    "Primeras pruebas del uso de semillas de <em>Anadenanthera</em>.[1][6]"
    ],
    [
-    "1934",
-    "Se confirma su estructura"
+    "500–1100 d. C.",
+    "Bufotenina en el pelo de momias del valle de Azapa, norte de Chile.[2]"
    ],
    [
-    "1959",
-    "Se aísla 5-MeO-DMT de semillas de Anadenanthera"
+    "1893",
+    "Phisalix y Bertrand la obtienen de secreciones de sapo.[1]"
+   ],
+   [
+    "1920",
+    "Handovsky la purifica; en 1934 se confirma su estructura y en 1935 se sintetiza.[1]"
+   ],
+   [
+    "1954",
+    "Se establece que es el componente principal de los rapés de yopo y cohoba.[1]"
+   ],
+   [
+    "1956",
+    "Fabing y Hawkins la inyectan a personas y describen sobre todo efectos corporales.[8]"
+   ],
+   [
+    "2019",
+    "Se identifica en un paquete ritual de hace mil años en los Lípez, Bolivia.[2]"
    ]
   ],
-  "nombres": [],
+  "nombres": [
+   [
+    "bufotenina",
+    "castellano"
+   ],
+   [
+    "5-HO-DMT",
+    "abreviatura química"
+   ],
+   [
+    "dimetilserotonina",
+    "nombre descriptivo"
+   ],
+   [
+    "vilca",
+    "nombre andino de la semilla"
+   ],
+   [
+    "cebil",
+    "nombre del noroeste argentino"
+   ],
+   [
+    "yopo",
+    "nombre del Orinoco"
+   ],
+   [
+    "cohoba",
+    "nombre antillano"
+   ],
+   [
+    "ch'an su (蟾酥)",
+    "chino: el preparado de veneno de sapo"
+   ]
+  ],
   "nota_nombres": "",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
-  "etq": "Contexto y cuidado",
-  "titulo": "Origen y contexto",
+  "etq": "Territorio y cuidado",
+  "titulo": "De la puna a la piel de los sapos",
   "parrafos": [
-   "Se aisló por primera vez de la piel de sapo durante la Primera Guerra Mundial, a cargo del químico austriaco Handovsky, en la Universidad de Praga.[2][6]"
+   "No tiene un territorio, sino varios y repartidos: los árboles que la concentran crecen en Sudamérica, del Chaco y los valles andinos a la cuenca del Orinoco, y los animales que la llevan en la piel viven en América y en Asia.[1] Pero la tradición documentada sí tiene un sitio: el círculo de la puna, entre Atacama, Jujuy y los Lípez, donde se han encontrado los rapés, las bandejas y el pelo que lo prueban.[2][7]"
   ],
   "uicn": null,
   "ayuda": [
-   "Informarse en fuentes fiables.",
-   "Distinguir investigación, experiencia y uso regulado.",
-   "Respetar los marcos legales y clínicos."
+   "No confundirla con la 5-MeO-DMT del sapo del Colorado: son moléculas distintas.[1]",
+   "Nombrar a los pueblos: el rapé de cebil y de yopo tiene dueños, lugares y siglos concretos.[2][7]",
+   "No manipular sapos: su secreción lleva además glucósidos que afectan al corazón.[1]",
+   "Recordar que las bandejas de rapé de los museos son objetos rituales, no curiosidades."
   ],
   "foto": null,
   "mapa": {
    "img": "mapa-bufotenina.svg",
    "alt": "Mapa de Sudamérica.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Zona de uso de Anadenanthera"
     ]
    ]
@@ -135,30 +178,52 @@
  },
  "quimica": {
   "id": "quimica",
-  "etq": "Química y mecanismo",
-  "titulo": "Receptores de serotonina",
+  "etq": "Qué contiene",
+  "titulo": "Una triptamina a la que le cuesta entrar",
   "parrafos": [
-   "Comparte estructura con la psilocina, la 5-MeO-DMT y la DMT.[2]",
-   "La 5-MeO-DMT se desmetila en bufotenina, metabolito activo que actúa sobre el receptor 5-HT2A con afinidad unas diez veces mayor.[3]",
-   "Los venenos de Bufo contienen además glucósidos cardiacos parecidos a la digoxina, y su ingestión puede ser mortal.[6]"
+   "Actúa sobre varios receptores de serotonina —5-HT2A, 5-HT2C y 5-HT3— y además provoca una liberación potente de serotonina; sobre el receptor 5-HT1A su afinidad se parece a la de la propia serotonina y supera con mucho a la de la DMT.[1][4]",
+   "Lo discutido no es qué toca, sino si llega. Es más hidrófila que sus parientes y no forma el pliegue interno que la psilocina usa para atravesar la barrera del cerebro; además, la monoaminooxidasa la degrada en su primer paso por el hígado.[1][5] Por eso los estudios con inyección de los años cincuenta describieron sobre todo efectos corporales, mientras que Ott, por vía intranasal y sublingual, describió efectos psicodélicos.[8][3]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "Bufotenina",
+    "clase": "Triptamina (5-hidroxi-DMT)",
+    "img": "bufotenina.svg",
+    "texto": "Agonista de varios receptores de serotonina y liberadora potente de serotonina.[1][4]"
+   },
+   {
+    "nombre": "Serotonina",
+    "clase": "Triptamina del cuerpo",
+    "img": "serotonina.svg",
+    "texto": "La molécula de la que deriva: el cuerpo fabrica trazas de bufotenina a partir de ella.[1][9]"
+   },
+   {
+    "nombre": "5-MeO-DMT",
+    "clase": "Triptamina metoxilada",
+    "img": "5-meo-dmt.svg",
+    "texto": "La del sapo del Colorado, con la que se la confunde a menudo.[1]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Lo que se describe",
+  "titulo": "Setenta años sin ponerse de acuerdo",
   "parrafos": [
-   "Ott afirma que se dice a menudo que carece de actividad visionaria, aunque existen cinco informes publicados de farmacología humana.[8]",
-   "La publicación sobre la vía intranasal, sublingual, rectal, pulmonar y oral de bufotenina fue en la <em>Journal of Psychoactive Drugs</em>, 2001.[8]"
+   "No hay datos fiables de cuándo empieza ni cuánto dura, y las fuentes ni siquiera coinciden en si es psicodélica. Los estudios de los años cincuenta, con inyección, describieron sobre todo cara amoratada, opresión en el pecho y hormigueo, con poco o ningún contenido visionario.[8][1] Ott, en 2001, describió por vía intranasal y sublingual efectos psicodélicos.[3]",
+   "Hay además un motivo de fondo para la confusión: en los rapés nunca va sola. Las semillas de cebil y de yopo llevan también DMT y 5-MeO-DMT, de modo que lo que vivieron quienes los usaron no se puede atribuir a una sola molécula.[7][1]"
   ],
   "tiempo": {
    "horas": 0,
    "tramos": [],
    "res": [
     [
-     "Duración",
-     "varía según la vía[8]"
+     "Empieza",
+     "Sin datos fiables en las fuentes consultadas"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables en las fuentes consultadas"
     ]
    ]
   }
@@ -169,10 +234,10 @@
   "titulo": "Qué se ha estudiado",
   "nivel": 2,
   "parrafos": [
-   "La conexión con la esquizofrenia se considera hoy un concepto prácticamente abandonado.[5]",
-   "Hay pocos datos de farmacología humana publicados.[8]"
+   "No hay ensayos clínicos con bufotenina. Su mayor aventura científica fue otra: a finales de los años sesenta se encontró en la orina de personas con esquizofrenia y se la propuso como marcador de la enfermedad. Los estudios posteriores no lo confirmaron, y una revisión sistemática de 2025 concluye que la evidencia no basta para usarla así.[1]",
+   "Lo demás es farmacología de laboratorio y autoexperimentación publicada, que es otra cosa: un relato cuidadoso de una sola persona no es un ensayo.[3][4]"
   ],
-  "alcance": "Farmacología básica y estudios psiconáuticos aislados."
+  "alcance": "Farmacología básica, arqueometría y autoexperimentos. Ningún ensayo clínico."
  },
  "cuidado": {
   "id": "cuidado",
@@ -180,63 +245,100 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Sapos",
-    "El veneno de sapo puede contener cardiotoxinas y su consumo ha causado muertes.[2][6]"
+    "Lo más peligroso",
+    "La secreción de los sapos lleva glucósidos cardiacos parecidos a la digoxina. Puede detener el corazón, y se han dado casos por confundir sapos con ranas comestibles.[1]"
    ],
    [
-    "Confusión",
-    "No debe confundirse con la 5-MeO-DMT del sapo de Sonora.[1]"
+    "La confusión",
+    "El sapo del Colorado no es «el sapo de la bufotenina»: lo que hace efecto en su secreción es la 5-MeO-DMT.[1]"
    ],
    [
-    "Evidencia",
-    "La actividad psicodélica en humanos está en discusión.[8]"
+    "Lo que no se mezcla",
+    "Los IMAO —antidepresivos, ayahuasca, ruda siria—: la monoaminooxidasa es justo la enzima que la frena en el hígado.[1][5]"
+   ],
+   [
+    "La evidencia",
+    "Setenta años de resultados contradictorios: no se sabe con certeza qué hace en personas ni por qué vías.[1][3]"
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "Anadenanthera",
+   "autor": "Constantino Manuel Torres y David B. Repke · 2006",
+   "img": "biblioteca/portadas/libro-115.jpg",
+   "url": "biblioteca/anadenanthera/"
+  },
+  {
+   "titulo": "TiHKAL",
+   "autor": "Alexander Shulgin y Ann Shulgin · 1997",
+   "img": "biblioteca/portadas/apder-adicional-371.jpg",
+   "url": "biblioteca/tihkal/"
+  },
+  {
+   "titulo": "Pharmacotheon",
+   "autor": "Jonathan Ott · 1993",
+   "img": "biblioteca/portadas/libro-368.jpg",
+   "url": "biblioteca/pharmacotheon/"
+  }
+ ],
  "parientes": [
   [
    "molecula",
    "5-MeO-DMT",
-   "Su derivado O-metilado",
-   "Pariente más estudiado.",
+   "Triptamina metoxilada",
+   "Su pariente más estudiado, el del sapo del Colorado.",
    "enciclopedia/5-meo-dmt/"
   ],
   [
    "planta",
    "Cebil",
    "Anadenanthera colubrina",
-   "Una de sus fuentes vegetales.",
+   "El árbol de las semillas del rapé andino.",
    "enciclopedia/cebil/"
   ],
   [
    "planta",
    "Yopo",
    "Anadenanthera peregrina",
-   "Rapé ritual que la contiene.",
+   "La otra fuente, del Orinoco.",
    "enciclopedia/yopo/"
+  ],
+  [
+   "animal",
+   "Sapo de Sonora",
+   "Incilius alvarius",
+   "El sapo al que se la atribuye sin que sea lo que hace efecto.",
+   "enciclopedia/sapo-de-sonora/"
   ]
  ],
  "fuentes": [
-  "Wikipedia. <em>5-HO-DMT</em>. en.wikipedia.com/wiki/5-HO-DMT.",
-  "Wikipedia (borrador de usuario). Bufotenina. wikipedia.com/wiki/User:Pszewczy.",
-  "Science.gov. <em>Sample records for bufotenine</em>. science.gov/topicpages/b/bufotenine.",
-  "Wikipedia (archivo). <em>Bufotenin</em>. webcf.waybackmachine.org/web/20211013034104/https://en.wikipedia.org/wiki/Bufotenin.",
-  "Wikipedia. Discusión sobre Bufotenin (2020). wikipedia.com/wiki/Talk:Bufotenin/Archives/2020/February.",
-  "Wikidoc. <em>Bufotenin</em>. wikidoc.org/index.php/Bufotenin.",
-  "Wikiwand. <em>Bufotenin</em>. wikiwand.com/en/articles/Bufotenin.",
-  "Ott, J. <em>Pharmanopo-Psychonautics: bufotenine</em>. <em>Journal of Psychoactive Drugs</em>, 2001. taz4.erowid.org/archive/sonoran_desert_toad/ott.htm."
+  "Wikipedia. Bufotenin: historia, fuentes naturales, química y farmacología. en.wikipedia.org/wiki/Bufotenin",
+  "Miller MJ, Albarracin-Jordan J, Moore C, Capriles JM. Chemical evidence for the use of multiple psychotropic plants in a 1,000-year-old ritual bundle from South America. Proc Natl Acad Sci USA. 2019;116(23):11207-11212. pmc.ncbi.nlm.nih.gov/articles/PMC6561276",
+  "Ott J. Pharmañopo-psychonautics: human intranasal, sublingual, intrarectal, pulmonary and oral pharmacology of bufotenine. J Psychoactive Drugs. 2001;33(3):273-281. Citado en Wikipedia, «Bufotenin». en.wikipedia.org/wiki/Bufotenin",
+  "Blough BE, et al. <em>Psychopharmacology</em>. 2014;231(21):4135-4144. Citado en Wikipedia, «Bufotenin». en.wikipedia.org/wiki/Bufotenin",
+  "Gumpper RH, Nichols DE. <em>Br J Pharmacol</em>. 2024. Citado en Wikipedia, «Bufotenin», sobre su paso al cerebro. en.wikipedia.org/wiki/Bufotenin",
+  "Torres CM, Repke DB. <em>Anadenanthera: Visionary Plant of Ancient South America</em>. 2006. Citado en Miller et al. 2019 y en Trout 2008. pmc.ncbi.nlm.nih.gov/articles/PMC6561276",
+  "Trout K. Anadenanthera: rapés piaroa y análisis de momias. The Entheogen Review. 2008;16(4):146-149. erowid.org/plants/anadenanthera/anadenanthera_article1.shtml",
+  "Fabing HD, Hawkins JR. <em>Science</em>. 1956. Citado en Wikipedia, «Bufotenin», sobre los primeros estudios con inyección. en.wikipedia.org/wiki/Bufotenin",
+  "Barker SA, et al. <em>Drug Test Anal</em>. 2012;4(7-8):617-635. Citado en Wikipedia, «Bufotenin», sobre su presencia en el cuerpo humano. en.wikipedia.org/wiki/Bufotenin"
  ],
  "tipo_txt": "Molécula",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
-  "Betel",
-  "betel"
+  "Brahmi",
+  "brahmi"
  ],
  "siguiente": [
   "Cacao",
   "cacao"
- ]
+ ],
+ "portada": {
+  "img": "bufotenina-hero.jpg",
+  "alt": "Dibujo de la estructura química de Bufotenina.",
+  "pie": "Estructura química de Bufotenina (5-hidroxi-N,N-dimetiltriptamina (5-HO-DMT)).",
+  "cred": "Dibujo de APDER"
+ }
 }

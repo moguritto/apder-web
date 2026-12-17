@@ -1,0 +1,311 @@
+{
+ "slug": "taglli",
+ "tipo": "planta",
+ "migas": "Planta · Ericáceas · Andes de Ecuador",
+ "nombre": "Taglli",
+ "cientifico": "Pernettya parvifolia",
+ "autoridad": "Benth.",
+ "descripcion": "Taglli (Pernettya parvifolia): el arbusto andino de bayas embriagantes de Ecuador. Botánica, lo poco que se sabe de su uso, química y riesgos.",
+ "entrada": "Es un arbusto bajo de los páramos andinos, de la familia de los brezos, con bayas negroazuladas. En Ecuador, sus frutos tienen fama de provocar visiones. Nadie ha aclarado todavía qué los hace tóxicos.[2][3]",
+ "otros": "borracherito · macha-macha · albricia negra · capulín · ojo de buey",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Arbusto bajo de bayas oscuras, tóxicas e imprevisibles"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Andes de Ecuador; la especie, de México a Argentina"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Las bayas"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Sin confirmar; se sospechó de andromedotoxina o arbutina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Su uso en Ecuador lo recogió Schultes; apenas documentado"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Bayas negras en el páramo",
+  "parrafos": [
+   "Es un arbusto rastrero que echa estolones, o una mata erguida que no suele pasar de un metro. Sus hojas son pequeñas, duras y dentadas, y sus flores, campanillas blancas o rosadas que cuelgan.[1][2]",
+   "El fruto es una baya redonda, negroazulada, de entre medio y un centímetro y medio. Coloniza deprisa los taludes de las carreteras, los deslizamientos de tierra y las laderas de los volcanes.[2]",
+   "Bentham la describió como especie propia, pero hoy se incluye en <em>Pernettya prostrata</em>. Muchos botánicos llevan además todo el género a <em>Gaultheria</em>; en Ecuador se la ha llamado <em>Gaultheria myrsinoides</em>.[1][2][4]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Ericaceae"
+   ],
+   [
+    "Forma de vida",
+    "Arbusto rastrero o erguido"
+   ],
+   [
+    "Fruto",
+    "Baya negroazulada"
+   ],
+   [
+    "Altitud",
+    "Sobre todo 2000–3900 m"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": "<b>Las bayas no son seguras.</b> Hay quien las come sin daño y quien enferma con ellas. El botánico que revisó la especie aconseja no comerlas.[2]"
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Las bayas que emborrachan",
+  "parrafos": [
+   "Schultes solo conocía dos <em>Pernettya</em> usadas como alucinógenos: la hierba loca de Chile, <em>Pernettya furens</em>, y el taglli de Ecuador. Del taglli anotó que sus frutos causan alucinaciones y otras alteraciones de la mente, y que afectan a los nervios del movimiento.[3]",
+   "No dejó escrito qué pueblo lo usaba, ni cómo, ni con qué fin. Las fuentes consultadas tampoco lo cuentan. Es una tradición casi muda.",
+   "Los nombres populares hablan por ella. En Perú la especie se llama <em>macha-macha</em>, que significa borrachera, y en otras zonas, borracherito.[1][5] Los botánicos recogieron relatos de mulas envenenadas en Michoacán y de ovejas borrachas en Perú; en el Estado de México, en cambio, sus bayas servían para hacer tinta negra.[2]"
+  ],
+  "cronologia": [
+   [
+    "1825",
+    "Gaudichaud describe el género <em>Pernettya</em>.[1]"
+   ],
+   [
+    "1839",
+    "De Candolle publica <em>Pernettya prostrata</em>, la especie en la que hoy se incluye el taglli.[5]"
+   ],
+   [
+    "1845",
+    "Bentham describe <em>Pernettya parvifolia</em> con una planta del volcán Guagua Pichincha, en Ecuador.[4]"
+   ],
+   [
+    "1976",
+    "Schultes la sitúa, con la hierba loca chilena, entre las únicas <em>Pernettya</em> alucinógenas.[3]"
+   ],
+   [
+    "1990",
+    "Middleton y Wilcock proponen unir <em>Pernettya</em> y <em>Gaultheria</em> en un solo género.[1]"
+   ],
+   [
+    "1995",
+    "Luteyn revisa la especie en <em>Flora Neotropica</em> y aconseja no comer sus bayas.[2]"
+   ]
+  ],
+  "nombres": [
+   [
+    "taglli",
+    "Ecuador"
+   ],
+   [
+    "macha-macha, «borrachera»",
+    "Perú"
+   ],
+   [
+    "borracherito",
+    "castellano"
+   ],
+   [
+    "albricia negra",
+    "castellano"
+   ],
+   [
+    "capulín, ojo de buey",
+    "castellano"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Pionera de páramos y volcanes",
+  "parrafos": [
+   "La especie va del centro de México a Centroamérica y baja por los Andes hasta el extremo noroeste de Argentina. Vive entre los novecientos y más de cuatro mil metros, sobre todo entre dos y casi cuatro mil.[2]",
+   "Crece en el sotobosque de pinares y bosques de niebla, en matorrales, en el subpáramo y el páramo. La planta con la que Bentham la describió venía de las laderas del Guagua Pichincha, sobre Quito.[2][4]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "No arrancarla de taludes y laderas: es de las primeras en sujetar el suelo removido.",
+   "No confundirla con los arándanos andinos comestibles.",
+   "Escuchar los nombres locales, que ya avisan: borracherito, <em>macha-macha</em>."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-taglli.svg",
+   "alt": "Mapa de América: en color oscuro, el área aproximada de la especie, de las montañas del centro de México a los Andes del noroeste de Argentina, con el volcán Guagua Pichincha señalado.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la especie"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Una química sin resolver",
+  "parrafos": [
+   "Schultes escribió que la química del género estaba por estudiar. Sospechaba de dos tóxicos comunes en la familia de los brezos: la andromedotoxina, un resinoide, y la arbutina, un glucósido.[3]",
+   "En la misma familia, los rododendros producen grayanotoxinas, las de la miel loca.[3][6] Es posible que el taglli lleve algo parecido, pero las fuentes consultadas no lo confirman."
+  ],
+  "moleculas": [
+   {
+    "nombre": "Andromedotoxina",
+    "clase": "Resinoide",
+    "img": null,
+    "texto": "Una de las dos sospechas de Schultes. No se ha confirmado en esta planta.[3]"
+   },
+   {
+    "nombre": "Arbutina",
+    "clase": "Glucósido",
+    "img": null,
+    "texto": "La otra sospecha: un glucósido frecuente entre los brezos.[3]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Confusión antes que visión",
+  "parrafos": [
+   "Según Schultes, los frutos del taglli causan alucinaciones y alteran el movimiento. De su pariente chilena dice que confunde la mente y que su embriaguez recuerda a la de la datura.[3]",
+   "No hay descripciones modernas ni datos fiables de cuándo empieza el efecto ni de cuánto dura."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 1,
+  "parrafos": [
+   "Las fuentes consultadas no recogen ningún estudio químico ni farmacológico del taglli. Lo que se sabe son notas de botánicos sobre ejemplares de herbario y el apunte etnobotánico de Schultes.[2][3]"
+  ],
+  "alcance": "Notas botánicas y etnobotánicas. Ningún estudio de laboratorio ni en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Es tóxica y su efecto, imprevisible. Hay relatos de personas, también niños, y de animales enfermos tras comer las bayas.[2]"
+   ],
+   [
+    "Bayas que parecen arándanos",
+    "Son pequeñas, oscuras y apetecibles. Lo prudente es no comerlas.[2]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Alcohol y otras plantas embriagantes: sumarían confusión a un tóxico mal conocido."
+   ],
+   [
+    "El ganado",
+    "Se ha contado que envenena mulas y emborracha ovejas. Mejor que no pasten donde abunda.[2]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Hallucinogenic Plants",
+   "autor": "Richard Evans Schultes · 1976",
+   "img": "biblioteca/portadas/libro-016.jpg",
+   "url": "biblioteca/hallucinogenic-plants/"
+  },
+  {
+   "titulo": "Plants of the Gods",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1979",
+   "img": null,
+   "url": "biblioteca/plants-of-the-gods/"
+  },
+  {
+   "titulo": "The Botany and Chemistry of Hallucinogens",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1973",
+   "img": "biblioteca/portadas/apder-adicional-362.jpg",
+   "url": "biblioteca/the-botany-and-chemistry-of-hallucinogens/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Rododendro del Ponto",
+   "Rhododendron ponticum",
+   "De la misma familia: el arbusto de la miel loca.",
+   "enciclopedia/rododendro-del-ponto/"
+  ],
+  [
+   "planta",
+   "Hierba loca chilena",
+   "Pernettya furens",
+   "Su pariente más cercana, la otra <em>Pernettya</em> embriagante.",
+   null
+  ],
+  [
+   "planta",
+   "Latué",
+   "Latua pubiflora",
+   "Otra planta andina temida y poco estudiada, en Chile.",
+   "enciclopedia/latue/"
+  ],
+  [
+   "planta",
+   "Estramonio",
+   "Datura stramonium",
+   "Schultes comparó con la suya la embriaguez de estas bayas.",
+   "enciclopedia/estramonio/"
+  ]
+ ],
+ "fuentes": [
+  "Luteyn JL, Pedraza-Peñalosa P. <em>Pernettya</em>. Ericaceae – Neotropical Blueberries. New York Botanical Garden. nybg.org/bsci/res/lut2/pernettya.html",
+  "Luteyn JL et al. Ericaceae, Part II. Flora Neotropica Monograph 66. NYBG Press. 1995. Ficha de <em>Pernettya prostrata</em>. sweetgum.nybg.org/science/vh/monographs-details/?irn=14089",
+  "Schultes RE. Hallucinogenic Plants (A Golden Guide). 1976. Páginas 121–130 en Erowid. erowid.org/library/books_online/golden_guide/g121-130.shtml",
+  "New York Botanical Garden. <em>Pernettya parvifolia</em> Benth., Pl. Hartw. 219 (1845); tipo: Hartweg 1203, Guagua Pichincha. C. V. Starr Virtual Herbarium. sweetgum.nybg.org/science/projects/ericaceae/taxon-details/?irn=112563",
+  "New York Botanical Garden. <em>Pernettya prostrata</em> (Cav.) DC. C. V. Starr Virtual Herbarium. sweetgum.nybg.org/science/vh/taxon-details/?irn=112570",
+  "Jansen SA et al. Grayanotoxin poisoning: «mad honey disease» and beyond. Cardiovascular Toxicology. 2012;12(3):208-215. pmc.ncbi.nlm.nih.gov/articles/PMC3404272"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Tabaco",
+  "tabaco"
+ ],
+ "siguiente": [
+  "Taique",
+  "taique"
+ ]
+}

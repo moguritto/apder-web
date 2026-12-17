@@ -138,10 +138,10 @@
   "mapa": {
    "img": "mapa-coca.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre los Andes y la Amazonia occidental.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la coca"
     ]
    ]
@@ -160,7 +160,7 @@
    {
     "nombre": "Cocaína",
     "clase": "Alcaloide tropánico",
-    "img": null,
+    "img": "cocaina.svg",
     "texto": "Presente en la hoja; su efecto en la hoja masticada es suave y lento.[5]"
    }
   ]
@@ -251,11 +251,11 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Chiric sanango",
-  "chiric-sanango"
+  "Cizaña",
+  "cizana"
  ],
  "siguiente": [
-  "Cohoba",
-  "cohoba"
+  "Coca de Levante",
+  "coca-de-levante"
  ]
 }

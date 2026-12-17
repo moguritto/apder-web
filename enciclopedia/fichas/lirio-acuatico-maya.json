@@ -1,0 +1,319 @@
+{
+ "slug": "lirio-acuatico-maya",
+ "tipo": "planta",
+ "migas": "Planta · Ninfeáceas · Aguas dulces de Mesoamérica y el Caribe",
+ "nombre": "Lirio acuático maya",
+ "cientifico": "Nymphaea ampla",
+ "autoridad": "(Salisb.) DC.",
+ "descripcion": "Lirio acuático maya (Nymphaea ampla): el nenúfar blanco del arte maya clásico. Botánica, iconografía, la hipótesis de Emboden y su química.",
+ "entrada": "Es el nenúfar blanco de los cenotes y lagunas de Mesoamérica. Aparece una y otra vez junto a reyes y jaguares en el arte maya, y se ha propuesto que fue una planta ritual embriagante.[1][2][3]",
+ "otros": "nikte'ha' · nicté-há · ninfa blanca · dotleaf waterlily",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Nenúfar de flor blanca y perfumada"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Del sur de Texas y Florida al norte de Sudamérica"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Flores, capullos y rizoma"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Alcaloides poco estudiados; se ha hablado de aporfinas"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Los mayas, en su arte; hoy, leyendas de Yucatán"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una flor que se abre de día",
+  "parrafos": [
+   "Es una hierba acuática perenne. Bajo el agua tiene un rizoma pardo oscuro, y sobre ella flotan hojas redondeadas de borde dentado que pueden pasar de cuarenta centímetros.[1]",
+   "Sus flores, de un blanco amarillento y perfumadas, se abren de día y se levantan bastante por encima del agua.[1]",
+   "Vive en estanques, canales, lagunas de agua dulce y zanjas. Es el nenúfar más extendido de la península de Yucatán.[1][3]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Nymphaeaceae"
+   ],
+   [
+    "Forma de vida",
+    "Hierba acuática perenne"
+   ],
+   [
+    "Flor",
+    "Blanca, diurna y perfumada"
+   ],
+   [
+    "Hábitat",
+    "Cenotes, lagunas y canales"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Jaguares, reyes y nenúfares",
+  "parrafos": [
+   "En el arte maya clásico, el nenúfar está en relieves, vasijas, estelas, juegos de pelota y códices. Acompaña a reyes, jaguares, serpientes y cocodrilos, y simboliza la vida, la fertilidad y el nacimiento.[1][3]",
+   "Los mayas lo llamaban nikte'ha', «flor del agua». Una leyenda de Yucatán cuenta que Nicté-Há era la hija del guardián de un cenote sagrado, convertida en flor.[1][3]",
+   "Algunas escenas lo muestran en rituales con libaciones o enemas, y de ahí la idea de que se usaba por sus efectos.[3] El botánico William Emboden defendió que era un embriagante ritual, quizá mezclado en una bebida espumosa de miel fermentada como el balché. Él mismo advirtió que su razonamiento era una interpretación.[2]"
+  ],
+  "cronologia": [
+   [
+    "Clásico maya",
+    "Vasijas, estelas y relieves lo asocian a los reyes y a la figura del jaguar.[3]"
+   ],
+   [
+    "1805",
+    "Salisbury lo describe como <em>Castalia ampla</em>; De Candolle lo pasa a <em>Nymphaea</em> en 1821.[1]"
+   ],
+   [
+    "1953",
+    "Rands muestra lo frecuente que es el nenúfar en el arte maya.[6]"
+   ],
+   [
+    "1973",
+    "Michael Coe habla del «jaguar nenúfar», una figura que une la flor y el felino.[2]"
+   ],
+   [
+    "1975",
+    "José Luis Díaz recoge que en Chiapas se come su rizoma.[2]"
+   ],
+   [
+    "1979",
+    "Emboden lo presenta como una planta narcótica de los mayas.[5]"
+   ],
+   [
+    "1982",
+    "Emboden propone que plantas verdes acuáticas de murales de Teotihuacan son nenúfares y no hongos.[2]"
+   ]
+  ],
+  "nombres": [
+   [
+    "nikte'ha'",
+    "maya yucateco"
+   ],
+   [
+    "nicté-há",
+    "castellano de Yucatán"
+   ],
+   [
+    "ninfa blanca, lirio acuático",
+    "castellano"
+   ],
+   [
+    "dotleaf waterlily",
+    "inglés"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del cenote al estanque",
+  "parrafos": [
+   "Es nativo del sur de Texas y Florida, de México, Centroamérica y el Caribe, y del norte y el oeste de Sudamérica.[1]",
+   "En conjunto se considera seguro, aunque en Guadalupe figura como casi amenazado en la lista roja francesa.[1]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Cuidar el agua de cenotes y lagunas: sin agua limpia no hay nenúfar.",
+   "No arrancar plantas de cenotes ni de humedales protegidos.",
+   "Contar la flor maya sin convertirla en un «narcótico» comercial."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-lirio-acuatico-maya.svg",
+   "alt": "Mapa de Mesoamérica, el Caribe y el norte de Sudamérica: en color oscuro, el área nativa del lirio acuático maya; puntos en Yucatán y Chiapas.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área nativa aproximada"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Más hipótesis que análisis",
+  "parrafos": [
+   "Emboden atribuyó el posible efecto de los capullos a un alcaloide, la nufaridina, y sugirió que podía haber apomorfina, porque Díaz había aislado compuestos parecidos a las aporfinas.[2][7] No hay análisis modernos de esta especie en las fuentes consultadas.",
+   "En su pariente egipcio, el loto azul, un estudio de 2023 no encontró apomorfina en extractos auténticos y solo halló trazas de nuciferina.[4]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Apomorfina",
+    "clase": "Aporfina",
+    "img": "apomorfina.svg",
+    "texto": "Propuesta para los nenúfares, pero no confirmada en esta especie y ausente en el loto azul auténtico.[2][4]"
+   },
+   {
+    "nombre": "Nuciferina",
+    "clase": "Aporfina",
+    "img": "nuciferina.svg",
+    "texto": "En el loto azul aparece solo en trazas. En este nenúfar no se ha medido.[4]"
+   },
+   {
+    "nombre": "Nufaridina",
+    "clase": "Alcaloide",
+    "img": null,
+    "texto": "Emboden le atribuyó el posible efecto embriagante de los capullos.[2]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Una calma que nadie ha medido",
+  "parrafos": [
+   "Se le atribuyen efectos parecidos a los del opio, sedantes y de trance ligero, pero la fuente es la misma hipótesis de Emboden.[1][5] No hay datos fiables de cómo es su efecto ni de cuánto dura.",
+   "El propio Emboden escribió que, por su experiencia, los hongos sagrados superan con mucho a cualquier nenúfar para alcanzar el éxtasis.[2]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 1,
+  "parrafos": [
+   "Lo publicado es sobre todo iconografía e interpretación: qué representan las flores del arte maya y si pudieron usarse por sus efectos.[2][3]",
+   "La química de esta especie apenas se ha estudiado, y no hay estudios en personas.[2]"
+  ],
+  "alcance": "Hipótesis desde el arte y la tradición. Ni química moderna ni estudios clínicos."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Su efecto es casi desconocido. Lo que se dice de él procede de interpretaciones del arte, no de estudios.[2]"
+   ],
+   [
+    "Productos de «nenúfar»",
+    "Los extractos comerciales de loto azul analizados no se parecían a los auténticos.[4]"
+   ],
+   [
+    "Al vapear",
+    "Se han descrito casos de confusión tras vapear productos de loto azul, sin análisis que los confirmen.[4]"
+   ],
+   [
+    "Los humedales",
+    "Es una planta de aguas limpias; los cenotes son ecosistemas frágiles.[3]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  },
+  {
+   "titulo": "Enzyklopädie der psychoaktiven Pflanzen",
+   "autor": "Christian Rätsch · 1998",
+   "img": null,
+   "url": "biblioteca/enzyklopadie-der-psychoaktiven-pflanzen/"
+  },
+  {
+   "titulo": "The Garden of Eden",
+   "autor": "Snu Voogelbreinder · 2009",
+   "img": null,
+   "url": "biblioteca/the-garden-of-eden/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Loto azul",
+   "Nymphaea caerulea",
+   "El nenúfar sagrado de Egipto, su pariente más famoso.",
+   "enciclopedia/loto-azul/"
+  ],
+  [
+   "preparado",
+   "Balché",
+   "Bebida maya de miel",
+   "La bebida en la que Emboden imaginó el nenúfar.",
+   "enciclopedia/balche/"
+  ],
+  [
+   "hongo",
+   "Hongos psilocibios",
+   "Psilocybe spp.",
+   "Wasson vio hongos donde Emboden vio nenúfares.",
+   "sustancias/psilocibina/"
+  ],
+  [
+   "animal",
+   "Sapo de caña",
+   "Rhinella marina",
+   "Otro protagonista discutido del arte maya.",
+   "enciclopedia/sapo-de-cana/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Nymphaea ampla</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Nymphaea_ampla",
+  "Emboden WA. The mushroom and the water lily: literary and pictorial evidence for <em>Nymphaea</em> as a ritual psychotogen in Mesoamerica. Journal of Ethnopharmacology. 1982;5:139-148. bibliography.maps.org/resources/download/13149",
+  "Galindo Leal C. Nicté-Há: Mayan sacred flower. TAE (Transformación, Arte y Educación) en Google Arts & Culture. 2025. artsandculture.google.com/story/ygXB99VsUWNVaQ",
+  "Dosoky NS, Shah SA, Dawson JT, et al. Chemical composition, market survey, and safety assessment of blue lotus (<em>Nymphaea caerulea</em> Savigny) extracts. Molecules. 2023;28(20):7014. pmc.ncbi.nlm.nih.gov/articles/PMC10609367",
+  "Emboden WA. <em>Nymphaea ampla</em> and other Mayan narcotic plants. Mexicon. 1979;1:50-52, citado en Wikipedia. en.wikipedia.org/wiki/Nymphaea_ampla",
+  "Rands RL 1953, sobre el nenúfar en el arte maya, citado en Emboden 1982. bibliography.maps.org/resources/download/13149",
+  "Díaz JL 1975 y 1977, sobre su uso en Chiapas y sus alcaloides, citado en Emboden 1982. bibliography.maps.org/resources/download/13149"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Lechuga silvestre",
+  "lechuga-silvestre"
+ ],
+ "siguiente": [
+  "Lobelia",
+  "lobelia"
+ ]
+}

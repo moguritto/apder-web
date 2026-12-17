@@ -1,49 +1,43 @@
 {
  "slug": "mdma",
  "tipo": "molecula",
- "migas": "Molécula · Psicoactivo",
+ "migas": "Molécula · Fenetilaminas · Laboratorio; nacida en Darmstadt",
  "nombre": "MDMA",
  "cientifico": "3,4-metilendioximetanfetamina",
  "autoridad": "",
- "descripcion": "MDMA: entactógeno sintetizado en 1912 y redescubierto por Shulgin; estudiado en terapia asistida para el TEPT, con la aprobación de la FDA pendiente.",
- "entrada": "La MDMA es una fenetilamina sintética creada por Merck en 1912 y redescubierta en 1976 por Alexander Shulgin. Produce efectos prosociales de confianza y autocompasión con lucidez cognitiva. Se ha estudiado en terapia asistida para el TEPT, y en 2024 la FDA rechazó la solicitud inicial y pidió otro ensayo de fase 3.[1][2][3][4]",
- "otros": "éxtasis · MDMA · molly (apodos) · entactógeno",
- "portada": {
-  "img": "mdma-hero.jpg",
-  "alt": "Dibujo de la estructura química de MDMA.",
-  "pie": "Estructura química de MDMA (3,4-metilendioximetanfetamina).",
-  "cred": "Dibujo de APDER"
- },
+ "descripcion": "MDMA: el empatógeno que Merck registró en 1912 y Shulgin llevó a la psicoterapia. Qué es, su historia, cómo actúa, qué se estudia y sus riesgos.",
+ "entrada": "No existe en la naturaleza: Merck la registró en 1912 y quedó olvidada hasta que Alexander Shulgin la rehízo en 1976. Se la llama empatógeno porque su efecto es sobre todo emocional: cercanía y menos miedo.[1][2][5]",
+ "otros": "MDMA · 3,4-metilendioximetanfetamina · metilsafrilamina · éxtasis · Adam",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Entactógeno sintético"
+   "Empatógeno sintético de la familia de las fenetilaminas"
   ],
   [
    "territorio",
    "Territorio",
-   "Origen de laboratorio, Alemania y Estados Unidos"
+   "Sin territorio: nació en un laboratorio alemán"
   ],
   [
    "parte",
-   "Fuente",
-   "Síntesis farmacéutica"
+   "Parte usada",
+   "Síntesis; en los ensayos, MDMA pura en cápsulas"
   ],
   [
    "activos",
-   "Mecanismo",
-   "Libera serotonina; efecto prosocial"
+   "Principios activos",
+   "MDMA; libera serotonina, noradrenalina y dopamina"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Varias horas"
+   "30–60 min · 3–6 horas"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Shulgin, MAPS y terapeutas"
+   "Terapeutas de los años setenta, MAPS y la clínica actual"
   ]
  ],
  "guia": {
@@ -53,89 +47,125 @@
  },
  "planta": {
   "id": "la-planta",
-  "etq": "La sustancia",
-  "titulo": "Una molécula que esperó medio siglo",
+  "etq": "Química",
+  "titulo": "Una fenetilamina que no es psicodélica",
   "parrafos": [
-   "Se sintetizó y patentó en 1912 en Merck, como intermediario para fabricar un compuesto que frenara hemorragias.[2][3][8]",
-   "Merck la estudió en animales en 1927, de nuevo en 1952 y 1959, y decidió no investigarla en humanos.[7]",
-   "Hay versiones divergentes sobre el propósito original, entre anticoagulante y supresor del apetito, según la fuente.[3][6]"
+   "La MDMA es una fenetilamina, pariente química de las anfetaminas, con un puente de dos oxígenos sobre el anillo. No es un psicodélico clásico: cambia poco la percepción y mucho la emoción.[3]",
+   "No se encuentra en ninguna planta ni animal: toda la MDMA que existe salió de un laboratorio. En investigación se usa pura, en cápsulas, con cantidades conocidas.[3]",
+   "Se la llama empatógeno o entactógeno por su efecto central: sensación de cercanía, apertura y confianza, y menos miedo. Es por eso por lo que se ha probado como apoyo a la psicoterapia.[3][7]"
   ],
   "rasgos": [
    [
-    "Clase",
-    "Fenetilamina entactógena"
+    "Familia química",
+    "Fenetilamina (anfetamina sustituida)"
    ],
    [
-    "Año",
-    "1912"
+    "Fórmula",
+    "C₁₁H₁₅NO₂"
    ],
    [
-    "Redescubrimiento",
-    "1976"
+    "Origen",
+    "Laboratorio; no existe en la naturaleza"
    ],
    [
-    "Estatus clínico",
-    "En revisión"
+    "Descubierta",
+    "1912, en Merck (Darmstadt)"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha descriptiva: sin dosis ni síntesis."
+  "aviso": null
  },
  "tradicion": {
   "id": "memoria",
-  "etq": "Memoria e historia",
-  "titulo": "De Merck a Shulgin y a la clínica",
+  "etq": "Memoria y tradición",
+  "titulo": "Medio siglo en un cajón",
   "parrafos": [
-   "Alexander Shulgin la redescubrió en 1976 y comenzó sus autoexperimentos; fue él quien la introdujo en la psicoterapia.[2][5][6]",
-   "Hacia 1976 había dado MDMA a cientos de psicólogos en Estados Unidos.[9]",
-   "En 1978 Shulgin y Nichols describieron un estado alterado de conciencia controlable, con tonos emocionales y sensuales.[5]",
-   "Tras las audiencias, un juez recomendó en 1986 situarla en la lista III, por considerar que tenía uso médico aceptado.[5]",
-   "En 1996 MAPS completó el primer estudio de seguridad de fase 1 en terapia asistida.[9]"
+   "La MDMA apareció en Merck, en Darmstadt, en 1912, mientras la casa buscaba un compuesto para detener hemorragias. Un patente de ese año la menciona sin darle nombre propio, y la idea de que se buscara un supresor del apetito es un bulo que Merck ha desmentido.[1]",
+   "Siguió en el cajón durante décadas. En 1927 el químico Max Oberlin hizo pruebas en animales y las paró; hubo más ensayos en 1952, y en 1959 quizá las primeras pruebas en personas, aunque no está claro.[1]",
+   "La rescató Alexander Shulgin, que la sintetizó en 1976 y la probó en sí mismo.[1] De su mano llegó a psicoterapeutas de Estados Unidos, que entre finales de los setenta y 1985 la usaron en consulta con parejas y con personas con trauma.[2][5]",
+   "En los años ochenta se extendió en las discotecas con el nombre de «éxtasis», y el apodo apareció en California en 1984.[1] Desde los años 2000, MAPS impulsó los ensayos clínicos en estrés postraumático.[5]"
   ],
   "cronologia": [
    [
     "1912",
-    "Síntesis en Merck"
+    "Merck la obtiene en Darmstadt y la menciona en una patente.[1]"
+   ],
+   [
+    "1927",
+    "Max Oberlin hace las primeras pruebas en animales y las interrumpe.[1]"
    ],
    [
     "1976",
-    "Redescubrimiento por Shulgin"
+    "Alexander Shulgin la sintetiza de nuevo y la prueba en sí mismo.[1]"
    ],
    [
-    "2017",
-    "Designada terapia innovadora por la FDA"
+    "1984",
+    "Aparece en California el apodo «éxtasis».[1]"
    ],
    [
-    "2024",
-    "La FDA pide otro ensayo de fase 3"
+    "2021",
+    "Primer ensayo de fase 3 en estrés postraumático, con 90 personas.[7]"
+   ],
+   [
+    "2023",
+    "Australia abre el acceso con psiquiatras acreditados.[9]"
+   ],
+   [
+    "2026",
+    "Nueva Zelanda autoriza a dos psiquiatras a recetarla en un programa clínico.[10]"
    ]
   ],
-  "nombres": [],
+  "nombres": [
+   [
+    "MDMA",
+    "castellano e inglés"
+   ],
+   [
+    "3,4-metilendioximetanfetamina",
+    "nombre químico"
+   ],
+   [
+    "metilsafrilamina",
+    "nombre que le dio Merck en 1912"
+   ],
+   [
+    "éxtasis",
+    "castellano coloquial"
+   ],
+   [
+    "ecstasy",
+    "inglés coloquial"
+   ],
+   [
+    "Adam",
+    "nombre que usaban los terapeutas de los setenta"
+   ]
+  ],
   "nota_nombres": "",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
-  "etq": "Contexto y cuidado",
-  "titulo": "Origen y contexto",
+  "etq": "Territorio y cuidado",
+  "titulo": "Sin territorio, con una genealogía",
   "parrafos": [
-   "Alexander Shulgin la redescubrió en 1976 y comenzó sus autoexperimentos; fue él quien la introdujo en la psicoterapia.[2][5][6]"
+   "La MDMA no tiene pueblos ni paisaje: su lugar de origen es una fábrica química de Darmstadt, en Alemania, y de allí pasó, sesenta años después, a las consultas de California.[1][2] El mapa señala ese punto de partida."
   ],
   "uicn": null,
   "ayuda": [
-   "Informarse en fuentes fiables.",
-   "Distinguir investigación, experiencia y uso regulado.",
-   "Respetar los marcos legales y clínicos."
+   "No confundir la MDMA de los ensayos, pura y medida, con una pastilla de origen desconocido.",
+   "Recordar que lo que se vende como «tusi» o «cocaína rosa» no suele ser MDMA.",
+   "Separar el relato terapéutico del festivo: son contextos y riesgos distintos."
   ],
   "foto": null,
   "mapa": {
    "img": "mapa-mdma.svg",
    "alt": "Mapa de Alemania.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Lugar de la primera síntesis"
     ]
    ]
@@ -143,30 +173,65 @@
  },
  "quimica": {
   "id": "quimica",
-  "etq": "Química y mecanismo",
-  "titulo": "Serotonina y prosocialidad",
+  "etq": "Qué contiene",
+  "titulo": "Una oleada de serotonina",
   "parrafos": [
-   "A diferencia de otros psicodélicos, induce efectos prosociales de confianza y autocompasión, sin perder la funcionalidad del yo ni la lucidez perceptiva.[1]",
-   "Se citan tamaños de efecto grandes en TEPT (d de Cohen entre 1,95 y 2,10).[1]",
-   "La FDA designó la terapia asistida «Breakthrough Therapy» en 2017.[1]"
+   "Entra en las neuronas por los transportadores de serotonina y les hace soltar de golpe grandes cantidades de ese mensajero, y en menor medida de noradrenalina y dopamina. También aumenta la oxitocina, ligada al vínculo, y la vasopresina, que hace que los riñones retengan agua.[3]",
+   "El hígado la elimina sobre todo con una enzima que la propia MDMA bloquea, así que el cuerpo no la procesa de forma proporcional: en un estudio con voluntarios, triplicar la cantidad multiplicó por más de diez la MDMA en sangre.[4] Después, las reservas de serotonina tardan días en recuperarse.[3]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "MDMA",
+    "clase": "Fenetilamina",
+    "img": "mdma.svg",
+    "texto": "Hace que las neuronas liberen serotonina, noradrenalina y dopamina, y sube la oxitocina.[3]"
+   },
+   {
+    "nombre": "Serotonina",
+    "clase": "Triptamina del cuerpo",
+    "img": "serotonina.svg",
+    "texto": "El mensajero que la MDMA libera. Interviene en el ánimo, el sueño, la temperatura y la sensación de seguridad.[3]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Lo que se describe",
+  "titulo": "Cercanía, calor y un día después",
   "parrafos": [
-   "Se describe un aumento de empatía, apertura y emoción.[6]",
-   "Genera confianza y autocompasión con lucidez.[1]"
+   "Empieza entre los 30 y los 60 minutos, a veces con náuseas o tensión en la mandíbula, y luego llega una oleada de bienestar. Lo más intenso cae entre la primera y la tercera hora, y todo dura de tres a seis horas.[3]",
+   "Lo que más se describe es emocional: euforia, empatía, ganas de hablar y de contacto, menos miedo y menos actitud defensiva, con pocos cambios en la percepción.[3] En algunas personas quedan después uno a tres días de cansancio, ánimo bajo o irritabilidad, lo que se llama «el bajón».[3]"
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 6,
+   "tramos": [
+    [
+     "a",
+     0.5,
+     1,
+     "Sube"
+    ],
+    [
+     "b",
+     1,
+     3,
+     "Efecto pleno"
+    ],
+    [
+     "c",
+     3,
+     6,
+     "Baja"
+    ]
+   ],
    "res": [
     [
-     "Duración",
-     "varias horas, según el protocolo"
+     "Empieza",
+     "30–60 min"
+    ],
+    [
+     "Dura",
+     "3–6 h, con cansancio posterior"
     ]
    ]
   }
@@ -177,11 +242,10 @@
   "titulo": "Qué se ha estudiado",
   "nivel": 4,
   "parrafos": [
-   "Los estudios de fase 2 y 3 publicados con control de placebo han sido patrocinados por MAPS.[2]",
-   "Un acceso ampliado empezó en 2022 en entornos regulados por la FDA, aunque la FDA denegó la solicitud inicial en 2024.[1]",
-   "En 2006 se patrocinó un segundo estudio de fase 2 en Suiza, a cargo de Peter Oehen.[3]"
+   "En el primer ensayo de fase 3, con 90 personas, el tratamiento constaba de tres sesiones preparatorias, tres sesiones largas con MDMA o placebo y nueve de integración: al final, el 67 % de quienes recibieron MDMA ya no cumplía los criterios de estrés postraumático, frente al 32 % con placebo.[7] Un segundo ensayo, con 104 personas, halló resultados parecidos.[8]",
+   "Es difícil mantener el doble ciego, porque casi todos adivinan qué han recibido, y los ensayos excluyeron a muchas personas por enfermedades o medicación.[7] En España hubo un estudio piloto en Madrid con mujeres con estrés postraumático que se cerró antes de tiempo: solo seis participantes llegaron a recibir dosis bajas, que resultaron seguras.[6]"
   ],
-  "alcance": "Ensayos de fase 3 completados en TEPT; aprobación regulatoria pendiente."
+  "alcance": "Dos ensayos de fase 3 completados en estrés postraumático y acceso regulado en Australia y Nueva Zelanda. En España, solo investigación."
  },
  "cuidado": {
   "id": "cuidado",
@@ -189,64 +253,102 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Evidencia",
-    "Hay controversia sobre los ensayos y la regulación."
+    "Lo más peligroso",
+    "El golpe de calor y, en el extremo contrario, beber demasiada agua: la MDMA sube la temperatura y hace que el riñón retenga agua.[3]"
    ],
    [
-    "Cuerpo",
-    "Requiere evaluación médica previa en cualquier entorno clínico."
+    "Lo que no se mezcla",
+    "Los IMAO, incluidos algunos antidepresivos, la ayahuasca y la ruda siria: síndrome serotoninérgico y crisis de tensión. El litio y el tramadol también son peligrosos.[11]"
    ],
    [
-    "Contexto",
-    "La terapia asistida requiere equipo formado y marco clínico."
+    "El cuerpo",
+    "Sube el pulso y la tensión: cuenta en cualquier problema de corazón, y también en glaucoma, hígado, riñón o diabetes.[11]"
+   ],
+   [
+    "Los días siguientes",
+    "El cansancio y el ánimo bajo pueden durar hasta tres días. Repetir pronto da menos efecto y más efectos adversos.[3]"
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "Ecstasy",
+   "autor": "Julie Holland (eds.) · 2001",
+   "img": "biblioteca/portadas/libro-404.jpg",
+   "url": "biblioteca/ecstasy-holland/"
+  },
+  {
+   "titulo": "Acid Test",
+   "autor": "Tom Shroder · 2014",
+   "img": "biblioteca/portadas/libro-145.jpg",
+   "url": "biblioteca/acid-test/"
+  },
+  {
+   "titulo": "Ecstasy",
+   "autor": "Bruce Eisner · 1989",
+   "img": "biblioteca/portadas/libro-233.jpg",
+   "url": "biblioteca/ecstasy/"
+  }
+ ],
  "parientes": [
-  [
-   "molecula",
-   "Ketamina",
-   "Disociativo",
-   "Otra sustancia en psiquiatría.",
-   "enciclopedia/ketamina/"
-  ],
-  [
-   "molecula",
-   "2C-B",
-   "Fenetilamina",
-   "Mezcla histórica «Nexus flip».",
-   "enciclopedia/2c-b/"
-  ],
   [
    "molecula",
    "Mescalina",
    "Fenetilamina natural",
-   "Parientes químicos lejanos.",
+   "La fenetilamina de los cactus, de la que es prima lejana.",
    "enciclopedia/mescalina/"
+  ],
+  [
+   "molecula",
+   "2C-B",
+   "Fenetilamina sintética",
+   "Otra fenetilamina de laboratorio, esta sí psicodélica.",
+   "enciclopedia/2c-b/"
+  ],
+  [
+   "molecula",
+   "Ketamina",
+   "Disociativo",
+   "La otra molécula con uso clínico abierto en psiquiatría.",
+   "enciclopedia/ketamina/"
+  ],
+  [
+   "molecula",
+   "Psilocibina",
+   "Triptamina",
+   "El psicodélico más estudiado en salud mental.",
+   "enciclopedia/psilocibina/"
   ]
  ],
  "fuentes": [
-  "Psychiatry Online. <em>MDMA-assisted therapy</em>. psychiatryonline.org/doi/10.1176/appi.ajp.20230681.",
-  "Protocolo clínico, MDMA y TEPT en militares. cdn.clinicaltrials.gov/large-docs/62/NCT07704762/Prot_000.pdf.",
-  "MAPS. <em>Towards Breakthrough Healing</em> (Bulletin 2017). maps.org/news/bulletin/towards-breakthrough-healing-a-history-and-overview-of-clinical-mdma-research-3/.",
-  "Springer Nature Communities. <em>Treating PTSD with MDMA-assisted therapy</em>. communities.springernature.com/posts/treating-ptsd-with-mdma-assisted-therapy-a-long-time-in-coming.",
-  "MIND Foundation. <em>A History of Ecstasy Science</em>. mind-foundation.org/?p=1625.",
-  "O'Brien, S. <em>MDMA-assisted therapy: challenges, clinical trials, and the future</em>. Cambridge Core. cambridge.org/core/product/6CDEA4B298F1958CEAEEEA384B0145D1/core-reader.",
-  "MAPS. Williams, E. <em>Towards Breakthrough Healing</em>. maps.org/news/bulletin/articles/420-bulletin-spring-2017/6618-towards-breakthrough-healing-a-history-and-overview-of-clinical-mdma-research-3.",
-  "STAT News. MDMA, FDA y Lykos. statnews.com/2024/08/09/mdma-ptsd-fda-lykos-psychedelics-need-to-know/.",
-  "Benzinga. <em>A Brief History Of MDMA</em>. benzinga.com/z/27404938."
+  "Adam D. The truth about ecstasy’s unlikely trip from lab to dance floor. The Guardian. 18 de agosto de 2006, sobre el trabajo de Freudenmann RW, Öxler F y Bernschneider-Reif S en Addiction 2006;101(9):1241-1245. maps.org/news/media/truth_about_ecstacys_unlikely_trip_from_lab_to_dance_floor/",
+  "Benzenhöfer U, Passie T. Rediscovering MDMA (ecstasy): the role of the American chemist Alexander T. Shulgin. Addiction. 2010;105(8):1355-1361.",
+  "Chary M. Metilendioximetanfetamina (MDMA). Manual MSD, versión para profesionales. 2026. msdmanuals.com/es/professional/temas-especiales/drogas-ilícitas-y-tóxicas/metilendioximetanfetamina",
+  "de la Torre R, Farré M, Ortuño J, et al. Non-linear pharmacokinetics of MDMA («ecstasy») in humans. Br J Clin Pharmacol. 2000;49(2):104-109. doi.org/10.1046/j.1365-2125.2000.00121.x",
+  "Shulgin A, Shulgin A. PiHKAL: A Chemical Love Story. Berkeley: Transform Press; 1991.",
+  "Bouso JC, Doblin R, Farré M, Alcázar MA, Gómez-Jarabo G. MDMA-assisted psychotherapy using low doses in a small sample of women with chronic posttraumatic stress disorder. J Psychoactive Drugs. 2008;40(3):225-236. doi.org/10.1080/02791072.2008.10400637",
+  "Mitchell JM, Bogenschutz M, Lilienstein A, et al. MDMA-assisted therapy for severe PTSD: a randomized, double-blind, placebo-controlled phase 3 study. Nat Med. 2021;27(6):1025-1033. doi.org/10.1038/s41591-021-01336-3",
+  "Mitchell JM, Ot’alora G M, van der Kolk B, et al. MDMA-assisted therapy for moderate to severe PTSD: a randomized, placebo-controlled phase 3 trial. Nat Med. 2023;29(10):2473-2480. doi.org/10.1038/s41591-023-02565-4",
+  "Therapeutic Goods Administration (Australia). Change to classification of psilocybin and MDMA to enable prescribing by authorised psychiatrists. 2023. tga.gov.au/news/media-releases/change-classification-psilocybin-and-mdma-enable-prescribing-authorised-psychiatrists",
+  "Ministerio de Salud de Nueva Zelanda (Manatū Hauora). Two psychiatrists granted approval to prescribe medicinal MDMA for PTSD. 2026. health.govt.nz/news/two-psychiatrists-granted-approval-to-prescribe-medicinal-mdma-for-ptsd",
+  "Energy Control. Prospecto: éxtasis (MDMA). energycontrol.org/files/pdfs/prospecto_extasis.pdf"
  ],
  "tipo_txt": "Molécula",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
-  "Matamoscas",
-  "amanita-muscaria"
+  "Matarique",
+  "matarique"
  ],
  "siguiente": [
   "Mescalina",
   "mescalina"
- ]
+ ],
+ "portada": {
+  "img": "mdma-hero.jpg",
+  "alt": "Dibujo de la estructura química de MDMA.",
+  "pie": "Estructura química de MDMA (3,4-metilendioximetanfetamina).",
+  "cred": "Dibujo de APDER"
+ }
 }

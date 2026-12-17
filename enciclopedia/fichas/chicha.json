@@ -1,0 +1,364 @@
+{
+ "slug": "chicha",
+ "tipo": "preparado",
+ "migas": "Preparado · Bebida fermentada · Andes",
+ "nombre": "Chicha",
+ "cientifico": "Bebida de maíz fermentado",
+ "autoridad": "",
+ "descripcion": "Chicha: la cerveza de maíz de los Andes. Qué es, cómo la hacían las acllas del Inca, quién la guarda hoy, qué contiene y qué conviene saber.",
+ "entrada": "Es la cerveza de maíz de los Andes. Se bebía junto al Titicaca hace casi tres mil años, sostuvo la economía del Imperio inca y hoy la siguen haciendo mujeres que cuelgan una bandera roja sobre la puerta cuando hay chicha.[3][6]",
+ "otros": "aqha · aqa · azua · chicha de jora · chicha de muko · maize beer",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Cerveza de maíz, ritual y cotidiana"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Andes centrales, de Ecuador al noroeste argentino"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Maíz germinado o mascado; a veces, frutos"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Alcohol, casi siempre en baja graduación"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Chicheras andinas; antes, las acllas del Inca"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Qué es",
+  "titulo": "Del almidón al azúcar, del azúcar al alcohol",
+  "parrafos": [
+   "La chicha es una cerveza: un cereal cuyo almidón se convierte en azúcar y después en alcohol. En los Andes ese cereal es sobre todo el maíz, aunque hay chichas de molle, de quinua, de yuca o de fruta.[1]",
+   "El paso difícil es despertar el almidón. Hay dos caminos antiguos: hacer germinar el grano, que da la <em>jora</em>, o mascar la harina para que la saliva haga el trabajo, que da la chicha de <em>muko</em>.[1][2]",
+   "Después el líquido se cuece, se cuela y fermenta varios días en grandes tinajas de barro.[1] No es una bebida que se guarde: se agria en menos de una semana.[2]"
+  ],
+  "rasgos": [
+   [
+    "Base",
+    "Maíz; también molle, yuca o frutas"
+   ],
+   [
+    "Elaboración",
+    "Germinado o mascado, cocido y fermentado"
+   ],
+   [
+    "Quién lo hace",
+    "Sobre todo mujeres, las chicheras"
+   ],
+   [
+    "Alcohol",
+    "Suave: casi siempre menos del 5 %[2]"
+   ]
+  ],
+  "foto": {
+   "img": "chicha-planta.jpg",
+   "alt": "Jora: maíz germinado y seco, en un mercado de Perú.",
+   "pie": "Jora: maíz germinado y seco, en un mercado de Perú.",
+   "cred": "Carlo Brescia · CC BY-SA 4.0"
+  },
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Beber juntos para trabajar juntos",
+  "parrafos": [
+   "Junto al lago Titicaca, los restos de almidón y fitolitos muestran que el maíz llegó, entre 800 y 250 a. C., ya convertido en chicha. Se bebía en espacios ceremoniales, y beber juntos sellaba lazos entre familias.[3]",
+   "Hace unos mil años, en la meseta de Cerro Baúl, al sur del Perú, los wari tenían una cervecería que hacía chicha con bayas de molle, un árbol que necesita mucha menos agua que el maíz. La servían en vasijas de casi un metro, decoradas con rostros de antepasados y señores.[4]",
+   "El Estado inca pagaba el trabajo con fiestas de comida y bebida.[2] Las acllas, mujeres escogidas, aprendían a elaborarla en el <em>acllahuasi</em>.[1] Un par de keros gemelos era una invitación que obligaba a devolver con trabajo en canales y caminos.[6] Un señor del valle de Jequetepeque lo resumió en el siglo XVI: la gente obedecía a los nobles porque estos le daban de beber.[5]",
+   "Las autoridades coloniales y la Iglesia pusieron trabas a la chicha y reprimieron el beber ritual. Aun así sigue viva: en Ollantaytambo o en la costa norte del Perú, hay mujeres que la hacen en casa y vierten el primer chorro del día en el suelo, para la Pachamama.[6]"
+  ],
+  "cronologia": [
+   [
+    "800–250 a. C.",
+    "En la cuenca del Titicaca, el maíz ya se bebe como chicha en espacios ceremoniales.[3]"
+   ],
+   [
+    "Hace unos mil años",
+    "Los wari elaboran chicha de molle en una cervecería de Cerro Baúl, en Moquegua.[4]"
+   ],
+   [
+    "Siglos XV–XVI",
+    "El Inca reparte chicha a quienes trabajan para el Estado; las acllas la elaboran.[1][2]"
+   ],
+   [
+    "1566",
+    "Una ordenanza colonial del norte del Perú veta dar chicha y otras bebidas a los indígenas.[6]"
+   ],
+   [
+    "Hacia 1900",
+    "Campañas higienistas andinas la asocian a la suciedad, el delito y la pereza.[6]"
+   ],
+   [
+    "Hoy",
+    "Una bandera roja sobre la puerta anuncia que en esa casa hay chicha.[6]"
+   ]
+  ],
+  "nombres": [
+   [
+    "chicha",
+    "castellano"
+   ],
+   [
+    "aqha, aqa",
+    "quechua"
+   ],
+   [
+    "aqha wasi",
+    "quechua: la chichería"
+   ],
+   [
+    "azua",
+    "otro nombre andino"
+   ],
+   [
+    "chicha de jora",
+    "de maíz germinado"
+   ],
+   [
+    "chicha de muko",
+    "de maíz mascado"
+   ],
+   [
+    "yamor",
+    "Otavalo, Ecuador"
+   ],
+   [
+    "masato",
+    "de yuca, Amazonia"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "De la costa al altiplano",
+  "parrafos": [
+   "Su corazón está en los Andes centrales: Perú, Bolivia y Ecuador, con ramas en Colombia, Chile y el noroeste argentino. Cada lugar tiene la suya: la frutillada de fresa en Cusco, el <em>yamor</em> de las fiestas de Otavalo a comienzos de septiembre, chichas de manzana y uva en Chile o de yuca en la Amazonia.[1] La chicha morada, de maíz morado, es otra cosa: un refresco sin fermentar.[1]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Comprarla a quien la hace, en su casa o en su chichería.",
+   "Cuidar las variedades locales de maíz, que sostienen las distintas chichas.",
+   "Respetar los gestos que la acompañan, como la primera ofrenda a la tierra."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-chicha.svg",
+   "alt": "Mapa de Sudamérica: en color, los Andes centrales, de Ecuador al noroeste de Argentina, donde la chicha de maíz tiene su tradición; con puntos, Cusco, Cerro Baúl y la península de Taraco, en el Titicaca.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Tradición de la chicha de maíz"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Almidón que se vuelve alcohol",
+  "parrafos": [
+   "El maíz guarda su energía en forma de almidón, que las levaduras no pueden fermentar. Al germinar el grano, o al mascarlo, unas enzimas lo cortan en azúcares; en la saliva, esa enzima es la ptialina. Después las levaduras convierten esos azúcares en alcohol.[1]",
+   "La graduación suele quedar por debajo del 5 %, pero según cómo se haga puede ir del 1 al 12 %.[2] Las fuentes consultadas no le atribuyen otro principio activo que el alcohol."
+  ],
+  "moleculas": [
+   {
+    "nombre": "Etanol",
+    "clase": "Alcohol",
+    "img": null,
+    "texto": "Lo producen las levaduras al fermentar los azúcares del maíz. Es el único principio activo que le atribuyen las fuentes consultadas."
+   },
+   {
+    "nombre": "Maltosa",
+    "clase": "Azúcar",
+    "img": null,
+    "texto": "El azúcar que sale del almidón cuando el grano germina o se masca; es el alimento de las levaduras.[1]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Una bebida que se comparte",
+  "parrafos": [
+   "Se toma en grupo: en fiestas, en faenas colectivas, en ofrendas y en ritos de paso. El gesto de beber juntos, a menudo con vasos pareados, pesa tanto como la bebida.[1][6]",
+   "Las fuentes consultadas no dan datos fiables sobre cuándo empieza ni cuánto dura su efecto. Lo que sí dicen es que su fuerza cambia mucho de una chicha a otra.[2]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 1,
+  "parrafos": [
+   "La chicha se ha estudiado sobre todo desde la arqueología: restos de almidón, cerámicas y cervecerías antiguas. En Cerro Azul, en el valle de Cañete, la cocina de un recinto hacía de cervecería, con tinajas que juntas podían contener al menos 5000 litros.[5]",
+   "La antropología ha mostrado cómo la bebida sostenía el trabajo y el poder en los Andes.[2] Las fuentes consultadas no recogen estudios sobre sus efectos en la salud."
+  ],
+  "alcance": "Arqueología y etnografía; no son estudios de efectos ni de usos terapéuticos."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Es alcohol",
+    "Aunque sea suave y casera, la chicha de jora lleva alcohol, y su graduación cambia mucho de una elaboración a otra.[2]"
+   ],
+   [
+    "Una bebida viva",
+    "Se agria en pocos días.[2] La que huele o sabe mal no se bebe."
+   ],
+   [
+    "Lo que no se mezcla",
+    "Tranquilizantes, opioides y otros sedantes: con el alcohol, sus efectos se suman."
+   ],
+   [
+    "No toda chicha fermenta",
+    "La chicha morada, de maíz morado con fruta y especias, no fermenta y no lleva alcohol.[1]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Uncorking the Past",
+   "autor": "Patrick E. McGovern · 2009",
+   "img": null,
+   "url": "biblioteca/uncorking-the-past/"
+  },
+  {
+   "titulo": "Sacred and Herbal Healing Beers",
+   "autor": "Stephen Harrod Buhner · 1998",
+   "img": null,
+   "url": "biblioteca/sacred-and-herbal-healing-beers/"
+  },
+  {
+   "titulo": "Drunk",
+   "autor": "Edward Slingerland · 2021",
+   "img": null,
+   "url": "biblioteca/drunk/"
+  }
+ ],
+ "parientes": [
+  [
+   "preparado",
+   "Pulque",
+   "Savia fermentada de maguey",
+   "La otra gran bebida fermentada de América, en México.",
+   "enciclopedia/otras/#pulque"
+  ],
+  [
+   "preparado",
+   "Balché",
+   "Corteza de Lonchocarpus y miel",
+   "La bebida ritual fermentada de los mayas.",
+   "enciclopedia/balche/"
+  ],
+  [
+   "planta",
+   "Coca",
+   "Erythroxylum coca",
+   "La otra planta que acompaña la vida ritual andina.",
+   "enciclopedia/coca/"
+  ],
+  [
+   "preparado",
+   "Kykeon",
+   "Bebida sagrada de cebada",
+   "Otra bebida de cereal con papel ritual, en Grecia.",
+   "enciclopedia/kykeon/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Chicha</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Chicha",
+  "Jennings J, Antrobus KL, Atencio SJ, et al. Drinking beer in a blissful mood: alcohol production, operational chains, and feasting in the ancient world. Current Anthropology. 2005;46(2):275-303. doi.org/10.1086/427119",
+  "Logan AL, Hastorf CA, Pearsall DM. «Let's drink together»: early ceremonial use of maize in the Titicaca Basin. Latin American Antiquity. 2012. cambridge.org/core/journals/latin-american-antiquity",
+  "Inside Science (AIP). How the first empire of the Andes ensured a steady beer supply. 2019. Sobre Williams PR, Nash DJ, et al. Sustainability. 2019;11(8):2333. aip.org/inside-science/how-the-first-empire-of-the-andes-ensured-a-steady-beer-supply",
+  "University of Michigan, Peru Archaeology. Brewing maize beer (Cerro Azul, valle de Cañete). sites.lsa.umich.edu/peru-archaeology/brewing/",
+  "Mugits J. The persistence of chicha. American Indian Magazine (NMAI). 2018;19(2). americanindianmagazine.org/story/persistence-chicha"
+ ],
+ "tipo_txt": "Preparado",
+ "galeria": [
+  {
+   "img": "chicha-g1.jpg",
+   "cls": "g5",
+   "alt": "Chicha de jora en vaso, en Huancayo (Perú).",
+   "pie": "Chicha de jora en vaso, en Huancayo (Perú).",
+   "cred": "Dtarazona · dominio público"
+  },
+  {
+   "img": "chicha-g2.jpg",
+   "cls": "g7",
+   "alt": "Clarito servido en un poto, junto a la jarra, en Catacaos.",
+   "pie": "Clarito servido en un poto, junto a la jarra, en Catacaos.",
+   "cred": "Dtarazona · dominio público"
+  },
+  {
+   "img": "chicha-g3.jpg",
+   "cls": "g7",
+   "alt": "Un vaso de chicha de maíz en Cobija (Bolivia).",
+   "pie": "Un vaso de chicha de maíz en Cobija (Bolivia).",
+   "cred": "Carlillasa · CC BY-SA 4.0"
+  },
+  {
+   "img": "chicha-g4.jpg",
+   "cls": "g5",
+   "alt": "Chicha en un cuenco decorado.",
+   "pie": "Chicha en un cuenco decorado.",
+   "cred": "JARB-UNMSM · CC BY-SA 4.0"
+  }
+ ],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Chautle",
+  "chautle"
+ ],
+ "siguiente": [
+  "Chiric sanango",
+  "chiric-sanango"
+ ],
+ "portada": {
+  "img": "chicha-hero.jpg",
+  "alt": "Fotografía: Chicha en un cuenco, en la Fiesta del Huán de Boyacá (Colombia).",
+  "pie": "Chicha en un cuenco, en la Fiesta del Huán de Boyacá (Colombia).",
+  "cred": "Tisquesusa · CC BY 4.0"
+ }
+}

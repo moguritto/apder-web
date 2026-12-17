@@ -1,0 +1,313 @@
+{
+ "slug": "loto-sagrado",
+ "tipo": "planta",
+ "migas": "Planta · Nelumbonáceas · Del Caspio a Asia oriental, Asia tropical y Australia",
+ "nombre": "Loto sagrado",
+ "cientifico": "Nelumbo nucifera",
+ "autoridad": "Gaertn.",
+ "descripcion": "Loto sagrado (Nelumbo nucifera): la flor de Asia que sale limpia del barro. Su lugar en las religiones, su nuciferina y lo que se ha estudiado.",
+ "entrada": "Es la flor sagrada de hindúes y budistas, que nace en el barro y se abre limpia sobre el agua. Se come y se usa como medicina en toda Asia. No es el loto azul de Egipto, que es un nenúfar.[1][3]",
+ "otros": "loto indio · kamal · padma · lián · hasu · sacred lotus · Egyptian bean",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Planta acuática sagrada, alimento y medicina"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Del Caspio al Extremo Oriente, Asia tropical y Australia"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Semillas, rizoma, hojas y flores"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Nuciferina y otros alcaloides; flavonoides"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Tradiciones hindú, budista y jainista; las cocinas de Asia"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Hojas que no se mojan",
+  "parrafos": [
+   "Es una planta acuática perenne que echa rizomas en el barro del fondo de lagos, ríos y pantanos poco profundos.[1][3] Las hojas, redondas y con el rabillo clavado en el centro, se alzan sobre el agua en tallos de uno a dos metros y la repelen por completo: es el llamado «efecto loto».[1]",
+   "Las flores, blancas o rosadas, pueden medir unos treinta centímetros y producen calor para atraer a los polinizadores.[2][3] Las semillas viven muchísimo: en un antiguo cauce del noreste de China se hicieron germinar semillas de unos 1300 años.[3]",
+   "Su pariente vivo más cercano no es el nenúfar con el que comparte estanque, sino el plátano de sombra.[4]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Nelumbonaceae"
+   ],
+   [
+    "Forma de vida",
+    "Acuática perenne, con rizoma"
+   ],
+   [
+    "Hoja",
+    "Redonda, alzada sobre el agua"
+   ],
+   [
+    "Flor",
+    "Blanca o rosa, sobre un tallo alto"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Una flor que sale limpia del barro",
+  "parrafos": [
+   "Es sagrada para hindúes y budistas, y también para jainistas y sijs, como imagen de la belleza, la pureza y lo divino.[1][3] Nace del fango y abre sobre el agua una flor sin mancha.",
+   "En la tradición hindú brota del ombligo de Vishnu, y su flor de mil pétalos es el trono de Brahmā.[4] Según la tradición budista, florecieron lotos cuando nació el Buda, y uno de los grandes textos del budismo mahayana se llama el Sutra del Loto.[3]",
+   "Llegó a Egipto en la Antigüedad, y su cápsula de semillas aparece en la iconografía egipcia y en los textos védicos.[2][4] No hay que confundirlo con el loto azul egipcio, que es un nenúfar: el loto sagrado levanta sus flores sobre tallos altos, y el nenúfar las deja casi a ras del agua.[3]"
+  ],
+  "cronologia": [
+   [
+    "Hace más de 3000 años",
+    "Se cultiva en China como planta de adorno, medicina y alimento.[1]"
+   ],
+   [
+    "Siglo XI",
+    "El filósofo neoconfuciano Zhou Dunyi lo convierte en símbolo de la pureza moral.[3]"
+   ],
+   [
+    "1788",
+    "Joseph Gaertner publica el nombre <em>Nelumbo nucifera</em>.[1]"
+   ],
+   [
+    "1846",
+    "Un artista indio anónimo lo pinta en acuarela; la lámina se guarda hoy en Edimburgo.[4]"
+   ],
+   [
+    "1972",
+    "Un estudio en roedores describe en sus alcaloides efectos parecidos a los de la clorpromazina.[5]"
+   ],
+   [
+    "2016",
+    "Se mide el perfil de la nuciferina sobre decenas de receptores del cerebro.[5]"
+   ]
+  ],
+  "nombres": [
+   [
+    "loto sagrado, loto indio",
+    "castellano"
+   ],
+   [
+    "kamal (कमल)",
+    "hindi"
+   ],
+   [
+    "padma",
+    "sánscrito"
+   ],
+   [
+    "lián (莲)",
+    "chino"
+   ],
+   [
+    "hasu (蓮)",
+    "japonés"
+   ],
+   [
+    "sacred lotus, Egyptian bean",
+    "inglés"
+   ],
+   [
+    "nadru",
+    "cachemir, el rizoma"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del Caspio a Australia",
+  "parrafos": [
+   "Su área natural va de Ucrania y el norte de Irán al Extremo Oriente ruso, Asia tropical y el norte y el noreste de Australia.[1] Se cultiva en todo el mundo y se ha asilvestrado en el este de Estados Unidos.[3]",
+   "La UICN aún no lo ha evaluado. En el centro de China, sus poblaciones silvestres han menguado por la acuicultura.[1]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Cuidar los humedales y lagunas donde crece silvestre.",
+   "No soltarlo en aguas donde no es nativo.",
+   "Comprar productos de loto bien identificados: el nombre «loto» se usa para plantas distintas."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-loto-sagrado.svg",
+   "alt": "Mapa: en oscuro, el área aproximada del loto sagrado, del Caspio y el sur de Asia a Japón y el norte de Australia.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada del loto sagrado"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Un alcaloide que calma",
+  "parrafos": [
+   "Las semillas contienen flavonoides y alcaloides, y el rizoma es rico en polifenoles.[2] El alcaloide más conocido es la nuciferina, de la familia de las aporfinas.[1][5]",
+   "En el laboratorio, la nuciferina bloquea varios receptores de la serotonina, entre ellos el 5-HT2A, el de los psicodélicos, y activa en parte el receptor D2 de la dopamina. Su perfil se parece al de algunos antipsicóticos modernos.[5]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Nuciferina",
+    "clase": "Alcaloide aporfínico",
+    "img": "nuciferina.svg",
+    "texto": "Bloquea el receptor 5-HT2A y activa en parte el D2; en ratones frena una conducta típica de los alucinógenos.[5]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Calma, no visiones",
+  "parrafos": [
+   "No es una planta visionaria. Sus semillas se han usado como sedante, y la medicina oriental le atribuye la capacidad de calmar las alteraciones emocionales.[2][5]",
+   "En ratones, la nuciferina no imita a los psicodélicos: al contrario, frena una de sus conductas típicas.[5] No hay datos fiables de cuándo empieza ni de cuánto dura su efecto en personas."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Desde los años setenta, estudios en roedores describen en sus alcaloides efectos parecidos a los de los antipsicóticos.[5] En 2016, la nuciferina se comportó en ratones como un antipsicótico atípico.[5]",
+   "Las hojas se estudian por sus efectos sobre el peso, las grasas y el azúcar de la sangre, y los extractos de semilla, por su acción antioxidante y antiinflamatoria.[2]"
+  ],
+  "alcance": "Estudios de laboratorio y en animales; no hay ensayos que prueben un efecto sobre la mente en personas.[2]"
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "No confundirlo con el loto azul ni con productos «de loto» de etiqueta vaga: el mismo nombre cubre plantas distintas.[3]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Antipsicóticos y otros fármacos que actúan sobre la dopamina o la serotonina: la nuciferina toca esos receptores.[5]"
+   ],
+   [
+    "Con medicación",
+    "Se aconseja prudencia por posibles molestias digestivas e interacciones con fármacos; si se toma medicación, consultar antes.[2]"
+   ],
+   [
+    "Alergias",
+    "Son raras, pero quien tenga alergias alimentarias debería probarlo poco a poco.[2]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Secret Drugs of Buddhism",
+   "autor": "Mike Crowley",
+   "img": null,
+   "url": "biblioteca/secret-drugs-of-buddhism-505/"
+  },
+  {
+   "titulo": "Shamanism and Tantra in the Himalayas",
+   "autor": "Claudia Müller-Ebeling, Christian Rätsch y Surendra Bahadur Shahi · 2002",
+   "img": "biblioteca/portadas/libro-106.jpg",
+   "url": "biblioteca/shamanism-and-tantra-in-the-himalayas/"
+  },
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Loto azul",
+   "Nymphaea caerulea",
+   "El nenúfar azul de Egipto, con el que tanto se confunde.",
+   "enciclopedia/loto-azul/"
+  ],
+  [
+   "preparado",
+   "Soma",
+   "Bebida de los himnos védicos",
+   "La planta sagrada de los textos védicos.",
+   "enciclopedia/soma/"
+  ],
+  [
+   "planta",
+   "Brahmi",
+   "Bacopa monnieri",
+   "Otra planta de la India con el nombre de Brahmā.",
+   "enciclopedia/brahmi/"
+  ],
+  [
+   "planta",
+   "Betel",
+   "Piper betle",
+   "Otra planta central en las ceremonias hindúes.",
+   "enciclopedia/betel/"
+  ]
+ ],
+ "fuentes": [
+  "Royal Botanic Gardens, Kew. <em>Nelumbo nucifera</em> Gaertn. Plants of the World Online. powo.science.kew.org/taxon/urn:lsid:ipni.org:names:605422-1/general-information",
+  "Yang H, He S, Feng Q, et al. Lotus (<em>Nelumbo nucifera</em>): a multidisciplinary review of its cultural, ecological, and nutraceutical significance. Bioresour Bioprocess. 2024;11(1):18. doi.org/10.1186/s40643-024-00734-y",
+  "Dam ATK. Plant spotlight: sacred lotus. Brooklyn Botanic Garden. 2024. bbg.org/news/plant_profile_sacred_lotus_nelumbo_nucifera",
+  "Royal Botanic Garden Edinburgh. «22. <em>Nelumbo nucifera</em> Gaertner, Nelumbonaceae». Stories. stories.rbge.org.uk/archives/25753 (consultada el 13-12-2026).",
+  "Farrell MS, McCorvy JD, Huang XP, et al. In vitro and in vivo characterization of the alkaloid nuciferine. PLoS One. 2016;11(3):e0150602. doi.org/10.1371/journal.pone.0150602"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Loto azul",
+  "loto-azul"
+ ],
+ "siguiente": [
+  "LSA",
+  "lsa"
+ ]
+}

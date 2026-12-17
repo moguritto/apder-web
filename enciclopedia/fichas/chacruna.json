@@ -78,7 +78,12 @@
     "Pequeño y rojo"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "chacruna-planta.jpg",
+   "alt": "Flores diminutas y blancas agrupadas sobre el tallo.",
+   "pie": "Flores diminutas y blancas agrupadas sobre el tallo.",
+   "cred": "A.Benedito · CC BY-SA 4.0"
+  },
   "lamina": null,
   "aviso": null
  },
@@ -140,10 +145,10 @@
   "mapa": {
    "img": "mapa-chacruna.svg",
    "alt": "Mapa con dos zonas sombreadas en ocre sobre la Amazonía y la selva atlántica de Brasil.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la chacruna"
     ]
    ]
@@ -161,7 +166,7 @@
    {
     "nombre": "DMT",
     "clase": "Triptamina · principal",
-    "img": null,
+    "img": "dmt.svg",
     "texto": "Presente en la hoja en cantidad variable; solo es activo por vía oral junto a los inhibidores de la MAO de la liana.[2][3]"
    }
   ]
@@ -277,14 +282,43 @@
   "Riba J, Valle M, Urbano G, et al. Human pharmacology of ayahuasca: subjective and cardiovascular effects, monoamine metabolite excretion, and pharmacokinetics. J Pharmacol Exp Ther. 2003;306(1):73-83."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "chacruna-g1.jpg",
+   "cls": "g5",
+   "alt": "Un arbusto con frutos jóvenes entre las hojas.",
+   "pie": "Un arbusto con frutos jóvenes entre las hojas.",
+   "cred": "Carlo Brescia · CC BY-SA 4.0"
+  },
+  {
+   "img": "chacruna-g2.jpg",
+   "cls": "g7",
+   "alt": "Frutos rojizos agrupados entre hojas brillantes.",
+   "pie": "Frutos rojizos agrupados entre hojas brillantes.",
+   "cred": "Lachmii · CC BY-SA 4.0"
+  },
+  {
+   "img": "chacruna-g3.jpg",
+   "cls": "g7",
+   "alt": "Recogida de hojas de chacruna para preparar ayahuasca.",
+   "pie": "Recogida de hojas de chacruna para preparar ayahuasca.",
+   "cred": "Jaime Torres/Archivo Centro Takiwasi · CC BY-SA 4.0"
+  },
+  {
+   "img": "chacruna-g4.jpg",
+   "cls": "g5",
+   "alt": "Hojas lisas y brillantes, de un verde claro.",
+   "pie": "Hojas lisas y brillantes, de un verde claro.",
+   "cred": "CostaPPPR · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Cebil",
-  "cebil"
+  "Celastro",
+  "celastro"
  ],
  "siguiente": [
-  "Chaliponga",
-  "chaliponga"
+  "Chacruna amazónica",
+  "chacruna-amazonica"
  ]
 }

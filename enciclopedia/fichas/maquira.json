@@ -1,0 +1,307 @@
+{
+ "slug": "maquira",
+ "tipo": "planta",
+ "migas": "Planta · Moráceas · Amazonía brasileña y Guayanas",
+ "nombre": "Maquira",
+ "cientifico": "Maquira sclerophylla",
+ "autoridad": "(Ducke) C.C.Berg",
+ "descripcion": "Maquira (Maquira sclerophylla): el árbol amazónico de un rapé casi olvidado. Qué se sabe de su uso, qué contiene y por qué hay que ir con cautela.",
+ "entrada": "Es un árbol de la selva húmeda amazónica, apreciado por su madera. De su fruto seco se hacía un rapé, el «rapé dos índios», que hoy solo recuerdan algunos ancianos.[1]",
+ "otros": "rapé dos índios · muiratinga · pau tanino · Olmedioperebea sclerophylla",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Árbol de selva húmeda, de madera comercial"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Amazonía brasileña, Guayanas y Venezuela"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El fruto seco, molido como rapé"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Glucósidos cardiacos en la corteza; el fruto, sin analizar"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Los ancianos de la región de Pariana, en la Amazonía central"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Un árbol de madera antes que de visiones",
+  "parrafos": [
+   "Pertenece a la familia de la higuera y la morera. Adolpho Ducke la describió en 1922 como <em>Olmedioperebea sclerophylla</em>, y Cornelis Berg la pasó en 1969 al género <em>Maquira</em>.[4]",
+   "Es un árbol de la selva tropical húmeda.[4] Su madera, de densidad media y alta y de tonos pardos o amarillentos, lleva conductos de látex y se comercia en Brasil como muiratinga.[6]",
+   "Para casi todos los que la conocen es un árbol maderable. Su papel en un rapé es una nota al margen, que apenas ha dejado rastro escrito.[5]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Moraceae"
+   ],
+   [
+    "Forma de vida",
+    "Árbol de selva húmeda"
+   ],
+   [
+    "Parte usada",
+    "El fruto seco"
+   ],
+   [
+    "Otro uso",
+    "Madera, como muiratinga"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Un rapé que se fue con los ancianos",
+  "parrafos": [
+   "Lo poco que se sabe llegó de segunda mano. En 1946 el botánico Black contó a Richard Evans Schultes que en la Amazonía brasileña se hacía un rapé alucinógeno con el fruto seco de este árbol.[1]",
+   "Se llamaba «rapé dos índios» y su zona era la región de Pariana, en la Amazonía central, al sur del gran río. Cuando Schultes hizo balance en 1984, ya no se usaba: solo los ancianos lo recordaban, unido a una ceremonia que se celebraba una vez al año.[1] Se tomaba en danzas rituales.[5]",
+   "Las fuentes consultadas no dan el nombre del pueblo que lo preparaba, ni cómo se llamaba el rapé en su lengua. Conviene decirlo así antes que inventarlo.",
+   "En 1985, una gran revisión de los rapés de América lo colocó en el grupo más incierto: ni el uso ritual ni sus principios activos estaban bien establecidos.[2]"
+  ],
+  "cronologia": [
+   [
+    "1922",
+    "Adolpho Ducke la describe como <em>Olmedioperebea sclerophylla</em>.[4]"
+   ],
+   [
+    "1946",
+    "El botánico Black comunica a Schultes que su fruto seco se toma como rapé.[1]"
+   ],
+   [
+    "1969",
+    "Cornelis Berg la sitúa en el género <em>Maquira</em>.[4]"
+   ],
+   [
+    "1984",
+    "Schultes escribe que el rapé ya no se usa y solo los ancianos lo recuerdan.[1]"
+   ],
+   [
+    "1985",
+    "Una revisión la sitúa entre los rapés de uso y química dudosos.[2]"
+   ],
+   [
+    "1991",
+    "Se aísla de la corteza un glucósido cardiaco derivado de la estrofantidina.[3]"
+   ]
+  ],
+  "nombres": [
+   [
+    "rapé dos índios",
+    "portugués de Brasil, «rapé de los indios»"
+   ],
+   [
+    "muiratinga",
+    "portugués de Brasil, nombre de la madera"
+   ],
+   [
+    "pau tanino, pau de índio",
+    "portugués de Brasil"
+   ],
+   [
+    "<em>Olmedioperebea sclerophylla</em>",
+    "nombre botánico antiguo"
+   ],
+   [
+    "<em>Perebea xinguana</em>",
+    "sinónimo botánico"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del escudo guayanés al corazón de Brasil",
+  "parrafos": [
+   "Es nativa del norte y del centro-oeste de Brasil, de Guyana, Surinam, la Guayana Francesa y Venezuela. Vive en el bioma de selva tropical húmeda.[4]",
+   "El rapé, en cambio, se asocia a un lugar concreto: la región de Pariana, en la Amazonía central brasileña.[1]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Reconocer que este saber pertenece a los pueblos de la zona y a sus mayores.",
+   "Preferir madera certificada: es un árbol que se tala para el comercio.",
+   "No reconstruir un rito perdido a partir de una línea de un libro."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-maquira.svg",
+   "alt": "Mapa del norte de Sudamérica: en color oscuro, el área aproximada de la maquira, del escudo guayanés y el sur de Venezuela a la Amazonía y el centro-oeste de Brasil.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la maquira"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Una química que apunta al corazón",
+  "parrafos": [
+   "Lo único aislado con certeza viene de la corteza: un glucósido cardiaco cuyo núcleo es la estrofantidina.[3] Es la misma familia de sustancias que la de la dedalera, que actúa sobre el músculo del corazón.",
+   "El fruto, que era lo que se molía para el rapé, no tenía ningún análisis químico publicado en 1984. Extractos de una especie hermana, <em>Maquira calophylla</em>, no mostraron efectos psicoactivos en animales.[1]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Estrofantidina",
+    "clase": "Núcleo de un glucósido cardiaco",
+    "img": null,
+    "texto": "Es la parte no azucarada del cardenólido principal de la corteza.[3] No explica por sí sola un efecto visionario."
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Una palabra y ninguna descripción",
+  "parrafos": [
+   "Las fuentes solo dicen que el rapé era «alucinógeno».[1] No hay relatos de quien lo tomó, ni de cómo empezaba, cuánto duraba o qué se sentía.",
+   "Por eso no hay datos fiables sobre la experiencia. Lo honrado es dejar el hueco a la vista."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "La investigación se limita al laboratorio: la identificación química de la corteza y pruebas en animales con una especie emparentada.[3][1]",
+   "Nadie ha estudiado el rapé en personas, y no se sabe si el fruto contiene sustancias psicoactivas.[1][2]"
+  ],
+  "alcance": "Ni siquiera está claro qué sustancia causaba el efecto que recordaban los ancianos."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "La corteza contiene glucósidos cardiacos.[3] Son sustancias que actúan sobre el corazón y no admiten pruebas caseras."
+   ],
+   [
+    "Una tradición perdida",
+    "Ya no hay quien guíe su uso: solo quedaba el recuerdo de los ancianos.[1]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Medicamentos para el corazón y otras plantas con glucósidos cardiacos: podrían sumar efectos."
+   ],
+   [
+    "Rapés con nombre exótico",
+    "Un rapé comercial «amazónico» no garantiza qué planta lleva ni de dónde viene."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Pharmacotheon",
+   "autor": "Jonathan Ott · 1993",
+   "img": "biblioteca/portadas/libro-368.jpg",
+   "url": "biblioteca/pharmacotheon/"
+  },
+  {
+   "titulo": "Shamanic Snuffs or Entheogenic Errhines",
+   "autor": "Jonathan Ott",
+   "img": null,
+   "url": "biblioteca/shamanic-snuffs-or-entheogenic-errhines-600/"
+  },
+  {
+   "titulo": "Plants of the Gods",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1979",
+   "img": null,
+   "url": "biblioteca/plants-of-the-gods/"
+  }
+ ],
+ "parientes": [
+  [
+   "preparado",
+   "Rapé",
+   "Nicotiana rustica con ceniza",
+   "El rapé de tabaco, el más extendido de la Amazonía.",
+   "enciclopedia/rape/"
+  ],
+  [
+   "planta",
+   "Epená",
+   "Virola spp.",
+   "El rapé de resina de árbol de los pueblos del Orinoco y el río Negro.",
+   "enciclopedia/epena/"
+  ],
+  [
+   "planta",
+   "Yopo",
+   "Anadenanthera peregrina",
+   "El rapé de semillas mejor documentado del norte de Sudamérica.",
+   "enciclopedia/yopo/"
+  ],
+  [
+   "planta",
+   "Koribo",
+   "Tanaecium nocturnum",
+   "Otro rapé de la Amazonía brasileña, de química aún incierta.",
+   "enciclopedia/koribo/"
+  ]
+ ],
+ "fuentes": [
+  "Schultes RE. Fifteen years of study of psychoactive snuffs of South America: 1967–1982, a review. J Ethnopharmacol. 1984;11(1):17-32.",
+  "De Smet PAGM. A multidisciplinary overview of intoxicating snuff rituals in the western hemisphere. J Ethnopharmacol. 1985;13(1):3-49. doi.org/10.1016/0378-8741(85)90060-1",
+  "Carvalho JE, Torres LMB, Lapa AJ. Cardiac glycosides isolated from the Indian-snuff, <em>Maquira sclerophylla</em> Ducke. Mem Inst Oswaldo Cruz. 1991;86(supl. 2):235-236. doi.org/10.1590/S0074-02761991000600052",
+  "Royal Botanic Gardens, Kew. <em>Maquira sclerophylla</em> (Ducke) C.C.Berg. Plants of the World Online. powo.science.kew.org/taxon/urn:lsid:ipni.org:names:152824-2",
+  "Wikipedia. «Maquira sclerophylla». en.wikipedia.org/wiki/Maquira_sclerophylla (consultada el 13-12-2026).",
+  "Richter HG, Dallwitz MJ. Commercial timbers: descriptions, illustrations, identification, and information retrieval. 2000. Entrada «Maquira sclerophylla». www-archiv.fdm.uni-hamburg.de/b-online/wood/english/mormascl.htm"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Mapacho",
+  "mapacho"
+ ],
+ "siguiente": [
+  "Marihuanilla",
+  "marihuanilla"
+ ]
+}

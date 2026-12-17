@@ -4,94 +4,130 @@
  "migas": "Cactus · Cactáceas · Andes occidentales de Perú",
  "nombre": "Antorcha peruana",
  "cientifico": "Echinopsis peruviana",
- "autoridad": "(Britton & Rose) Friedrich & G.D.Rowley",
- "descripcion": "Antorcha peruana (Echinopsis peruviana): cactus columnar de los Andes occidentales de Perú, pariente del San Pedro, con mescalina en algunas poblaciones.",
- "entrada": "Un cactus columnar de crecimiento rápido de la vertiente occidental de los Andes peruanos. Se le conoce en inglés como «Peruvian torch» y se agrupa con el San Pedro entre los cactus de mescalina de los Andes, aunque su contenido varía mucho y los datos son contradictorios.[1][2][3]",
- "otros": "antorcha peruana · Peruvian torch · Trichocereus peruvianus · Echinopsis peruviana",
- "portada": {
-  "img": "antorcha-peruana-hero.jpg",
-  "alt": "Fotografía: Antorcha peruana (Echinopsis peruviana).",
-  "pie": "Antorcha peruana (<em>Echinopsis peruviana</em>).",
-  "cred": "Carlo Brescia · CC BY-SA 4.0"
- },
+ "autoridad": "(Britton & Rose) H.Friedrich & G.D.Rowley",
+ "descripcion": "Antorcha peruana (Echinopsis peruviana): cactus columnar de los Andes del Perú que Kew une al cactus peruano. Historia, nombres y una mescalina muy variable.",
+ "entrada": "Un cactus columnar azulado de la vertiente occidental de los Andes del Perú, descrito en 1920. Para Kew es hoy parte del cactus peruano, <em>Echinopsis macrogona</em>. Su mescalina va de nada a cantidades moderadas, según la planta.[1][3]",
+ "otros": "Peruvian torch · San Pedro macho · Trichocereus peruvianus · Echinopsis macrogona",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Cactus columnar andino, pariente del San Pedro"
+   "Cactus columnar azulado, hoy incluido en el cactus peruano"
   ],
   [
    "territorio",
    "Territorio",
-   "Vertiente occidental de los Andes, Perú"
+   "Vertiente occidental de los Andes del Perú"
   ],
   [
    "parte",
    "Parte usada",
-   "Tallo"
+   "El tallo"
   ],
   [
    "activos",
    "Principios activos",
-   "Mescalina (contenido variable)"
+   "Mescalina, en cantidad muy variable o nula"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Sin datos fiables en las fuentes consultadas"
+   "45–90 min · 8–12 h, si hay mescalina"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Curanderos andinos del norte de Perú, en torno al San Pedro"
+   "Curanderos andinos del Perú, dentro del mundo del San Pedro"
   ]
  ],
- "guia": null,
+ "guia": {
+  "titulo": "Guía completa de la mescalina",
+  "texto": "Interacciones, quién no debería tomarla y qué hacer si algo va mal.",
+  "url": "sustancias/mescalina/"
+ },
  "planta": {
   "id": "la-planta",
   "etq": "Botánica",
-  "titulo": "Un cactus de antorcha",
+  "titulo": "Una columna azulada de costillas redondas",
   "parrafos": [
-   "<em>Echinopsis peruviana</em> (sinónimo <em>Trichocereus peruvianus</em>) es un cactus columnar de crecimiento rápido, nativo de la vertiente occidental de los Andes de Perú, entre unos 2000 y 3000 m de altitud.[1]",
-   "La parte del género <em>Echinopsis</em> que antes se llamaba <em>Trichocereus</em> reúne a los cactus columnares andinos que se agrupan como «San Pedro».[2][4]",
-   "Los límites entre los cactus columnares cultivados siguen sin estar resueltos, y un nombre de vivero no equivale a una identificación botánica.[5]"
+   "Es un cactus columnar de tres a seis metros, de tallos verde azulados, como escarchados, de ocho a dieciocho centímetros de grosor. Crece erguido y con los años puede arquearse o tumbarse. Tiene de seis a nueve costillas anchas y redondeadas.[2]",
+   "Las espinas salen en grupos de seis a ocho, rígidas, de color miel a pardo, de uno a cuatro centímetros. Las flores son grandes y blancas.[2]",
+   "Britton y Rose la describieron en 1920 como <em>Trichocereus peruvianus</em>, y en 1974 Friedrich y Rowley la pasaron a <em>Echinopsis</em>.[1][4] Kew la trata hoy como la misma especie que el cactus peruano, que tiene ficha propia.[1]"
   ],
   "rasgos": [
    [
     "Familia",
-    "Cactáceas"
+    "Cactaceae"
    ],
    [
-    "Hábito",
-    "Columnar, crecimiento rápido"
+    "Altura",
+    "De 3 a 6 m"
    ],
    [
-    "Altitud",
-    "2000–3000 m"
+    "Costillas",
+    "De 6 a 9, anchas y redondeadas"
    ],
    [
-    "Origen",
-    "Andes occidentales de Perú"
+    "Flor",
+    "Grande y blanca"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "antorcha-peruana-planta.jpg",
+   "alt": "Un capullo floral cubierto de pelos oscuros.",
+   "pie": "Un capullo floral cubierto de pelos oscuros.",
+   "cred": "Carlo Brescia · CC BY-SA 4.0"
+  },
   "lamina": null,
   "aviso": null
  },
  "tradicion": {
   "id": "memoria",
   "etq": "Memoria y tradición",
-  "titulo": "Un cactus a la sombra del San Pedro",
+  "titulo": "Un cactus que se usa junto a sus hermanos",
   "parrafos": [
-   "Las fuentes consultadas no recogen un uso tradicional propio de esta especie distinto del del San Pedro; los usos documentados se refieren al grupo de cactus columnares andinos.[3][4]",
-   "En la costa norte de Perú, los curanderos emplean el San Pedro para diagnosticar y curar enfermedades, en una práctica ligada a la estructura social de la comunidad.[6]",
-   "Según ICEERS, la ceremonia del San Pedro tiene más de 3000 años y posiblemente hasta unos 8000.[7]"
+   "No tiene una tradición separada de la del San Pedro, nombre que en los Andes abarca a los cactus columnares tenidos por medicina. En algunos catálogos figura como «San Pedro macho».[2][4]",
+   "Su uso por curanderos del Perú está documentado. Un estudio de 2010 lo recoge de una obra peruana y de informantes, y uno de ellos contó que cerca de Matucana, en la sierra de Lima, se usan varias especies del grupo sin distinguirlas.[3]",
+   "De allí viene su forma más conocida en las colecciones, la KK242. Otras llevan nombres de lugar, como Áncash, Tarma o Puquio, pero son nombres de vivero, sin valor botánico.[2][3]"
   ],
-  "cronologia": [],
+  "cronologia": [
+   [
+    "1920",
+    "Britton y Rose describen <em>Trichocereus peruvianus</em>.[1]"
+   ],
+   [
+    "1955",
+    "Djerassi y su equipo no encuentran mescalina en plantas silvestres del Perú.[3]"
+   ],
+   [
+    "1974",
+    "Friedrich y Rowley la pasan al género <em>Echinopsis</em>.[4]"
+   ],
+   [
+    "1977",
+    "Pardanani mide un 0,82 % de mescalina en plantas de semilla KK242 cultivadas en California.[3]"
+   ],
+   [
+    "2010",
+    "Un esqueje de la KK242 de Matucana da un 0,24 %, cifra baja para el grupo.[3]"
+   ],
+   [
+    "2012",
+    "Albesiano la incluye en <em>Trichocereus macrogonus</em>, y Kew sigue ese criterio.[1]"
+   ]
+  ],
   "nombres": [
    [
     "antorcha peruana",
     "castellano"
+   ],
+   [
+    "San Pedro macho",
+    "castellano"
+   ],
+   [
+    "San Pedro",
+    "castellano andino, para todo el grupo"
    ],
    [
     "Peruvian torch",
@@ -99,34 +135,38 @@
    ],
    [
     "<em>Trichocereus peruvianus</em>",
-    "sinónimo científico"
+    "nombre científico de 1920"
    ]
   ],
-  "nota_nombres": "«San Pedro» abarca también cactus emparentados con mescalina: el nombre puede designar una planta, un cultivar, un preparado o una clase ritual.[5]",
+  "nota_nombres": "Kew la incluye en <em>Echinopsis macrogona</em>, siguiendo a Albesiano (2012): esta ficha y la del cactus peruano hablan de la misma planta.[1]",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
   "etq": "Territorio y cuidado",
-  "titulo": "La vertiente occidental andina",
+  "titulo": "La ladera seca sobre la costa",
   "parrafos": [
-   "Es nativa de la vertiente occidental de los Andes de Perú, entre 2000 y 3000 m.[1]",
-   "Circulan numerosas variedades con nombres de vivero o de colección sin validez científica, ligadas a localidades como Ancash, Ayacucho, Cuzco o Trujillo.[1]"
+   "Es nativa de la vertiente occidental de los Andes del Perú, entre unos 2000 y 3000 metros. Las formas de colección proceden de valles de Áncash, Lima, Junín, Huancavelica y Ayacucho.[2] Al estar incluida en el cactus peruano, no tiene una evaluación de conservación propia."
   ],
   "uicn": null,
   "ayuda": [
-   "Distinguirla de otros cactus columnares con identificación fiable.",
-   "Preferir ejemplares de cultivo antes que extracciones silvestres.",
-   "Respetar el contexto de los curanderos andinos."
+   "No cortar cactus silvestres: los esquejes de cultivo bastan.",
+   "No tomar un nombre de vivero como garantía de especie ni de contenido.",
+   "Respetar el sentido que tiene el San Pedro para los curanderos andinos."
   ],
-  "foto": null,
+  "foto": {
+   "img": "antorcha-peruana-territorio.jpg",
+   "alt": "Columnas de antorcha peruana en una ladera de Perú.",
+   "pie": "Columnas de antorcha peruana en una ladera de Perú.",
+   "cred": "David F · CC BY 4.0"
+  },
   "mapa": {
    "img": "mapa-antorcha-peruana.svg",
-   "alt": "Mapa con la vertiente occidental de los Andes peruanos sombreada.",
-   "mundo": true,
+   "alt": "Mapa del Perú con una franja sobre la vertiente occidental de los Andes y Matucana señalada.",
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la antorcha peruana"
     ]
    ]
@@ -135,28 +175,39 @@
  "quimica": {
   "id": "quimica",
   "etq": "Qué contiene",
-  "titulo": "Mescalina, pero no siempre",
+  "titulo": "Mescalina, en la medida que quiera la planta",
   "parrafos": [
-   "Es una de varias especies de <em>Echinopsis</em> andinas en las que se ha comunicado la presencia de mescalina.[1]",
-   "Algunos estudios no hallaron mescalina en ejemplares silvestres peruanos de esta especie.[1]",
-   "Un estudio analítico de 14 taxones y cultivares de <em>Echinopsis</em> encontró mescalina en todos, con un rango amplio de concentraciones; la relación entre ese contenido y el uso chamánico real no está clara.[8]"
+   "Su alcaloide conocido es la mescalina, el mismo del peyote y del San Pedro.[3][5] Pero sus cifras son de las más dispares del grupo: dos estudios antiguos no hallaron nada, y otros han dado entre un 0,24 y un 0,82 % del peso seco.[3]",
+   "Puede deberse a errores de identificación, a la genética, al clima o al método de análisis. Un San Pedro de los mercados de curanderos dio unas veinte veces más que la KK242.[2][3]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "Mescalina",
+    "clase": "Fenetilamina · alcaloide principal",
+    "img": "mescalina.svg",
+    "texto": "Activa el receptor de serotonina 5-HT2A, como la psilocibina y el LSD.[5]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Sin datos propios fiables",
+  "titulo": "Un día largo, si la planta lo trae",
   "parrafos": [
-   "Las fuentes consultadas no ofrecen descripciones fiables de la experiencia con esta especie en concreto, ni de su aparición o duración."
+   "No hay descripciones fiables con esta forma en concreto. Como su mescalina va de nada a moderada, el efecto es imprevisible, y no se adivina mirando la planta.[3]",
+   "Cuando la hay, los tiempos son los de esa molécula: empieza entre los 45 y los 90 minutos y dura de ocho a doce horas, a veces catorce. Con el cactus son frecuentes las náuseas y los vómitos al principio.[5]"
   ],
   "tiempo": {
    "horas": 0,
    "tramos": [],
    "res": [
     [
+     "Empieza",
+     "45–90 min, si hay mescalina"
+    ],
+    [
      "Dura",
-     "sin datos fiables"
+     "8–12 h, a veces 14"
     ]
    ]
   }
@@ -167,10 +218,10 @@
   "titulo": "Qué se ha estudiado",
   "nivel": 2,
   "parrafos": [
-   "Se ha estudiado su contenido en mescalina dentro de trabajos analíticos sobre <em>Echinopsis</em>.[8]",
-   "La identificación botánica sigue siendo un problema abierto en el grupo.[5]"
+   "Se han estudiado su química y su nombre. En 2010 se midió la mescalina de catorce cactus del grupo: los curanderos suelen usar los más ricos, y la KK242 quedó entre los pobres.[3]",
+   "Los ensayos modernos en personas usan mescalina pura, no este cactus.[5]"
   ],
-  "alcance": "Estudios químicos y botánicos; sin investigación clínica específica."
+  "alcance": "Análisis químicos y botánicos. Ningún estudio en personas con esta planta."
  },
  "cuidado": {
   "id": "cuidado",
@@ -178,50 +229,113 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Identidad",
-    "Su contenido varía mucho entre poblaciones y la identificación botánica es incierta.[1][5]"
+    "Qué planta es",
+    "Antorcha peruana, cactus peruano y San Pedro se confunden, y los nombres de vivero no aseguran la especie.[2][3]"
    ],
    [
-    "Contexto",
-    "Es un saber de curanderos andinos en torno al San Pedro, no una práctica de la especie en sí.[6]"
+    "Cuánto lleva",
+    "De nada a cantidades moderadas, según la planta. No se puede saber mirándola.[3]"
    ],
    [
-    "Lo que no se sabe",
-    "Faltan datos tradicionales y clínicos propios."
+    "El corazón",
+    "La mescalina sube la tensión y el pulso durante horas. Con problemas cardíacos, no conviene.[5]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "El litio es la combinación más peligrosa: convulsiones y psicosis. Con antecedentes de psicosis o trastorno bipolar, tampoco.[5]"
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "Trout's Notes on San Pedro & Related Trichocereus Species",
+   "autor": "K. Trout · 2005",
+   "img": null,
+   "url": "biblioteca/trout-s-notes-on-san-pedro-related-trichocereus-species/"
+  },
+  {
+   "titulo": "Mescaline",
+   "autor": "Mike Jay · 2019",
+   "img": "biblioteca/portadas/libro-271.jpg",
+   "url": "biblioteca/mescaline/"
+  },
+  {
+   "titulo": "Peyote and Other Psychoactive Cacti",
+   "autor": "Adam Gottlieb · 1977",
+   "img": "biblioteca/portadas/libro-365.jpg",
+   "url": "biblioteca/peyote-and-other-psychoactive-cacti/"
+  }
+ ],
  "parientes": [
+  [
+   "cactus",
+   "Cactus peruano",
+   "Echinopsis macrogona",
+   "Para Kew, la misma especie: aquí está su historia entera.",
+   "enciclopedia/cactus-peruano/"
+  ],
   [
    "cactus",
    "San Pedro",
    "Echinopsis pachanoi",
-   "Su pariente más conocido, con uso ritual milenario.",
+   "El cactus clásico de los curanderos del norte del Perú.",
    "enciclopedia/san-pedro/"
   ],
   [
    "cactus",
-   "Peyote",
-   "Lophophora williamsii",
-   "Otro cactus con mescalina, de México.",
-   "enciclopedia/peyote/"
+   "Achuma",
+   "Echinopsis lageniformis",
+   "La wachuma de los valles de Bolivia.",
+   "enciclopedia/achuma/"
+  ],
+  [
+   "molecula",
+   "Mescalina",
+   "3,4,5-trimetoxifenetilamina",
+   "Su principio activo, con guía propia.",
+   "sustancias/mescalina/"
   ]
  ],
  "fuentes": [
-  "Wikipedia. <em>Echinopsis peruviana</em>. en.wikipedia-on-ipfs.org/wiki/Echinopsis_peruviana.",
-  "Wikipedia. <em>Psychoactive cactus</em>. wikipedia.org/wiki/Psychoactive_cacti.",
-  "ICEERS. <em>San Pedro: Basic Info</em> (otras especies del género). iceers.org/?p=5495.",
-  "Wikipedia. <em>Trichocereus macrogonus</em> var. <em>pachanoi</em>. wikipedia.org/wiki/Huachuca.",
-  "LILA visionary.art. <em>Echinopsis pachanoi</em> (taxonomía y nombres). visionary.art/pharmakon/plants/echinopsis-pachanoi/.",
-  "Dobkin de Ríos, M. <em>Trichocereus pachanoi—A Mescaline Cactus Used in Folk Healing in Peru</em>. bibliography.maps.org/resources/download/13068.",
-  "ICEERS. <em>San Pedro: Basic Info</em>. iceers.org/san-pedro-basic-info/.",
-  "Ogunbodede, O. et al. (2010). <em>Journal of Ethnopharmacology</em> 131: 356–362. uvm.edu/~dbarring/241/241_PUBS/ogunbodede2010.pdf."
+  "Royal Botanic Gardens, Kew. Plants of the World Online: <em>Trichocereus peruvianus</em> Britton & Rose, Cact. 2: 136 (1920), sinónimo de <em>Echinopsis macrogona</em> (sigue a Albesiano 2012, Haseltonia 18: 116-139). powo.science.kew.org/taxon/257118-2.",
+  "Wikipedia (copia IPFS). «<em>Echinopsis peruviana</em>» (descripción, distribución, formas de colección y química; cita a Djerassi et al. 1955 y Agurell 1969). en.wikipedia-on-ipfs.org/wiki/Echinopsis_peruviana.",
+  "Ogunbodede O, McCombs D, Trout K, Daley P, Terry M. New mescaline concentrations from 14 taxa/cultivars of <em>Echinopsis</em> spp. (Cactaceae) («San Pedro») and their relevance to shamanic practice. J Ethnopharmacol. 2010;131(2):356-362. doi:10.1016/j.jep.2010.07.021. uvm.edu/~dbarring/241/241_PUBS/ogunbodede2010.pdf.",
+  "GBIF. <em>Echinopsis peruviana</em> (Britton & Rose) H.Friedrich & G.D.Rowley, I.O.S. Bull. 3(31): 97 (1974); nombre común «San Pedro macho». gbif.org/species/7281309.",
+  "APDER. Mescalina: guía (tiempos, efectos, interacciones y riesgos; cita a Ley et al. 2023 y Klaiber et al. 2024). apder.org/sustancias/mescalina/."
  ],
  "tipo_txt": "Cactus",
- "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "galeria": [
+  {
+   "img": "antorcha-peruana-g1.jpg",
+   "cls": "g5",
+   "alt": "Flor abierta contra el cielo, en Chavín de Huántar.",
+   "pie": "Flor abierta contra el cielo, en Chavín de Huántar.",
+   "cred": "Carlo Brescia · CC BY-SA 4.0"
+  },
+  {
+   "img": "antorcha-peruana-g2.jpg",
+   "cls": "g7",
+   "alt": "Una flor de perfil, junto al tallo espinoso.",
+   "pie": "Una flor de perfil, junto al tallo espinoso.",
+   "cred": "Carlo Brescia · CC BY-SA 4.0"
+  },
+  {
+   "img": "antorcha-peruana-g3.jpg",
+   "cls": "g7",
+   "alt": "Una flor abierta entre capullos.",
+   "pie": "Una flor abierta entre capullos.",
+   "cred": "Randy · CC BY 2.0"
+  },
+  {
+   "img": "antorcha-peruana-g4.jpg",
+   "cls": "g5",
+   "alt": "Flor blanca sobre un tallo verde azulado, en Perú.",
+   "pie": "Flor blanca sobre un tallo verde azulado, en Perú.",
+   "cred": "Thibaud Aronson · CC BY-SA 4.0"
+  }
+ ],
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Amanita pantera",
   "amanita-pantera"
@@ -229,5 +343,11 @@
  "siguiente": [
   "Ashwagandha",
   "ashwagandha"
- ]
+ ],
+ "portada": {
+  "img": "antorcha-peruana-hero.jpg",
+  "alt": "Fotografía: Antorcha peruana (Echinopsis peruviana).",
+  "pie": "Antorcha peruana (<em>Echinopsis peruviana</em>).",
+  "cred": "Carlo Brescia · CC BY-SA 4.0"
+ }
 }

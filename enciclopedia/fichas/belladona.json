@@ -75,7 +75,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "belladona-lamina.jpg",
+   "alt": "Lámina antigua: Köhler's Medizinal-Pflanzen. Gera, siglo XIX.",
+   "titulo": "Atropa belladonna",
+   "pie": "<em>Köhler's Medizinal-Pflanzen</em>. Gera, siglo XIX.",
+   "cred": "Dominio público"
+  },
   "aviso": "Todas sus partes contienen alcaloides tropánicos y son muy tóxicas. No es una planta para manipular, probar ni identificar por cuenta propia."
  },
  "tradicion": {
@@ -132,14 +138,19 @@
    "Mantenerla lejos de niños y animales si se cultiva.",
    "Conocer su historia y no repetir mitos sobre brujería como si fueran hechos."
   ],
-  "foto": null,
+  "foto": {
+   "img": "belladona-territorio.jpg",
+   "alt": "Belladona en un bosque de la reserva natural de Wildmoos.",
+   "pie": "Belladona en un bosque de la reserva natural de Wildmoos.",
+   "cred": "Gras-Ober · CC BY-SA 3.0"
+  },
   "mapa": {
    "img": "mapa-belladona.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre Europa y Asia occidental.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada original de la belladona"
     ]
    ]
@@ -157,19 +168,19 @@
    {
     "nombre": "Atropina",
     "clase": "Alcaloide tropánico",
-    "img": null,
+    "img": "atropina.svg",
     "texto": "Forma racémica de la hiosciamina; dilata la pupila.[4][7]"
    },
    {
     "nombre": "Escopolamina",
     "clase": "Alcaloide tropánico",
-    "img": null,
+    "img": "datura.svg",
     "texto": "Anticolinérgico potente, con efectos psicoactivos.[3][4]"
    },
    {
     "nombre": "Hiosciamina",
     "clase": "Alcaloide tropánico",
-    "img": null,
+    "img": "atropina.svg",
     "texto": "Uno de los principales alcaloides de la planta.[3][7]"
    }
   ]
@@ -263,7 +274,36 @@
   "Springer. Tropane alkaloids review. Nat Prod Bioprospect. 2022. link.springer.com/10.1007/s13659-022-00357-w."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "belladona-g1.jpg",
+   "cls": "g5",
+   "alt": "Bayas negras y brillantes, cada una sobre su cáliz estrellado.",
+   "pie": "Bayas negras y brillantes, cada una sobre su cáliz estrellado.",
+   "cred": "Agnieszka Kwiecień, Nova · CC BY-SA 4.0"
+  },
+  {
+   "img": "belladona-g2.jpg",
+   "cls": "g7",
+   "alt": "Flores acampanadas y frutos todavía verdes.",
+   "pie": "Flores acampanadas y frutos todavía verdes.",
+   "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+  },
+  {
+   "img": "belladona-g3.jpg",
+   "cls": "g7",
+   "alt": "Una baya abierta, llena de semillas.",
+   "pie": "Una baya abierta, llena de semillas.",
+   "cred": "Agnieszka Kwiecień, Nova · CC BY-SA 4.0"
+  },
+  {
+   "img": "belladona-g4.jpg",
+   "cls": "g5",
+   "alt": "Una planta cargada de frutos maduros.",
+   "pie": "Una planta cargada de frutos maduros.",
+   "cred": "H · CC BY-SA 3.0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
   "Beleño negro",

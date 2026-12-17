@@ -74,7 +74,12 @@
     "Hojas secas"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "hierba-de-los-suenos-planta.jpg",
+   "alt": "Una planta joven de Calea ternifolia en maceta.",
+   "pie": "Una planta joven de <em>Calea ternifolia</em> en maceta.",
+   "cred": "GreenZeb · CC BY-SA 3.0"
+  },
   "lamina": null,
   "aviso": null
  },
@@ -142,10 +147,10 @@
   "mapa": {
    "img": "mapa-hierba-de-los-suenos.svg",
    "alt": "Mapa con una zona sombreada en ocre de México a Costa Rica.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la hierba de los sueños"
     ]
    ]
@@ -163,7 +168,7 @@
    {
     "nombre": "Ácido clorogénico",
     "clase": "Ácido fenólico",
-    "img": null,
+    "img": "acido-clorogenico.svg",
     "texto": "Descrito en la hoja.[7]"
    },
    {
@@ -264,7 +269,7 @@
   "hierba-de-la-pastora"
  ],
  "siguiente": [
-  "Iboga",
-  "iboga"
+  "Hierba de San Juan",
+  "hierba-de-san-juan"
  ]
 }

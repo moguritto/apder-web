@@ -142,10 +142,10 @@
   "mapa": {
    "img": "mapa-cohoba.svg",
    "alt": "Mapa con las Antillas Mayores sombreadas.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la cohoba"
     ]
    ]
@@ -244,8 +244,8 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Coca",
-  "coca"
+  "Coca de Levante",
+  "coca-de-levante"
  ],
  "siguiente": [
   "Cola de león",

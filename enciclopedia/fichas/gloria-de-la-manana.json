@@ -144,10 +144,10 @@
   "mapa": {
    "img": "mapa-gloria-de-la-manana.svg",
    "alt": "Mapa con una zona sombreada en ocre desde México hasta el norte de Sudamérica.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la gloria de la mañana (trópicos del Nuevo Mundo)"
     ]
    ]
@@ -165,7 +165,7 @@
    {
     "nombre": "Ergina (LSA)",
     "clase": "Ergolina · principal",
-    "img": null,
+    "img": "ergina.svg",
     "texto": "Amida del ácido lisérgico; el alcaloide principal de las semillas de varias convolvuláceas.[1][6]"
    },
    {
@@ -274,8 +274,8 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Frijolillo",
-  "frijolillo"
+  "Galphimia",
+  "galphimia"
  ],
  "siguiente": [
   "Guayusa",

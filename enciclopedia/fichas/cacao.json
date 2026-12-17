@@ -79,7 +79,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "cacao-lamina.jpg",
+   "alt": "Lámina antigua: Köhler's Medizinal-Pflanzen. Gera, siglo XIX.",
+   "titulo": "Theobroma cacao",
+   "pie": "<em>Köhler's Medizinal-Pflanzen</em>. Gera, siglo XIX.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -140,14 +146,19 @@
    "Preferir a quienes trabajan directamente con comunidades productoras.",
    "Respetar el cacao como alimento sagrado de pueblos que lo guardan, no como moda."
   ],
-  "foto": null,
+  "foto": {
+   "img": "cacao-territorio.jpg",
+   "alt": "Un cacao con frutos en el sotobosque, en Panamá.",
+   "pie": "Un cacao con frutos en el sotobosque, en Panamá.",
+   "cred": "keesgroenendijk · CC BY 4.0"
+  },
   "mapa": {
    "img": "mapa-cacao.svg",
    "alt": "Mapa con dos zonas sombreadas en ocre: la Alta Amazonía y Mesoamérica.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Origen en la Alta Amazonía y uso ceremonial en Mesoamérica (áreas aproximadas)"
     ]
    ]
@@ -165,7 +176,7 @@
    {
     "nombre": "Teobromina",
     "clase": "Metilxantina · principal",
-    "img": null,
+    "img": "cacao.svg",
     "texto": "Estimulante más suave que la cafeína; su semivida en voluntarios sanos es de unas 10 horas, más larga que la de la cafeína.[5]"
    }
   ]
@@ -281,14 +292,43 @@
   "Autoridad Europea de Seguridad Alimentaria (EFSA). EFSA explains risk assessment: caffeine. 2015. efsa.europa.eu."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "cacao-g1.jpg",
+   "cls": "g5",
+   "alt": "Flores que brotan directamente de la corteza.",
+   "pie": "Flores que brotan directamente de la corteza.",
+   "cred": "Nativeplants garden · CC BY-SA 4.0"
+  },
+  {
+   "img": "cacao-g2.jpg",
+   "cls": "g7",
+   "alt": "Mazorcas colgando del tronco y de las ramas.",
+   "pie": "Mazorcas colgando del tronco y de las ramas.",
+   "cred": "VpuipV · CC BY-SA 4.0"
+  },
+  {
+   "img": "cacao-g3.jpg",
+   "cls": "g7",
+   "alt": "Una mazorca abierta: semillas envueltas en pulpa blanca.",
+   "pie": "Una mazorca abierta: semillas envueltas en pulpa blanca.",
+   "cred": "USAID Digital Development · CC BY 2.0"
+  },
+  {
+   "img": "cacao-g4.jpg",
+   "cls": "g5",
+   "alt": "Hojas nuevas, de un rojo cobrizo.",
+   "pie": "Hojas nuevas, de un rojo cobrizo.",
+   "cred": "Nativeplants garden · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
   "Bufotenina",
   "bufotenina"
  ],
  "siguiente": [
-  "Cálamo aromático",
-  "calamo-aromatico"
+  "Cactus peruano",
+  "cactus-peruano"
  ]
 }

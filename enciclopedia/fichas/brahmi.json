@@ -1,0 +1,316 @@
+{
+ "slug": "brahmi",
+ "tipo": "planta",
+ "migas": "Planta · Plantagináceas · Humedales cálidos; sobre todo la India",
+ "nombre": "Brahmi",
+ "cientifico": "Bacopa monnieri",
+ "autoridad": "(L.) Wettst.",
+ "descripcion": "Brahmi (Bacopa monnieri): la hierba ayurvédica de la memoria. Cómo es, su lugar en el Ayurveda, sus bacósidos, qué dicen los ensayos y sus cuidados.",
+ "entrada": "Es una hierba rastrera de los humedales cálidos. El Ayurveda la tiene desde hace siglos por planta de la mente y de la memoria, y hoy se ha puesto a prueba en ensayos con placebo.[1][2]",
+ "otros": "bacopa · aindri · water hyssop · herb of grace · <em>Bacopa monniera</em>",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hierba de humedal, tónico de la mente en el Ayurveda"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Humedales tropicales y subtropicales; sobre todo la India"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "La planta, hoy casi siempre en extractos estandarizados"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Bacósidos, saponinas de tipo triterpénico"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin efecto inmediato claro; en los ensayos, semanas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "La medicina ayurvédica de la India"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una hierba pequeña que vive en el barro",
+  "parrafos": [
+   "Es una hierba perenne y rastrera que crece en suelos húmedos y fangosos y en aguas dulces poco profundas.[3][4] En la India sube hasta unos 1500 metros de altitud.[3]",
+   "Las hojas son pequeñas, algo carnosas, oblongas u ovaladas, y no huelen al estrujarlas, a diferencia de otras bacopas. Las flores salen solas en las axilas de las hojas: acampanadas, de cinco pétalos, uno mayor que los demás, y de color blanco, azul pálido o morado.[4]",
+   "Hoy se incluye en las plantagináceas, la familia del llantén.[4]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Plantaginaceae"
+   ],
+   [
+    "Forma de vida",
+    "Hierba perenne rastrera"
+   ],
+   [
+    "Hoja",
+    "Pequeña, carnosa, oblonga"
+   ],
+   [
+    "Flor",
+    "Blanca, azul pálido o morada"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "La hierba que lleva el nombre de Brahmā",
+  "parrafos": [
+   "Su nombre viene de Brahmā, el dios creador, a quien la tradición atribuye el origen del propio Ayurveda.[1] Los textos la clasifican como <em>medhya rasayana</em>: una planta que nutre la mente, afina la memoria y rejuvenece.[1][3]",
+   "Según la tradición, la medicina ayurvédica la usa desde hace más de tres mil años para la memoria, la función del cerebro y una vida larga.[2] Sus practicantes la indican también para la epilepsia, la fiebre, el asma, la inflamación y algunos trastornos mentales graves.[3][4]",
+   "En Cuba se emplea contra el reuma.[4] Hoy se vende en cápsulas «para la memoria», a veces con promesas de curación que no se sostienen.[5]"
+  ],
+  "cronologia": [
+   [
+    "Hace más de 3000 años",
+    "Según la tradición, el Ayurveda empieza a usarla para la memoria y la longevidad.[2]"
+   ],
+   [
+    "1973",
+    "Se describen las bacogeninas, productos de transformación de sus saponinas.[1]"
+   ],
+   [
+    "2000",
+    "Un ensayo indio en niños con déficit de atención describe menos impulsividad y más atención.[1]"
+   ],
+   [
+    "2006",
+    "Otro ensayo en mayores con olvidos propios de la edad mejora varias pruebas de memoria.[1]"
+   ],
+   [
+    "2013",
+    "Un metaanálisis reúne nueve ensayos con placebo y 518 participantes.[2]"
+   ],
+   [
+    "2019",
+    "La FDA de EE. UU. advierte a fabricantes por anunciar curas sin pruebas.[5]"
+   ]
+  ],
+  "nombres": [
+   [
+    "brahmi",
+    "sánscrito y lenguas de la India"
+   ],
+   [
+    "aindri",
+    "sánscrito"
+   ],
+   [
+    "bacopa",
+    "castellano, nombre comercial"
+   ],
+   [
+    "water hyssop, herb of grace",
+    "inglés"
+   ],
+   [
+    "Indian pennywort",
+    "inglés"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Charcas, orillas y arrozales",
+  "parrafos": [
+   "Es nativa de los humedales de las regiones tropicales y subtropicales.[4] Las fuentes la sitúan en el sur y el este de la India, en el resto de Asia, en África, en Australia y en América.[5]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Cuidar los humedales donde crece de forma silvestre.",
+   "Preferir productos de origen conocido y bien identificados.",
+   "Reconocer el saber ayurvédico del que viene su uso, no solo la etiqueta de suplemento."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-brahmi.svg",
+   "alt": "Mapa: en oscuro, zonas donde la brahmi es nativa, del subcontinente indio al norte de Australia y Florida.",
+   "mundo": true,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Algunas zonas donde es nativa"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Un puñado de saponinas",
+  "parrafos": [
+   "Lo más estudiado son los bacósidos, saponinas de tipo triterpénico. El bacósido A es en realidad una mezcla de varias moléculas emparentadas, y con él se estandarizan muchos extractos.[2][3] Aun así, no se sabe del todo qué sustancias causan el efecto.[2]",
+   "Junto a los bacósidos hay flavonoides como la apigenina, esteroles, ácido betulínico y dos alcaloides poco estudiados, la brahmina y la herpestina.[1][3]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Bacósido A",
+    "clase": "Mezcla de saponinas",
+    "img": null,
+    "texto": "Reúne varias saponinas, como el bacósido A3 y el bacopásido X. Es el componente principal del extracto que se estudió en la India.[1][3]"
+   },
+   {
+    "nombre": "Bacósido B",
+    "clase": "Saponina triterpénica",
+    "img": null,
+    "texto": "El segundo componente en importancia en ese mismo extracto.[1]"
+   },
+   {
+    "nombre": "Apigenina",
+    "clase": "Flavonoide",
+    "img": "apigenina.svg",
+    "texto": "Un flavonoide frecuente en muchas plantas, presente también en la brahmi.[3]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Sin viaje: un efecto lento y discreto",
+  "parrafos": [
+   "No cambia la percepción ni produce visiones. Los ensayos describen una mejora discreta de la atención que aparece con la toma diaria durante semanas; en uno, el efecto fue máximo a las doce semanas.[2][3]",
+   "Un par de estudios con una sola toma vieron mejor rendimiento en una prueba de atención una y dos horas después.[3] Entre los efectos notados en los ensayos figuran molestias digestivas, boca seca y, curiosamente, menos sueños.[2]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Efecto estudiado tras semanas de toma diaria"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 4,
+  "parrafos": [
+   "Un metaanálisis de 2013 reunió nueve ensayos con placebo, de 12 a 24 semanas. Encontró una mejora pequeña en la rapidez de la atención; en la memoria, los resultados eran demasiado dispares para sacar conclusiones.[2]",
+   "Hay ensayos pequeños en niños con déficit de atención, en mayores con olvidos propios de la edad y en personas con alzhéimer, con mejoras en algunas pruebas.[1][3] En el laboratorio, sus extractos frenan la oxidación en el cerebro de ratas, inhiben la acetilcolinesterasa y elevan la serotonina.[1][3]"
+  ],
+  "alcance": "Ensayos pequeños y heterogéneos; el efecto sobre la atención es modesto y el de la memoria, incierto.[2]"
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más frecuente",
+    "Molestias digestivas: más deposiciones, náuseas, retortijones y diarrea, las más citadas en los ensayos.[2]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "En ratas altera la eliminación de fármacos como la carbamazepina o la digoxina. Con medicación crónica, consultar antes.[3]"
+   ],
+   [
+    "Memoria y demencia",
+    "Un deterioro de la memoria merece consulta médica: los ensayos en alzhéimer son pocos y pequeños.[3]"
+   ],
+   [
+    "Promesas comerciales",
+    "En 2019 la FDA de EE. UU. advirtió a fabricantes por anunciar curas sin pruebas.[5]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Shamanism and Tantra in the Himalayas",
+   "autor": "Claudia Müller-Ebeling, Christian Rätsch y Surendra Bahadur Shahi · 2002",
+   "img": "biblioteca/portadas/libro-106.jpg",
+   "url": "biblioteca/shamanism-and-tantra-in-the-himalayas/"
+  },
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  },
+  {
+   "titulo": "Plantas psicoactivas : 69 plantas con efectos estimulantes, eufóricos, calmantes, afrodisíacos",
+   "autor": "Círculo Sociocultural De Castellar De La Frontera",
+   "img": null,
+   "url": "biblioteca/plantas-psicoactivas-69-plantas-con-efectos-estimulantes-euforicos-calma-565/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Ashwagandha",
+   "Withania somnifera",
+   "Otra <em>rasayana</em> del Ayurveda, de raíz tónica.",
+   "enciclopedia/ashwagandha/"
+  ],
+  [
+   "planta",
+   "Celastro",
+   "Celastrus paniculatus",
+   "El «árbol del intelecto», otra planta ayurvédica de la mente.",
+   "enciclopedia/celastro/"
+  ],
+  [
+   "planta",
+   "Mucuna",
+   "Mucuna pruriens",
+   "Una legumbre del Ayurveda rica en L-DOPA.",
+   "enciclopedia/mucuna/"
+  ],
+  [
+   "planta",
+   "Hierba de San Juan",
+   "Hypericum perforatum",
+   "Otra hierba que se vende para la mente, con muchas interacciones.",
+   "enciclopedia/hierba-de-san-juan/"
+  ]
+ ],
+ "fuentes": [
+  "Singh HK. Brain enhancing ingredients from Āyurvedic medicine: quintessential example of <em>Bacopa monniera</em>, a narrative review. Nutrients. 2013;5(2):478-497. mdpi.com/2072-6643/5/2/478",
+  "Kongkeaw C, Dilokthornsakul P, Thanarangsarit P, Limpeanchob N, Scholfield CN. Meta-analysis of randomized controlled trials on cognitive effects of <em>Bacopa monnieri</em> extract. J Ethnopharmacol. 2013. doi.org/10.1016/j.jep.2013.11.008",
+  "Abdul Manap AS, Vijayabalan S, Madhavan P, et al. <em>Bacopa monnieri</em>, a neuroprotective lead in Alzheimer disease: a review on its properties, mechanisms of action, and preclinical and clinical studies. Drug Target Insights. 2019;13:1177392819866412. pmc.ncbi.nlm.nih.gov/articles/PMC6669844/",
+  "National Parks Board (Singapur). <em>Bacopa monnieri</em> (L.) Wettst. Flora &amp; Fauna Web. nparks.gov.sg/florafaunaweb/flora/6/8/6847 (consultada el 13-12-2026).",
+  "Wikipedia. «Bacopa monnieri». Versión de Wikiwand. www.wikiwand.com/en/Bacopa_monnieri (consultada el 13-12-2026)."
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Bovista mixteca",
+  "bovista-mixteca"
+ ],
+ "siguiente": [
+  "Bufotenina",
+  "bufotenina"
+ ]
+}

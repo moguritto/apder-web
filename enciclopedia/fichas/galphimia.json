@@ -1,0 +1,292 @@
+{
+ "slug": "galphimia",
+ "tipo": "planta",
+ "migas": "Planta · Malpighiáceas · México",
+ "nombre": "Galphimia",
+ "cientifico": "Galphimia glauca",
+ "autoridad": "Cav.",
+ "descripcion": "Galphimia o calderona amarilla (Galphimia glauca): el tranquilizante tradicional mexicano. Botánica, galfiminas y ensayos clínicos contra la ansiedad.",
+ "entrada": "Es un arbusto mexicano de flores amarillas que la medicina tradicional usa para calmar los nervios. De él salió un extracto que se ha comparado con ansiolíticos en ensayos clínicos.[1][3]",
+ "otros": "calderona amarilla · corpionchi · golden bouquet · thryallis",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Arbusto medicinal tranquilizante, no visionario"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "México, en climas templados y semicálidos"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Las partes aéreas: hojas, tallos y flores"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Galfiminas, sobre todo la galfimina B"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "La medicina tradicional mexicana y sus curanderos"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Estrellas amarillas sobre hojas azuladas",
+  "parrafos": [
+   "Es un arbusto de uno a tres metros, de corteza rojiza y hojas de un verde grisáceo azulado.[3]",
+   "Da racimos de flores amarillas de cinco pétalos, como pequeñas estrellas, y frutos en cápsula diminuta. Crece en climas semicálidos y templados.[3]",
+   "Pertenece a las malpighiáceas, la misma familia que la liana de la ayahuasca, aunque su química no se parece. En Estados Unidos se cultiva como ornamental con el nombre de <em>thryallis</em>.[2]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Malpighiaceae"
+   ],
+   [
+    "Forma de vida",
+    "Arbusto de 1 a 3 m"
+   ],
+   [
+    "Flor",
+    "Amarilla, en racimos"
+   ],
+   [
+    "Parte usada",
+    "Partes aéreas"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Un calmante para los nervios",
+  "parrafos": [
+   "En la medicina tradicional mexicana se ha usado desde hace mucho como «tranquilizante nervioso», para la tensión y los males del ánimo.[2] También se le atribuyen usos para el dolor de corazón, los problemas digestivos, el dolor después del parto, la inflamación y el paludismo.[3]",
+   "Es un buen ejemplo de un camino poco frecuente: del saber popular al laboratorio y de ahí al ensayo clínico. Un grupo del Instituto Mexicano del Seguro Social, en Morelos, siguió durante décadas la pista de ese uso tradicional.[1][2]"
+  ],
+  "cronologia": [
+   [
+    "1985",
+    "Estrada recoge su uso como tranquilizante en la medicina tradicional mexicana.[2]"
+   ],
+   [
+    "1992",
+    "Tortoriello y Lozoya comprueban que su extracto deprime el sistema nervioso en animales.[2]"
+   ],
+   [
+    "1993",
+    "Se aísla la galfimina B, su principal sustancia activa.[2]"
+   ],
+   [
+    "1998",
+    "Se ve que actúa sobre neuronas de dopamina, no sobre el sistema GABA.[2]"
+   ],
+   [
+    "2007",
+    "Primer ensayo clínico frente al lorazepam en ansiedad generalizada.[1][4]"
+   ],
+   [
+    "2012",
+    "Un segundo ensayo, más largo, vuelve a compararlo con el lorazepam.[3][5]"
+   ],
+   [
+    "2019",
+    "Ensayo de diez semanas con 167 pacientes frente al alprazolam.[1]"
+   ]
+  ],
+  "nombres": [
+   [
+    "calderona amarilla",
+    "castellano de México"
+   ],
+   [
+    "corpionchi",
+    "México"
+   ],
+   [
+    "golden bouquet",
+    "inglés"
+   ],
+   [
+    "thryallis",
+    "inglés de Estados Unidos"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Una planta de México",
+  "parrafos": [
+   "Es nativa de México, donde crece en climas semicálidos y templados.[2][3] Fuera de su tierra se conoce sobre todo como planta de jardín.[2]",
+   "No todas las poblaciones son iguales: las plantas de lugares distintos tienen perfiles químicos y actividades diferentes, y las más ansiolíticas son las más ricas en galfiminas.[3][6]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Respetar el origen tradicional del remedio cuando se habla del medicamento.",
+   "Saber que la planta de jardín puede no parecerse químicamente a la medicinal.",
+   "Recolectar sin arrancar el arbusto entero."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-galphimia.svg",
+   "alt": "Mapa de México: en color oscuro, el país donde la galphimia es nativa; un punto marca Morelos, donde se hicieron los ensayos clínicos.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Nativa (México)"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Un calmante que no pasa por el GABA",
+  "parrafos": [
+   "Sus sustancias propias son las galfiminas, triterpenos de un tipo poco común. La más activa es la galfimina B.[3]",
+   "Los ansiolíticos clásicos, como las benzodiacepinas, actúan sobre el sistema GABA. La galfimina B no: en ratas modula las neuronas de dopamina del área tegmental ventral, frena el efecto del glutamato en los receptores NMDA e interacciona con la serotonina del hipocampo.[1][2]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Galfimina B",
+    "clase": "Nor-seco-triterpeno",
+    "img": null,
+    "texto": "El marcador de los extractos estandarizados. Su mecanismo es distinto del de las benzodiacepinas.[1]"
+   },
+   {
+    "nombre": "Quercetina",
+    "clase": "Flavonoide",
+    "img": "quercetina.svg",
+    "texto": "Presente en la planta; se le atribuye la actividad antiprotozoaria y un efecto citotóxico sobre el colon en ratas.[3]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Calma sin visiones",
+  "parrafos": [
+   "No es una planta visionaria. En los ensayos, el extracto redujo la ansiedad de forma parecida al lorazepam y al alprazolam, con menos somnolencia durante el día.[1]",
+   "No hay datos fiables de cuánto tarda en notarse ni de cuánto dura el efecto de una toma; los ensayos miden la mejoría a lo largo de semanas.[1]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 4,
+  "parrafos": [
+   "En 2019, un ensayo doble ciego con 167 pacientes con ansiedad generalizada comparó el extracto con el alprazolam durante diez semanas. La mejoría fue del 92 % con el extracto y del 86 % con el alprazolam, sin diferencia significativa, y la somnolencia diurna fue mucho menor con la planta.[1]",
+   "Un estudio piloto en jóvenes con ansiedad social también halló mejoría.[2] En ratones tiene efectos ansiolíticos, sedantes y relajantes musculares.[3]"
+  ],
+  "alcance": "Ensayos de un mismo grupo y sin placebo. Prometedor, pero falta confirmación independiente."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "La ansiedad intensa necesita acompañamiento profesional. Un extracto estandarizado no es lo mismo que una infusión casera.[3]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Otros sedantes y ansiolíticos: sus efectos podrían sumarse."
+   ],
+   [
+    "La propia planta",
+    "En ratas, el uso durante semanas no mostró toxicidad general, pero sí un efecto citotóxico en el colon.[3]"
+   ],
+   [
+    "Planta de jardín",
+    "Las poblaciones varían mucho en galfiminas; la ornamental puede no tener el mismo efecto.[3][6]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [],
+ "parientes": [
+  [
+   "planta",
+   "Kava",
+   "Piper methysticum",
+   "Otra planta ansiolítica con ensayos clínicos.",
+   "enciclopedia/kava/"
+  ],
+  [
+   "preparado",
+   "Ayahuasca",
+   "Banisteriopsis caapi y Psychotria viridis",
+   "Su liana es de la misma familia, las malpighiáceas.",
+   "enciclopedia/ayahuasca/"
+  ],
+  [
+   "planta",
+   "Valeriana",
+   "Valeriana officinalis",
+   "El sedante vegetal clásico de Europa.",
+   "enciclopedia/otras/#valeriana"
+  ],
+  [
+   "planta",
+   "Matarique",
+   "Psacalium decompositum",
+   "Otra medicina mexicana llevada al laboratorio.",
+   "enciclopedia/matarique/"
+  ]
+ ],
+ "fuentes": [
+  "Romero-Cerecero O, Islas-Garduño AL, Zamilpa A, Herrera-Arellano A, Jiménez-Ferrer E, Tortoriello J. Galphimine-B standardized extract versus alprazolam in patients with generalized anxiety disorder: a ten-week, double-blind, randomized clinical trial. BioMed Research International. 2019;2019:1037036. doi.org/10.1155/2019/1037036",
+  "Romero-Cerecero O, Islas-Garduño AL, Zamilpa A, Pérez-García MD, Tortoriello J. Therapeutic effectiveness of <em>Galphimia glauca</em> in young people with social anxiety disorder: a pilot study. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC6180996",
+  "García García-Navas N. Interés terapéutico de la calderona amarilla (<em>Galphimia glauca</em>). Trabajo de fin de grado, Facultad de Farmacia, Universidad Complutense de Madrid. 2017. docta.ucm.es/bitstreams/913c01e7-2897-4927-9c3a-7cb1290003b1/download",
+  "Herrera-Arellano A et al. 2007, ensayo frente al lorazepam, citado en Romero-Cerecero et al. 2019. doi.org/10.1155/2019/1037036",
+  "Herrera-Arellano A et al. 2012, ensayo de quince semanas, citado en García García-Navas 2017. docta.ucm.es/bitstreams/913c01e7-2897-4927-9c3a-7cb1290003b1/download",
+  "Sharma et al., variabilidad química entre poblaciones, citado en García García-Navas 2017. docta.ucm.es/bitstreams/913c01e7-2897-4927-9c3a-7cb1290003b1/download"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Frijolillo",
+  "frijolillo"
+ ],
+ "siguiente": [
+  "Gloria de la mañana",
+  "gloria-de-la-manana"
+ ]
+}

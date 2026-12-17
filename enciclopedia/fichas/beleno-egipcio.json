@@ -1,0 +1,353 @@
+{
+ "slug": "beleno-egipcio",
+ "tipo": "planta",
+ "migas": "Planta · Solanáceas · Desiertos del Sáhara a la India",
+ "nombre": "Beleño egipcio",
+ "cientifico": "Hyoscyamus muticus",
+ "autoridad": "L.",
+ "descripcion": "Beleño egipcio (Hyoscyamus muticus): el beleño del desierto, del Sáhara a la India. Cómo es, sus usos, la medicina tuareg y sus riesgos.",
+ "entrada": "Es el beleño de los desiertos: un arbusto carnoso que crece en uadis y pedregales del Sáhara, Arabia y el noroeste de la India. Rico en alcaloides, ha sido medicina, humo embriagante, veneno y materia prima de farmacia.[1][2]",
+ "otros": "Egyptian henbane · falezlez · jusquiame d'Égypte · Ägyptisches Bilsenkraut · Egyptisch bilzenkruid",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hierba o mata perenne, muy venenosa, de las solanáceas"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Desiertos del Sáhara, Arabia, Irán, Pakistán e India"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Hojas fumadas y semillas tostadas"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Hiosciamina y escopolamina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Tuareg del Sáhara y medicinas populares de Egipto y la India"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una solanácea que aguanta el desierto",
+  "parrafos": [
+   "Linneo la describió en 1767. Es una mata perenne y algo carnosa que puede llegar a la altura de una persona, muy ramificada por arriba. Las hojas de abajo son anchas y las de arriba, estrechas.[1][2]",
+   "Las flores forman racimos densos. La corola es blanca o verdosa, con el labio de arriba de un violeta oscuro, y el fruto es una cápsula. Vive en suelos secos y pedregosos, en uadis y llanuras.[1]",
+   "Se reconocen dos subespecies: la típica y <em>falezlez</em>, la del Sáhara central, que lleva el nombre que le dan los tuareg.[2][3]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Solanaceae"
+   ],
+   [
+    "Forma de vida",
+    "Mata perenne"
+   ],
+   [
+    "Flor",
+    "Blanca o verdosa, labio violeta"
+   ],
+   [
+    "Hábitat",
+    "Uadis, pedregales y llanuras secas"
+   ]
+  ],
+  "foto": {
+   "img": "beleno-egipcio-planta.jpg",
+   "alt": "La flor, con nervios violeta oscuro, en Dhofar (Omán).",
+   "pie": "La flor, con nervios violeta oscuro, en Dhofar (Omán).",
+   "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+  },
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Humo, remedio y veneno del Sáhara",
+  "parrafos": [
+   "Las plantas silvestres se usan en la medicina popular. Sus semillas tostadas dan una bebida que embriaga, sus hojas se fuman por su efecto y para el asma, y con ellas se hacen cataplasmas contra el dolor.[1] Las bases de datos etnobotánicas recogen su uso como calmante, somnífero y embriagante en Egipto, Sudán y la India.[5]",
+   "Para los tuareg del Sáhara forma parte de su medicina tradicional,[3] y también la han usado para aturdir a los peces.[1]",
+   "En 1881 esa misma planta entró en la historia colonial. Los supervivientes de la segunda expedición de Paul Flatters, que buscaba trazar un ferrocarril a través del Sáhara, recibieron dátiles mezclados con <em>falezlez</em>. Hubo vértigo, delirio y disparos al aire; los afectados se recuperaron tras vomitar.[4]",
+   "Su riqueza en alcaloides la llevó a los campos. El británico Ernest Floyer la cultivó en Egipto para obtener hiosciamina, y hoy se siembra en Egipto, Pakistán y la India.[1]"
+  ],
+  "cronologia": [
+   [
+    "1767",
+    "Linneo publica el nombre <em>Hyoscyamus muticus</em>.[2]"
+   ],
+   [
+    "1881",
+    "Dátiles con <em>falezlez</em> para los supervivientes de la expedición Flatters.[4]"
+   ],
+   [
+    "1947",
+    "Sudán y la India figuran entre los proveedores de beleño de la farmacia mundial.[6]"
+   ],
+   [
+    "2024",
+    "Un estudio argelino mide sus alcaloides en plantas del Sáhara.[3]"
+   ]
+  ],
+  "nombres": [
+   [
+    "beleño egipcio",
+    "castellano"
+   ],
+   [
+    "falezlez",
+    "tuareg (tamasheq)"
+   ],
+   [
+    "Egyptian henbane",
+    "inglés"
+   ],
+   [
+    "jusquiame d'Égypte",
+    "francés"
+   ],
+   [
+    "Ägyptisches Bilsenkraut",
+    "alemán"
+   ],
+   [
+    "Egyptisch bilzenkruid",
+    "neerlandés"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "De Mauritania al Indo",
+  "parrafos": [
+   "Es nativa de los desiertos y matorrales secos que van de Mauritania y el Sáhara Occidental a Sudán, y de ahí por el Sinaí, Arabia, Irán y Pakistán hasta el noroeste de la India.[2] En el Sáhara argelino crece silvestre en lugares como Abadla, Adrar o la región de Tamanrasset.[3]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "En el desierto cada planta cuenta: no arrancar las matas silvestres.",
+   "Respetar el saber tuareg sin sacarlo de su contexto ni convertirlo en reclamo.",
+   "No tocarla con las manos y luego llevarlas a la boca o a los ojos."
+  ],
+  "foto": {
+   "img": "beleno-egipcio-territorio.jpg",
+   "alt": "Una mata sobre la arena, en la península del Sinaí (Egipto).",
+   "pie": "Una mata sobre la arena, en la península del Sinaí (Egipto).",
+   "cred": "Luca Fornasari · CC BY-SA 3.0"
+  },
+  "mapa": {
+   "img": "mapa-beleno-egipcio.svg",
+   "alt": "Mapa del norte de África y Asia occidental: en color oscuro, la franja desértica donde es nativo el beleño egipcio, de Mauritania a la India. Un punto marca Tamanrasset.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada del beleño egipcio"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Un almacén de alcaloides tropánicos",
+  "parrafos": [
+   "Sus hojas son ricas en alcaloides. Los principales son la hiosciamina y la escopolamina; durante la extracción, la hiosciamina se transforma en atropina, y por eso interesa a la industria farmacéutica.[1][3]",
+   "La cantidad cambia mucho de un lugar a otro. En el Sáhara argelino variaba según la zona, el clima y el momento de crecimiento de la planta, y una planta cultivada tenía menos que algunas silvestres.[3]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Hiosciamina",
+    "clase": "Alcaloide tropánico",
+    "img": "atropina.svg",
+    "texto": "El alcaloide principal. Al extraerlo da atropina, que se usa en medicina para dilatar la pupila o acelerar el corazón.[3]"
+   },
+   {
+    "nombre": "Escopolamina",
+    "clase": "Alcaloide tropánico",
+    "img": "datura.svg",
+    "texto": "En medicina se emplea contra el mareo de los viajes y para dilatar la pupila en cirugía ocular.[1]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Un delirio con la garganta seca",
+  "parrafos": [
+   "Lo que se describe es una intoxicación anticolinérgica: garganta muy seca, pulso rápido, visión borrosa, agitación, alucinaciones y delirio.[1] En la expedición Flatters se habló de vértigo, ardor en el pecho y una conducta desordenada.[4]",
+   "No hay datos fiables de cuándo empieza ni de cuánto dura. Se parece a los demás beleños y al estramonio, no a los psicodélicos clásicos."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Casi todo lo estudiado es química: cuánto alcaloide tiene, dónde y cuándo. Un trabajo de 2024 lo midió en hojas de cuatro zonas del Sáhara argelino y en una planta de cultivo.[3]",
+   "No hay ensayos con la planta entera. Su lugar en la medicina actual es indirecto: como fuente de alcaloides puros.[1][6]"
+  ],
+  "alcance": "Química y cultivo bien estudiados; ningún uso de la planta entera demostrado en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Es una planta muy venenosa: una intoxicación puede ser grave.[1]"
+   ],
+   [
+    "Animales y alimentos",
+    "Hay intoxicaciones por comer langostas que se habían alimentado de ella.[1]"
+   ],
+   [
+    "Atención médica",
+    "Garganta seca, pulso rápido y confusión tras contacto con la planta piden atención médica.[1]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Alcohol, otras solanáceas y fármacos anticolinérgicos: sus efectos se suman."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Plants of the Gods",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1979",
+   "img": null,
+   "url": "biblioteca/plants-of-the-gods/"
+  },
+  {
+   "titulo": "Enzyklopädie der psychoaktiven Pflanzen",
+   "autor": "Christian Rätsch · 1998",
+   "img": null,
+   "url": "biblioteca/enzyklopadie-der-psychoaktiven-pflanzen/"
+  },
+  {
+   "titulo": "The Garden of Eden",
+   "autor": "Snu Voogelbreinder · 2009",
+   "img": null,
+   "url": "biblioteca/the-garden-of-eden/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Beleño blanco",
+   "Hyoscyamus albus",
+   "El beleño de los muros mediterráneos.",
+   "enciclopedia/beleno-blanco/"
+  ],
+  [
+   "planta",
+   "Beleño negro",
+   "Hyoscyamus niger",
+   "El beleño de la Europa templada.",
+   "enciclopedia/beleno-negro/"
+  ],
+  [
+   "planta",
+   "Escopolia",
+   "Scopolia carniolica",
+   "Otra solanácea usada como fuente de alcaloides.",
+   "enciclopedia/escopolia/"
+  ],
+  [
+   "planta",
+   "Estramonio",
+   "Datura stramonium",
+   "Los mismos alcaloides, en otra planta viajera.",
+   "enciclopedia/estramonio/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. «Hyoscyamus muticus». en.wikipedia.org/wiki/Hyoscyamus_muticus (consultada el 13-12-2026). Cita a Fern K. Useful Tropical Plants Database. 2014.",
+  "Plants of the World Online (Kew). <em>Hyoscyamus muticus</em> L., Mant. Pl. 1: 45 (1767). powo.science.kew.org/taxon/urn:lsid:ipni.org:names:815931-1.",
+  "Elyebdri N, Gaouar K, Zitouni Nourine SH, et al. Determination by HPLC and colorimetric of the alkaloids of <em>Hyoscyamus muticus</em> L. subsp. <em>falezlez</em> (Coss.) Maire in three harvesting areas of the Algerian Sahara. Ars Pharm. 2024;65(3):217-231. revistaseug.ugr.es/index.php/ars/article/download/30517/27608.",
+  "Wikipedia. «Paul Flatters». en.wikipedia.org/wiki/Paul_Flatters (consultada el 13-12-2026). Cita a Brower BC. <em>A Desert Named Peace</em>. 2011; y Ney N. Scribner's Magazine. 1891.",
+  "USDA ARS. Dr. Duke's Phytochemical and Ethnobotanical Databases: <em>Hyoscyamus muticus</em>. phytochem.nal.usda.gov/ethnobotanical-plant-hyoscyamus-muticus.",
+  "Hocking GM. Henbane: healing herb of Hercules and of Apollo. Econ Bot. 1947;1(3):306. link.springer.com/doi/10.1007/BF02858575."
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [
+  {
+   "img": "beleno-egipcio-g1.jpg",
+   "cls": "g5",
+   "alt": "Flores blancas con vetas violetas.",
+   "pie": "Flores blancas con vetas violetas.",
+   "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+  },
+  {
+   "img": "beleno-egipcio-g2.jpg",
+   "cls": "g7",
+   "alt": "Detalle de la flor con los estambres salientes.",
+   "pie": "Detalle de la flor con los estambres salientes.",
+   "cred": "Luca Fornasari · CC BY-SA 3.0"
+  },
+  {
+   "img": "beleno-egipcio-g3.jpg",
+   "cls": "g7",
+   "alt": "Tallos floridos al borde de un camino, en Omán.",
+   "pie": "Tallos floridos al borde de un camino, en Omán.",
+   "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+  },
+  {
+   "img": "beleno-egipcio-g4.jpg",
+   "cls": "g5",
+   "alt": "Hojas carnosas y vellosas, en el Sinaí.",
+   "pie": "Hojas carnosas y vellosas, en el Sinaí.",
+   "cred": "Luca Fornasari · CC BY-SA 3.0"
+  }
+ ],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Beleño blanco",
+  "beleno-blanco"
+ ],
+ "siguiente": [
+  "Beleño negro",
+  "beleno-negro"
+ ],
+ "portada": {
+  "img": "beleno-egipcio-hero.jpg",
+  "alt": "Fotografía: Beleño egipcio (Hyoscyamus muticus) en flor junto a una carretera de Omán.",
+  "pie": "Beleño egipcio (<em>Hyoscyamus muticus</em>) en flor junto a una carretera de Omán.",
+  "cred": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0"
+ }
+}

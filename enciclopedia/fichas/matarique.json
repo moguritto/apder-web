@@ -1,0 +1,307 @@
+{
+ "slug": "matarique",
+ "tipo": "planta",
+ "migas": "Planta · Asteráceas · Sierra Madre Occidental",
+ "nombre": "Matarique",
+ "cientifico": "Psacalium decompositum",
+ "autoridad": "(A. Gray) H. Rob. & Brettell",
+ "descripcion": "Matarique (Psacalium decompositum): la raíz rarámuri para los dolores y la diabetes. Botánica, usos, química, estudios en animales, riesgos y conservación.",
+ "entrada": "Es una hierba de los pinares de la Sierra Madre Occidental cuya raíz amarga cura dolores, fiebres y riñones en la medicina rarámuri y mexicana. Su fama contra la diabetes la ha puesto en peligro.[1][4]",
+ "otros": "maturín · matariki · pitcáwi · Sonoran Indian-plantain",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hierba perenne medicinal, no psicoactiva"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Pinares y encinares de la Sierra Madre Occidental"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "La raíz y el rizoma; también hojas y tallos"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Cacalol, cacalona, maturina y fructooligosacáridos"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin efecto psicoactivo descrito"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Rarámuri (tarahumaras) y la medicina popular del norte de México"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una roseta de hojas grandes sobre una raíz fibrosa",
+  "parrafos": [
+   "Es una hierba perenne de la familia de las margaritas que mide entre unos treinta centímetros y algo más de metro y medio.[1]",
+   "De la base sale una roseta de hojas grandes, correosas y vellosas. Las flores van del crema al pardo, y bajo tierra tiene un rizoma grueso y fibroso, que es la parte medicinal.[1]",
+   "Vive en bosques de pino y encino de montaña, en un clima semiseco, y necesita todavía más estudio botánico para fijar sus límites como especie.[1][4]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Asteraceae"
+   ],
+   [
+    "Forma de vida",
+    "Hierba perenne"
+   ],
+   [
+    "Hojas",
+    "En roseta, grandes y correosas"
+   ],
+   [
+    "Parte usada",
+    "Rizoma y raíz"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Una raíz para todo lo que duele",
+  "parrafos": [
+   "Los rarámuri de la Sierra Tarahumara la llaman pitcáwi. Con la raíz hacen té para la fiebre, el paludismo, la diabetes, los tumores y los males de riñón, y la machacan para ponerla sobre una mordedura de serpiente o un diente que duele.[1]",
+   "Las hojas y los tallos se usan para el reúma, las úlceras, las infecciones de la piel y el dolor de tripa.[1] En la medicina popular mexicana se toma sobre todo hervida, y se dice que la raíz fresca es más fuerte.[3]",
+   "Su fama contra el azúcar en la sangre la llevó a los mercados. Hoy se vende mucho fuera de la sierra, y la recolección para el comercio ha hecho que sea cada vez más rara en el norte de México.[1]"
+  ],
+  "cronologia": [
+   [
+    "1989",
+    "Nuevo México revisa por última vez su estado de conservación: allí es rara y periférica.[4]"
+   ],
+   [
+    "1992",
+    "Román y su equipo describen el efecto hipoglucemiante de extractos de su raíz.[1]"
+   ],
+   [
+    "1997",
+    "Alarcón-Aguilar y su equipo prueban la decocción de la raíz en ratones y conejos.[2]"
+   ],
+   [
+    "1998",
+    "Inman y su equipo ven que varios de sus compuestos bajan la glucosa en ratones obesos.[5]"
+   ],
+   [
+    "2000",
+    "Otro trabajo comprueba que la decocción actúa, pero varios compuestos aislados no.[1]"
+   ],
+   [
+    "2021",
+    "Una revisión reúne su química y su farmacología y advierte de que está amenazada.[1]"
+   ]
+  ],
+  "nombres": [
+   [
+    "matarique",
+    "castellano del norte de México"
+   ],
+   [
+    "maturín, matariki",
+    "castellano de México"
+   ],
+   [
+    "pitcáwi",
+    "rarámuri"
+   ],
+   [
+    "Sonoran Indian-plantain",
+    "inglés"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Pinares de la Tarahumara",
+  "parrafos": [
+   "Crece en los bosques de pino y encino de la Sierra Madre Occidental, en torno a los dos mil metros de altura. Es más frecuente en el norte de la sierra, y en Nuevo México solo tiene poblaciones marginales.[1][4]",
+   "La recolección para la venta la ha reducido. Se la considera amenazada, y algunas poblaciones locales podrían desaparecer.[1][4]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Comprar solo a quien recolecta poco y deja plantas en pie.",
+   "No arrancar raíces de poblaciones pequeñas o aisladas.",
+   "Reconocer que es un saber rarámuri antes que un suplemento."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-matarique.svg",
+   "alt": "Mapa del noroeste de México y el suroeste de Estados Unidos: en color oscuro, la Sierra Madre Occidental, donde crece el matarique, con un punto en la Sierra Tarahumara.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada del matarique"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Sesquiterpenos amargos y azúcares de reserva",
+  "parrafos": [
+   "La raíz contiene sesquiterpenos de un grupo llamado eremofilanos, como el cacalol, la cacalona y la maturina, y fructooligosacáridos, azúcares de reserva que se disuelven al hervirla.[1][2]",
+   "En varias especies vendidas como matarique se han descrito alcaloides pirrolizidínicos, que pueden dañar el hígado.[3]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Cacalol",
+    "clase": "Sesquiterpeno",
+    "img": null,
+    "texto": "Uno de los compuestos propios de esta especie; tiene actividad antioxidante en células.[1][2]"
+   },
+   {
+    "nombre": "Cacalona",
+    "clase": "Sesquiterpeno",
+    "img": null,
+    "texto": "El más antiinflamatorio en modelos animales; bajó la glucosa en ratones obesos.[1][5]"
+   },
+   {
+    "nombre": "Fructooligosacáridos",
+    "clase": "Azúcares de reserva",
+    "img": null,
+    "texto": "Salen en la decocción. En ratas bajaron el colesterol, los triglicéridos y los marcadores de inflamación.[1]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Una medicina del cuerpo",
+  "parrafos": [
+   "No es una planta psicoactiva y ninguna fuente le atribuye efectos sobre la mente. Se toma como remedio, casi siempre en té de raíz.[1][3]",
+   "No hay datos fiables de cuánto tarda en actuar ni de cuánto dura su efecto en personas."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Hay bastantes estudios en animales. La decocción de la raíz bajó la glucosa en ratones y conejos, y varios de sus compuestos lo hicieron en ratones obesos. Otros trabajos han visto efectos antiinflamatorios, antioxidantes y antimicrobianos.[1][2]",
+   "Los resultados no siempre coinciden: algunos compuestos aislados no repitieron el efecto del té.[1]"
+  ],
+  "alcance": "Todo es de laboratorio y en animales. No hay ensayos en personas con diabetes."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "No sustituye al tratamiento de la diabetes. Con insulina u otros fármacos para el azúcar, sus interacciones no se conocen.[1][3]"
+   ],
+   [
+    "El hígado",
+    "Por los alcaloides pirrolizidínicos, no conviene a quien tenga enfermedad del hígado o del riñón.[3]"
+   ],
+   [
+    "Embarazo e infancia",
+    "Mejor evitarlo en el embarazo, la lactancia y en niños pequeños. Su toxicidad a largo plazo no se ha estudiado.[3]"
+   ],
+   [
+    "La sierra",
+    "La recolección comercial la está agotando en el norte de México.[1]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Rarámuri Souls",
+   "autor": "William L. Merrill · 1988",
+   "img": null,
+   "url": "biblioteca/raramuri-souls/"
+  },
+  {
+   "titulo": "Unknown Mexico",
+   "autor": "Carl Lumholtz · 1902",
+   "img": null,
+   "url": "biblioteca/unknown-mexico/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Galphimia",
+   "Galphimia glauca",
+   "Otra medicina mexicana estudiada en el laboratorio.",
+   "enciclopedia/galphimia/"
+  ],
+  [
+   "cactus",
+   "Peyote",
+   "Lophophora williamsii",
+   "El híkuri, la gran medicina de la Sierra Tarahumara.",
+   "enciclopedia/peyote/"
+  ],
+  [
+   "planta",
+   "Damiana",
+   "Turnera diffusa",
+   "Otra planta del norte de México vendida en los mercados.",
+   "enciclopedia/damiana/"
+  ],
+  [
+   "planta",
+   "Pericón",
+   "Tagetes lucida",
+   "Otra asterácea medicinal de México.",
+   "enciclopedia/pericon/"
+  ]
+ ],
+ "fuentes": [
+  "Jiménez-Estrada M, Huerta-Reyes M, Tavera-Hernández R, Alvarado-Sansininea JJ, Alvarez AB. Contributions from Mexican flora for the treatment of diabetes mellitus: molecules of <em>Psacalium decompositum</em>. Molecules. 2021;26(10):2892. pmc.ncbi.nlm.nih.gov/articles/PMC8153299",
+  "Alarcón-Aguilar FJ, Román-Ramos R, Jiménez-Estrada M, Reyes-Chilpa R, González-Paredes B, Flores-Sáenz JL. Effects of three Mexican medicinal plants (Asteraceae) on blood glucose levels in healthy mice and rabbits. Journal of Ethnopharmacology. 1997;55(3):171-177. agris.fao.org/search/en/records/65dff4ed6eef00c2cea36048",
+  "González Stuart A. Matarique. Herbal Safety, University of Texas at El Paso. 2026. utep.edu/herbal-safety/herbal-facts/herbal%20facts%20sheet/matarique .html",
+  "New Mexico Rare Plant Technical Council. <em>Psacalium decompositum</em> (Sonoran Indian-plantain). New Mexico Rare Plants. 2026. nmrareplants.unm.edu/node/389",
+  "Inman et al. 1998, citado en Jiménez-Estrada M et al. Molecules. 2021. pmc.ncbi.nlm.nih.gov/articles/PMC8153299"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Matamoscas",
+  "amanita-muscaria"
+ ],
+ "siguiente": [
+  "MDMA",
+  "mdma"
+ ]
+}

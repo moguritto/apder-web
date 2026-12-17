@@ -133,10 +133,10 @@
   "mapa": {
    "img": "mapa-chiric-sanango.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre las laderas orientales andinas y la Amazonia.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del chiric sanango"
     ]
    ]
@@ -154,7 +154,7 @@
    {
     "nombre": "Escopoletina",
     "clase": "Cumarina",
-    "img": null,
+    "img": "escopoletina.svg",
     "texto": "Compuesto señalado como clave en el estudio de 2018.[1]"
    }
   ]
@@ -239,11 +239,11 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Changa",
-  "changa"
+  "Chicha",
+  "chicha"
  ],
  "siguiente": [
-  "Coca",
-  "coca"
+  "Cicuta",
+  "cicuta"
  ]
 }

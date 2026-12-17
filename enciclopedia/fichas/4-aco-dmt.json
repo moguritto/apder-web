@@ -1,49 +1,43 @@
 {
  "slug": "4-aco-dmt",
  "tipo": "molecula",
- "migas": "Molécula · Psicoactivo",
+ "migas": "Molécula · Triptaminas · Laboratorio; nacida en Basilea",
  "nombre": "4-AcO-DMT",
  "cientifico": "4-acetoxi-N,N-dimetiltriptamina (psilacetina)",
  "autoridad": "",
- "descripcion": "4-AcO-DMT o psilacetina: triptamina semisintética patentada por Hofmann y Troxler; en el cuerpo se convierte en psilocina, como la psilocibina.",
- "entrada": "El 4-AcO-DMT, o psilacetina, es una triptamina semisintética emparentada con la psilocibina. Albert Hofmann y Franz Troxler la patentaron a comienzos de los años sesenta. En 2024 un estudio en ratones confirmó que el cuerpo la transforma en psilocina, como ocurre con la psilocibina.[1][2]",
- "otros": "psilacetina · O-acetilpsilocina · 4-acetoxi-DMT · «setas sintéticas» (apodo)",
- "portada": {
-  "img": "4-aco-dmt-hero.jpg",
-  "alt": "Dibujo de la estructura química de 4-AcO-DMT.",
-  "pie": "Estructura química de 4-AcO-DMT (4-acetoxi-N,N-dimetiltriptamina (psilacetina)).",
-  "cred": "Dibujo de APDER"
- },
+ "descripcion": "4-AcO-DMT o psilacetina: la triptamina que el cuerpo convierte en psilocina. Qué es, su historia, cómo actúa, qué se ha estudiado y sus riesgos.",
+ "entrada": "No existe en la naturaleza: salió de los laboratorios Sandoz, de la mano de Albert Hofmann y Franz Troxler. El cuerpo la convierte en psilocina, la misma molécula que hace efecto en las setas, y por eso se le llama «seta sintética».[1][2]",
+ "otros": "psilacetina · O-acetilpsilocina · 4-AcO · psilocina O-acetato · «synthetic shrooms»",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Triptamina psicodélica semisintética"
+   "Triptamina de síntesis; profármaco de la psilocina"
   ],
   [
    "territorio",
    "Territorio",
-   "Origen de laboratorio, Basilea (Suiza)"
+   "Sin territorio: nació en un laboratorio de Basilea"
   ],
   [
    "parte",
-   "Fuente",
-   "Síntesis química"
+   "Parte usada",
+   "Síntesis química; polvo, cápsulas y comestibles"
   ],
   [
    "activos",
-   "Mecanismo",
-   "Profármaco de la psilocina"
+   "Principios activos",
+   "Se transforma en psilocina, que activa el receptor 5-HT2A"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Varias horas, según la guía de APDER"
+   "20–40 min · 4–6 horas"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Sandoz, Hofmann y la investigación actual"
+   "Hofmann, Sandoz y la química psiconáutica"
   ]
  ],
  "guia": {
@@ -53,89 +47,127 @@
  },
  "planta": {
   "id": "la-planta",
-  "etq": "La sustancia",
-  "titulo": "Un pariente de laboratorio de la psilocibina",
+  "etq": "Química",
+  "titulo": "Una psilocina con un cerrojo distinto",
   "parrafos": [
-   "Es un éster de la psilocina: donde la psilocibina lleva un grupo fosfato, la psilacetina lleva un grupo acetato. Ambas protegen el mismo grupo hidroxilo de la psilocina.[2]",
-   "David Nichols la propuso como alternativa útil a la psilocibina para estudios farmacológicos, porque ambas se consideran profármacos de la psilocina.[1]",
-   "Es el homólogo menor de otras triptaminas 4-acetoxiladas, como el 4-AcO-MET o el 4-AcO-DET.[1]"
+   "La psilocina es frágil: se oxida con facilidad. La naturaleza la protege en las setas con un grupo fosfato, y así nace la psilocibina; aquí el grupo es un acetato, y la molécula resultante se llama psilacetina.[2] El cerrojo cambia, la llave es la misma.",
+   "En el cuerpo ese acetato se cae enseguida: las esterasas del plasma humano convirtieron en psilocina más del 99,9 % del compuesto en cinco minutos en un trabajo de 2025.[7] No la fabrica ningún hongo: todo el que existe salió de un laboratorio, y circula en polvo, en cápsulas y en comestibles que se anuncian como «de psilocibina».[2]"
   ],
   "rasgos": [
    [
-    "Clase",
-    "Triptamina 4-sustituida"
+    "Familia química",
+    "Triptamina 4-sustituida; éster de la psilocina"
    ],
    [
-    "Familia",
-    "Ésteres de la psilocina"
+    "Fórmula",
+    "C₁₄H₁₈N₂O₂"
    ],
    [
-    "Metabolito",
-    "Psilocina"
+    "Origen",
+    "Laboratorio; no existe en la naturaleza"
    ],
    [
-    "Patente",
-    "Sandoz, años sesenta"
+    "Descubierta",
+    "Hacia 1961–1963, por Hofmann y Troxler"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha descriptiva: sin dosis ni síntesis."
+  "aviso": null
  },
  "tradicion": {
   "id": "memoria",
-  "etq": "Memoria e historia",
-  "titulo": "De la patente de Sandoz al estudio de 2024",
+  "etq": "Memoria y tradición",
+  "titulo": "Una patente olvidada durante cuarenta años",
   "parrafos": [
-   "Hofmann aisló la psilocibina y la psilocina en 1957, y después se describieron varias triptaminas con sustituciones en la posición 4.[4]",
-   "La psilacetina y otros ésteres de la psilocina aparecen en una patente de Sandoz firmada por Hofmann y Troxler: unas fuentes la fechan en 1961 y otras en enero de 1963.[1][2]",
-   "En esa patente se describían estos ésteres como antagonistas de receptores de serotonina.[3]",
-   "Nichols y Frescas publicaron en 1999 una síntesis mejorada.[2]",
-   "Pese a la patente temprana, su historia de uso es corta, y en los últimos años ha circulado como droga de diseño de la que se sabe muy poco.[1][4]"
+   "Su historia no empieza en ningún bosque, sino en Basilea. Después de aislar la psilocibina y la psilocina de los hongos mexicanos, Albert Hofmann y Franz Troxler prepararon en Sandoz una serie de ésteres de la psilocina, la psilacetina entre ellos; las fuentes discrepan en la fecha, entre una patente de 1961 y la estadounidense del 16 de enero de 1963.[1][2][3]",
+   "Luego vinieron cuarenta años de silencio. En 1999, Nichols y Fescas publicaron un trabajo que la hacía mucho más fácil de obtener en el laboratorio, y a partir de ahí dejó de ser una nota a pie de página.[4] En Europa se detectó por primera vez como sustancia de diseño en 2009, y en la década siguiente fue la triptamina nueva más consumida.[5][2]",
+   "Su recorrido cultural es corto y tiene poco de ceremonial: se compra por internet y se toma casi siempre fuera de cualquier tradición. El apodo «synthetic shrooms» resume bien el malentendido, porque ni es una seta ni es psilocibina, aunque las tres acaben en la misma molécula.[2]"
   ],
   "cronologia": [
    [
-    "1957",
-    "Hofmann aísla psilocibina y psilocina"
-   ],
-   [
-    "Años sesenta",
-    "Patente de Sandoz (Hofmann y Troxler)"
+    "1961–1963",
+    "Hofmann y Troxler patentan en Sandoz los ésteres de la psilocina.[1][3]"
    ],
    [
     "1999",
-    "Síntesis mejorada de Nichols y Frescas"
+    "Nichols y Fescas publican un método que facilita su obtención en el laboratorio.[4]"
+   ],
+   [
+    "2009",
+    "Se detecta por primera vez en Europa como sustancia de diseño.[5]"
+   ],
+   [
+    "Años 2010",
+    "Se convierte en la triptamina nueva más extendida.[2]"
+   ],
+   [
+    "Años 2020",
+    "Aparece en chocolates y gominolas vendidos como «de psilocibina».[2]"
    ],
    [
     "2024",
-    "Se confirma en ratones que es un profármaco de la psilocina"
+    "Un estudio en ratones confirma en el organismo vivo que es un profármaco de la psilocina.[1]"
+   ],
+   [
+    "2025",
+    "Se mide en el laboratorio la velocidad con que el plasma humano la transforma.[7]"
    ]
   ],
-  "nombres": [],
+  "nombres": [
+   [
+    "4-AcO-DMT",
+    "uso común, castellano e inglés"
+   ],
+   [
+    "psilacetina",
+    "castellano"
+   ],
+   [
+    "O-acetilpsilocina",
+    "nombre químico"
+   ],
+   [
+    "4-acetoxi-N,N-dimetiltriptamina",
+    "nombre químico completo"
+   ],
+   [
+    "psilocina O-acetato",
+    "nomenclatura"
+   ],
+   [
+    "synthetic shrooms",
+    "inglés coloquial"
+   ],
+   [
+    "4-AcO",
+    "abreviatura de mercado"
+   ]
+  ],
   "nota_nombres": "",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
-  "etq": "Contexto y cuidado",
-  "titulo": "Origen y contexto",
+  "etq": "Territorio y cuidado",
+  "titulo": "Sin territorio, con una genealogía de hongo",
   "parrafos": [
-   "Hofmann aisló la psilocibina y la psilocina en 1957, y después se describieron varias triptaminas con sustituciones en la posición 4.[4]"
+   "El 4-AcO-DMT no tiene pueblos, ni bosque, ni temporada: su punto de partida es un laboratorio suizo, y de ahí pasó al comercio por internet.[2][3] El mapa señala ese origen, no un lugar de tradición. Su parentesco, en cambio, lleva derecho a los hongos: comparte con ellos el final del camino, la psilocina.[1]"
   ],
   "uicn": null,
   "ayuda": [
-   "Informarse en fuentes fiables.",
-   "Distinguir investigación, experiencia y uso regulado.",
-   "Respetar los marcos legales y clínicos."
+   "No llamarla «psilocibina sintética»: no es la misma molécula, aunque el cuerpo las convierta en lo mismo.[8]",
+   "No confundirla con sus vecinas de nombre, como la 4-AcO-MET, de las que se sabe aún menos.[2][8]",
+   "No dar por hecho que una molécula de laboratorio sea más pura: fuera del ámbito médico no hay control alguno.[8]"
   ],
   "foto": null,
   "mapa": {
    "img": "mapa-4-aco-dmt.svg",
    "alt": "Mapa de Suiza.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Lugar de la patente, Basilea"
     ]
    ]
@@ -143,30 +175,65 @@
  },
  "quimica": {
   "id": "quimica",
-  "etq": "Química y mecanismo",
-  "titulo": "Se transforma en psilocina",
+  "etq": "Qué contiene",
+  "titulo": "Un profármaco que casi no llega a actuar",
   "parrafos": [
-   "Un estudio de 2024 en ratones aportó la primera prueba directa de que la psilacetina actúa como profármaco de la psilocina en un organismo vivo.[2]",
-   "Con dosis equivalentes, la psilocibina produjo entre un 10 y un 25 % más de psilocina a los quince minutos; en conjunto, la exposición desde la psilacetina fue de un 70 % aproximadamente. La vida media de la psilocina rondó los treinta minutos en ambos casos.[2]",
-   "Como acaba en psilocina, comparte en lo esencial el mecanismo de la psilocibina, aunque falta farmacología propia en humanos.[2][4]"
+   "Un profármaco es una sustancia que no hace casi nada por sí misma: el cuerpo la transforma en otra, y esa otra es la que actúa. Sobre el receptor 5-HT2A, la vía común de los psicodélicos clásicos, la molécula intacta es entre diez y veinte veces menos potente que la psilocina, de modo que su efecto se explica casi por entero por lo que se convierte.[5][2]",
+   "En 2024 se comprobó por primera vez en un organismo vivo. En ratones, la psilacetina dejó en sangre alrededor del 70 % de la psilocina que dejaba la psilocibina en cantidades equivalentes, con una diferencia que no resultó significativa, la misma vida media de unos treinta minutos y sin diferencias entre machos y hembras.[1]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "4-AcO-DMT",
+    "clase": "Triptamina de síntesis",
+    "img": "4-aco-dmt.svg",
+    "texto": "Profármaco: las esterasas del plasma le quitan el acetato y la dejan convertida en psilocina.[1][7]"
+   },
+   {
+    "nombre": "Psilocina",
+    "clase": "Triptamina de los hongos",
+    "img": "psilocina.svg",
+    "texto": "La molécula que hace el efecto, también en las setas. Activa el receptor 5-HT2A.[1][2]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Lo que se describe",
+  "titulo": "La misma película que las setas, con otro título",
   "parrafos": [
-   "Algunas personas cuentan que sus efectos subjetivos difieren de los de la psilocibina y la psilocina; son testimonios, no estudios.[1]",
-   "Para los cuidados prácticos, la guía de APDER del 4-AcO-DMT reúne interacciones, contraindicaciones y qué hacer si algo va mal."
+   "Empieza entre los veinte y los cuarenta minutos, a menudo con inquietud, bostezos y algo de náusea, y con los primeros cambios en la percepción. El punto más intenso llega entre la primera y la tercera hora: colores vivos, patrones con los ojos cerrados, emociones fuertes, recuerdos, sensación de conexión. Entre la tercera y la sexta, baja.[8]",
+   "Quienes la han tomado describen una subida algo más rápida que la de las setas, y por lo demás una experiencia muy parecida.[8] Las experiencias difíciles también son las mismas: miedo, angustia o sensación de perder el control, más probables con un mal momento o un entorno poco seguro.[8] No hay ningún estudio en personas que lo mida.[1]"
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 8,
+   "tramos": [
+    [
+     "a",
+     0.33,
+     1,
+     "Sube"
+    ],
+    [
+     "b",
+     1,
+     3,
+     "Pico"
+    ],
+    [
+     "c",
+     3,
+     6,
+     "Baja"
+    ]
+   ],
    "res": [
     [
-     "Duración",
-     "según la guía de APDER"
+     "Empieza",
+     "20–40 min"
+    ],
+    [
+     "Dura",
+     "4–6 h, con cansancio después"
     ]
    ]
   }
@@ -177,11 +244,10 @@
   "titulo": "Qué se ha estudiado",
   "nivel": 2,
   "parrafos": [
-   "Su farmacología se ha estudiado poco: un trabajo de 2020 señalaba que casi no se sabía nada de los efectos de los análogos 4-acetoxilados.[4]",
-   "Un estudio con roedores de 2017 sugirió efectos sobre la adicción a heroína y nicotina; es un resultado aislado en animales.[3]",
-   "El estudio de 2024 plantea que podría facilitar la investigación con psilocina.[2]"
+   "No hay ningún medicamento con 4-AcO-DMT ni ensayos clínicos que lo usen, y tampoco estudios de farmacología en personas: todo lo que se sabe viene de animales, del laboratorio y de los relatos de quienes lo toman.[1][8]",
+   "En ratones produce efectos casi iguales a los de la psilocibina, y en esa coincidencia se apoya la idea de usarla como herramienta de investigación.[1][6] El propio estudio de 2024 avisa de que solo midió sangre, no cerebro, y de que trasladar sus números a las personas sería prematuro.[1]"
   ],
-  "alcance": "Estudios en animales y farmacología básica; sin ensayos clínicos en personas."
+  "alcance": "Estudios en animales y farmacología de laboratorio. Ningún estudio en personas."
  },
  "cuidado": {
   "id": "cuidado",
@@ -189,53 +255,88 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Evidencia",
-    "Hay muy poca investigación en personas; casi todo lo que se sabe viene de animales o de testimonios.[1][4]"
+    "Lo más delicado",
+    "No saber qué se toma ni cuánto. Es un polvo sin control de ningún tipo, y a veces va escondido en comestibles que dicen llevar otra cosa.[2][8]"
    ],
    [
-    "Origen",
-    "Circula como droga de diseño; su pureza no está garantizada fuera del laboratorio.[4]"
+    "La cabeza",
+    "Los riesgos psicológicos son los de cualquier psicodélico: ansiedad, confusión, desconfianza, sensación de perder el control.[8]"
    ],
    [
-    "Guía",
-    "La guía de APDER reúne interacciones, contraindicaciones y qué hacer si algo va mal."
+    "Lo que no se mezcla",
+    "El litio, asociado a convulsiones y psicosis junto a psicodélicos clásicos, y el tramadol, que también baja el umbral de las convulsiones.[9][8]"
+   ],
+   [
+    "Quién debería abstenerse",
+    "Antecedentes personales o familiares de psicosis o trastorno bipolar: la investigación con psicodélicos excluye a estas personas.[8]"
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "TiHKAL",
+   "autor": "Alexander Shulgin y Ann Shulgin · 1997",
+   "img": "biblioteca/portadas/apder-adicional-371.jpg",
+   "url": "biblioteca/tihkal/"
+  },
+  {
+   "titulo": "Mystic Chemist - The Life of Albert Hofmann and His Discovery of LSD",
+   "autor": "Dieter Hagenbach, Lucius Werthmüller, Stanislav Grof",
+   "img": null,
+   "url": "biblioteca/mystic-chemist-the-life-of-albert-hofmann-and-his-discovery-of-lsd-481/"
+  },
+  {
+   "titulo": "The Psychedelic Handbook",
+   "autor": "Rick Strassman · 2022",
+   "img": "biblioteca/portadas/libro-391.jpg",
+   "url": "biblioteca/the-psychedelic-handbook/"
+  }
+ ],
  "parientes": [
   [
    "molecula",
    "Psilocibina",
-   "Triptamina fúngica",
-   "Otro profármaco de la psilocina.",
+   "Triptamina de los hongos",
+   "El otro profármaco de la psilocina, este sí natural.",
    "enciclopedia/psilocibina/"
   ],
   [
    "hongo",
    "San Isidro",
    "Psilocybe cubensis",
-   "Hongo con psilocibina.",
+   "La seta con la que se la compara todo el tiempo.",
    "enciclopedia/san-isidro/"
+  ],
+  [
+   "molecula",
+   "LSD",
+   "Ergolina semisintética",
+   "La otra molécula que salió de las manos de Hofmann.",
+   "enciclopedia/lsd/"
   ],
   [
    "molecula",
    "DMT",
    "N,N-dimetiltriptamina",
-   "Triptamina emparentada.",
+   "La triptamina de la que todas estas derivan.",
    "enciclopedia/dmt/"
   ]
  ],
  "fuentes": [
-  "Wikipedia. <em>4-AcO-DMT</em>. wikipedia.org/wiki/4-AcO-DMT.",
-  "Jones, N. T. et al. <em>In vivo validation of psilacetin as a prodrug yielding modestly lower peripheral psilocin exposure than psilocybin</em>. <em>Frontiers in Psychiatry</em> 14, 2024. frontiersin.org/articles/10.3389/fpsyt.2023.1303365/full.",
-  "Psychedelic Review. <em>4-AcO-DMT</em>. psychedelicreview.com/4-aco-dmt/.",
-  "Klein, A. K. et al. Farmacología de la psilocibina y de triptaminas 4-sustituidas. <em>ACS Pharmacology &amp; Translational Science</em> 4(2), 2021. pmc.ncbi.nlm.nih.gov/articles/PMC8033608."
+  "Jones NT, Wagner L, Pellitteri Hahn MC, Scarlett CO, Wenthur CJ. In vivo validation of psilacetin as a prodrug yielding modestly lower peripheral psilocin exposure than psilocybin. Front Psychiatry. 2024;14:1303365. frontiersin.org/articles/10.3389/fpsyt.2023.1303365/full",
+  "Wikipedia. 4-AcO-DMT: historia, nombres, química y análogos. en.wikipedia.org/wiki/4-AcO-DMT",
+  "Hofmann A, Troxler F. Esters of indoles. Patente estadounidense 3075992 (Sandoz), 16 de enero de 1963. Citada en Wikipedia, «4-AcO-DMT». en.wikipedia.org/wiki/4-AcO-DMT",
+  "Nichols DE, Fescas S. <em>Synthesis</em>. 1999;(6):935-938. Citado en Jones et al. 2024 y en Wikipedia, «4-AcO-DMT». frontiersin.org/articles/10.3389/fpsyt.2023.1303365/full",
+  "Klein AK, Chatha M, Laskowski LJ, et al. Investigation of the structure-activity relationships of psilocybin analogues. ACS Pharmacol Transl Sci. 2021;4(2):533-542. Citado en Wikipedia, «4-AcO-DMT». en.wikipedia.org/wiki/4-AcO-DMT",
+  "Glatfelter GC, Pottie E, Partilla JS, et al. Structure-activity relationships for psilocybin, baeocystin, aeruginascin and related analogues to produce pharmacological effects in mice. ACS Pharmacol Transl Sci. 2022;5(11):1181-1196. Citado en la ficha breve de APDER. apder.org/sustancias/4-aco-dmt/",
+  "Eklund J, Bremberg U, Larsson J, et al. <em>J Med Chem</em>. 2025;68(7):7153-7165. Citado en Wikipedia, «4-AcO-DMT». en.wikipedia.org/wiki/4-AcO-DMT",
+  "APDER. Ficha breve: 4-AcO-DMT. 2026. apder.org/sustancias/4-aco-dmt/",
+  "Nayak SM, Gukasyan N, Barrett FS, Erowid E, Erowid F, Griffiths RR. Classic psychedelic coadministration with lithium, but not lamotrigine, is associated with seizures. Pharmacopsychiatry. 2021;54(5):240-245. Citado en la ficha breve de APDER. apder.org/sustancias/4-aco-dmt/"
  ],
  "tipo_txt": "Molécula",
  "galeria": [],
- "revisado": "25 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "2C-B",
   "2c-b"
@@ -243,5 +344,11 @@
  "siguiente": [
   "5-MeO-DMT",
   "5-meo-dmt"
- ]
+ ],
+ "portada": {
+  "img": "4-aco-dmt-hero.jpg",
+  "alt": "Dibujo de la estructura química de 4-AcO-DMT.",
+  "pie": "Estructura química de 4-AcO-DMT (4-acetoxi-N,N-dimetiltriptamina (psilacetina)).",
+  "cred": "Dibujo de APDER"
+ }
 }

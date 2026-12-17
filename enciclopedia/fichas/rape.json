@@ -134,10 +134,10 @@
   "mapa": {
    "img": "mapa-rape.svg",
    "alt": "Mapa con la Amazonía occidental sombreada.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del rapé"
     ]
    ]
@@ -156,7 +156,7 @@
    {
     "nombre": "Nicotina",
     "clase": "alcaloide",
-    "img": null,
+    "img": "tabaco.svg",
     "texto": "Alcaloide principal del tabaco; <em>N. rustica</em> es una especie de alto contenido.[3]"
    }
   ]
@@ -250,7 +250,7 @@
   "raiz-africana-de-los-suenos"
  ],
  "siguiente": [
-  "Rosa lisérgica",
-  "rosa-lisergica"
+  "Rauvolfia",
+  "rauvolfia"
  ]
 }

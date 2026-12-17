@@ -147,10 +147,10 @@
   "mapa": {
    "img": "mapa-yopo.svg",
    "alt": "Mapa con la cuenca del Orinoco y norte de la Amazonía sombreados.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del yopo"
     ]
    ]
@@ -262,8 +262,8 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Voacanga",
-  "voacanga"
+  "Yaupón",
+  "yaupon"
  ],
  "siguiente": [
   "2C-B",

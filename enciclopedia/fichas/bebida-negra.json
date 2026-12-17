@@ -1,0 +1,369 @@
+{
+ "slug": "bebida-negra",
+ "tipo": "preparado",
+ "migas": "Preparado · Infusión ritual · Sureste de Norteamérica",
+ "nombre": "Bebida negra",
+ "cientifico": "Infusión de yaupón (Ilex vomitoria)",
+ "autoridad": "",
+ "descripcion": "Bebida negra: la infusión ritual de yaupón de los pueblos del sureste de Norteamérica. Qué es, cómo purificaba, qué contiene y qué saber.",
+ "entrada": "Es una infusión fuerte de hojas tostadas de yaupón. Los pueblos del sureste de Norteamérica la tomaban para purificarse antes de un consejo, un juego o una guerra, y la llamaban «bebida blanca»: el color de la paz.[1][2]",
+ "otros": "black drink · white drink · bebida blanca · beloved drink · cacina · cassina",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Infusión ritual fuerte de hojas tostadas de yaupón"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Sureste de Norteamérica, de la costa al Misisipi"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Hojas y ramitas de <em>Ilex vomitoria</em>; a veces, otras hierbas"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Cafeína, teobromina y teofilina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Muskogee, yuchi, chikasha, caddo, seminolas y otros pueblos"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Qué es",
+  "titulo": "Hojas tostadas, agua y espuma",
+  "parrafos": [
+   "Es una infusión fuerte de hojas y ramitas de yaupón (<em>Ilex vomitoria</em>), un acebo de la costa atlántica y del golfo de México.[1] Los europeos la llamaron negra por su color; muchos de los pueblos que la tomaban la llamaban «bebida blanca», porque el blanco era el color de la pureza y de la paz.[1][4]",
+   "En términos generales, las hojas se tostaban en ollas de barro hasta dorarse, se hervían hasta dar un líquido pardo oscuro y se colaban. Se tomaba caliente, recién hecha, a menudo batida hasta hacer espuma.[2][3]",
+   "Cada pueblo y cada terreno ceremonial tiene su manera de hacerla, y a menudo lleva otras hierbas que hacen vomitar.[1]"
+  ],
+  "rasgos": [
+   [
+    "Base",
+    "Hojas y ramitas de yaupón"
+   ],
+   [
+    "Elaboración",
+    "Tostada, hervida y batida"
+   ],
+   [
+    "Quién la toma",
+    "Sobre todo los hombres, en ritos"
+   ],
+   [
+    "Color",
+    "Pardo oscuro; «blanca» por su pureza"
+   ]
+  ],
+  "foto": null,
+  "lamina": {
+   "img": "bebida-negra-lamina.jpg",
+   "alt": "Lámina antigua: Asa B. Strong, The American Flora, vol. 2, lámina 30, 1855.",
+   "titulo": "Ilex vomitoria",
+   "pie": "Asa B. Strong, <em>The American Flora</em>, vol. 2, lámina 30, 1855.",
+   "cred": "Dominio público"
+  },
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "La bebida blanca que limpia",
+  "parrafos": [
+   "Su historia es larga. En tumbas hopewell de alto rango, de entre el 100 a. C. y el 500 d. C., aparecen las copas de concha marina en que se bebía.[7] En Cahokia, junto al Misisipi, ocho fragmentos de jarras de hacia 1050–1250 conservaban sus huellas químicas, a más de 500 kilómetros del yaupón más cercano.[2]",
+   "La tomaban los hombres, en gran cantidad y a menudo en ayunas, antes de los consejos, las negociaciones, los juegos de pelota y las partidas de guerra; después solía venir el vómito, como limpieza.[2] Purificaba, volvía hospitalario y unía al grupo. Cuando moría un hombre importante, sus amigos la bebían ocho mañanas seguidas, y los chikasha echaban un poco al fuego para purificar a todos los presentes.[3]",
+   "Tenía su lugar en la ceremonia del maíz verde, a mediados del verano: se apagaban todos los fuegos, se encendía uno nuevo y los hombres se limpiaban con la bebida blanca.[4] Muchas comunidades muskogee y yuchi de Oklahoma mantienen hoy sus terrenos ceremoniales y celebran esa fiesta.[4]"
+  ],
+  "cronologia": [
+   [
+    "100 a. C.–500 d. C.",
+    "Copas de concha en tumbas hopewell de alto rango.[7]"
+   ],
+   [
+    "1050–1250",
+    "Las jarras de Cahokia guardan cafeína, teobromina y ácido ursólico.[2]"
+   ],
+   [
+    "Siglo XVI",
+    "Cabeza de Vaca ve a pueblos de la costa beberla y vomitarla.[7]"
+   ],
+   [
+    "1678",
+    "Una cacica timucua, enferma en cama, recibe permiso para prepararla en su casa.[7]"
+   ],
+   [
+    "1696",
+    "Jonathan Dickinson ve a los ais prepararla en la costa de Florida.[7]"
+   ],
+   [
+    "1838",
+    "Muere Osceola, cuyo nombre significa «cantor de la bebida negra».[5]"
+   ],
+   [
+    "Hoy",
+    "Comunidades muskogee y yuchi de Oklahoma siguen celebrando el maíz verde.[4]"
+   ]
+  ],
+  "nombres": [
+   [
+    "bebida negra",
+    "castellano"
+   ],
+   [
+    "black drink",
+    "inglés"
+   ],
+   [
+    "white drink, bebida blanca",
+    "pueblos del sureste"
+   ],
+   [
+    "beloved drink, «bebida amada»",
+    "inglés"
+   ],
+   [
+    "cacina",
+    "timucua"
+   ],
+   [
+    "cassina",
+    "nombre colonial"
+   ]
+  ],
+  "nota_nombres": "El nombre del líder seminola Osceola significa «cantor de la bebida negra».[5]",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "De la costa al Misisipi",
+  "parrafos": [
+   "El yaupón crece cerca de la costa atlántica y del golfo de México. Los pueblos del interior lo conseguían por comercio o lo trasplantaban.[3] En Cahokia llegaba desde 500–650 kilómetros.[2] En el suroeste de Estados Unidos y el noroeste de México, vasijas de 18 yacimientos muestran bebidas con metilxantinas de tipo yaupón o de tipo cacao, desde al menos el año 1000.[7]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Distinguir la bebida ritual, que pertenece a sus pueblos, del té de yaupón que se vende hoy.",
+   "No imitar sus ritos ni el vómito ceremonial fuera de su contexto.",
+   "Escuchar a los propios pueblos y a los historiadores antes que a las etiquetas comerciales.",
+   "Cuidar las poblaciones silvestres de yaupón de la costa."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-bebida-negra.svg",
+   "alt": "Mapa del sureste de Norteamérica: en color, el área aproximada de los pueblos que tomaban la bebida negra, de la costa atlántica a Texas; un punto marca Cahokia, junto al Misisipi.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de los pueblos de la bebida negra"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Un acebo cargado de cafeína",
+  "parrafos": [
+   "Su fuerza viene de las metilxantinas del yaupón: sobre todo cafeína, con teobromina y teofilina. Sus efectos encajan con lo que cuentan los testimonios sobre la bebida.[8]",
+   "Los arqueólogos usan la teobromina, la cafeína y el ácido ursólico como huella del acebo en las vasijas.[2] De las otras hierbas que a veces se añadían no hay datos químicos en las fuentes consultadas."
+  ],
+  "moleculas": [
+   {
+    "nombre": "Cafeína",
+    "clase": "Metilxantina",
+    "img": "cafeina.svg",
+    "texto": "La principal metilxantina del yaupón.[8] Bloquea la señal química del cansancio y despierta."
+   },
+   {
+    "nombre": "Teobromina",
+    "clase": "Metilxantina",
+    "img": "cacao.svg",
+    "texto": "La misma del cacao. Una de las huellas que dejó la bebida en las jarras de Cahokia.[2]"
+   },
+   {
+    "nombre": "Teofilina",
+    "clase": "Metilxantina",
+    "img": "teofilina.svg",
+    "texto": "La tercera metilxantina de sus hojas; la principal es la cafeína.[8]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Beber mucho, sudar y vaciarse",
+  "parrafos": [
+   "Se tomaba en gran cantidad y muy concentrada: estimula, hace orinar y sudar mucho.[3] Entre los timucuas, los bebedores vomitaban con fuerza al cabo de un cuarto de hora.[3]",
+   "El vómito no viene del yaupón, que no es emético.[6] Venía del rito, del ayuno, de la cantidad y, a menudo, de otras hierbas añadidas.[1][2] Las fuentes consultadas no dan tiempos fiables de inicio ni de duración."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 1,
+  "parrafos": [
+   "Se ha estudiado sobre todo desde la arqueología, con análisis químicos de residuos en vasijas antiguas.[2][7] La química de la planta explica su efecto estimulante.[8]",
+   "La historiadora Christine Folch muestra que la ciencia y la medicina la tacharon durante mucho tiempo de emética, pese a las pruebas en contra, y que la raza y la clase pesaron en su olvido.[6]"
+  ],
+  "alcance": "Arqueología, química de la planta e historia. Las fuentes consultadas no recogen estudios en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Mucha cafeína",
+    "La bebida ritual es muy concentrada: lleva mucha cafeína por taza.[3] Quien deba evitarla, también debe evitar esta bebida."
+   ],
+   [
+    "El vómito",
+    "El vómito ceremonial forma parte de un rito con preparación y guías propias. Fuera de él, solo es un malestar."
+   ],
+   [
+    "Hierbas añadidas",
+    "Algunas formas llevan plantas que hacen vomitar.[1] Sin saber cuáles, no se toma."
+   ],
+   [
+    "Un rito con dueños",
+    "Pertenece a pueblos vivos. El té de yaupón que se vende hoy no es la bebida negra."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Pharmako/Dynamis",
+   "autor": "Dale Pendell · 2002",
+   "img": "biblioteca/portadas/libro-030.jpg",
+   "url": "biblioteca/pharmako-dynamis/"
+  },
+  {
+   "titulo": "Essential Substances",
+   "autor": "Richard Rudgley · 1993",
+   "img": "biblioteca/portadas/libro-081.jpg",
+   "url": "biblioteca/essential-substances/"
+  },
+  {
+   "titulo": "This Is Your Mind on Plants",
+   "autor": "Michael Pollan · 2021",
+   "img": "biblioteca/portadas/libro-156.jpg",
+   "url": "biblioteca/this-is-your-mind-on-plants/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Yaupón",
+   "Ilex vomitoria",
+   "El acebo con cuyas hojas se prepara.",
+   "enciclopedia/yaupon/"
+  ],
+  [
+   "planta",
+   "Cacao",
+   "Theobroma cacao",
+   "La otra bebida ritual con metilxantinas de Norteamérica.",
+   "enciclopedia/cacao/"
+  ],
+  [
+   "planta",
+   "Tabaco",
+   "Nicotiana tabacum",
+   "La otra planta sagrada de los ritos del sureste.",
+   "enciclopedia/tabaco/"
+  ],
+  [
+   "planta",
+   "Guayusa",
+   "Ilex guayusa",
+   "Otro acebo con cafeína, en la Amazonia.",
+   "enciclopedia/guayusa/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Black drink</em>. Wikipedia en inglés (vía Wikiwand). 2026. en.wikipedia.org/wiki/Black_drink",
+  "Crown PL, Emerson TE, Gu J, Hurst WJ, Pauketat TR, Ward T. Ritual Black Drink consumption at Cahokia. PNAS. 2012;109(35):13944-13949. pmc.ncbi.nlm.nih.gov/articles/PMC3435207",
+  "EBSCO Research Starters. Black Drink. 2014. ebsco.com/research-starters/law/black-drink",
+  "Bowne EE. Green Corn Ceremony. Encyclopedia of Alabama. 2008, actualizado en 2024. encyclopediaofalabama.org/article/green-corn-ceremony/",
+  "National Park Service. Osceola. nps.gov/people/osceola.htm",
+  "Folch C. Ceremony, medicine, caffeinated tea: unearthing the forgotten faces of the North American stimulant yaupon (<em>Ilex vomitoria</em>). Comparative Studies in Society and History. 2021;63(2):464-498. doi.org/10.1017/S0010417521000116",
+  "Wikipedia. <em>Yaupon tea</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Yaupon_tea",
+  "Edwards AL, Bennett BC. Diversity of methylxanthine content in <em>Ilex cassine</em> L. and <em>Ilex vomitoria</em> Ait.: assessing sources of the North American stimulant cassina. Economic Botany. 2005;59(3):275-285."
+ ],
+ "tipo_txt": "Preparado",
+ "galeria": [
+  {
+   "img": "bebida-negra-g1.jpg",
+   "cls": "g5",
+   "alt": "Infusión de yaupón reposando en una taza.",
+   "pie": "Infusión de yaupón reposando en una taza.",
+   "cred": "Infrogmation of New Orleans · CC BY-SA 4.0"
+  },
+  {
+   "img": "bebida-negra-g2.jpg",
+   "cls": "g7",
+   "alt": "La infusión, de color oscuro, ya servida.",
+   "pie": "La infusión, de color oscuro, ya servida.",
+   "cred": "Infrogmation of New Orleans · CC BY-SA 4.0"
+  },
+  {
+   "img": "bebida-negra-g3.jpg",
+   "cls": "g7",
+   "alt": "Hojas pequeñas, ovaladas y brillantes.",
+   "pie": "Hojas pequeñas, ovaladas y brillantes.",
+   "cred": "David J · CC BY-SA 4.0"
+  },
+  {
+   "img": "bebida-negra-g4.jpg",
+   "cls": "g5",
+   "alt": "Ramas cargadas de bayas rojas.",
+   "pie": "Ramas cargadas de bayas rojas.",
+   "cred": "David J · CC BY-SA 4.0"
+  }
+ ],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Balché",
+  "balche"
+ ],
+ "siguiente": [
+  "Beleño blanco",
+  "beleno-blanco"
+ ],
+ "portada": {
+  "img": "bebida-negra-hero.jpg",
+  "alt": "Fotografía: Yaupón (Ilex vomitoria), la planta de la bebida negra, con bayas rojas.",
+  "pie": "Yaupón (<em>Ilex vomitoria</em>), la planta de la bebida negra, con bayas rojas.",
+  "cred": "Luteus · CC BY 3.0"
+ }
+}

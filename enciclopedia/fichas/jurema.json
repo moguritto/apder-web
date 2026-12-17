@@ -75,7 +75,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "jurema-lamina.jpg",
+   "alt": "Lámina antigua: Hermann Karsten, Florae Columbiae, lámina 132, con su nombre antiguo.",
+   "titulo": "Mimosa cabrera",
+   "pie": "Hermann Karsten, <em>Florae Columbiae</em>, lámina 132, con su nombre antiguo.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -135,14 +141,19 @@
    "No tratarla como un producto.",
    "Respetar a quienes guardan el saber de la jurema."
   ],
-  "foto": null,
+  "foto": {
+   "img": "jurema-territorio.jpg",
+   "alt": "Un árbol de jurema preta en el Nordeste de Brasil.",
+   "pie": "Un árbol de jurema preta en el Nordeste de Brasil.",
+   "cred": "Alessandro Sil · CC BY-SA 4.0"
+  },
   "mapa": {
    "img": "mapa-jurema.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre el nordeste de Brasil.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del uso ritual de la jurema"
     ]
    ]
@@ -162,7 +173,7 @@
    {
     "nombre": "DMT",
     "clase": "Triptamina",
-    "img": null,
+    "img": "dmt.svg",
     "texto": "Presente sobre todo en la corteza de la raíz.[4][7]"
    },
    {
@@ -266,11 +277,40 @@
   "RTBF. Des rituels au laboratoire: une plante contre la dépression au Brésil. rtbf.be/article/des-rituels-au-laboratoire-une-plante-contre-la-depression-au-bresil-11545514."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "jurema-g1.jpg",
+   "cls": "g5",
+   "alt": "Rama de jurema en Brasil.",
+   "pie": "Rama de jurema en Brasil.",
+   "cred": "Costapppr · CC BY-SA 3.0"
+  },
+  {
+   "img": "jurema-g2.jpg",
+   "cls": "g7",
+   "alt": "Tallo con espinas cortas y hojas finamente divididas.",
+   "pie": "Tallo con espinas cortas y hojas finamente divididas.",
+   "cred": "Drewpiter · CC BY 2.0"
+  },
+  {
+   "img": "jurema-g3.jpg",
+   "cls": "g7",
+   "alt": "Hoja compuesta de folíolos diminutos.",
+   "pie": "Hoja compuesta de folíolos diminutos.",
+   "cred": "Drewpiter · CC BY 2.0"
+  },
+  {
+   "img": "jurema-g4.jpg",
+   "cls": "g5",
+   "alt": "Planta joven cultivada en maceta.",
+   "pie": "Planta joven cultivada en maceta.",
+   "cred": "Drewpiter · CC BY 2.0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Ibogaína",
-  "ibogaina"
+  "Inocybe aeruginascens",
+  "inocybe-aeruginascens"
  ],
  "siguiente": [
   "Kambó",

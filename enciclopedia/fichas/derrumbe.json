@@ -1,49 +1,43 @@
 {
  "slug": "derrumbe",
  "tipo": "hongo",
- "migas": "Hongo · Estrofariáceas · México",
+ "migas": "Hongo · Hymenogastráceas · México y sureste de EE. UU.",
  "nombre": "Derrumbe",
  "cientifico": "Psilocybe caerulescens",
  "autoridad": "Murrill",
- "descripcion": "Derrumbe (Psilocybe caerulescens): hongo sagrado de Oaxaca y Veracruz, el «teotlaquilnanácatl» náhuatl; endémico de México y en peligro según la UICN.",
- "entrada": "Un hongo que brota en suelos removidos, en laderas y derrumbes del bosque nuboso mexicano, de ahí su nombre. Los nahuas lo llaman teotlaquilnanácatl, «hongo sagrado que pinta o describe», y se ha propuesto que es el teonanácatl que cita Sahagún en el siglo XVI.[1][2][3]",
- "otros": "derrumbe · hongo de derrumbe · derrumbe negro · derrumbe de agua · cañadas · teotlaquilnanácatl · hongo de desbarrancadero",
- "portada": {
-  "img": "derrumbe-hero.jpg",
-  "alt": "Fotografía: Derrumbe (Psilocybe caerulescens).",
-  "pie": "Derrumbe (<em>Psilocybe caerulescens</em>).",
-  "cred": "Alan Rockefeller · CC BY-SA 3.0"
- },
+ "descripcion": "Derrumbe (Psilocybe caerulescens): el hongo sagrado de las barrancas de Oaxaca y Puebla. Cómo es, quién lo guarda, qué contiene y sus cuidados.",
+ "entrada": "Brota en la tierra removida de barrancas y derrumbes, y de ahí su nombre. Para los nahuas de Puebla es el teotlaquilnanácatl, «hongo sagrado que pinta o describe», y los mazatecos de Oaxaca lo cuentan entre sus hongos sagrados.[1][2]",
+ "otros": "derrumbe · hongo de derrumbe · derrumbe negro · derrumbe de agua · cañadas · teotlaquilnanácatl · landslide mushroom",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Hongo azulante de terrenos removidos"
+   "Hongo azulante de tierras removidas, con psilocibina"
   ],
   [
    "territorio",
    "Territorio",
-   "Bosque nuboso de México (endémico)"
+   "Centro y sur de México; sureste de Estados Unidos"
   ],
   [
    "parte",
    "Parte usada",
-   "Cuerpo fructífero"
+   "La seta entera, fresca"
   ],
   [
    "activos",
    "Principios activos",
-   "Psilocibina (según el género)"
+   "Psilocibina y psilocina"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Sin datos fiables en las fuentes consultadas"
+   "20–60 min · 4–6 horas, hasta 8"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Mazatecos, mixes, totonacos y nahuas"
+   "Mazatecos, nahuas de Necaxa y, antes, totonacos"
   ]
  ],
  "guia": {
@@ -53,58 +47,68 @@
  },
  "planta": {
   "id": "la-planta",
-  "etq": "Botánica",
-  "titulo": "El hongo del derrumbe",
+  "etq": "Micología",
+  "titulo": "El hongo de la tierra removida",
   "parrafos": [
-   "<em>Psilocybe caerulescens</em> crece en terreno removido y en suelos fangosos con restos de madera; tiene un área amplia y poca especificidad por un tipo de vegetación.[1]",
-   "Se encuentra en el bosque mesófilo de montaña y es endémico de México.[1]",
-   "Heim identificó la especie entre los hongos que los Wasson recogieron en Huautla en 1953, junto a <em>Psilocybe mexicana</em> y <em>Psilocybe cubensis</em>.[4]"
+   "El nombre lo dice: brota en la tierra removida de los derrumbes, en barrancas de suelo fangoso y erosionado, a menudo sin otras plantas. Le gustan los sitios soleados y la tierra anaranjada con restos de madera, y sale en grupos de junio a octubre.[1][2]",
+   "El sombrero mide de 3 a 7 centímetros, a veces 10. Es pardo amarillento o rojizo, con un brillo metálico azulado, y viscoso cuando está húmedo. Se mancha de azul en cuanto se toca, y huele y sabe a harina o a pepino.[2]",
+   "William A. Murrill lo describió en 1923 con ejemplares crecidos sobre restos de caña de azúcar cerca de Montgomery, en Alabama. Allí no se ha vuelto a documentar.[2]"
   ],
   "rasgos": [
    [
     "Familia",
-    "Estrofariáceas"
+    "Hymenogastraceae"
    ],
    [
-    "Hábitat",
-    "Terreno removido, suelos con madera"
+    "Forma de vida",
+    "Saprótrofo de suelos removidos"
    ],
    [
-    "Bosque",
-    "Mesófilo de montaña"
+    "Sombrero",
+    "Pardo, con brillo azulado"
    ],
    [
-    "Distribución",
-    "Endémico de México"
+    "Temporada",
+    "De junio a octubre"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Esta ficha no es una guía de identificación."
+  "aviso": "<b>Esto no es una clave de identificación.</b> Los hongos pardos se parecen entre sí y algunos son mortales. Ante la duda, no se come ninguno."
  },
  "tradicion": {
   "id": "memoria",
   "etq": "Memoria y tradición",
-  "titulo": "El teotlaquilnanácatl",
+  "titulo": "El hongo que pinta",
   "parrafos": [
-   "Un trabajo de etnomicología propone que <em>Psilocybe caerulescens</em>, llamada hoy por los nahuas teotlaquilnanácatl, es el hongo ceremonial teonanácatl («carne de los dioses») citado por Sahagún en el siglo XVI.[3] Es una hipótesis.",
-   "Según la tabla de especies del trabajo de Chacruna, lo usan mazatecos, mixes y totonacos.[1]",
-   "En agosto de 1953 los Wasson viajaron con el antropólogo Robert Weitlaner a la región mazateca de Oaxaca; Heim identificó entre sus colectas esta especie.[4]",
-   "Gordon Wasson vivió por primera vez el efecto de los hongos en una ceremonia oficiada por la sabia mazateca María Sabina.[4]",
-   "Entre sus nombres figuran derrumbe, derrumbe de agua, derrumbe negro, cañadas y hongo de desbarrancadero.[1]"
+   "Para los nahuas de Necaxa, en Puebla, es el <em>teotlaquilnanácatl</em>, «hongo sagrado que pinta o describe». Gastón Guzmán propuso que fuera el teonanácatl, la «carne de los dioses», que fray Bernardino de Sahagún describió en el siglo XVI. Es una hipótesis.[1]",
+   "Es también un hongo sagrado importante entre los mazatecos de Oaxaca, y los totonacos de Veracruz lo usaron mucho, aunque esa tradición casi se ha perdido.[1][2] Chacruna recoge además su uso entre los mixes y nombres como derrumbe de agua, derrumbe negro o cañadas.[3]",
+   "En 1953 los Wasson llegaron a Huautla, y Roger Heim identificó esta especie entre los hongos que recogieron.[4] Wasson la tomó en México y lo contó en la revista <em>Life</em> en 1957; con aquel relato llegó a la sierra una ola de visitantes.[1][2]"
   ],
   "cronologia": [
    [
-    "Siglo XVI",
-    "Sahagún cita el teonanácatl"
+    "1569–1582",
+    "Fray Bernardino de Sahagún describe el teonanácatl, «carne de los dioses».[1]"
+   ],
+   [
+    "1923",
+    "William A. Murrill describe la especie con ejemplares de Alabama, en Estados Unidos.[2]"
    ],
    [
     "1953",
-    "Los Wasson viajan a Huautla; Heim identifica <em>P. caerulescens</em>"
+    "Los Wasson llegan a Huautla de Jiménez y conocen a María Sabina.[1]"
    ],
    [
     "1957",
-    "El uso mazateco se da a conocer al mundo"
+    "Wasson cuenta en <em>Life</em> su experiencia con los hongos sagrados.[2]"
+   ],
+   [
+    "1960",
+    "Stresser-Péan y Heim describen los «agáricos adivinatorios» de los totonacos.[2]"
+   ],
+   [
+    "2008",
+    "Guzmán propone que el teotlaquilnanácatl nahua es el teonanácatl de Sahagún.[1]"
    ]
   ],
   "nombres": [
@@ -113,40 +117,47 @@
     "castellano de México"
    ],
    [
-    "teotlaquilnanácatl",
+    "derrumbe de agua, derrumbe negro",
+    "castellano de México"
+   ],
+   [
+    "cañadas, hongo de desbarrancadero",
+    "castellano de México"
+   ],
+   [
+    "teotlaquilnanácatl, «hongo sagrado que pinta»",
     "náhuatl"
    ],
    [
-    "derrumbe negro, cañadas",
-    "variantes regionales"
+    "landslide mushroom",
+    "inglés"
    ]
   ],
-  "nota_nombres": "«Teonanácatl» es el nombre antiguo; su identificación con una especie concreta sigue siendo una hipótesis.[3]",
+  "nota_nombres": "«Teonanácatl» es el nombre antiguo; su identificación con una especie concreta sigue siendo una hipótesis.[1]",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
   "etq": "Territorio y cuidado",
-  "titulo": "Bosques nubosos de México",
+  "titulo": "De las barrancas de Oaxaca al sur de Estados Unidos",
   "parrafos": [
-   "Es endémico de México y vive en bosque mesófilo de montaña.[1]",
-   "La UICN lo recoge como especie en peligro y la norma mexicana NOM-059 la incluye en la categoría de protección especial (Pr), según la tabla de Chacruna.[1]",
-   "El artículo de Chacruna recuerda que una de las especies descritas en «Seeking the Magic Mushroom» (1957) está hoy en peligro de extinción.[2]"
+   "Es un hongo de México y del sureste de Estados Unidos. En México crece en Puebla, Veracruz y Oaxaca, en tierras de nahuas, totonacos y mazatecos. En Estados Unidos se describió en Alabama y se ha citado después en Georgia y en Carolina del Sur.[1][2]",
+   "Hoy las ceremonias se han comercializado y se ofrecen como atracción turística, según Guzmán.[1]"
   ],
   "uicn": null,
   "ayuda": [
-   "No recolectarlo en zonas donde se use ritualmente.",
-   "Respetar el contexto de las comunidades mazatecas.",
-   "Apoyar la conservación del bosque mesófilo."
+   "No recolectar donde se usa en ceremonia ni sin permiso de quien vive allí.",
+   "Respetar la velada como un saber de comunidades concretas, no como un producto.",
+   "Cuidar las barrancas y los bosques húmedos donde crece."
   ],
   "foto": null,
   "mapa": {
    "img": "mapa-derrumbe.svg",
-   "alt": "Mapa con Oaxaca y Veracruz sombreados.",
-   "mundo": true,
+   "alt": "Mapa de México y el sureste de Estados Unidos con dos zonas sombreadas: Puebla, Veracruz y Oaxaca, y Alabama y Georgia.",
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del derrumbe"
     ]
    ]
@@ -155,27 +166,64 @@
  "quimica": {
   "id": "quimica",
   "etq": "Qué contiene",
-  "titulo": "Un Psilocybe más",
+  "titulo": "Psilocibina y psilocina",
   "parrafos": [
-   "Pertenece al género <em>Psilocybe</em>, con más de 150 especies alucinógenas en el mundo, usadas de modo tradicional solo en México y algunas zonas vecinas.[5]",
-   "Las fuentes consultadas no ofrecen análisis químicos específicos de esta especie."
+   "Como los demás <em>Psilocybe</em> sagrados de México, contiene psilocibina y psilocina, y se considera bastante potente.[2] Las fuentes consultadas no dan cifras de contenido para esta especie.",
+   "Es una de las 53 especies alucinógenas de <em>Psilocybe</em> que Guzmán contó en México, de unas 150 en todo el mundo.[1]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "Psilocibina",
+    "clase": "Triptamina · profármaco",
+    "img": "psilocibina.svg",
+    "texto": "El cuerpo la transforma en psilocina, que activa el receptor de serotonina 5-HT2A.[5]"
+   },
+   {
+    "nombre": "Psilocina",
+    "clase": "Triptamina",
+    "img": "psilocina.svg",
+    "texto": "La forma activa. Se parece a la serotonina y por eso encaja en sus receptores.[5]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Sin datos propios",
+  "titulo": "Una noche ante el altar",
   "parrafos": [
-   "Las fuentes consultadas no ofrecen descripciones fiables de la experiencia ni de su duración para esta especie."
+   "Entre los mazatecos, los hongos se toman de noche, en una velada que guía un sabio o una sabia, en su casa y ante un altar católico. Se cuentan y se ofrecen por parejas, «macho y hembra».[1]",
+   "No hay descripciones fiables propias de esta especie. Para la psilocibina en general, el efecto empieza a los 20–60 minutos, llega al máximo entre la primera y la tercera hora y dura de cuatro a seis horas, hasta ocho con dosis altas.[5]"
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 8,
+   "tramos": [
+    [
+     "a",
+     0.33,
+     1,
+     "Sube"
+    ],
+    [
+     "b",
+     1,
+     3,
+     "Efecto pleno"
+    ],
+    [
+     "c",
+     3,
+     6,
+     "Baja"
+    ]
+   ],
    "res": [
     [
+     "Empieza",
+     "20–60 min"
+    ],
+    [
      "Dura",
-     "sin datos fiables"
+     "4–6 h, hasta 8"
     ]
    ]
   }
@@ -186,9 +234,10 @@
   "titulo": "Qué se ha estudiado",
   "nivel": 2,
   "parrafos": [
-   "Hay estudios etnomicológicos y taxonómicos sobre los hongos alucinógenos de México.[3][5][6]"
+   "Lo que hay sobre esta especie es taxonomía y etnomicología: su descripción, sus variedades y el estudio de quién la usa y cómo.[1][2]",
+   "Los ensayos clínicos con psilocibina usan la molécula sintética, con dosis exacta y acompañamiento profesional. No han evaluado este hongo.[5]"
   ],
-  "alcance": "Estudios etnomicológicos; poca química específica."
+  "alcance": "Sabemos quién la guarda y dónde crece, pero casi nada de su química concreta."
  },
  "cuidado": {
   "id": "cuidado",
@@ -196,54 +245,96 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Conservación",
-    "Está en peligro y es endémico de México.[1]"
+    "Lo más delicado",
+    "Una experiencia difícil o desbordante y, en personas predispuestas, episodios de psicosis o de manía.[5]"
    ],
    [
-    "Identidad",
-    "El vínculo con el teonanácatl histórico es una hipótesis.[3]"
+    "Lo que no se mezcla",
+    "El litio es la combinación más peligrosa: convulsiones y psicosis. El tramadol también favorece las convulsiones.[5]"
    ],
    [
-    "Contexto",
-    "Es un saber sagrado de comunidades indígenas; la fama de 1957 trajo mucha presión.[4][2]"
+    "Recoger en el campo",
+    "Confundirlo con otra seta. Algunas especies silvestres causan un daño de hígado mortal.[5]"
+   ],
+   [
+    "Un saber ajeno",
+    "La velada es de las comunidades que la guardan. Desde 1957, la llegada de visitantes la ha transformado.[1]"
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "The Genus Psilocybe",
+   "autor": "Gastón Guzmán · 1983",
+   "img": null,
+   "url": "biblioteca/the-genus-psilocybe/"
+  },
+  {
+   "titulo": "Les champignons hallucinogènes du Mexique",
+   "autor": "Roger Heim y R. Gordon Wasson · 1958",
+   "img": null,
+   "url": "biblioteca/les-champignons-hallucinogenes-du-mexique/"
+  },
+  {
+   "titulo": "The Wondrous Mushroom",
+   "autor": "R. Gordon Wasson · 1980",
+   "img": "biblioteca/portadas/libro-068.jpg",
+   "url": "biblioteca/the-wondrous-mushroom/"
+  }
+ ],
  "parientes": [
-  [
-   "hongo",
-   "San Isidro",
-   "Psilocybe cubensis",
-   "Otro Psilocybe de la tradición mexicana.",
-   "enciclopedia/san-isidro/"
-  ],
   [
    "hongo",
    "Pajaritos",
    "Psilocybe mexicana",
-   "Otro hongo mazateco.",
+   "Otro hongo sagrado mazateco, de prados.",
    "enciclopedia/pajaritos/"
+  ],
+  [
+   "hongo",
+   "Niños",
+   "Psilocybe aztecorum",
+   "El hongo de las altas montañas del centro de México.",
+   "enciclopedia/ninos/"
+  ],
+  [
+   "hongo",
+   "Pajarito zapoteca",
+   "Psilocybe zapotecorum",
+   "Otro <em>Psilocybe</em> sagrado de suelos húmedos.",
+   "enciclopedia/pajarito-zapoteca/"
+  ],
+  [
+   "hongo",
+   "San Isidro",
+   "Psilocybe cubensis",
+   "El <em>Psilocybe</em> de los pastos, hoy el más extendido.",
+   "enciclopedia/san-isidro/"
   ]
  ],
  "fuentes": [
+  "Guzmán G. Hallucinogenic mushrooms in Mexico: an overview. Econ Bot. 2008;62(3):404-412. doi:10.1007/s12231-008-9033-8. bibliography.maps.org/resources/download/13502",
+  "Wikipedia. <em>Psilocybe caerulescens</em>. en.wikipedia.org/wiki/Psilocybe_caerulescens. Cita a Murrill WA, Mycologia 1923;15(1):1-22; Stresser-Péan G, Heim R, 1960; y Wasson RG, Life, 1957.",
   "Chacruna. Tabla de especies de <em>Psilocybe</em> de México (Table1). chacruna.net (archivo Table1_compact.pdf).",
-  "Chacruna. <em>Psilocybin Mushrooms in Mexico in Danger of Extinction</em>. chacruna.net/psilocybin_mushrooms_extinction_mexico/.",
-  "Guzmán, G. Hongos alucinógenos en México: historia, taxonomía, distribución geográfica y uso. bibliography.maps.org/resources/download/13502.",
-  "Chacruna. <em>Psilocybin Mushrooms in Mexico in Danger of Extinction</em> (Wasson y Heim, 1953). chacruna.net/?p=105741.",
-  "Guzmán, G. Revisión de los hongos alucinógenos, sobre todo <em>Psilocybe</em>. bibliography.maps.org/resources/download/13503.",
-  "Etnobiología 5: 108–116 (2007). <em>Los hongos en la cultura mexicana</em>. dialnet.unirioja.es/descarga/articulo/5294469.pdf."
+  "Chacruna. <em>Psilocybin Mushrooms in Mexico in Danger of Extinction</em>. chacruna.net/?p=105741",
+  "APDER. Setas de psilocibina: guía completa. 2026. apder.org/sustancias/psilocibina/"
  ],
  "tipo_txt": "Hongo",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Damiana",
   "damiana"
  ],
  "siguiente": [
-  "DMT",
-  "dmt"
- ]
+  "Desmanto",
+  "desmanto"
+ ],
+ "portada": {
+  "img": "derrumbe-hero.jpg",
+  "alt": "Fotografía: Derrumbe (Psilocybe caerulescens).",
+  "pie": "Derrumbe (<em>Psilocybe caerulescens</em>).",
+  "cred": "Alan Rockefeller · CC BY-SA 3.0"
+ }
 }

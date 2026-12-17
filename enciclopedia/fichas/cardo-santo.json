@@ -1,0 +1,322 @@
+{
+ "slug": "cardo-santo",
+ "tipo": "planta",
+ "migas": "Planta · Papaveráceas · México y medio mundo tropical",
+ "nombre": "Cardo santo",
+ "cientifico": "Argemone mexicana",
+ "autoridad": "L.",
+ "descripcion": "Cardo santo o chicalote (Argemone mexicana): la amapola espinosa de México. Su látex amarillo, sus usos medicinales, sus alcaloides y su toxicidad.",
+ "entrada": "Es una amapola con espinas y flores amarillas que brota en cunetas y solares. Su savia amarilla es medicina en México, la India y Malí, y el aceite de sus semillas es tóxico.[1][2]",
+ "otros": "chicalote · cardosanto · amapola espinosa · Mexican prickly poppy · satyanashi · kateli ka phool",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hierba espinosa de la familia de las amapolas, tóxica"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Nativa de México; hoy en casi todo el trópico"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Látex, hojas, flores y semillas"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Alcaloides isoquinolínicos: berberina, protopina, sanguinarina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Comcáac (seris), curanderos mexicanos, medicina india y maliense"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una amapola armada",
+  "parrafos": [
+   "Pertenece a la familia de las amapolas. Es una hierba de hojas verde grisáceo con dientes espinosos, y sus flores, amarillas o blanquecinas, se abren entre espinas.[4]",
+   "Si se corta el tallo o el fruto, mana un látex de color amarillo vivo. Ese jugo es la parte más usada en la medicina tradicional.[1][2]",
+   "Es una pionera resistente. Aguanta la sequía y los suelos pobres, y es de las primeras en cubrir un talud recién abierto, un solar o el borde de un camino.[1][4]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Papaveraceae"
+   ],
+   [
+    "Forma de vida",
+    "Hierba anual espinosa"
+   ],
+   [
+    "Látex",
+    "Amarillo vivo"
+   ],
+   [
+    "Hábitat",
+    "Cunetas, solares y campos"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Un jugo amarillo para los ojos y la piel",
+  "parrafos": [
+   "En México su uso viene de antes de la conquista. Se ha relacionado con una planta del Códice de la Cruz-Badiano y quizá aparece en murales de Teotihuacán. Los curanderos la han usado para la irritación de los ojos y para males de la piel.[4]",
+   "En el desierto de Sonora, los comcáac (seris) toman en infusión la planta entera, fresca o seca, para el dolor de riñones después del parto. Los colonos de habla hispana la llamaron cardosanto y la usaron como laxante.[1][5]",
+   "Viajó con el comercio y echó raíces en la India, donde su látex se aplica en ictericia, sarna y problemas de la piel, y sus flores se ofrecen en la fiesta de Holika Dahan. En Brasil también se la llama cardo santo.[1][2]",
+   "En Malí, una decocción de la planta se reconoce como remedio casero estandarizado contra la malaria.[1][2]"
+  ],
+  "cronologia": [
+   [
+    "Siglo XVI",
+    "El Códice de la Cruz-Badiano recoge una planta que hoy se identifica con el chicalote.[4]"
+   ],
+   [
+    "1985",
+    "Felger y Moser publican la medicina de los comcáac, con el uso del cardo santo tras el parto.[5]"
+   ],
+   [
+    "1998",
+    "Último gran brote en la India de hidropesía epidémica por aceite adulterado con el de sus semillas.[1]"
+   ],
+   [
+    "2007",
+    "Se publica en Malí un primer ensayo con su decocción contra la malaria no complicada.[1]"
+   ],
+   [
+    "2011",
+    "Un trabajo de «farmacología inversa» la propone en Malí como remedio casero estandarizado.[1]"
+   ]
+  ],
+  "nombres": [
+   [
+    "cardo santo, chicalote",
+    "castellano de México"
+   ],
+   [
+    "cardosanto",
+    "castellano de Sonora"
+   ],
+   [
+    "cardo-santo",
+    "portugués de Brasil"
+   ],
+   [
+    "Mexican prickly poppy",
+    "inglés"
+   ],
+   [
+    "satyanashi",
+    "hindi"
+   ],
+   [
+    "kateli ka phool",
+    "hindi"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Una mala hierba que dio la vuelta al mundo",
+  "parrafos": [
+   "Es nativa de México y del sur de Norteamérica, aunque alguna revisión la sitúa en Sudamérica. Hoy está naturalizada en casi todos los países tropicales y subtropicales: la India, África occidental, Sudáfrica y otros.[1][2][3]",
+   "En Sudáfrica se considera una especie invasora, y en muchos lugares el ganado la evita porque es venenosa.[1]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Recordar que fuera de América es una invasora: no sembrarla ni dispersar sus semillas.",
+   "Valorar la medicina de los pueblos que la usan sin reducirla a una molécula.",
+   "No confundir el remedio tradicional con un producto industrial sin control."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-cardo-santo.svg",
+   "alt": "Mapa: en color oscuro, México y el sur de Estados Unidos, donde el cardo santo es nativo; en color claro, la India y varios países de África donde se ha naturalizado.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área nativa aproximada"
+    ],
+    [
+     "#e3a98b",
+     "Naturalizada (algunos países)"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Alcaloides de la familia de la amapola",
+  "parrafos": [
+   "Contiene alcaloides isoquinolínicos, parientes lejanos de los del opio pero distintos de ellos. En la semilla se han aislado berberina y protopina, y en la planta entera, otros como la queleritrina o la oxiberberina.[1][2]",
+   "El aceite de las semillas lleva sanguinarina y dihidrosanguinarina. Son la causa de su toxicidad.[1][2]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Sanguinarina",
+    "clase": "Alcaloide benzofenantridínico",
+    "img": null,
+    "texto": "El principal componente tóxico del aceite de las semillas; en animales de laboratorio daña el hígado y el ADN.[2]"
+   },
+   {
+    "nombre": "Protopina",
+    "clase": "Alcaloide isoquinolínico",
+    "img": null,
+    "texto": "Presente en la semilla. En tejido animal aislado atenuó los signos de abstinencia de la morfina.[2]"
+   },
+   {
+    "nombre": "Berberina",
+    "clase": "Alcaloide isoquinolínico amarillo",
+    "img": null,
+    "texto": "Alcaloide amarillo aislado de las semillas.[2]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Calmante en la tradición, no visionaria",
+  "parrafos": [
+   "En la medicina tradicional mexicana se ha usado como sedante y para la tos.[4] En ratones, un extracto mostró efectos analgésicos, ansiolíticos y sedantes.[2] No hay datos fiables de un uso visionario ni de cómo es su efecto en personas.",
+   "Lo que sí está documentado es su lado tóxico: algunos compuestos de la semilla deprimen el sistema nervioso y pueden causar mareo, falta de coordinación y convulsiones.[4]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 4,
+  "parrafos": [
+   "En un ensayo aleatorizado en Malí, su decocción logró la mejoría clínica de la malaria en el 89 % de los pacientes, frente al 95 % del tratamiento con artemisinina, pero solo eliminó el parásito en el 9 %.[2]",
+   "El resto de la investigación es de laboratorio: actividad antimicrobiana, antifúngica y citotóxica de sus alcaloides, y estudios de toxicidad del aceite.[2]"
+  ],
+  "alcance": "Ensayos contra la malaria en Malí. Nada sobre usos psicoactivos."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "El aceite de sus semillas es tóxico: mezclado con aceite de mostaza causó brotes de hidropesía epidémica, con hinchazón, daño cardiaco y ocular.[1][3]"
+   ],
+   [
+    "La propia planta",
+    "Es venenosa para el ganado, y sus compuestos pueden afectar al hígado y al sistema nervioso.[1][2][4]"
+   ],
+   [
+    "Embarazo",
+    "Algunas fuentes la consideran cancerígena y teratógena. Mejor evitarla en el embarazo.[3]"
+   ],
+   [
+    "La malaria",
+    "Mejora los síntomas, pero no elimina bien el parásito. No sustituye al tratamiento médico.[2]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  },
+  {
+   "titulo": "The Garden of Eden",
+   "autor": "Snu Voogelbreinder · 2009",
+   "img": null,
+   "url": "biblioteca/the-garden-of-eden/"
+  },
+  {
+   "titulo": "Historia de las hierbas mágicas y medicinales",
+   "autor": "Mar Rey Bueno",
+   "img": "biblioteca/portadas/ol-isbn-9788497634281.jpg",
+   "url": "biblioteca/historia-de-las-hierbas-magicas-y-medicinales-606/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Adormidera",
+   "Papaver somniferum",
+   "La amapola del opio, de la misma familia.",
+   "enciclopedia/adormidera/"
+  ],
+  [
+   "planta",
+   "Amapola de California",
+   "Eschscholzia californica",
+   "Otra papaverácea norteamericana, sedante suave.",
+   "enciclopedia/otras/#amapola-de-california"
+  ],
+  [
+   "planta",
+   "Tabaco",
+   "Nicotiana tabacum",
+   "Otra planta americana que dio la vuelta al mundo.",
+   "enciclopedia/tabaco/"
+  ],
+  [
+   "planta",
+   "Pericón",
+   "Tagetes lucida",
+   "Otra medicina mexicana de milpas y caminos.",
+   "enciclopedia/pericon/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Argemone mexicana</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Argemone_mexicana",
+  "Brahmachari G, Gorai D, Roy R. <em>Argemone mexicana</em>: chemical and pharmacological aspects. Revista Brasileira de Farmacognosia. 2013;23(3):559-567. doi.org/10.1590/S0102-695X2013005000021",
+  "Royal College of Physicians, Medicinal Garden. <em>Argemone mexicana</em>. 2026. garden.rcplondon.ac.uk/Plant/Details/115",
+  "Luna Vázquez FJ. La medicina tradicional de México para la herbolaria del mundo. Revista Digital Universitaria (UNAM). 2026;27(3). revista.unam.mx",
+  "Felger RS, Moser MB. People of the Desert and Sea: Ethnobotany of the Seri Indians. 1985, citado en Wikipedia. en.wikipedia.org/wiki/Argemone_mexicana"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Cannabis",
+  "cannabis"
+ ],
+ "siguiente": [
+  "Cardón grande",
+  "cardon-grande"
+ ]
+}

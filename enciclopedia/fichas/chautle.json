@@ -1,0 +1,360 @@
+{
+ "slug": "chautle",
+ "tipo": "cactus",
+ "migas": "Cactus · Cactáceas · Desierto chihuahuense (México)",
+ "nombre": "Chautle",
+ "cientifico": "Ariocarpus retusus",
+ "autoridad": "Scheidw.",
+ "descripcion": "Chautle (Ariocarpus retusus): el «falso peyote» de los wixárika, un cactus sin mescalina. Cómo es, qué cuentan de él, qué contiene y su conservación.",
+ "entrada": "Una roseta de tubérculos grises sobre las lomas calizas del desierto chihuahuense. Los wixárika lo llaman <em>tsuwiri</em>, el falso peyote, y lo temen; en los pueblos de la zona ha servido de pegamento y de remedio.[1][2][3]",
+ "otros": "chaute · tsuwiri · falso peyote · peyote cimarrón · peyote brujo · cactus estrella · living rock · seven stars",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Cactus bajo en roseta, de tubérculos triangulares y sin espinas"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Desierto chihuahuense, de Coahuila a San Luis Potosí"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El mucílago del tallo; la planta, como remedio"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Hordenina y otras fenetilaminas; sin mescalina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Wixárika, que lo temen, y comunidades rurales del noreste mexicano"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una roca con flores",
+  "parrafos": [
+   "Forma una roseta aplanada de cuatro a treinta centímetros, gris verdosa o azulada, de tubérculos gruesos y algo puntiagudos, de hasta cuatro centímetros. No tiene espinas: a veces, una areola lanosa en la punta.[1]",
+   "Las flores, de tres a cinco centímetros, van del crema al blanco, a veces con una raya roja, o al rosa. Puede tardar unos diez años en florecer.[1]",
+   "Scheidweiler lo describió en 1838; <em>retusus</em>, «romo», alude a la forma de sus tubérculos.[1]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Cactaceae"
+   ],
+   [
+    "Tamaño",
+    "De 4 a 30 cm de ancho"
+   ],
+   [
+    "Flor",
+    "Blanca, crema o rosada"
+   ],
+   [
+    "Hábitat",
+    "Lomas calizas y pedregosas"
+   ]
+  ],
+  "foto": {
+   "img": "chautle-planta.jpg",
+   "alt": "La flor, blanca, con el centro amarillo.",
+   "pie": "La flor, blanca, con el centro amarillo.",
+   "cred": "C T Johansson · CC BY-SA 3.0"
+  },
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "El peyote que engaña",
+  "parrafos": [
+   "Para los wixárika es <em>tsuwiri</em>, el falso peyote. Según la tradición recogida, los impuros, como quien ha cometido incesto o el chamán mal preparado, lo encuentran en lugar del híkuri y lo comen; trae locura, y solo un chamán puede curarla.[2] Furst contó en 1971 que no lo valoran y que la experiencia con él es mala.[4][5]",
+   "Aun así, un informe de 2020 cita su uso ritual en comunidades wixárika de Durango y Zacatecas.[3] Los rarámuri, en cambio, llaman <em>sunami</em> o peyote cimarrón a otro <em>Ariocarpus</em>, el falso peyote de Texas.[4]",
+   "En los pueblos del noreste es sobre todo útil. Su mucílago se usa como pegamento, de ahí <em>chaute</em> o <em>chautle</em>, y se ha tomado contra la fiebre y contra el dolor de cuerpo o de cabeza cerca de Cumbres de Monterrey.[2][3][5]"
+  ],
+  "cronologia": [
+   [
+    "1838",
+    "Scheidweiler describe <em>Ariocarpus retusus</em>.[1]"
+   ],
+   [
+    "1937",
+    "Helia Bravo recoge su uso contra la fiebre.[5]"
+   ],
+   [
+    "1969",
+    "Braga y McLaughlin aíslan hordenina y N-metiltiramina.[1]"
+   ],
+   [
+    "1971",
+    "Furst describe el «falso peyote» de la tradición wixárika.[4][5]"
+   ],
+   [
+    "2013",
+    "Un cambio de uso del suelo en Miquihuana, Tamaulipas, acaba con hasta 2000 ejemplares.[3]"
+   ],
+   [
+    "2020",
+    "México estima unos 9250 ejemplares en 117 registros y prevé perder casi la mitad para 2050.[3]"
+   ]
+  ],
+  "nombres": [
+   [
+    "tsuwiri",
+    "wixárika, «falso peyote»"
+   ],
+   [
+    "chaute, chautle",
+    "castellano de México, «pegamento»"
+   ],
+   [
+    "falso peyote, peyote cimarrón",
+    "castellano"
+   ],
+   [
+    "peyote brujo, peyote loco",
+    "castellano de México"
+   ],
+   [
+    "cactus estrella, pezuña de venado",
+    "castellano"
+   ],
+   [
+    "living rock, seven stars",
+    "inglés"
+   ]
+  ],
+  "nota_nombres": "Peyote cimarrón y pezuña de venado se aplican también a otros <em>Ariocarpus</em>.[2][4]",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Lomas calizas del altiplano",
+  "parrafos": [
+   "Es endémico de México: Coahuila, Nuevo León, San Luis Potosí, Tamaulipas y Zacatecas, y quizá Durango. Crece entre los 1300 y los 2384 metros, y en Nuevo León más abajo, en lomas calizas y pedregosas de matorral desértico.[1][3]",
+   "Lo amenazan el saqueo para coleccionistas, el cambio de uso del suelo, que ya afecta a una cuarta parte de su área, y el ganado. Según Wikipedia, la Lista Roja de la UICN lo considera de preocupación menor; el informe mexicano de 2020 prevé un fuerte declive.[1][3]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "No arrancarlo: tarda unos diez años en florecer.",
+   "Comprar solo plantas de vivero con origen documentado.",
+   "Respetar lo que el tsuwiri significa para los wixárika: no es un sustituto del híkuri."
+  ],
+  "foto": {
+   "img": "chautle-territorio.jpg",
+   "alt": "Entre hierbas secas en Huizache, San Luis Potosí (México).",
+   "pie": "Entre hierbas secas en Huizache, San Luis Potosí (México).",
+   "cred": "Amante Darmanin · CC BY 2.0"
+  },
+  "mapa": {
+   "img": "mapa-chautle.svg",
+   "alt": "Mapa del noreste de México con el área del chautle en el desierto chihuahuense, de Coahuila a San Luis Potosí.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada del chautle"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Hordenina en lugar de mescalina",
+  "parrafos": [
+   "No contiene mescalina. Sus alcaloides son fenetilaminas sencillas: hordenina, N-metiltiramina y dos derivados metoxilados. Tiene además un flavonol, la retusina.[1]",
+   "Sus extractos han mostrado actividad contra hongos de la piel en el laboratorio.[3]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Hordenina",
+    "clase": "Fenetilamina · alcaloide principal",
+    "img": "hordenina.svg",
+    "texto": "Común en cactus. No es visionaria.[1]"
+   },
+   {
+    "nombre": "N-metiltiramina",
+    "clase": "Fenetilamina · alcaloide menor",
+    "img": "n-metiltiramina.svg",
+    "texto": "Aislada junto a la hordenina en 1969.[1]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Una experiencia que se teme",
+  "parrafos": [
+   "La tradición wixárika lo asocia a la locura y a una experiencia mala y desagradable.[2][4]",
+   "No hay descripciones fiables fuera de ese marco ni datos de cuándo empieza o cuánto dura."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Se han estudiado sus alcaloides, desde 1968, y la acción antifúngica de sus extractos.[1][3]",
+   "México revisó en 2020 su población, su comercio y sus amenazas para la CITES.[3]"
+  ],
+  "alcance": "Química, laboratorio y conservación. Ningún estudio en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "No es peyote",
+    "No tiene mescalina. Para los wixárika es justamente el peyote que engaña.[1][2]"
+   ],
+   [
+    "Lo que no se sabe",
+    "No hay datos de seguridad en personas. La tradición que lo conoce lo asocia a la locura.[2]"
+   ],
+   [
+    "Un cactus saqueado",
+    "Entre 2019 y 2020 se contaron más de 1500 ejemplares a la venta en internet. Muchos salen del campo.[3]"
+   ],
+   [
+    "Paciencia de piedra",
+    "Tarda unos diez años en florecer. Cada planta arrancada es una década perdida.[1]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "People of the Peyote",
+   "autor": "Stacy B. Schaefer y Peter T. Furst (eds.) · 1996",
+   "img": "biblioteca/portadas/libro-093.jpg",
+   "url": "biblioteca/people-of-the-peyote/"
+  },
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  },
+  {
+   "titulo": "Peyote",
+   "autor": "Edward F. Anderson · 1980",
+   "img": "biblioteca/portadas/libro-066.jpg",
+   "url": "biblioteca/peyote/"
+  }
+ ],
+ "parientes": [
+  [
+   "cactus",
+   "Falso peyote",
+   "Ariocarpus fissuratus",
+   "El <em>sunami</em> rarámuri, del mismo género.",
+   "enciclopedia/falso-peyote/"
+  ],
+  [
+   "cactus",
+   "Pezuña de venado",
+   "Ariocarpus kotschoubeyanus",
+   "Su pariente más pequeño, un remedio para golpes.",
+   "enciclopedia/pezuna-de-venado/"
+  ],
+  [
+   "cactus",
+   "Peyote",
+   "Lophophora williamsii",
+   "El híkuri verdadero de los wixárika.",
+   "enciclopedia/peyote/"
+  ],
+  [
+   "cactus",
+   "Peyote queretano",
+   "Lophophora diffusa",
+   "Otro «falso peyote», del género del peyote.",
+   "enciclopedia/peyote-queretano/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. «<em>Ariocarpus retusus</em>» (descripción, distribución, usos, alcaloides y estado en la Lista Roja; cita a Braga D, McLaughlin JL. Planta Med. 1969;17(1):87-94). en.wikipedia.org/wiki/Ariocarpus_retusus.",
+  "Living-rocks.com. Ethnobotany of <em>Ariocarpus</em>. living-rocks.com/ethnobotany.htm.",
+  "CITES, Comité de Flora. Examen periódico de <em>Ariocarpus retusus</em>. PC25 Doc. 39.2. Autoridad Científica de México (CONABIO); 2020. cites.org/sites/default/files/esp/com/pc/25/Documents/S-PC25-39-02.pdf.",
+  "Bye RA Jr. Hallucinogenic plants of the Tarahumara. J Ethnopharmacol. 1979;1(1):23-48 (cita a Furst PT. The «false peyote» of Huichol tradition. Econ Bot. 1971;25).",
+  "Bruhn JG, Bruhn C. Alkaloids and ethnobotany of Mexican peyote cacti and related species. Econ Bot. 1973;27:241-251 (cita a Furst, 1971, y a Bravo, 1937). bibliography.maps.org/resources/download/12011."
+ ],
+ "tipo_txt": "Cactus",
+ "galeria": [
+  {
+   "img": "chautle-g1.jpg",
+   "cls": "g5",
+   "alt": "En flor entre piedras, en México.",
+   "pie": "En flor entre piedras, en México.",
+   "cred": "Francisco Martínez González · CC BY-SA 4.0"
+  },
+  {
+   "img": "chautle-g2.jpg",
+   "cls": "g7",
+   "alt": "Una flor abierta sobre los tubérculos triangulares.",
+   "pie": "Una flor abierta sobre los tubérculos triangulares.",
+   "cred": "H · CC BY-SA 3.0"
+  },
+  {
+   "img": "chautle-g3.jpg",
+   "cls": "g7",
+   "alt": "Casi a ras de suelo, entre piedras, en México.",
+   "pie": "Casi a ras de suelo, entre piedras, en México.",
+   "cred": "Leticia Jiménez Hernández · CC BY-SA 4.0"
+  },
+  {
+   "img": "chautle-g4.jpg",
+   "cls": "g5",
+   "alt": "Dos ejemplares entre matas de hierba.",
+   "pie": "Dos ejemplares entre matas de hierba.",
+   "cred": "Andrés Zapata · CC BY 4.0"
+  }
+ ],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Changa",
+  "changa"
+ ],
+ "siguiente": [
+  "Chicha",
+  "chicha"
+ ],
+ "portada": {
+  "img": "chautle-hero.jpg",
+  "alt": "Fotografía: Chautle (Ariocarpus retusus), una roseta de tubérculos con lana en el centro.",
+  "pie": "Chautle (<em>Ariocarpus retusus</em>), una roseta de tubérculos con lana en el centro.",
+  "cred": "Agnieszka Kwiecień, Nova · CC BY-SA 4.0"
+ }
+}

@@ -1,0 +1,320 @@
+{
+ "slug": "mirra",
+ "tipo": "planta",
+ "migas": "Planta · Burseráceas · Cuerno de África y sur de Arabia",
+ "nombre": "Mirra",
+ "cientifico": "Commiphora myrrha",
+ "autoridad": "(T.Nees) Engl.",
+ "descripcion": "Mirra (Commiphora myrrha): la resina de Punt, de los templos egipcios y de los magos. Cómo es, su historia, su química y lo que se ha estudiado.",
+ "entrada": "Es la resina perfumada de un arbolito espinoso del Cuerno de África y Arabia. Egipto la quemó en sus templos, la Biblia la cuenta entre los regalos de los magos y, en ratones, alivia el dolor por vías opioides.[2][4][5]",
+ "otros": "myrrh · murr · molmol · mo yao · <em>Commiphora molmol</em> · <em>Commiphora abyssinica</em>",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Gomorresina aromática de un arbolito espinoso"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Cuerno de África y sur de Arabia"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "La resina que rezuma de la corteza"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Furanosesquiterpenos, como el furanoeudesma-1,3-dieno"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Templos de Egipto, la Biblia y medicinas de Oriente"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Un arbolito que sangra perfume",
+  "parrafos": [
+   "Es un arbusto o arbolito espinoso, de ramas ásperas, que no suele pasar de unos tres metros.[1][2] Pertenece a las burseráceas.[2]",
+   "La mirra se forma en unos tejidos secretores de la corteza.[1] Por las grietas naturales o por cortes hechos a propósito rezuma un líquido espeso, blanco amarillento, que al secarse al aire se vuelve una masa pardo rojiza. Se suele recoger en verano.[2]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Burseraceae"
+   ],
+   [
+    "Forma de vida",
+    "Arbusto o arbolito espinoso"
+   ],
+   [
+    "Parte usada",
+    "Gomorresina de la corteza"
+   ],
+   [
+    "Resina",
+    "Pardo rojiza al secarse"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "El tesoro de Punt",
+  "parrafos": [
+   "Egipto la buscó durante milenios en la tierra de Punt. La Piedra de Palermo cuenta que una expedición del rey Sahure, hacia el 2500 a. C., volvió cargada de <em>ntyw</em>, que los estudiosos identifican con la mirra. Mil años después, la reina Hatshepsut mandó otra, grabada en los relieves de su templo de Deir el-Bahari.[5]",
+   "Era la mercancía más preciada de Punt, porque con ella se hacía el incienso de los templos.[5] También sirvió para embalsamar los cuerpos.[1][2]",
+   "En la Biblia es uno de los tres regalos de los magos al niño Jesús, y el Evangelio de Marcos cuenta que, antes de crucificarlo, le ofrecieron vino mezclado con mirra.[2] Hipócrates la recetaba para las llagas, y los romanos, contra la tos y las lombrices.[4] La medicina china la usó para infecciones de la piel y de la boca.[2]"
+  ],
+  "cronologia": [
+   [
+    "Hacia 2500 a. C.",
+    "Una expedición del rey Sahure trae de Punt una gran carga de mirra.[5]"
+   ],
+   [
+    "Siglo XV a. C.",
+    "La reina Hatshepsut envía su expedición a Punt, grabada en Deir el-Bahari.[5]"
+   ],
+   [
+    "Siglo I",
+    "Los evangelios la citan entre los regalos de los magos y en la crucifixión.[2]"
+   ],
+   [
+    "Hacia el 600",
+    "Se usa en la medicina china de la dinastía Tang.[1]"
+   ],
+   [
+    "Siglo XIX",
+    "La morfina la desplaza como remedio contra el dolor.[4]"
+   ],
+   [
+    "1996",
+    "Un equipo de Florencia publica en <em>Nature</em> su efecto analgésico en ratones.[3][4]"
+   ]
+  ],
+  "nombres": [
+   [
+    "mirra",
+    "castellano"
+   ],
+   [
+    "<em>ntyw</em>",
+    "egipcio antiguo"
+   ],
+   [
+    "murr",
+    "árabe"
+   ],
+   [
+    "molmol",
+    "somalí"
+   ],
+   [
+    "smýrna (σμύρνα)",
+    "griego antiguo"
+   ],
+   [
+    "mo yao (没药)",
+    "chino"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Entre el Cuerno de África y Arabia",
+  "parrafos": [
+   "Crece desde el sur de Arabia hasta el noreste de África, sobre todo en Somalia y el noreste de Kenia; otras especies de <em>Commiphora</em> dan resinas parecidas en Sudán, Eritrea y Etiopía.[1]",
+   "Dónde estaba Punt sigue en discusión: se ha propuesto del este de Sudán y el norte de Etiopía a Somalia o la costa occidental de Arabia.[5]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Preferir resina de origen conocido y comercio justo.",
+   "Reconocer a las comunidades del Cuerno de África y de Arabia que la recolectan.",
+   "Desconfiar de resinas que se venden con su nombre sin más datos."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-mirra.svg",
+   "alt": "Mapa del noreste de África y Arabia: en color oscuro, el área aproximada de la mirra, del Cuerno de África al sur de Arabia; un punto marca el templo de Deir el-Bahari, en Egipto.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la mirra"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Goma, resina y un aceite que calma",
+  "parrafos": [
+   "La mirra es una gomorresina: entre un 30 y un 60 % de goma soluble en agua, entre un 25 y un 40 % de resina y entre un 2 y un 10 % de aceite volátil, aunque las cifras cambian según la fuente.[1][2]",
+   "Su olor se debe a los furanosesquiterpenos.[2] Dos de ellos, el furanoeudesma-1,3-dieno y el curzereno, actúan sobre los receptores opioides del cerebro de ratones.[1][4]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Furanoeudesma-1,3-dieno",
+    "clase": "Furanosesquiterpeno",
+    "img": null,
+    "texto": "En ratones alivió el dolor, al parecer a través de los receptores opioides del cerebro.[3][4]"
+   },
+   {
+    "nombre": "Curzereno",
+    "clase": "Furanosesquiterpeno",
+    "img": null,
+    "texto": "Su compañero en la resina, con un efecto analgésico parecido en ratones.[4]"
+   },
+   {
+    "nombre": "Lindestreno",
+    "clase": "Furanosesquiterpeno",
+    "img": null,
+    "texto": "Otro de los componentes característicos del aceite de la mirra.[1]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Humo de templo, no un viaje",
+  "parrafos": [
+   "La mirra no es una planta visionaria. Su experiencia ha sido sobre todo la del humo y el perfume: el incienso de los templos y de los ritos funerarios.[2][5]",
+   "Su efecto contra el dolor se ha visto en ratones, no en personas, y no hay datos fiables sobre cuándo empezaría ni cuánto duraría.[4]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 3,
+  "parrafos": [
+   "En 1996, un equipo de la Universidad de Florencia vio que dos de sus compuestos aliviaban el dolor en ratones, al parecer a través de los receptores opioides del cerebro.[3][4] Un estudio piloto con un preparado comercial en 184 voluntarios describe alivio del dolor, pero las pruebas son escasas.[2]",
+   "Contra la esquistosomiasis, una enfermedad causada por un parásito, los resultados se contradicen: un estudio habló de curas casi completas y otros dos la vieron mucho menos eficaz que el fármaco de referencia.[2]"
+  ],
+  "alcance": "Lo de los receptores opioides viene de ratones: no demuestra un efecto analgésico ni psicoactivo en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Embarazo: se la ha tenido por abortiva y se han descrito abortos de repetición. Mejor evitarla.[1][2]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Warfarina, cuyo efecto puede reducir, y fármacos para la diabetes, porque baja el azúcar. En ratas redujo la absorción de la ciclosporina.[1][2]"
+   ],
+   [
+    "En la piel",
+    "Puede causar dermatitis de contacto, por ejemplo en parches.[2]"
+   ],
+   [
+    "No es un analgésico probado",
+    "Su acción sobre los receptores opioides se vio en ratones; no sustituye un tratamiento del dolor.[4]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Historia general de las drogas",
+   "autor": "Antonio Escohotado · 1989",
+   "img": "biblioteca/portadas/libro-234.jpg",
+   "url": "biblioteca/historia-general-de-las-drogas/"
+  },
+  {
+   "titulo": "Ancient Psychoactive Substances",
+   "autor": "Scott M. Fitzpatrick (ed.) · 2018",
+   "img": null,
+   "url": "biblioteca/ancient-psychoactive-substances/"
+  },
+  {
+   "titulo": "The Psychedelic Gospels",
+   "autor": "Jerry B. Brown y Julie M. Brown · 2016",
+   "img": "biblioteca/portadas/libro-265.jpg",
+   "url": "biblioteca/the-psychedelic-gospels/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Incienso",
+   "Boswellia spp.",
+   "La otra gran resina sagrada de Arabia.",
+   "enciclopedia/otras/#incienso"
+  ],
+  [
+   "planta",
+   "Opio",
+   "Papaver somniferum",
+   "El analgésico cuya morfina acabó por desplazarla.",
+   "enciclopedia/opio/"
+  ],
+  [
+   "planta",
+   "Loto azul",
+   "Nymphaea caerulea",
+   "La flor de los templos egipcios.",
+   "enciclopedia/loto-azul/"
+  ],
+  [
+   "planta",
+   "Mandrágora",
+   "Mandragora officinarum",
+   "Otra planta de la Biblia, citada en el Cantar de los Cantares.",
+   "enciclopedia/mandragora/"
+  ]
+ ],
+ "fuentes": [
+  "Batiha GE, Wasef L, Teibo JO, et al. <em>Commiphora myrrh</em>: a phytochemical and pharmacological update. Naunyn Schmiedebergs Arch Pharmacol. 2023;396(3):405-420. doi.org/10.1007/s00210-022-02325-0",
+  "Drugs.com. Myrrh. Natural Products monograph. Actualizada en 2026. www.drugs.com/npp/myrrh.html",
+  "Dolara P, Luceri C, Ghelardini C, et al. Analgesic effects of myrrh. Nature. 1996;379:29. doi.org/10.1038/379029a0",
+  "Freese BL. Medicinal myrrh. Archaeology. 1996;49(3). archive.archaeology.org/9605/newsbriefs/myrrh.html",
+  "Tyson P. Where is Punt? NOVA, PBS. www.pbs.org/wgbh/nova/article/egypt-punt/ (consultada el 13-12-2026)."
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Mescalina",
+  "mescalina"
+ ],
+ "siguiente": [
+  "Mitraginina",
+  "mitraginina"
+ ]
+}

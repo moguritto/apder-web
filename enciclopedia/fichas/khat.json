@@ -144,10 +144,10 @@
   "mapa": {
    "img": "mapa-khat.svg",
    "alt": "Mapa con zonas sombreadas en ocre sobre el este de África y el sur de Arabia.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del khat"
     ]
    ]
@@ -166,19 +166,19 @@
    {
     "nombre": "Catinona",
     "clase": "Alcaloide",
-    "img": null,
+    "img": "catinona.svg",
     "texto": "Principal activo de la hoja fresca.[7]"
    },
    {
     "nombre": "Catina",
     "clase": "Alcaloide",
-    "img": null,
+    "img": "norefedrina.svg",
     "texto": "Forma más suave que la catinona.[3]"
    },
    {
     "nombre": "Norefedrina",
     "clase": "Alcaloide",
-    "img": null,
+    "img": "norefedrina.svg",
     "texto": "Tercer compuesto simpaticomimético.[4]"
    }
   ]
@@ -280,7 +280,7 @@
   "ketamina"
  ],
  "siguiente": [
-  "Kratom",
-  "kratom"
+  "Koribo",
+  "koribo"
  ]
 }

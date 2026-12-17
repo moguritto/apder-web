@@ -1,0 +1,312 @@
+{
+ "slug": "hierba-durmiente",
+ "tipo": "planta",
+ "migas": "Planta · Poáceas · Montañas Rocosas del sur y Nuevo México",
+ "nombre": "Hierba durmiente",
+ "cientifico": "Stipa robusta",
+ "autoridad": "(Vasey) Scribn.",
+ "descripcion": "Hierba durmiente o sleepygrass (Stipa robusta): la gramínea que duerme a los caballos en Nuevo México. Su hongo endófito y sus alcaloides del cornezuelo.",
+ "entrada": "Es una gramínea alta de las montañas de Nuevo México. Algunas matas llevan dentro un hongo que fabrica alcaloides del cornezuelo, y los caballos que las comen quedan adormilados durante días.[1][3]",
+ "otros": "sleepygrass · sleepy grass · robust needlegrass · Eriocoma robusta · Achnatherum robustum",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Gramínea perenne, sedante para el ganado"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Montañas y llanuras altas del oeste de Estados Unidos"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Toda la mata, cuando lleva el hongo"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Amida del ácido lisérgico y ergonovina, del hongo"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos en personas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Ganaderos de Nuevo México y biólogos de campo"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una gramínea alta con huésped",
+  "parrafos": [
+   "Es una gramínea perenne que crece en macolla, de algo más de medio metro a más de un metro de alto. Es de estación fresca y aguanta bien la sequía.[6]",
+   "Su nombre botánico ha cambiado varias veces. Hoy se acepta como <em>Eriocoma robusta</em>, aunque es más conocida como <em>Stipa robusta</em> o <em>Achnatherum robustum</em>.[4][5]",
+   "Algunas matas llevan dentro un hongo endófito que vive entre sus células sin dañarla. Ese hongo, y no la planta, es el que fabrica los alcaloides.[1][5]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Poaceae"
+   ],
+   [
+    "Forma de vida",
+    "Gramínea perenne en macolla"
+   ],
+   [
+    "Altura",
+    "De 0,6 a 1,2 m"
+   ],
+   [
+    "Huésped",
+    "Hongo endófito"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Los caballos dormidos de Cloudcroft",
+  "parrafos": [
+   "Los ganaderos de Nuevo México aprendieron que, en ciertos pastos, los caballos que comían esta hierba se quedaban quietos como estatuas, adormilados durante días.[1][3]",
+   "Una leyenda cuenta que en 1854 unos agrimensores del ferrocarril no pudieron escapar de un ataque en Nuevo México porque sus caballos, tras pastar esta hierba, no se movían. La historia no está comprobada.[3]",
+   "No hay noticias fiables de un uso humano, ni medicinal ni ritual. Su interés está en la química del hongo, pariente de la del cornezuelo y de las semillas de la gloria de la mañana.[1]"
+  ],
+  "cronologia": [
+   [
+    "1854",
+    "Leyenda de los caballos inmóviles de unos agrimensores en Nuevo México, sin comprobar.[3]"
+   ],
+   [
+    "1890",
+    "Vasey la describe como variedad de <em>Stipa viridula</em>.[4]"
+   ],
+   [
+    "1897",
+    "Scribner la eleva a especie: <em>Stipa robusta</em>.[4]"
+   ],
+   [
+    "1992",
+    "Petroski, Powell y Clay hallan amida del ácido lisérgico en las matas con hongo.[1]"
+   ],
+   [
+    "1993",
+    "Barkworth la pasa al género <em>Achnatherum</em>.[4]"
+   ],
+   [
+    "2015",
+    "Se comprueba que solo el hongo de Cloudcroft fabrica ergonovina y amida lisérgica.[2]"
+   ],
+   [
+    "2019",
+    "Romaschenko la sitúa en <em>Eriocoma</em>, el nombre aceptado hoy.[4]"
+   ]
+  ],
+  "nombres": [
+   [
+    "hierba durmiente",
+    "castellano"
+   ],
+   [
+    "sleepygrass, sleepy grass",
+    "inglés"
+   ],
+   [
+    "robust needle grass",
+    "inglés"
+   ],
+   [
+    "<em>Stipa vaseyi</em>",
+    "nombre científico antiguo"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del Wyoming al noreste de México",
+  "parrafos": [
+   "Es nativa de Wyoming, Dakota del Sur, Nebraska, Kansas, Colorado, Nuevo México, Arizona y Texas, y del noreste de México.[4] Vive en praderas, llanuras secas, claros de bosque, cañones y cunetas, entre unos 1600 y 3000 metros.[6]",
+   "Las matas sedantes no están por todas partes. Se concentran en unas pocas poblaciones, como las del bosque nacional de Lincoln, cerca de Cloudcroft, y aun allí se mezclan con matas inofensivas.[2][3]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Recordar que es una gramínea nativa valiosa: sujeta el suelo y alimenta a la fauna.",
+   "Vigilar el ganado en las zonas donde se conocen matas tóxicas.",
+   "No recolectarla para probarla: su efecto en personas no se conoce."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-hierba-durmiente.svg",
+   "alt": "Mapa del oeste de Estados Unidos y el norte de México: en color oscuro, el área de la hierba durmiente; un punto marca Cloudcroft, en Nuevo México.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la hierba durmiente"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "La química del cornezuelo, dentro de una hierba",
+  "parrafos": [
+   "En las matas con hongo, el alcaloide dominante es la amida del ácido lisérgico, en una cantidad muy alta para una gramínea. La acompañan la isoamida lisérgica, la ergonovina, la chanoclavina y la N-formil-lolina.[1]",
+   "No todos los hongos son iguales. En Cloudcroft fabrican ergonovina y amida lisérgica; en la cercana Weed, otra especie de hongo produce chanoclavina, paspalina y terpendoles, pero no amida lisérgica.[2]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Amida del ácido lisérgico (LSA)",
+    "clase": "Ergolina",
+    "img": "ergina.svg",
+    "texto": "La responsable probable del sueño profundo de los caballos. Es pariente de la LSD, pero aquí no se describe visionaria.[1][3]"
+   },
+   {
+    "nombre": "Ergonovina",
+    "clase": "Ergolina",
+    "img": "ergometrina.svg",
+    "texto": "Solo la fabrica el hongo de Cloudcroft. Parece ser la que mata a los pulgones que comen la hierba.[2]"
+   },
+   {
+    "nombre": "Chanoclavina",
+    "clase": "Ergolina sencilla",
+    "img": null,
+    "texto": "Aparece en los hongos de las dos poblaciones estudiadas.[1][2]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Estatuas vivas",
+  "parrafos": [
+   "No hay datos en personas. En los caballos, la hierba con hongo provoca una somnolencia o un estupor que puede durar varios días; los animales se quedan inmóviles.[1][3]",
+   "En grandes cantidades puede llegar a matar a un animal.[3] La amida lisérgica es pariente de la LSD, pero en el ganado no se comporta como un alucinógeno, sino como un sedante.[3]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos en personas"
+    ],
+    [
+     "Dura",
+     "En caballos, hasta varios días"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Se ha estudiado su química y su ecología: qué alcaloides fabrica el hongo, por qué solo algunas poblaciones son tóxicas y cómo esos alcaloides protegen a la hierba de los insectos.[1][2]",
+   "Un equipo de la Universidad de Carolina del Norte en Greensboro investigó por qué en una misma zona conviven hongos tóxicos e inofensivos.[3]"
+  ],
+  "alcance": "Química y ecología de campo. Ningún estudio en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "No tiene uso humano documentado. Lleva alcaloides del cornezuelo y no se sabe a simple vista si una mata es tóxica.[1][3]"
+   ],
+   [
+    "El ganado",
+    "Los caballos pueden quedar adormilados durante días, y en grandes cantidades puede ser mortal.[1][3]"
+   ],
+   [
+    "No es LSD",
+    "Su alcaloide principal es pariente de la LSD, pero en los animales actúa como sedante.[1][3]"
+   ],
+   [
+    "Cepas mezcladas",
+    "En una misma zona conviven hongos tóxicos e inofensivos; solo un análisis los distingue.[3]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Die Mutterkornalkaloide",
+   "autor": "Albert Hofmann · 1964",
+   "img": null,
+   "url": "biblioteca/die-mutterkornalkaloide/"
+  },
+  {
+   "titulo": "The Garden of Eden",
+   "autor": "Snu Voogelbreinder · 2009",
+   "img": null,
+   "url": "biblioteca/the-garden-of-eden/"
+  }
+ ],
+ "parientes": [
+  [
+   "hongo",
+   "Cornezuelo",
+   "Claviceps purpurea",
+   "El hongo del centeno con la misma familia de alcaloides.",
+   "enciclopedia/cornezuelo/"
+  ],
+  [
+   "molecula",
+   "LSA",
+   "Amida del ácido lisérgico",
+   "El alcaloide que duerme a los caballos.",
+   "enciclopedia/lsa/"
+  ],
+  [
+   "planta",
+   "Gloria de la mañana",
+   "Ipomoea tricolor",
+   "Otra planta con LSA, también gracias a un hongo.",
+   "enciclopedia/gloria-de-la-manana/"
+  ],
+  [
+   "planta",
+   "Hierba loca",
+   "Astragalus mollissimus",
+   "Otra planta del Oeste cuyo veneno fabrica un hongo.",
+   "enciclopedia/hierba-loca/"
+  ]
+ ],
+ "fuentes": [
+  "Petroski RJ, Powell RG, Clay K. Alkaloids of <em>Stipa robusta</em> (sleepygrass) infected with an <em>Acremonium</em> endophyte. Natural Toxins. 1992;1(2):84-88. doi.org/10.1002/nt.2620010205",
+  "Alkaloid variation among epichloid endophytes of sleepygrass (<em>Achnatherum robustum</em>) and consequences for resistance to insect herbivores. Journal of Chemical Ecology. 2015;41:93. ui.adsabs.harvard.edu/abs/2015JCEco..41...93S",
+  "LiveScience y National Science Foundation. How toxic grass puts animals to sleep. Behind the Scenes. livescience.com/8727-toxic-grass-puts-animals-sleep.html",
+  "Royal Botanic Gardens, Kew. <em>Eriocoma robusta</em> (Vasey) Romasch. Plants of the World Online. 2026. powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77199090-1",
+  "Wikipedia. <em>Achnatherum robustum</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Achnatherum_robustum",
+  "Wild Ones Front Range. <em>Eriocoma robusta</em>, sleepy grass. 2024. frontrange.wildones.org"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Hierba de San Juan",
+  "hierba-de-san-juan"
+ ],
+ "siguiente": [
+  "Hierba loca",
+  "hierba-loca"
+ ]
+}

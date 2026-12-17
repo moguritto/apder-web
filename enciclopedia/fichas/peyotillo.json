@@ -1,39 +1,33 @@
 {
  "slug": "peyotillo",
  "tipo": "cactus",
- "migas": "Cactus · Cactáceas · Norte de México",
+ "migas": "Cactus · Cactáceas · Altiplano de San Luis Potosí",
  "nombre": "Peyotillo",
  "cientifico": "Pelecyphora aselliformis",
- "autoridad": "Ehrenb.",
- "descripcion": "Peyotillo (Pelecyphora aselliformis): diminuto cactus de San Luis Potosí con alcaloides de tipo peyote, entre ellos mescalina según un estudio de 1972.",
- "entrada": "Un cactus diminuto del norte de San Luis Potosí cuyos tubérculos se disponen como las escamas de una piña. En 1972 se identificaron en él alcaloides de tipo peyote, incluida la mescalina, algo que no se había descrito antes en un cactus norteamericano distinto de la <em>Lophophora</em>.[1][2]",
- "otros": "peyotillo · peyote hachón · Pelecyphora aselliformis · hatchet peyote",
- "portada": {
-  "img": "peyotillo-hero.jpg",
-  "alt": "Fotografía: Peyotillo (Pelecyphora aselliformis).",
-  "pie": "Peyotillo (<em>Pelecyphora aselliformis</em>).",
-  "cred": "Massimo Causapruno · CC BY-SA 3.0"
- },
+ "autoridad": "C.Ehrenb.",
+ "descripcion": "Peyotillo (Pelecyphora aselliformis): diminuto cactus del altiplano potosino, con mescalina hallada en 1972. Su historia, su química y su rescate.",
+ "entrada": "Un cactus del tamaño de un puño, del altiplano de San Luis Potosí, cubierto de tubérculos que parecen cochinillas. En 1972 se halló en él mescalina, la primera vez fuera del peyote en Norteamérica; su uso tradicional no está documentado.[1][3]",
+ "otros": "peotillo · peoti · peyote · Ariocarpus aselliformis · Mammillaria aselliformis",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Cactus esférico pequeño de tubérculos aplanados"
+   "Cactus globoso diminuto, de tubérculos en hacha"
   ],
   [
    "territorio",
    "Territorio",
-   "Norte de San Luis Potosí, México"
+   "Altiplano de San Luis Potosí, México"
   ],
   [
    "parte",
    "Parte usada",
-   "No consta un uso tradicional documentado en las fuentes"
+   "No consta un uso tradicional documentado"
   ],
   [
    "activos",
    "Principios activos",
-   "Alcaloides de tipo peyote; mescalina identificada en 1972"
+   "Una dimetoxifenetilamina y, en poca cantidad, mescalina"
   ],
   [
    "tiempo",
@@ -50,28 +44,28 @@
  "planta": {
   "id": "la-planta",
   "etq": "Botánica",
-  "titulo": "Un cactus de escamas",
+  "titulo": "Cochinillas de espinas en peine",
   "parrafos": [
-   "<em>Pelecyphora aselliformis</em> fue descrita por Ehrenberg y crece al norte de San Luis Potosí, en México.[3]",
-   "Pertenece a las cactáceas mexicanas que se han agrupado bajo el nombre de «peyote» por su parecido con el peyote auténtico, <em>Lophophora williamsii</em>.[4]",
-   "Los indígenas de México llaman «peyotl» también a cactus de otros géneros: <em>Ariocarpus</em>, <em>Aztekium</em>, <em>Epithelantha</em>, <em>Obregonia</em> o <em>Pelecyphora</em>.[4]"
+   "Es un cactus globoso, verde grisáceo, de unos doce centímetros de alto, sobre raíces carnosas. Sus tubérculos, de menos de un centímetro, son aplanados y con forma de hacha; de ahí su género, que alude al hacha en griego, y su epíteto, «con forma de cochinilla».[3]",
+   "Cada areola lleva de cuarenta a sesenta espinas blancas y diminutas, dispuestas como los dientes de un peine. Crece muy despacio y tarda muchos años en dar sus flores magenta, que salen en la punta.[3]",
+   "Ehrenberg lo describió en 1843.[5] Después pasó por <em>Ariocarpus</em> y <em>Mammillaria</em>, y hoy vuelve a <em>Pelecyphora</em>.[3][5]"
   ],
   "rasgos": [
    [
     "Familia",
-    "Cactáceas"
+    "Cactaceae"
    ],
    [
-    "Tamaño",
-    "Pequeño, globoso"
+    "Altura",
+    "Unos 12 cm"
    ],
    [
-    "Origen",
-    "San Luis Potosí, México"
+    "Flor",
+    "Magenta, en la punta"
    ],
    [
-    "Nombre «peyote»",
-    "Aplicado por parecido"
+    "Altitud",
+    "De 1800 a 2400 m"
    ]
   ],
   "foto": null,
@@ -81,48 +75,81 @@
  "tradicion": {
   "id": "memoria",
   "etq": "Memoria y tradición",
-  "titulo": "Un «peyote» más",
+  "titulo": "Un peyote por parecido",
   "parrafos": [
-   "Las fuentes consultadas no documentan un uso ritual concreto del peyotillo por un pueblo determinado.",
-   "Sí recogen que los indígenas de México designan como «peyotl» a varios cactus además de la <em>Lophophora</em>, entre ellos el género <em>Pelecyphora</em>.[4]",
-   "Esa práctica de nombrar peyote a plantas distintas hace difícil atribuir usos antiguos a una especie concreta."
+   "No se conoce un pueblo que lo use ni un rito propio. Lo que sí consta es su nombre: peyotillo, peotillo o simplemente peyote.[3] En México se llama «peyotl» a cactus de varios géneros, entre ellos <em>Pelecyphora</em>, y eso hace difícil atribuir usos antiguos a una especie concreta.[4]",
+   "El farmacognosta sueco Jan Bruhn, que buscó cactus alucinógenos en México a comienzos de los años setenta, advirtió que ese nombre se da a veces solo porque la planta se parece a la <em>Lophophora</em>, sin que sea visionaria.[6]",
+   "Su historia más concreta es reciente. En 1993, una carretera al norte de la ciudad de San Luis Potosí cruzó su hábitat, y 1226 ejemplares se trasladaron al jardín botánico El Charco del Ingenio, junto a San Miguel de Allende.[3]"
   ],
-  "cronologia": [],
+  "cronologia": [
+   [
+    "1843",
+    "Ehrenberg describe <em>Pelecyphora aselliformis</em>.[5]"
+   ],
+   [
+    "1898",
+    "Weber lo pasa a <em>Ariocarpus</em>; luego se llamará también <em>Mammillaria</em>.[3]"
+   ],
+   [
+    "1972",
+    "Neal y su equipo hallan en él mescalina y otros alcaloides del peyote.[1]"
+   ],
+   [
+    "1973",
+    "Bruhn y Bruhn identifican su alcaloide principal, otra fenetilamina.[2]"
+   ],
+   [
+    "1993",
+    "Una carretera obliga a trasladar 1226 ejemplares a El Charco del Ingenio.[3]"
+   ],
+   [
+    "1994",
+    "Starha describe diez alcaloides en tres «peyotes» mexicanos, entre ellos este.[4]"
+   ]
+  ],
   "nombres": [
    [
     "peyotillo",
-    "castellano"
+    "castellano de México"
+   ],
+   [
+    "peotillo, peoti",
+    "castellano de México"
    ],
    [
     "peyote",
-    "nombre genérico aplicado a varios cactus"
+    "nombre genérico para varios cactus"
+   ],
+   [
+    "<em>Ariocarpus aselliformis</em>",
+    "sinónimo científico de 1898"
    ]
   ],
-  "nota_nombres": "«Peyotillo» significa literalmente «pequeño peyote»; no debe confundirse con el peyote verdadero (<em>Lophophora williamsii</em>).",
+  "nota_nombres": "«Peyotillo» quiere decir «pequeño peyote», y en México se aplica también a otras plantas. No debe confundirse con el peyote verdadero (<em>Lophophora williamsii</em>).",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
   "etq": "Territorio y cuidado",
-  "titulo": "San Luis Potosí",
+  "titulo": "Lomas bajas de caliza en el altiplano",
   "parrafos": [
-   "Las fuentes ubican la planta al norte de San Luis Potosí, en México.[3]",
-   "Las fuentes consultadas no aportan datos fiables sobre su estado de conservación."
+   "Vive en San Luis Potosí, en lomas bajas y llanos de 1800 a 2400 metros, sobre suelos oscuros y roca caliza. Toda su área no pasa de unos 500 kilómetros cuadrados.[3] Kew le da un área algo más amplia, del noreste de México hasta Jalisco.[5]",
+   "Según Wikipedia, la Lista Roja de la UICN lo considera de preocupación menor.[3] Su área pequeña y su crecimiento lento lo hacen frágil ante las obras y el saqueo."
   ],
   "uicn": null,
   "ayuda": [
-   "No recolectarlo en el campo.",
+   "No recolectarlo en el campo: tarda años en florecer.",
    "Preferir ejemplares de vivero con origen claro.",
-   "No tratarlo como sustituto del peyote."
+   "No tratarlo como sustituto del peyote: su química es otra."
   ],
   "foto": null,
   "mapa": {
    "img": "mapa-peyotillo.svg",
-   "alt": "Mapa con el norte de San Luis Potosí sombreado.",
-   "mundo": true,
+   "alt": "Mapa del centro de México con una pequeña zona en el altiplano de San Luis Potosí y el jardín de El Charco del Ingenio señalado.",
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del peyotillo"
     ]
    ]
@@ -131,28 +158,45 @@
  "quimica": {
   "id": "quimica",
   "etq": "Qué contiene",
-  "titulo": "Alcaloides de tipo peyote",
+  "titulo": "Un pariente químico del peyote",
   "parrafos": [
-   "Un estudio publicado en <em>Science</em> en 1972 identificó alcaloides del peyote en esta especie, incluida la mescalina; fue el primer informe de estos alcaloides en un cactus norteamericano distinto de la <em>Lophophora</em>.[1]",
-   "El estudio de Bruhn y Bruhn (1973) halló como alcaloide principal la N,N-dimetil-3-hidroxi-4,5-dimetoxifenetilamina.[2]",
-   "En 1994 se identificaron diez alcaloides en extractos de tres «peyotes» mexicanos, entre ellos <em>Pelecyphora aselliformis</em>.[4]"
+   "En 1972 se hallaron en él alcaloides del peyote, mescalina incluida. Era la primera vez que aparecían en un cactus norteamericano distinto de la <em>Lophophora</em>.[1]",
+   "Pero su alcaloide más abundante es otro: la N,N-dimetil-3-hidroxi-4,5-dimetoxifenetilamina, según Bruhn y Bruhn.[2] En 1994 se describieron diez alcaloides en extractos suyos y de otros dos «peyotes».[4] No hay datos fiables de cuánta mescalina lleva."
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "N,N-dimetil-3-hidroxi-4,5-dimetoxifenetilamina",
+    "clase": "Fenetilamina · alcaloide principal",
+    "img": null,
+    "texto": "Pariente de la mescalina: un hidroxilo en lugar de un metoxi y dos metilos en el nitrógeno. No se ha estudiado en personas.[2]"
+   },
+   {
+    "nombre": "Mescalina",
+    "clase": "Fenetilamina · alcaloide menor",
+    "img": "mescalina.svg",
+    "texto": "El principio activo del peyote y del San Pedro. Aquí aparece, pero no como alcaloide principal.[1][2]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Sin datos fiables",
+  "titulo": "Sin experiencia conocida",
   "parrafos": [
-   "No hay descripciones fiables de una experiencia con este cactus en las fuentes consultadas."
+   "No hay descripciones fiables de una experiencia con este cactus, ni datos de cuándo empezaría o cuánto duraría.",
+   "Que tenga mescalina no basta para suponer un efecto como el del peyote: no se sabe en qué cantidad la lleva, y su alcaloide principal es otro.[1][2]"
   ],
   "tiempo": {
    "horas": 0,
    "tramos": [],
    "res": [
     [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
      "Dura",
-     "sin datos fiables"
+     "Sin datos fiables"
     ]
    ]
   }
@@ -163,9 +207,9 @@
   "titulo": "Qué se ha estudiado",
   "nivel": 2,
   "parrafos": [
-   "Hay estudios químicos de 1972, 1973 y 1994 que identifican sus alcaloides.[1][2][4]"
+   "Se han estudiado sus alcaloides en 1972, 1973 y 1994.[1][2][4] No hay estudios de su efecto en personas ni en animales en las fuentes consultadas."
   ],
-  "alcance": "Estudios químicos; sin investigación clínica."
+  "alcance": "Química de laboratorio. Ningún estudio en personas."
  },
  "cuidado": {
   "id": "cuidado",
@@ -173,22 +217,52 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Identidad",
-    "No es el peyote, aunque comparta alcaloides.[4]"
+    "No es el peyote",
+    "Comparte algún alcaloide, pero su química y su historia son otras.[1][2]"
    ],
    [
-    "Conservación",
-    "Sin datos fiables en las fuentes consultadas."
+    "Lo que contiene",
+    "Lleva mescalina en cantidad desconocida y otra fenetilamina sin estudiar en personas.[1][2]"
+   ],
+   [
+    "Un área diminuta",
+    "Vive en unos 500 kilómetros cuadrados y crece muy despacio.[3]"
    ],
    [
     "Lo que no se sabe",
-    "Faltan datos de uso tradicional, seguridad y experiencia."
+    "Faltan datos de uso tradicional, de seguridad y de experiencia."
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "Peyote and Other Psychoactive Cacti",
+   "autor": "Adam Gottlieb · 1977",
+   "img": "biblioteca/portadas/libro-365.jpg",
+   "url": "biblioteca/peyote-and-other-psychoactive-cacti/"
+  },
+  {
+   "titulo": "Plants of the Gods",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1979",
+   "img": null,
+   "url": "biblioteca/plants-of-the-gods/"
+  },
+  {
+   "titulo": "Pharmacotheon",
+   "autor": "Jonathan Ott · 1993",
+   "img": "biblioteca/portadas/libro-368.jpg",
+   "url": "biblioteca/pharmacotheon/"
+  }
+ ],
  "parientes": [
+  [
+   "cactus",
+   "Doñana",
+   "Pelecyphora macromeris",
+   "Desde 2022, del mismo género; también con fama de peyote.",
+   "enciclopedia/donana/"
+  ],
   [
    "cactus",
    "Peyote",
@@ -198,27 +272,42 @@
   ],
   [
    "cactus",
+   "Peyote queretano",
+   "Lophophora diffusa",
+   "Otro «falso peyote», casi sin mescalina.",
+   "enciclopedia/peyote-queretano/"
+  ],
+  [
+   "cactus",
    "Falso peyote",
    "Ariocarpus fissuratus",
-   "Otro cactus llamado «peyote» por parecido.",
+   "Otro cactus llamado peyote por parecido.",
    "enciclopedia/falso-peyote/"
   ]
  ],
  "fuentes": [
-  "Neal, J. M., Sato, P. T., Howald, W. N. y McLaughlin, J. L. (1972). Peyote Alkaloids: Identification in the Mexican Cactus <em>Pelecyphora aselliformis</em> Ehrenberg. <em>Science</em> 176: 1131–1133. scilit.net/publications/415883981a8e89a96760a94a3a7bbc04.",
-  "Bruhn, J. G. y Bruhn, C. (1973). Alkaloids and Ethnobotany of Mexican Peyote Cacti and Related Species. <em>Economic Botany</em> 27: 241–251. dx.doi.org/10.1007/BF02872994.",
-  "MAPS. Bruhn y Bruhn, texto completo. bibliography.maps.org/resources/download/12011.",
-  "Starha, R. (1994). Alkaloids of three «Peyote» cacti. <em>Physica-Chemia</em> 141(2): 71–74. erowid.org/references/refs_view.php?ID=7124."
+  "Neal JM, Sato PT, Howald WN, McLaughlin JL. Peyote alkaloids: identification in the Mexican cactus <em>Pelecyphora aselliformis</em> Ehrenberg. Science. 1972;176:1131-1133. scilit.net/publications/415883981a8e89a96760a94a3a7bbc04.",
+  "Bruhn JG, Bruhn C. Alkaloids and ethnobotany of Mexican peyote cacti and related species. Econ Bot. 1973;27:241-251. doi:10.1007/BF02872994.",
+  "Wikipedia. «<em>Pelecyphora aselliformis</em>» (descripción, distribución, nombres, traslado de 1993 según Glass y Maurice, y estado en la Lista Roja). en.wikipedia.org/wiki/Pelecyphora_aselliformis.",
+  "Starha R. Alkaloids of three «peyote» cacti. 1994. Referencia en Erowid. erowid.org/references/refs_view.php?ID=7124.",
+  "Royal Botanic Gardens, Kew. Plants of the World Online: <em>Pelecyphora aselliformis</em> C.Ehrenb., Bot. Zeitung (Berlin) 1: 737 (1843). powo.science.kew.org/taxon/137425-1.",
+  "Bruhn JG. Ethnobotanical search for hallucinogenic cacti. Planta Med. 1973;24(4). bibliography.maps.org/resources/download/12884."
  ],
  "tipo_txt": "Cactus",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
-  "Peyote",
-  "peyote"
+  "Peyote queretano",
+  "peyote-queretano"
  ],
  "siguiente": [
-  "Pituri",
-  "pituri"
- ]
+  "Pezuña de venado",
+  "pezuna-de-venado"
+ ],
+ "portada": {
+  "img": "peyotillo-hero.jpg",
+  "alt": "Fotografía: Peyotillo (Pelecyphora aselliformis).",
+  "pie": "Peyotillo (<em>Pelecyphora aselliformis</em>).",
+  "cred": "Massimo Causapruno · CC BY-SA 3.0"
+ }
 }

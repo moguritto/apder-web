@@ -1,49 +1,43 @@
 {
  "slug": "mitraginina",
  "tipo": "molecula",
- "migas": "Molécula · Psicoactivo",
+ "migas": "Molécula · Alcaloides indólicos · Hojas de kratom, en el sudeste asiático",
  "nombre": "Mitraginina",
- "cientifico": "alcaloide indólico del kratom",
+ "cientifico": "mitraginina, alcaloide indólico de Mitragyna speciosa",
  "autoridad": "",
- "descripcion": "Mitraginina: alcaloide principal del kratom (Mitragyna speciosa); actúa en receptores opioides y adrenérgicos, y se transforma en 7-hidroximitraginina.",
- "entrada": "La mitraginina es el alcaloide principal del kratom, árbol del sudeste asiático. Interactúa con receptores opioides, adrenérgicos y serotoninérgicos. En el hígado se convierte en 7-hidroximitraginina, agonista opioide mucho más potente. Se estudia por su perfil distinto al de los opioides clásicos.[1][2][4][4]",
- "otros": "mitragynine · alcaloide del kratom",
- "portada": {
-  "img": "mitraginina-hero.jpg",
-  "alt": "Dibujo de la estructura química de Mitraginina.",
-  "pie": "Estructura química de Mitraginina (alcaloide indólico del kratom).",
-  "cred": "Dibujo de APDER"
- },
+ "descripcion": "Mitraginina: el alcaloide principal del kratom, el árbol asiático de la familia del café. Qué es, su historia, cómo actúa y sus riesgos.",
+ "entrada": "Es el alcaloide principal de las hojas de kratom, un árbol del sudeste asiático de la familia del café. No es un psicodélico: estimula en poca cantidad y actúa como un opioide suave en mucha.[1][5]",
+ "otros": "mitragynine · alcaloide del kratom · 7-hidroxi-mitraginina (su metabolito) · ketum, biak-biak (la planta)",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Alcaloide indólico psicoactivo"
+   "Alcaloide indólico; estimulante y opioide según la cantidad"
   ],
   [
    "territorio",
    "Territorio",
-   "Sudeste asiático"
+   "Sudeste asiático: Tailandia, Malasia e Indonesia"
   ],
   [
    "parte",
-   "Fuente",
-   "Hojas de Mitragyna speciosa"
+   "Parte usada",
+   "Hojas de kratom, mascadas, en polvo o en infusión"
   ],
   [
    "activos",
-   "Mecanismo",
-   "Agonista parcial opioide μ y acción adrenérgica"
+   "Principios activos",
+   "Mitraginina y 7-hidroxi-mitraginina, mucho más potente"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Varias horas, según la bibliografía"
+   "10–30 min · 2–5 horas"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Tradiciones del sudeste asiático"
+   "Trabajadores del campo de Tailandia y Malasia"
   ]
  ],
  "guia": {
@@ -53,75 +47,117 @@
  },
  "planta": {
   "id": "la-planta",
-  "etq": "La sustancia",
-  "titulo": "El alcaloide dominante del kratom",
+  "etq": "Química",
+  "titulo": "El alcaloide dominante de una hoja de café",
   "parrafos": [
-   "Las hojas de <em>Mitragyna speciosa</em>, planta del sudeste asiático, se usan tradicionalmente como estimulante, analgésico y para tratar la adicción a opioides.[8]",
-   "El kratom produce más de cuarenta alcaloides estructuralmente emparentados, aunque casi todos los estudios se centran en mitraginina y 7-hidroximitraginina.[4]",
-   "Otro trabajo habla de al menos 54 alcaloides en el kratom.[6]"
+   "La mitraginina es un alcaloide indólico de las hojas del kratom (<em>Mitragyna speciosa</em>), un árbol de la familia de las rubiáceas, la misma del café, que crece en el sudeste asiático.[1][5]",
+   "No está sola: de la planta se han aislado al menos 54 alcaloides, entre ellos sus diastereoisómeros speciociliatina, speciogynina y mitraciliatina, y la paynanteína.[2] La mitraginina es con mucho el más abundante, aunque su proporción cambia mucho de una planta y de un país a otro.[1][2]",
+   "La que de verdad pega fuerte es otra: la 7-hidroxi-mitraginina, presente en la hoja en cantidades pequeñas, que el propio cuerpo forma a partir de la mitraginina.[5]"
   ],
   "rasgos": [
    [
-    "Clase",
+    "Familia química",
     "Alcaloide indólico"
    ],
    [
-    "Fuente",
-    "Mitragyna speciosa"
+    "Fórmula",
+    "C₂₃H₃₀N₂O₄"
    ],
    [
-    "Metabolito",
-    "7-hidroximitraginina"
+    "Origen",
+    "Hojas de Mitragyna speciosa"
    ],
    [
-    "Diana",
-    "Receptores opioides μ"
+    "Descubierta",
+    "1921, por Ellen Field"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha descriptiva: sin dosis ni preparación."
+  "aviso": null
  },
  "tradicion": {
   "id": "memoria",
-  "etq": "Memoria e historia",
-  "titulo": "Del uso tradicional a la farmacología",
+  "etq": "Memoria y tradición",
+  "titulo": "Una hoja para aguantar el día",
   "parrafos": [
-   "La planta se ha usado en el sudeste asiático como estimulante, analgésico y para atenuar la abstinencia de opioides.[8][9]",
-   "El uso de kratom ha aumentado desde 2007, sobre todo en Estados Unidos.[7]",
-   "La seguridad y la eficacia del kratom para el dolor son muy controvertidas.[4]"
+   "En Tailandia, Malasia e Indonesia los trabajadores del campo mascan las hojas frescas o las toman en infusión desde hace siglos, para aguantar el cansancio y el calor.[5] En Tailandia se llama kratom; en Malasia, ketum o biak-biak.[1]",
+   "La hoja tuvo también usos caseros de medicina: se han descrito cocimientos para la diarrea, el dolor muscular y la tensión alta.[1]",
+   "La química europea llegó en el siglo XIX y XX. El botánico neerlandés Pieter Korthals describió la planta en 1839, y en 1921 Ellen Field aisló la mitraginina.[2][5] Su estructura se estableció entre 1965 y 1966, y los primeros diastereoisómeros se describieron por esos mismos años.[2]",
+   "Fuera de Asia es una historia reciente: en los años 2000 y 2010 se extendió su venta por internet y en tiendas de Estados Unidos y Europa, en polvo y en cápsulas, y en los años 2020 aparecieron los concentrados de 7-hidroxi-mitraginina.[3][5]"
   ],
   "cronologia": [
    [
-    "Siglo XXI",
-    "Aumenta el uso en Occidente"
+    "Siglos",
+    "Trabajadores del campo de Tailandia y Malasia mascan las hojas frescas.[5]"
+   ],
+   [
+    "1839",
+    "Pieter Korthals describe la planta.[5]"
+   ],
+   [
+    "1921",
+    "Ellen Field aísla la mitraginina.[2]"
+   ],
+   [
+    "1965–1966",
+    "Se establece su estructura y se describen sus primeros diastereoisómeros.[2]"
+   ],
+   [
+    "Años 2000",
+    "Se extiende su venta en Estados Unidos y Europa, en polvo y cápsulas.[3]"
+   ],
+   [
+    "Años 2020",
+    "Aparecen los concentrados de 7-hidroxi-mitraginina.[5]"
    ]
   ],
-  "nombres": [],
+  "nombres": [
+   [
+    "mitraginina",
+    "castellano"
+   ],
+   [
+    "mitragynine",
+    "inglés"
+   ],
+   [
+    "kratom",
+    "tailandés, para la planta"
+   ],
+   [
+    "ketum, biak-biak",
+    "malayo, para la planta"
+   ],
+   [
+    "7-hidroxi-mitraginina",
+    "su metabolito más potente"
+   ]
+  ],
   "nota_nombres": "",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
-  "etq": "Contexto y cuidado",
-  "titulo": "Origen y contexto",
+  "etq": "Territorio y cuidado",
+  "titulo": "Bosques húmedos del sudeste asiático",
   "parrafos": [
-   "La planta se ha usado en el sudeste asiático como estimulante, analgésico y para atenuar la abstinencia de opioides.[8][9]"
+   "El kratom crece en los bosques húmedos del sudeste asiático, sobre todo en Tailandia, Malasia e Indonesia, donde la hoja forma parte de la vida de trabajo del campo.[1][5] De allí sale hoy casi todo el polvo que se vende en Occidente."
   ],
   "uicn": null,
   "ayuda": [
-   "Informarse en fuentes fiables.",
-   "Distinguir investigación, experiencia y uso regulado.",
-   "Respetar los marcos legales y clínicos."
+   "No confundir la hoja, tal como se masca en Asia, con los concentrados que se venden fuera.",
+   "Recordar que en Occidente se vende como «natural» e inocuo, y no lo es.",
+   "Tener presente que el contenido cambia mucho de un paquete a otro."
   ],
   "foto": null,
   "mapa": {
    "img": "mapa-mitraginina.svg",
    "alt": "Mapa del sudeste asiático.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Región nativa del kratom"
     ]
    ]
@@ -129,30 +165,65 @@
  },
  "quimica": {
   "id": "quimica",
-  "etq": "Química y mecanismo",
-  "titulo": "Opioide parcial con sesgo",
+  "etq": "Qué contiene",
+  "titulo": "Un opioide a medias",
   "parrafos": [
-   "La mitraginina es agonista parcial del receptor opioide μ (Emax ≈ 40 %), y también se une a receptores adrenérgicos α1 y α2.[7]",
-   "La 7-hidroximitraginina, metabolito formado por enzimas CYP3A, es mucho más potente en el receptor opioide μ; basta su concentración cerebral para explicar casi toda la analgesia opioide de la mitraginina en ratones.[2][8]",
-   "Ambos alcaloides muestran sesgo hacia las vías de proteína G, sin reclutamiento medible de β-arrestina, lo que podría implicar menos depresión respiratoria.[1][9]",
-   "En un estudio en ratas, la mitraginina tuvo menor eficacia en el receptor μ que la 7-hidroximitraginina.[3][5]"
+   "La mitraginina se une a los receptores opioides μ, los mismos que la morfina, pero solo los activa en parte: en un trabajo de referencia, alrededor de un tercio de lo que logra un agonista completo.[2] También actúa sobre receptores adrenérgicos, y ahí se busca su efecto estimulante cuando se toma poca cantidad.[5]",
+   "La 7-hidroxi-mitraginina es mucho más potente en ese receptor, y el hígado la forma a partir de la mitraginina.[5] Además, la mitraginina frena enzimas hepáticas que eliminan muchos medicamentos, el CYP2D6 y el CYP3A4, y puede subir sus niveles en sangre.[2][5]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "Mitraginina",
+    "clase": "Alcaloide indólico",
+    "img": "kratom.svg",
+    "texto": "Agonista parcial del receptor opioide μ; también toca receptores adrenérgicos.[2][5]"
+   },
+   {
+    "nombre": "7-hidroxi-mitraginina",
+    "clase": "Alcaloide indólico",
+    "img": null,
+    "texto": "Está en la hoja en cantidades pequeñas y el cuerpo forma más. Mucho más potente en el receptor μ.[5]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Lo que se describe",
+  "titulo": "Ni visiones ni viaje",
   "parrafos": [
-   "Se describen estimulación a dosis bajas, analgesia, mejora del ánimo y relajación.[7][9]"
+   "El kratom no produce visiones ni cambios en la percepción: lo que cambia es el tono del cuerpo. Los efectos empiezan a notarse a los diez o treinta minutos y duran de dos a cinco horas.[5]",
+   "Con poca cantidad predomina la estimulación, algo parecido a un café fuerte: más energía, concentración y sociabilidad. Con mucha, el efecto opioide: sedación, alivio del dolor, euforia, náuseas, picor y estreñimiento.[1][5]"
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 5,
+   "tramos": [
+    [
+     "a",
+     0.25,
+     1,
+     "Sube"
+    ],
+    [
+     "b",
+     1,
+     3,
+     "Efecto pleno"
+    ],
+    [
+     "c",
+     3,
+     5,
+     "Baja"
+    ]
+   ],
    "res": [
     [
-     "Duración",
-     "varias horas, según la bibliografía"
+     "Empieza",
+     "10–30 min"
+    ],
+    [
+     "Dura",
+     "2–5 h"
     ]
    ]
   }
@@ -163,10 +234,10 @@
   "titulo": "Qué se ha estudiado",
   "nivel": 2,
   "parrafos": [
-   "Se evalúa su potencial para trastornos por uso de sustancias y para desarrollar opioides más seguros.[2][7]",
-   "La investigación es sobre todo preclínica."
+   "La investigación es sobre todo preclínica: farmacología de receptores, metabolismo y toxicidad en animales y en células.[2] Interesa porque un agonista parcial del receptor μ podría aliviar el dolor con menos riesgo que un opioide completo, pero eso está por demostrar.[1][5]",
+   "No hay ensayos clínicos que avalen su uso para el dolor ni para dejar otros opioides. Lo que sí hay son encuestas y series de casos: una encuesta en Estados Unidos describió los patrones de consumo y sus efectos sobre la salud,[3] y una revisión recogió los casos publicados de daño hepático.[6]"
   ],
-  "alcance": "Farmacología preclínica; escasa investigación clínica."
+  "alcance": "Farmacología preclínica y estudios observacionales. Ningún uso terapéutico demostrado."
  },
  "cuidado": {
   "id": "cuidado",
@@ -174,57 +245,98 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Opioide",
-    "Su acción opioide implica riesgo de dependencia y abstinencia."
+    "Lo más peligroso",
+    "Mezclarla con alcohol, benzodiacepinas, gabapentinoides u otros opioides: la respiración puede debilitarse.[4][7]"
    ],
    [
-    "Seguridad",
-    "Su seguridad y eficacia siguen en debate.[4]"
+    "La dependencia",
+    "Con el uso diario aparece tolerancia, y al dejarlo pueden venir síntomas de abstinencia parecidos, más suaves, a los de otros opioides.[3]"
    ],
    [
-    "Interacciones",
-    "Puede interactuar con otros fármacos por metabolismo hepático (CYP3A).[2][4]"
+    "Los concentrados",
+    "Los productos de 7-hidroxi-mitraginina se parecen más a un opioide de farmacia que a una hoja: el salto es grande.[5]"
+   ],
+   [
+    "El hígado",
+    "Se han publicado casos de daño hepático, y además frena enzimas que eliminan muchos medicamentos.[6][2]"
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "Kratom and Other Mitragynines",
+   "autor": "Robert B. Raffa (ed.) · 2014",
+   "img": null,
+   "url": "biblioteca/kratom-and-other-mitragynines/"
+  },
+  {
+   "titulo": "This Is Your Mind on Plants",
+   "autor": "Michael Pollan · 2021",
+   "img": "biblioteca/portadas/libro-156.jpg",
+   "url": "biblioteca/this-is-your-mind-on-plants/"
+  },
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  }
+ ],
  "parientes": [
   [
    "planta",
    "Kratom",
    "Mitragyna speciosa",
-   "Su fuente vegetal.",
+   "El árbol cuyas hojas la contienen.",
    "enciclopedia/kratom/"
+  ],
+  [
+   "planta",
+   "Adormidera",
+   "Papaver somniferum",
+   "La planta de los opioides clásicos, del mismo receptor.",
+   "enciclopedia/adormidera/"
+  ],
+  [
+   "molecula",
+   "Salvinorina A",
+   "Diterpeno",
+   "Otra puerta opioide, esta por el receptor kappa.",
+   "enciclopedia/salvinorina-a/"
   ],
   [
    "planta",
    "Kava",
    "Piper methysticum",
-   "Otra planta del sudeste de Oceanía y Asia con uso social.",
+   "Otra planta de uso social del sudeste de Asia y Oceanía.",
    "enciclopedia/kava/"
   ]
  ],
  "fuentes": [
-  "Nature Index. <em>Kratom Pharmacology and Opioid Use Disorders</em>. nature.com/nature-index/topics/l4/kratom-pharmacology-and-opioid-use-disorders.",
-  "Metabolismo de la mitraginina y 7-hidroximitraginina, PubMed Central. pmc.ncbi.nlm.nih.gov/articles/PMC8673317.",
-  "Pharmacological Comparison of Mitragynine and 7-Hydroxymitragynine. PubMed Central. pmc.ncbi.nlm.nih.gov/articles/PMC7923387.",
-  "Chemical composition and biological effects of kratom. <em>Scientific Reports</em>, 2020. pubmed.ncbi.nlm.nih.gov/33154449/.",
-  "Mitragynine y 7-hidroximitraginina en ratas. <em>JPET</em>, 2021. pubmed.ncbi.nlm.nih.gov/33384303/.",
-  "Kratom Alkaloids as Probes for Opioid Receptor Function. <em>ACS Chem Neurosci</em>, 2021. pubmed.ncbi.nlm.nih.gov/34213886/.",
-  "Kratom y trastornos por uso de sustancias, PubMed Central. pmc.ncbi.nlm.nih.gov/articles/PMC9910625.",
-  "Mitragynine to 7-hydroxymitragynine, PubMed Central. pmc.ncbi.nlm.nih.gov/articles/PMC6598159.",
-  "Kratom: mitragynine y 7-hidroximitraginina. pubmed.ncbi.nlm.nih.gov/28830758."
+  "Karunakaran T, Ngew KZ, Zailan AADA, Jong VYM, Abu Bakar MH. The Chemical and Pharmacological Properties of Mitragynine and Its Diastereomers: An Insight Review. Front Pharmacol. 2022;13:805986. frontiersin.org/articles/10.3389/fphar.2022.805986/full",
+  "Flores-Bocanegra L, Raja HA, Graf TN, et al. The Chemistry of Kratom [<em>Mitragyna speciosa</em>]: Updated Characterization Data and Methods to Elucidate Indole and Oxindole Alkaloids. J Nat Prod. 2020;83(7):2165-2177. pmc.ncbi.nlm.nih.gov/articles/PMC7718854",
+  "Grundmann O. Patterns of kratom use and health impact in the US—results from an online survey. Drug Alcohol Depend. 2017;176:63-70. doi.org/10.1016/j.drugalcdep.2017.03.007",
+  "Olsen EO, O’Donnell J, Mattson CL, Schier JG, Wilson N. Notes from the field: unintentional drug overdose deaths with kratom detected — 27 states, July 2016–December 2017. MMWR Morb Mortal Wkly Rep. 2019;68(14):326-327. doi.org/10.15585/mmwr.mm6814a2",
+  "Kruegel AC, Grundmann O. The medicinal chemistry and neuropharmacology of kratom: a preliminary discussion of a promising medicinal plant and analysis of its potential for abuse. Neuropharmacology. 2018;134(Pt A):108-120. doi.org/10.1016/j.neuropharm.2017.08.026",
+  "Schimmel J, Dart RC. Kratom (<em>Mitragyna speciosa</em>) liver injury: a comprehensive review. Drugs. 2020;80(3):263-283. doi.org/10.1007/s40265-019-01242-6",
+  "TripSit. Ficha y tabla de combinaciones, entrada «Kratom» (fuente secundaria de reducción de riesgos). raw.githubusercontent.com/TripSit/drugs/main/combos.json"
  ],
  "tipo_txt": "Molécula",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
-  "Mescalina",
-  "mescalina"
+  "Mirra",
+  "mirra"
  ],
  "siguiente": [
   "Mongui",
   "mongui"
- ]
+ ],
+ "portada": {
+  "img": "mitraginina-hero.jpg",
+  "alt": "Dibujo de la estructura química de Mitraginina.",
+  "pie": "Estructura química de Mitraginina (alcaloide indólico del kratom).",
+  "cred": "Dibujo de APDER"
+ }
 }

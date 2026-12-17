@@ -121,10 +121,10 @@
   "mapa": {
    "img": "mapa-sananga.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre la alta Amazonia.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del uso del sananga"
     ]
    ]
@@ -244,7 +244,7 @@
   "san-pedro"
  ],
  "siguiente": [
-  "Sapo de Sonora",
-  "sapo-de-sonora"
+  "Sapo de caña",
+  "sapo-de-cana"
  ]
 }

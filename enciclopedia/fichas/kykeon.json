@@ -141,10 +141,10 @@
   "mapa": {
    "img": "mapa-kykeon.svg",
    "alt": "Mapa con Eleusis, en el Ática, sombreada.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de Eleusis"
     ]
    ]

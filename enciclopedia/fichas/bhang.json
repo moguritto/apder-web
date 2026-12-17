@@ -1,0 +1,356 @@
+{
+ "slug": "bhang",
+ "tipo": "preparado",
+ "migas": "Preparado · Cannabis comestible · India",
+ "nombre": "Bhang",
+ "cientifico": "Hojas y flores de Cannabis sativa con leche y especias",
+ "autoridad": "",
+ "descripcion": "Bhang: la pasta de cannabis que se bebe con leche en la India. Qué es, su lugar en el culto a Shiva y en Holi, qué contiene y qué conviene saber.",
+ "entrada": "Es una pasta verde de hojas y flores de cannabis que en la India se bebe con leche y especias. Se ofrece a Shiva, se reparte entre Mahashivaratri y Holi, y su nombre aparece ya en los Vedas.[1][2]",
+ "otros": "bhanga · vijaya · samvid · thandai · bhang lassi · bhang goli",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Pasta de cannabis que se bebe con leche y especias"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Norte de la India, del Punjab a Assam"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Hojas, flores y tallos tiernos de la planta"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "THC, que el hígado transforma en 11-hidroxi-THC"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "30–90 min · más largo que fumado"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Devotos de Shiva, sadhus, nihangs sijs y sufíes"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Qué es",
+  "titulo": "Una pasta verde de hojas y flores",
+  "parrafos": [
+   "En la India se distinguen tres formas del cannabis: el <em>charas</em>, que es la resina; la <em>ganja</em>, la flor; y el <em>bhang</em>, hecho con hojas y semillas.[1]",
+   "Las hojas tiernas, las flores y los tallos se remojan y se muelen hasta dar una pasta verde, que se mezcla con leche entera o yogur. Se toma en bolitas, solas o disueltas en <em>lassi</em> o en <em>thandai</em>, una bebida fría de leche con especias.[2][3]",
+   "Molerla es un trabajo largo, y mucha gente la compra ya preparada en la temporada de fiestas.[3]"
+  ],
+  "rasgos": [
+   [
+    "Base",
+    "Hojas y flores tiernas de cannabis"
+   ],
+   [
+    "Elaboración",
+    "Molida en pasta, con leche o yogur"
+   ],
+   [
+    "Formas",
+    "<em>Thandai</em>, <em>lassi</em> y bolitas"
+   ],
+   [
+    "Cuándo",
+    "Sobre todo de Mahashivaratri a Holi"
+   ]
+  ],
+  "foto": null,
+  "lamina": {
+   "img": "bhang-lamina.jpg",
+   "alt": "Lámina antigua: Franz Eugen Köhler, Köhler's Medizinal-Pflanzen. Gera, 1883-1914.",
+   "titulo": "Cannabis sativa",
+   "pie": "Franz Eugen Köhler, <em>Köhler's Medizinal-Pflanzen</em>. Gera, 1883-1914.",
+   "cred": "Dominio público"
+  },
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "El regalo de Parvati",
+  "parrafos": [
+   "El Atharvaveda, compuesto hacia 1500–1000 a. C., nombra la <em>bhanga</em> entre cinco plantas sagradas que liberan de la angustia. El comentarista Sayana la leyó como una hierba silvestre, pero muchos especialistas la identifican con el cannabis.[1]",
+   "Cuando dioses y demonios batieron el océano de leche, salió un veneno que Shiva bebió para salvar el mundo, y su garganta se volvió azul. Parvati le preparó bhang para aliviarlo; otra versión dice que el cannabis brotó donde cayeron gotas del néctar de la inmortalidad.[2][3] Por eso Shiva es el «señor del bhang».[3] La imagen de un Shiva fumando chillum, en cambio, la popularizaron los hippies y no tiene base en los textos.[3]",
+   "Hoy se toma como ofrenda bendecida, <em>prasad</em>, de Shiva, sobre todo entre Mahashivaratri y Holi, en febrero y marzo.[1] Lo toman también los sadhus naga y los aghoris,[3] los nihangs sijs en la fiesta de Hola Mohalla y sufíes que sitúan en la planta el espíritu de Jidr.[1]",
+   "Entre 1893 y 1894 una comisión británica estudió el cáñamo en la India. Concluyó que lo habitual era el uso moderado, que el exceso era la excepción y que quien lo tomaba con moderación no se distinguía de quien no lo tomaba.[1][4]"
+  ],
+  "cronologia": [
+   [
+    "Hacia 1500–1000 a. C.",
+    "El Atharvaveda cita la <em>bhanga</em> entre cinco plantas sagradas.[1]"
+   ],
+   [
+    "1893–1894",
+    "La Comisión de las Drogas del Cáñamo de la India estudia su uso.[1]"
+   ],
+   [
+    "1895",
+    "El <em>British Medical Journal</em> resume sus conclusiones: el uso moderado es la norma.[4]"
+   ],
+   [
+    "Años 60 y 70",
+    "Los hippies difunden la imagen de Shiva fumando chillum.[3]"
+   ],
+   [
+    "Cada año",
+    "En el Ambubachi Mela de Assam lo toman miles de personas.[1]"
+   ]
+  ],
+  "nombres": [
+   [
+    "bhang",
+    "hindi"
+   ],
+   [
+    "bhanga",
+    "sánscrito, Atharvaveda"
+   ],
+   [
+    "vijaya",
+    "textos ayurvédicos"
+   ],
+   [
+    "samvid",
+    "textos tántricos"
+   ],
+   [
+    "thandai",
+    "leche fría con especias"
+   ],
+   [
+    "bhang lassi",
+    "con yogur"
+   ],
+   [
+    "bhang goli",
+    "en bolitas"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "De las fiestas del norte al Himalaya",
+  "parrafos": [
+   "Se toma sobre todo en el norte de la India: en las fiestas de Shiva y de Holi, entre los sijs del Punjab y hasta Assam.[1] Las hojas pueden venir de plantas silvestres, como las que crecen en campos de Himachal Pradesh, cerca del monte Kailash.[3]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Distinguir la ofrenda religiosa del consumo de fiesta sin contexto.",
+   "Avisar a quien no lo conoce de que un <em>thandai</em> de Holi puede llevar bhang.",
+   "Respetar a los sadhus y a las comunidades que lo toman como sacramento."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-bhang.svg",
+   "alt": "Mapa del sur de Asia: en color, el norte de la India, del Punjab a Assam, donde el bhang forma parte de las fiestas religiosas; un punto marca Guwahati, en Assam.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área principal del bhang"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Cannabis por la boca",
+  "parrafos": [
+   "Lleva los cannabinoides de la planta, sobre todo THC. Al comerse, el THC pasa del intestino al hígado, que lo transforma en 11-hidroxi-THC, una molécula más potente que entra con facilidad en el cerebro.[5]",
+   "Solo una parte pequeña del THC comido llega a la sangre, en torno al 6–10 %.[5] Las fuentes consultadas no dan datos fiables de cuánto THC lleva el bhang tradicional."
+  ],
+  "moleculas": [
+   {
+    "nombre": "THC",
+    "clase": "Cannabinoide",
+    "img": "cannabis.svg",
+    "texto": "El principal responsable del efecto del cannabis.[5]"
+   },
+   {
+    "nombre": "11-hidroxi-THC",
+    "clase": "Metabolito del THC",
+    "img": null,
+    "texto": "Lo fabrica el hígado a partir del THC comido. Es más potente y explica por qué el cannabis comido se vive distinto.[5]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Llega tarde y dura",
+  "parrafos": [
+   "Comido, el efecto tarda entre 30 y 90 minutos en notarse y llega a su máximo a las 2–4 horas. Dura más que fumado.[5]",
+   "Esa espera engaña: mucha gente toma más antes de notar nada. Los comestibles causan la mayoría de las visitas a urgencias por cannabis: ansiedad, agitación, vómitos, sedación intensa y, a veces, síntomas psicóticos pasajeros.[5]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "30–90 min"
+    ],
+    [
+     "Dura",
+     "Más que fumado; sin cifra fiable"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 3,
+  "parrafos": [
+   "Los textos antiguos le atribuyen usos medicinales, de la epilepsia a la tristeza.[3] La gran investigación histórica es la comisión británica de 1893–1894, que reunió testimonios por toda la India.[1][4]",
+   "Hoy se estudia el cannabis comido en general: una revisión de 2016 describe su absorción lenta y sus riesgos.[5]"
+  ],
+  "alcance": "Hay estudios en personas sobre el cannabis comido y sus cannabinoides, no sobre el bhang tradicional como tal."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Paciencia",
+    "Tarda entre 30 y 90 minutos en notarse.[5] No se repite por no notar nada."
+   ],
+   [
+    "En fiestas",
+    "En Holi es costumbre el <em>thandai</em> con bhang.[2] Quien no quiera tomarlo, conviene que pregunte antes de beber."
+   ],
+   [
+    "Salud mental",
+    "Tras comer cannabis se han descrito ansiedad intensa y cuadros psicóticos que a veces duran días.[5]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Alcohol, tranquilizantes y otros sedantes: los efectos se suman."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Cannabis",
+   "autor": "Robert C. Clarke y Mark D. Merlin · 2013",
+   "img": "biblioteca/portadas/libro-036.jpg",
+   "url": "biblioteca/cannabis/"
+  },
+  {
+   "titulo": "Cannabis and Culture",
+   "autor": "Vera Rubin (ed.) · 1975",
+   "img": null,
+   "url": "biblioteca/cannabis-and-culture/"
+  },
+  {
+   "titulo": "Sacred Bliss",
+   "autor": "Mark S. Ferrara · 2016",
+   "img": null,
+   "url": "biblioteca/sacred-bliss/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Cannabis",
+   "Cannabis sativa",
+   "La planta de cuyas hojas y flores se hace.",
+   "enciclopedia/cannabis/"
+  ],
+  [
+   "molecula",
+   "THC",
+   "Δ9-tetrahidrocannabinol",
+   "El cannabinoide que da su efecto.",
+   "enciclopedia/thc/"
+  ],
+  [
+   "preparado",
+   "Hachís",
+   "Resina de Cannabis sativa",
+   "La resina prensada; en la India, el charas.",
+   "enciclopedia/hachis/"
+  ],
+  [
+   "preparado",
+   "Soma",
+   "Bebida de los himnos védicos",
+   "Otra bebida sagrada de la India védica.",
+   "enciclopedia/soma/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Cannabis in India</em>. Wikipedia en inglés (vía Wikiwand). 2026. en.wikipedia.org/wiki/Cannabis_in_India",
+  "Ved S. The surprising history of bhang, India's edible cannabis drink. Salon (publicado antes en Food52). 2022. salon.com/2022/05/13/the-surprising-history-of-bhang-indias-edible-cannabis-drink_partner/",
+  "Culture Trip. Bhang, a story of divine intoxication. theculturetrip.com/asia/india/articles/bhang-a-story-of-divine-intoxication",
+  "British Medical Journal. The Indian Hemp Drug Commission. 1895. ncbi.nlm.nih.gov/pmc/articles/PMC9613253/",
+  "Barrus DG, Capogrossi KL, Cates SC, et al. Tasty THC: promises and challenges of cannabis edibles. Methods Rep RTI Press. 2016. doi.org/10.3768/rtipress.2016.op.0035.1611"
+ ],
+ "tipo_txt": "Preparado",
+ "galeria": [
+  {
+   "img": "bhang-g1.jpg",
+   "cls": "g5",
+   "alt": "Una tienda autorizada de bhang en Jaisalmer (India).",
+   "pie": "Una tienda autorizada de bhang en Jaisalmer (India).",
+   "cred": "Satish Krishnamurthy · CC BY 2.0"
+  },
+  {
+   "img": "bhang-g2.jpg",
+   "cls": "g7",
+   "alt": "Cartel de una tienda de bhang autorizada por el Gobierno.",
+   "pie": "Cartel de una tienda de bhang autorizada por el Gobierno.",
+   "cred": "Rolling Okie · CC BY 2.0"
+  },
+  {
+   "img": "bhang-g3.jpg",
+   "cls": "g7",
+   "alt": "Una planta de Cannabis sativa.",
+   "pie": "Una planta de <em>Cannabis sativa</em>.",
+   "cred": "Chmee2 · CC BY 3.0"
+  },
+  {
+   "img": "bhang-g4.jpg",
+   "cls": "g5",
+   "alt": "Planta joven de cannabis, vista desde arriba.",
+   "pie": "Planta joven de cannabis, vista desde arriba.",
+   "cred": "Jedesto · CC BY-SA 4.0"
+  }
+ ],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Betel",
+  "betel"
+ ],
+ "siguiente": [
+  "Bovista mixteca",
+  "bovista-mixteca"
+ ],
+ "portada": {
+  "img": "bhang-hero.jpg",
+  "alt": "Fotografía: Bhang lassi, servido en un vaso de papel.",
+  "pie": "Bhang lassi, servido en un vaso de papel.",
+  "cred": "Scott Dexter · CC BY-SA 2.0"
+ }
+}

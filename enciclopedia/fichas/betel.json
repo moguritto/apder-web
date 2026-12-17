@@ -75,7 +75,13 @@
    ]
   ],
   "foto": null,
-  "lamina": null,
+  "lamina": {
+   "img": "betel-lamina.jpg",
+   "alt": "Lámina antigua: Francisco Manuel Blanco, Flora de Filipinas. Manila, siglo XIX.",
+   "titulo": "Piper betle",
+   "pie": "Francisco Manuel Blanco, <em>Flora de Filipinas</em>. Manila, siglo XIX.",
+   "cred": "Dominio público"
+  },
   "aviso": null
  },
  "tradicion": {
@@ -130,14 +136,19 @@
    "Distinguir la hoja de betel de la nuez de areca.",
    "Informarse de los riesgos del quid antes de cualquier uso."
   ],
-  "foto": null,
+  "foto": {
+   "img": "betel-territorio.jpg",
+   "alt": "Un «paan baraj», recinto tradicional para cultivar betel, en Bengala Occidental (India).",
+   "pie": "Un «paan baraj», recinto tradicional para cultivar betel, en Bengala Occidental (India).",
+   "cred": "RIT RAJARSHI · CC BY 4.0"
+  },
   "mapa": {
    "img": "mapa-betel.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre Asia del Sur y el Sudeste Asiático.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del betel"
     ]
    ]
@@ -155,7 +166,7 @@
    {
     "nombre": "Hidroxichavicol",
     "clase": "Fenol",
-    "img": null,
+    "img": "hidroxichavicol.svg",
     "texto": "Compuesto bioactivo principal de la hoja.[2][4]"
    },
    {
@@ -249,14 +260,43 @@
   "Revisión de la actividad antimicrobiana del extracto de hoja de betel. Appl Biochem Biotechnol. 2022. doi:10.1007/s12010-022-03912-w."
  ],
  "tipo_txt": "Planta",
- "galeria": [],
+ "galeria": [
+  {
+   "img": "betel-g1.jpg",
+   "cls": "g5",
+   "alt": "La enredadera, densa, trepando hacia la luz.",
+   "pie": "La enredadera, densa, trepando hacia la luz.",
+   "cred": "Wee Hong · CC BY-SA 4.0"
+  },
+  {
+   "img": "betel-g2.jpg",
+   "cls": "g7",
+   "alt": "Hojas de betel apiladas para la venta en un mercado.",
+   "pie": "Hojas de betel apiladas para la venta en un mercado.",
+   "cred": "Suyash Dwivedi · CC BY-SA 4.0"
+  },
+  {
+   "img": "betel-g3.jpg",
+   "cls": "g7",
+   "alt": "Preparación del paan con hojas de betel y nuez de areca, en Bagan (Birmania).",
+   "pie": "Preparación del paan con hojas de betel y nuez de areca, en Bagan (Birmania).",
+   "cred": "Vyacheslav Argenberg · CC BY 4.0"
+  },
+  {
+   "img": "betel-g4.jpg",
+   "cls": "g5",
+   "alt": "Hojas de betel y nueces de areca en una bandeja.",
+   "pie": "Hojas de betel y nueces de areca en una bandeja.",
+   "cred": "পাপৰি বৰা · CC BY-SA 4.0"
+  }
+ ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
   "Belladona",
   "belladona"
  ],
  "siguiente": [
-  "Bufotenina",
-  "bufotenina"
+  "Bhang",
+  "bhang"
  ]
 }

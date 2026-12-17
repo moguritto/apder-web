@@ -1,49 +1,43 @@
 {
  "slug": "dmt",
  "tipo": "molecula",
- "migas": "Molécula · Psicoactivo",
+ "migas": "Molécula · Triptaminas · Plantas y animales de todo el mundo",
  "nombre": "DMT",
  "cientifico": "N,N-dimetiltriptamina",
  "autoridad": "",
- "descripcion": "DMT: triptamina presente en muchas plantas y animales, también en el cuerpo humano; núcleo de la ayahuasca y de la jurema, con efectos muy breves si se fuma.",
- "entrada": "La DMT es una triptamina que existe en muchas plantas y animales, y también en el cuerpo humano, aunque su función biológica no está clara. Es el componente central de la ayahuasca y del vino de jurema. Se sintetizó en 1931 y sus efectos psicodélicos se describieron en los años cincuenta.[1][2][3]",
- "otros": "N,N-DMT · dimetiltriptamina · «la molécula del espíritu»",
- "portada": {
-  "img": "dmt-hero.jpg",
-  "alt": "Dibujo de la estructura química de DMT.",
-  "pie": "Estructura química de DMT (N,N-dimetiltriptamina).",
-  "cred": "Dibujo de APDER"
- },
+ "descripcion": "DMT: la triptamina de la ayahuasca, presente en cientos de plantas y en el cuerpo. Qué es, su historia, cómo actúa, qué se estudia y sus riesgos.",
+ "entrada": "Es la triptamina que da su fuerza a la ayahuasca. Está en cientos de plantas y, en cantidades mínimas, en muchos animales, también en el ser humano. Vaporizada, su efecto llega en segundos y apenas dura unos minutos.[1][2]",
+ "otros": "N,N-DMT · dimetiltriptamina · dimethyltryptamine · «molécula del espíritu»",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Triptamina psicodélica endógena"
+   "Psicodélico clásico de la familia de las triptaminas"
   ],
   [
    "territorio",
    "Territorio",
-   "Amazonía, nordeste de Brasil y otras regiones"
+   "Plantas de todo el mundo; uso ritual en la Amazonía"
   ],
   [
    "parte",
-   "Fuente",
-   "Plantas, animales, cuerpo humano o síntesis"
+   "Parte usada",
+   "Hojas, cortezas y raíces; o síntesis"
   ],
   [
    "activos",
-   "Mecanismo",
-   "Agonista 5-HT2A y receptor sigma-1"
+   "Principios activos",
+   "DMT; en la ayahuasca, junto a harmina y otras β-carbolinas"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Muy breve por vía inhalada; larga con IMAO oral"
+   "Segundos · 5–20 min vaporizada; 4–6 h en ayahuasca"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Pueblos amazónicos y religiones ayahuasqueras"
+   "Pueblos amazónicos y tradiciones de la ayahuasca"
   ]
  ],
  "guia": {
@@ -53,80 +47,120 @@
  },
  "planta": {
   "id": "la-planta",
-  "etq": "La sustancia",
-  "titulo": "Una triptamina del cuerpo y de la selva",
+  "etq": "Química",
+  "titulo": "Una triptamina que está en todas partes",
   "parrafos": [
-   "Se produce en muchas especies de plantas, a menudo junto a 5-MeO-DMT y bufotenina, y las plantas con DMT se usan en prácticas chamánicas amazónicas.[3]",
-   "Es una de las pocas sustancias alucinógenas presentes de forma natural en el cuerpo humano, aunque su finalidad biológica no está clara.[4]",
-   "Es un componente central de la ayahuasca, usada por pueblos indígenas de la Amazonía con fines religiosos, adivinatorios o médicos desde hace más de mil años.[4]"
+   "La DMT es una triptamina, pariente de la serotonina, con dos grupos metilo en el nitrógeno. Es de las moléculas psicodélicas más sencillas que se conocen.[1]",
+   "La fabrican plantas de géneros muy distintos, como <em>Psychotria</em>, <em>Mimosa</em>, <em>Acacia</em>, <em>Virola</em>, <em>Phalaris</em> o <em>Desmodium</em>, y se ha hallado incluso en hojas de cítricos. También la producen, en cantidades mínimas, muchos animales.[2]",
+   "Su receta es corta: el triptófano, un aminoácido de la dieta, pierde un carboxilo y se convierte en triptamina, y una enzima llamada INMT le añade dos metilos.[2]"
   ],
   "rasgos": [
    [
-    "Clase",
+    "Familia química",
     "Triptamina"
    ],
    [
-    "Presencia",
-    "Plantas, animales, humanos"
+    "Fórmula",
+    "C₁₂H₁₆N₂"
    ],
    [
-    "Brebajes",
-    "Ayahuasca, jurema"
+    "Origen",
+    "Plantas, animales y laboratorio"
    ],
    [
-    "Primera síntesis",
-    "1931"
+    "Descubierta",
+    "1931 la síntesis; 1956 su efecto"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha descriptiva: sin extracción ni dosis."
+  "aviso": null
  },
  "tradicion": {
   "id": "memoria",
-  "etq": "Memoria e historia",
-  "titulo": "De Manske a Szára",
+  "etq": "Memoria y tradición",
+  "titulo": "De la selva al laboratorio, y vuelta",
   "parrafos": [
-   "La sintetizó en 1931 el químico canadiense Richard Manske.[4][8]",
-   "En 1956 Stephen Szára, químico y psicólogo húngaro, informó de que producía experiencias psicodélicas similares a las del LSD.[4][5]",
-   "Szára se interesó por la DMT cuando Sandoz rechazó su pedido de LSD.[3]",
-   "Se la considera un alucinógeno endógeno; su estudio ha vuelto a despertar interés como posible diana neurofarmacológica.[1]"
+   "Mucho antes de tener nombre, la DMT estaba en el centro de la ayahuasca, el hoasca o el yajé, bebidas que se usan en Sudamérica desde hace siglos. En ellas, las hojas de chacruna aportan la DMT y la liana, unos alcaloides que impiden que el cuerpo la destruya.[2]",
+   "La química llegó por otro camino. Richard Manske la sintetizó en Canadá en 1931 sin probar sus efectos, y en 1946 Oswaldo Gonçalves de Lima la encontró por primera vez en una planta.[1]",
+   "En 1956, el médico húngaro Stephen Szára la extrajo de <em>Mimosa hostilis</em>, la jurema, y se la inyectó: así se supo que era psicodélica.[1] En los años noventa, Rick Strassman la estudió con voluntarios en Nuevo México, y su libro popularizó el apodo de «molécula del espíritu».[3][10]"
   ],
   "cronologia": [
    [
     "1931",
-    "Síntesis por Manske"
+    "Richard Manske la sintetiza en Canadá, sin probar sus efectos.[1]"
+   ],
+   [
+    "1946",
+    "Oswaldo Gonçalves de Lima la encuentra por primera vez en una planta.[1]"
    ],
    [
     "1956",
-    "Szára describe sus efectos"
+    "Stephen Szára se inyecta DMT extraída de la jurema y descubre su efecto.[1]"
+   ],
+   [
+    "1961",
+    "Julius Axelrod describe una enzima de mamíferos capaz de fabricarla.[1]"
+   ],
+   [
+    "1990–1995",
+    "Rick Strassman la estudia con voluntarios en la Universidad de Nuevo México.[3]"
+   ],
+   [
+    "2019",
+    "El Imperial College registra con EEG la actividad cerebral durante la experiencia.[5]"
+   ],
+   [
+    "2026",
+    "Se publica el primer ensayo con placebo de DMT intravenosa en depresión.[7]"
    ]
   ],
-  "nombres": [],
+  "nombres": [
+   [
+    "DMT",
+    "castellano e inglés"
+   ],
+   [
+    "N,N-dimetiltriptamina",
+    "nombre químico"
+   ],
+   [
+    "dimethyltryptamine",
+    "inglés"
+   ],
+   [
+    "Dimethyltryptamin",
+    "alemán"
+   ],
+   [
+    "molécula del espíritu",
+    "apodo, por el libro de Strassman"
+   ]
+  ],
   "nota_nombres": "",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
-  "etq": "Contexto y cuidado",
-  "titulo": "Origen y contexto",
+  "etq": "Territorio y cuidado",
+  "titulo": "Una molécula sin frontera",
   "parrafos": [
-   "La sintetizó en 1931 el químico canadiense Richard Manske.[4][8]"
+   "La DMT no tiene un territorio propio: está en plantas de casi todos los continentes y en el cuerpo de muchos animales.[2] El mapa señala la Amazonía y sus bordes, donde su uso ritual en la ayahuasca sigue más vivo.[2]"
   ],
   "uicn": null,
   "ayuda": [
-   "Informarse en fuentes fiables.",
-   "Distinguir investigación, experiencia y uso regulado.",
-   "Respetar los marcos legales y clínicos."
+   "Recordar que las bebidas con DMT son medicinas de pueblos concretos, con sus maestros y sus normas.",
+   "No confundir la DMT con la 5-MeO-DMT: son moléculas y experiencias distintas.",
+   "Distinguir la DMT vaporizada, de minutos, de la ayahuasca, de horas y con otras interacciones."
   ],
   "foto": null,
   "mapa": {
    "img": "mapa-dmt.svg",
    "alt": "Mapa de la Amazonía.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Zona de uso tradicional de plantas con DMT"
     ]
    ]
@@ -134,45 +168,86 @@
  },
  "quimica": {
   "id": "quimica",
-  "etq": "Química y mecanismo",
-  "titulo": "Serotonina, sigma-1 y plasticidad",
+  "etq": "Qué contiene",
+  "titulo": "La enzima que la borra en minutos",
   "parrafos": [
-   "Es un agonista de receptores serotoninérgicos 5-HT2A y actúa también sobre el receptor sigma-1.[6]",
-   "Se metaboliza por monoaminooxidasa: tomar un inhibidor de la MAO prolonga el efecto de la vaporizada o inyectada.[3]",
-   "El IMAO de la ayahuasca permite la actividad oral, según las revisiones sobre «pharmahuasca».[7]",
-   "Un trabajo en neuronas humanas halló efectos protectores frente a la hipoxia mediados por sigma-1.[9]"
+   "Activa el receptor 5-HT2A, como los demás psicodélicos clásicos, y también otros receptores de serotonina, el TAAR1 y el sigma-1.[2]",
+   "La enzima MAO la destruye muy deprisa: por eso dura tan poco y por eso, tragada, no hace nada. Solo actúa por boca si se toma con un inhibidor de esa enzima, como los alcaloides de la liana de ayahuasca.[2]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "DMT",
+    "clase": "Triptamina",
+    "img": "dmt.svg",
+    "texto": "Activa el receptor 5-HT2A en segundos y desaparece en minutos.[2]"
+   },
+   {
+    "nombre": "Harmina",
+    "clase": "β-carbolina",
+    "img": "ayahuasca.svg",
+    "texto": "Alcaloide de la liana de ayahuasca. Frena la MAO y hace que la DMT actúe por boca.[2]"
+   },
+   {
+    "nombre": "N-metiltriptamina",
+    "clase": "Triptamina",
+    "img": "mmt.svg",
+    "texto": "Paso intermedio en su fabricación: la triptamina con un solo metilo.[2]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Lo que se describe",
+  "titulo": "Unos minutos que no caben en palabras",
   "parrafos": [
-   "Su experiencia aguda es corta, aunque se sugiere que puede tener impactos significativos.[4]",
-   "Aumenta la frecuencia cardiaca y la presión arterial.[4]"
+   "Vaporizada, llega en segundos: un zumbido, colores y geometrías muy complejas y, a menudo, la sensación de atravesar a otro lugar o de encontrarse con presencias.[3][10] Lo más intenso dura unos minutos, y en menos de media hora todo ha pasado.[2]",
+   "Sube de golpe el pulso y la tensión.[4] En la ayahuasca, con un inhibidor de la MAO, todo cambia: empieza en la primera hora y dura unas cuatro.[2] La brevedad de la DMT sola no la hace suave: puede costar días integrar lo vivido."
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 30,
+   "tramos": [
+    [
+     "a",
+     0,
+     1,
+     "Sube"
+    ],
+    [
+     "b",
+     1,
+     8,
+     "Efecto pleno"
+    ],
+    [
+     "c",
+     8,
+     20,
+     "Baja"
+    ]
+   ],
    "res": [
     [
-     "Duración",
-     "variable según la vía y el contexto[4]"
+     "Empieza",
+     "segundos (vaporizada)"
+    ],
+    [
+     "Dura",
+     "5–20 min; en ayahuasca, 4–6 h"
     ]
-   ]
+   ],
+   "unidad": "min"
   }
  },
  "investigacion": {
   "id": "investigacion",
   "etq": "Investigación",
   "titulo": "Qué se ha estudiado",
-  "nivel": 3,
+  "nivel": 4,
   "parrafos": [
-   "Hay poca investigación del potencial terapéutico; algunos estudios en ratas muestran menos ansiedad y depresión.[4]",
-   "El consenso científico es que es una molécula natural del cuerpo, pero el efecto de la DMT endógena sigue sin comprenderse bien.[10]"
+   "Los estudios de Strassman fueron los primeros con psicodélicos en Estados Unidos en más de veinte años.[3] Después, el Imperial College de Londres registró con electroencefalografía cómo la actividad cerebral se vuelve más desordenada durante la experiencia.[5]",
+   "En 2026 se publicó un ensayo de fase 2a con 34 personas con depresión: la DMT intravenosa, con apoyo psicológico, redujo los síntomas más que el placebo a las dos semanas.[7] Sobre la DMT del propio cuerpo, se ha medido en el cerebro de ratas, pero su función en las personas sigue sin conocerse.[6]"
   ],
-  "alcance": "Farmacología básica, revisión de su papel endógeno y estudios clínicos tempranos."
+  "alcance": "Un ensayo pequeño en depresión y estudios con voluntarios. Su papel natural en el cuerpo humano sigue sin conocerse."
  },
  "cuidado": {
   "id": "cuidado",
@@ -180,65 +255,101 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Cuerpo",
-    "Aumenta la frecuencia cardiaca y la presión arterial.[4]"
+    "Lo más peligroso",
+    "Con inhibidores de la MAO (changa, ayahuasca, ruda siria), cualquier antidepresivo o estimulante puede causar un síndrome serotoninérgico.[8]"
    ],
    [
-    "IMAO",
-    "La combinación con IMAO prolonga y cambia el efecto.[3]"
+    "Lo más delicado",
+    "Antecedentes personales o familiares de psicosis o trastorno bipolar: la investigación con psicodélicos excluye a estas personas.[9]"
    ],
    [
-    "Contexto",
-    "En ayahuasca y jurema es un sacramento ritual."
+    "El cuerpo",
+    "Sube el pulso y la tensión de golpe: cuenta en cualquier problema de corazón o de tensión.[4]"
+   ],
+   [
+    "Lo repentino",
+    "No hay subida para adaptarse. Caídas, quemaduras y pánico son los accidentes típicos; ayuda estar tumbado y acompañado."
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "DMT",
+   "autor": "Rick Strassman · 2001",
+   "img": "biblioteca/portadas/libro-141.jpg",
+   "url": "biblioteca/dmt/"
+  },
+  {
+   "titulo": "Mystery School in Hyperspace",
+   "autor": "Graham St John · 2015",
+   "img": "biblioteca/portadas/libro-261.jpg",
+   "url": "biblioteca/mystery-school-in-hyperspace/"
+  },
+  {
+   "titulo": "Ayahuasca Analogues",
+   "autor": "Jonathan Ott · 1994",
+   "img": "biblioteca/portadas/libro-369.jpg",
+   "url": "biblioteca/ayahuasca-analogues/"
+  }
+ ],
  "parientes": [
   [
    "preparado",
    "Ayahuasca",
    "Banisteriopsis caapi y Psychotria viridis",
-   "Brebaje que la contiene.",
+   "La bebida que la hace activa por boca.",
    "enciclopedia/ayahuasca/"
   ],
   [
-   "preparado",
-   "Vino de jurema",
+   "planta",
+   "Chacruna",
+   "Psychotria viridis",
+   "La hoja que aporta la DMT a la ayahuasca.",
+   "enciclopedia/chacruna/"
+  ],
+  [
+   "planta",
+   "Jurema",
    "Mimosa tenuiflora",
-   "Bebida con DMT del nordeste de Brasil.",
-   "enciclopedia/vino-de-jurema/"
+   "La raíz de la que Szára sacó la primera DMT que probó.",
+   "enciclopedia/jurema/"
   ],
   [
    "molecula",
    "5-MeO-DMT",
-   "Triptamina del sapo",
-   "Pariente metoxilado.",
+   "Triptamina",
+   "Nombre parecido, otra molécula y otra experiencia.",
    "enciclopedia/5-meo-dmt/"
   ]
  ],
  "fuentes": [
-  "Barker, S. A. Historia de la investigación sobre DMT endógena. PubMed Central. pmc.ncbi.nlm.nih.gov/articles/PMC6088236.",
-  "Barker, S. A. <em>DMT, an Endogenous Hallucinogen</em>. <em>Frontiers in Neuroscience</em>, 2018. frontiersin.org/articles/10.3389/fnins.2018.00536/full.",
-  "Wikipedia. <em>N,N-Dimethyltryptamine</em>. wikipedia.org/wiki/DMT.",
-  "Berkeley Center for the Science of Psychedelics. DMT. psychedelics.berkeley.edu/?p=172.",
-  "Wikipedia. <em>DMT</em>, historia de Szára. wikipedia.com/wiki/DMT.",
-  "Chaves, C. et al. <em>Why N,N-dimethyltryptamine matters</em>. <em>Frontiers in Psychiatry</em>, 2024. frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2024.1485337/pdf.",
-  "Barker, S. A. <em>Administration of DMT in psychedelic therapeutics and research</em>. PubMed Central. pmc.ncbi.nlm.nih.gov/articles/PMC8782705.",
-  "Wikipedia. <em>Richard Manske</em>. en.wikipedia.org/wiki/Richard_Manske.",
-  "Berkeley Center for the Science of Psychedelics. DMT y neuroprotección. psychedelics.berkeley.edu/substance/dmt.",
-  "Wikipedia. <em>DMT</em> (consenso sobre DMT endógena). wikipedia.com/wiki/DMT."
+  "Barker SA. N,N-Dimethyltryptamine (DMT), an Endogenous Hallucinogen: Past, Present, and Future Research to Determine Its Role and Function. Front Neurosci. 2018;12:536. pmc.ncbi.nlm.nih.gov/articles/PMC6088236",
+  "Carbonaro TM, Gatch MB. Neuropharmacology of N,N-dimethyltryptamine. Brain Res Bull. 2016;126(Pt 1):74-88. pmc.ncbi.nlm.nih.gov/articles/PMC5048497",
+  "Strassman RJ, Qualls CR, Uhlenhuth EH, Kellner R. Dose-response study of N,N-dimethyltryptamine in humans. II. Subjective effects and preliminary results of a new rating scale. Arch Gen Psychiatry. 1994;51(2):98-108. doi.org/10.1001/archpsyc.1994.03950020022002",
+  "Strassman RJ, Qualls CR. Dose-response study of N,N-dimethyltryptamine in humans. I. Neuroendocrine, autonomic, and cardiovascular effects. Arch Gen Psychiatry. 1994;51(2):85-97.",
+  "Timmermann C, Roseman L, Schartner M, et al. Neural correlates of the DMT experience assessed with multivariate EEG. Sci Rep. 2019;9:16324. doi.org/10.1038/s41598-019-51974-4",
+  "Dean JG, Liu T, Huff S, et al. Biosynthesis and extracellular concentrations of N,N-dimethyltryptamine (DMT) in mammalian brain. Sci Rep. 2019;9:9333. doi.org/10.1038/s41598-019-45812-w",
+  "A short-acting psychedelic intervention for major depressive disorder: a phase IIa randomized placebo-controlled trial. Nat Med. 2026;32(2):591-598. doi.org/10.1038/s41591-025-04154-z",
+  "TripSit. Tabla de combinaciones, entradas «DMT» y «MAOIs» (fuente secundaria de reducción de riesgos). raw.githubusercontent.com/TripSit/drugs/main/combos.json",
+  "Johnson MW, Richards WA, Griffiths RR. Human hallucinogen research: guidelines for safety. J Psychopharmacol. 2008;22(6):603-620. doi.org/10.1177/0269881108093587",
+  "Strassman R. DMT: The Spirit Molecule. Rochester: Park Street Press; 2001."
  ],
  "tipo_txt": "Molécula",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
-  "Derrumbe",
-  "derrumbe"
+  "Desmanto",
+  "desmanto"
  ],
  "siguiente": [
-  "Efedra",
-  "efedra"
- ]
+  "Donana",
+  "donana"
+ ],
+ "portada": {
+  "img": "dmt-hero.jpg",
+  "alt": "Dibujo de la estructura química de DMT.",
+  "pie": "Estructura química de DMT (N,N-dimetiltriptamina).",
+  "cred": "Dibujo de APDER"
+ }
 }

@@ -1,0 +1,306 @@
+{
+ "slug": "conocybe",
+ "tipo": "hongo",
+ "migas": "Hongo · Bolbitiáceas · México (C. siligineoides) y praderas del mundo",
+ "nombre": "Conocybe",
+ "cientifico": "Conocybe siligineoides",
+ "autoridad": "R. Heim",
+ "descripcion": "Conocybe (C. siligineoides): un hongo anaranjado de México y un género con especies psilocibias y otras mortales. Qué se sabe, qué no y cuidados.",
+ "entrada": "Es un hongo esbelto y anaranjado, hallado solo en México, del que no hay análisis químicos. Su género, <em>Conocybe</em>, incluye especies con psilocibina y también especies mortales, y en ese parentesco está lo más importante de la ficha.[1][2]",
+ "otros": "cone caps · dunce caps · cone heads · Conocybe siligineoides · Pholiotina",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hongo pequeño; género con psilocibia y venenos"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "México (C. siligineoides); el género es mundial"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El cuerpo fructífero entero"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Sin análisis en esta especie; otras traen psilocibina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Atribuido a los mazatecos, sin confirmar con fuentes primarias"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Micología",
+  "titulo": "Un hongo esbelto, con casquete de cono",
+  "parrafos": [
+   "<em>Conocybe siligineoides</em> es un hongo fino y pequeño, de unos 7,6 centímetros de alto. Es anaranjado rojizo, con sombrero cónico o de campana, que se vuelve color óxido cuando maduran las esporas.[1]",
+   "Es raro y los micólogos lo han visto poco. Todos los ejemplares citados se recogieron en México. Las fuentes consultadas no precisan su hábitat.[1]",
+   "El género <em>Conocybe</em> es grande: al menos 244 especies. La mayoría tiene un pie largo y frágil y vive en praderas, sobre musgo o hierba muerta, dunas, madera descompuesta y estiércol.[2]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Bolbitaceae"
+   ],
+   [
+    "Forma de vida",
+    "Saprótrofo"
+   ],
+   [
+    "Sombrero",
+    "Anaranjado rojizo, en cono o campana"
+   ],
+   [
+    "Hábitat",
+    "No precisado en las fuentes"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": "<b>Esto no es una clave de identificación.</b> En el género <em>Conocybe</em> y en el parecido <em>Pholiotina</em> hay especies mortales, con las mismas formas pequeñas y finas. Ante la duda, no se come ninguna."
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Un hongo con poca memoria escrita",
+  "parrafos": [
+   "Roger Heim describió <em>Conocybe siligineoides</em> en 1957, en los años de sus viajes a México con Gordon Wasson. Heim y Wasson lo incluyeron entre los hongos mexicanos de su monografía de 1958.[1][2][6]",
+   "Una enciclopedia en línea afirma que los mazatecos lo usaron como enteógeno y que los aztecas lo tuvieron por sagrado. No cita una fuente etnográfica concreta, así que no se da aquí por probado.[1]",
+   "En 1995 Giorgio Samorini planteó, con un interrogante, si una tradición de hongos de Costa de Marfil se refería a una especie de este grupo. Las fuentes consultadas no lo confirman.[1]"
+  ],
+  "cronologia": [
+   [
+    "1957",
+    "Heim describe <em>Conocybe siligineoides</em>.[1]"
+   ],
+   [
+    "1958",
+    "Heim y Wasson publican su monografía de los hongos alucinógenos de México.[6]"
+   ],
+   [
+    "1984",
+    "Christiansen y su equipo detectan psilocibina en <em>Conocybe</em> noruegos.[8]"
+   ],
+   [
+    "1998",
+    "Guzmán, Allen y Gartz recogen la distribución mundial de los hongos neurotrópicos.[1][7]"
+   ],
+   [
+    "2014",
+    "Halama y su equipo analizan <em>Pholiotina cyanopus</em>, de Polonia, con psilocibina medida en laboratorio.[4]"
+   ]
+  ],
+  "nombres": [
+   [
+    "Conocybe siligineoides",
+    "nombre científico"
+   ],
+   [
+    "cone caps",
+    "inglés, uso moderno"
+   ],
+   [
+    "dunce caps",
+    "inglés, el género"
+   ],
+   [
+    "cone heads",
+    "inglés, el género"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "México y las praderas del mundo",
+  "parrafos": [
+   "<em>Conocybe siligineoides</em> solo se ha recogido en México. El género está repartido por todo el mundo, y varias especies con psilocibina se conocen de Europa y de Norteamérica.[1][2]",
+   "Una de ellas, <em>Pholiotina cyanopus</em>, se halló en Polonia sobre astillas de madera y restos leñosos de un aserradero cerrado.[4]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Recoger sin remover el suelo ni la hierba, donde vive el micelio.",
+   "No pisotear las praderas ni las orillas de los caminos donde brota.",
+   "No presentar un producto comercial como si fuera una tradición indígena."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-conocybe.svg",
+   "alt": "Mapa de México con una zona de color en el sur y el centro del país, donde se recogieron los ejemplares de Conocybe siligineoides.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Zona aproximada de México"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Sin análisis, pero con parientes psilocibios",
+  "parrafos": [
+   "En <em>Conocybe siligineoides</em> no se ha hecho ningún estudio químico. Que contenga psilocibina se supone por el género, no por una medición.[1]",
+   "En su género y en <em>Pholiotina</em> hay especies que sí la llevan. En <em>P. cyanopus</em> se midieron psilocibina, psilocina, baeocistina y algo de aeruginascina.[3][4][5]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Psilocibina",
+    "clase": "Triptamina, profármaco",
+    "img": "psilocibina.svg",
+    "texto": "Se transforma en el cuerpo en psilocina, que activa receptores de serotonina y causa los efectos psicodélicos.[4]"
+   },
+   {
+    "nombre": "Amatoxinas",
+    "clase": "Péptidos cíclicos, tóxicos",
+    "img": null,
+    "texto": "Son venenos de algunas <em>Conocybe</em>, como la alfa-amanitina de <em>C. rugosa</em>.[2]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Sin relatos fiables",
+  "parrafos": [
+   "Las fuentes consultadas no recogen relatos de uso de <em>Conocybe siligineoides</em> ni sus tiempos. Tampoco hay análisis, así que no se sabe qué sustancias activas tiene.[1]",
+   "Lo único que cabe decir es que otras especies del grupo contienen psilocibina, y que otras contienen venenos graves.[2][4]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 1,
+  "parrafos": [
+   "No hay estudios químicos ni ensayos de ningún tipo con <em>Conocybe siligineoides</em>. Lo que se estudia en personas es la psilocibina pura, no esta especie.[1]",
+   "Los trabajos sobre el grupo son de taxonomía y de química de otras especies, como <em>Pholiotina cyanopus</em>.[4][5]"
+  ],
+  "alcance": "Es un campo de descripción, no de efectos en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "En el género <em>Conocybe</em> hay especies mortales por amatoxinas, como <em>C. rugosa</em>, y otras muy tóxicas, como <em>C. filaris</em>. Se parecen a las psilocibias.[2]"
+   ],
+   [
+    "Una especie sin análisis",
+    "De <em>C. siligineoides</em> no se sabe qué contiene. No se debe suponer que es como otros parientes.[1]"
+   ],
+   [
+    "Confusiones frecuentes",
+    "Las <em>Conocybe</em> se confunden con facilidad con <em>Galerina</em>, que también incluye especies mortales.[2]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Medicamentos que actúan sobre la serotonina o el ánimo. Conviene consultarlo con un profesional de la salud."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Les champignons hallucinogènes du Mexique",
+   "autor": "Roger Heim y R. Gordon Wasson · 1958",
+   "img": null,
+   "url": "biblioteca/les-champignons-hallucinogenes-du-mexique/"
+  },
+  {
+   "titulo": "Psilocybin Mushrooms of the World",
+   "autor": "Paul Stamets · 1996",
+   "img": "biblioteca/portadas/libro-024.jpg",
+   "url": "biblioteca/psilocybin-mushrooms-of-the-world/"
+  },
+  {
+   "titulo": "Narrenschwämme",
+   "autor": "Jochen Gartz · 1993",
+   "img": null,
+   "url": "biblioteca/narrenschwamme/"
+  }
+ ],
+ "parientes": [
+  [
+   "hongo",
+   "Pajaritos",
+   "Psilocybe mexicana",
+   "Otro hongo de México, de los que describieron Heim y Wasson.",
+   "enciclopedia/pajaritos/"
+  ],
+  [
+   "hongo",
+   "Pluteus salicinus",
+   "Pluteus salicinus",
+   "Otro hongo de madera con psilocibina, de otra familia.",
+   "enciclopedia/pluteus-salicinus/"
+  ],
+  [
+   "hongo",
+   "Amanita muscaria",
+   "Amanita muscaria",
+   "Otro hongo de género con especies mortales.",
+   "enciclopedia/amanita-muscaria/"
+  ],
+  [
+   "molecula",
+   "Psilocibina",
+   "Fosfato de 4-hidroxi-DMT",
+   "La molécula central de los hongos psilocibios.",
+   "enciclopedia/psilocibina/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Conocybe siligineoides</em>. en.wikipedia.org/wiki/Conocybe_siligineoides",
+  "Wikipedia. <em>Conocybe</em>. en.wikipedia.org/wiki/Conocybe",
+  "Wikipedia. <em>Pholiotina cyanopus</em>. wikiwand.com/en/Pholiotina_cyanopus",
+  "Halama M, Poliwoda A, Jasicka-Misiak I, Wieczorek PP, Rutkowski R. <em>Pholiotina cyanopus</em>, a rare fungus producing psychoactive tryptamines. Open Life Sci. 2014;10(1).",
+  "Gotvaldová K, Borovička J, Hájková K, Cihlářová P, Rockefeller A, Kuchař M. Extensive collection of psychotropic mushrooms with determination of their tryptamine alkaloids. Int J Mol Sci. 2022;23(22):14068. doi:10.3390/ijms232214068",
+  "Heim R, Wasson RG. Les champignons hallucinogènes du Mexique. Paris: Muséum national d'Histoire naturelle; 1958.",
+  "Guzmán G, Allen JW, Gartz J. A worldwide geographical distribution of the neurotropic fungi, an analysis and discussion. Annali del Museo Civico di Rovereto. 1998;14:189-280.",
+  "Christiansen AL, Rasmussen KE, Høiland K. Detection of psilocybin and psilocin in Norwegian species of <em>Pluteus</em> and <em>Conocybe</em>. Planta Med. 1984;50(4):341-343. doi:10.1055/s-2007-969726"
+ ],
+ "tipo_txt": "Hongo",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Colorín",
+  "colorin"
+ ],
+ "siguiente": [
+  "Copa de oro",
+  "copa-de-oro"
+ ]
+}

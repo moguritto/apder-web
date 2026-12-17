@@ -79,7 +79,12 @@
     "Alargado, anaranjado al madurar"
    ]
   ],
-  "foto": null,
+  "foto": {
+   "img": "iboga-planta.jpg",
+   "alt": "Hojas jóvenes de Tabernanthe iboga en el jardín botánico de Meise (Bélgica).",
+   "pie": "Hojas jóvenes de <em>Tabernanthe iboga</em> en el jardín botánico de Meise (Bélgica).",
+   "cred": "Ji-Elle · CC BY-SA 4.0"
+  },
   "lamina": null,
   "aviso": null
  },
@@ -150,10 +155,10 @@
   "mapa": {
    "img": "mapa-iboga.svg",
    "alt": "Mapa de África con una zona sombreada en ocre en Gabón y países vecinos de África central.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la iboga"
     ]
    ]
@@ -168,7 +173,12 @@
    "Preguntar por el origen de cualquier extracto o raíz antes de dar por buena su procedencia.",
    "Apoyar a las comunidades que la cuidan y su participación en cualquier comercio."
   ],
-  "foto": null
+  "foto": {
+   "img": "iboga-territorio.jpg",
+   "alt": "Un arbusto de iboga a la sombra, en el jardín botánico de Limbe (Camerún).",
+   "pie": "Un arbusto de iboga a la sombra, en el jardín botánico de Limbe (Camerún).",
+   "cred": "Hiobson · CC BY-SA 4.0"
+  }
  },
  "quimica": {
   "id": "quimica",
@@ -268,7 +278,36 @@
   ],
   "parecidos": null
  },
- "galeria": [],
+ "galeria": [
+  {
+   "img": "iboga-g1.jpg",
+   "cls": "g5",
+   "alt": "Hojas grandes y brillantes, en Limbe (Camerún).",
+   "pie": "Hojas grandes y brillantes, en Limbe (Camerún).",
+   "cred": "Hiobson · CC BY-SA 4.0"
+  },
+  {
+   "img": "iboga-g2.jpg",
+   "cls": "g7",
+   "alt": "Planta joven en el jardín botánico de Meise.",
+   "pie": "Planta joven en el jardín botánico de Meise.",
+   "cred": "Ji-Elle · CC BY-SA 4.0"
+  },
+  {
+   "img": "iboga-g3.jpg",
+   "cls": "g7",
+   "alt": "Trozos de corteza seca.",
+   "pie": "Trozos de corteza seca.",
+   "cred": "Kim Gjerstad · CC BY-SA 3.0"
+  },
+  {
+   "img": "iboga-g4.jpg",
+   "cls": "g5",
+   "alt": "Corteza desmenuzada hasta quedar en polvo.",
+   "pie": "Corteza desmenuzada hasta quedar en polvo.",
+   "cred": "Kgjerstad · CC BY-SA 3.0"
+  }
+ ],
  "libros": [
   {
    "titulo": "Bwiti",
@@ -335,8 +374,8 @@
  ],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Hierba de los sueños",
-  "hierba-de-los-suenos"
+  "Hierba loca",
+  "hierba-loca"
  ],
  "siguiente": [
   "Ibogaína",

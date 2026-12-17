@@ -212,7 +212,7 @@
    {
     "nombre": "Ácido iboténico",
     "clase": "Se parece al glutamato",
-    "img": null,
+    "img": "acido-ibotenico.svg",
     "texto": "Excita el sistema nervioso y es el más tóxico de los dos. Al secar o calentar la seta, una parte se transforma en muscimol."
    }
   ]
@@ -410,12 +410,12 @@
  ],
  "revisado": "23 de noviembre de 2026",
  "anterior": [
-  "Marihuanilla",
-  "marihuanilla"
+  "Mascagnia",
+  "mascagnia"
  ],
  "siguiente": [
-  "MDMA",
-  "mdma"
+  "Matarique",
+  "matarique"
  ],
  "descripcion": "Matamoscas (Amanita muscaria): la seta roja de los cuentos. Cómo es, dónde vive, su uso en Siberia, qué contiene, qué se ha estudiado y sus riesgos."
 }

@@ -144,10 +144,10 @@
   "mapa": {
    "img": "mapa-epena.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre el alto Orinoco y el Río Negro.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del epená"
     ]
    ]
@@ -165,13 +165,13 @@
    {
     "nombre": "5-MeO-DMT",
     "clase": "Triptamina",
-    "img": null,
+    "img": "5-meo-dmt.svg",
     "texto": "Principal triptamina del rapé de <em>Virola theiodora</em>.[5]"
    },
    {
     "nombre": "DMT",
     "clase": "Triptamina",
-    "img": null,
+    "img": "dmt.svg",
     "texto": "Presente junto a la anterior.[5]"
    }
   ]

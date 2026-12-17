@@ -1,0 +1,307 @@
+{
+ "slug": "panaeolus-subbalteatus",
+ "tipo": "hongo",
+ "migas": "Hongo · Bolbitiáceas · Céspedes abonados y compost, casi todo el mundo",
+ "nombre": "Panaeolus subbalteatus",
+ "cientifico": "Panaeolus subbalteatus",
+ "autoridad": "(Berk. & Broome), hoy Panaeolus cinctulus",
+ "descripcion": "Panaeolus subbalteatus, hoy Panaeolus cinctulus: un hongo de compost y céspedes abonados. Cómo es, su nombre, qué contiene y qué se sabe.",
+ "entrada": "Es un hongo pequeño de sombrero pardo y láminas moteadas de negro que crece en céspedes abonados y compost de todo el mundo. Hoy se llama <em>Panaeolus cinctulus</em>, y contiene psilocibina y baeocistina en cantidades muy variables.[1][2]",
+ "otros": "Panaeolus cinctulus · Panaeolus venenosus · belted panaeolus · girdled panaeolus · Agaricus subbalteatus",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hongo de estiércol y compost, con psilocibina"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Casi todo el mundo; abundante en Norteamérica"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "El cuerpo fructífero entero"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Psilocibina, baeocistina, psilocina y norbaeocistina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Sin tradición ritual documentada"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Micología",
+  "titulo": "Un anillo oscuro en el sombrero",
+  "parrafos": [
+   "El sombrero mide entre 1,5 y 6 centímetros, es hemisférico al nacer y luego más plano. Es higrófano: canela con humedad y más claro al secarse. Las láminas son crema de jóvenes y moteadas de pardo a negro al madurar.[1]",
+   "El pie, de 4 a 10 centímetros, es hueco y fibroso, sin restos de velo, y su base puede azulear. La esporada es negra. El sabor recuerda a la harina fresca y a sal al secarse.[1]",
+   "Brota solo o en grupos sobre pilas de compost, céspedes y jardines bien abonados, de la primavera al otoño, sobre todo tras la lluvia.[1]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Bolbitaceae"
+   ],
+   [
+    "Forma de vida",
+    "Saprótrofo de compost y suelo abonado"
+   ],
+   [
+    "Sombrero",
+    "Canela, con un anillo oscuro al secarse"
+   ],
+   [
+    "Temporada",
+    "De primavera a otoño, tras lluvias"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": "<b>Esto no es una clave de identificación.</b> Los hongos pequeños y oscuros de césped y compost se parecen entre sí y algunos son tóxicos. Ante la duda, no se come ninguno."
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Un nombre que ha cambiado de manos",
+  "parrafos": [
+   "No hay un uso ritual antiguo que se conozca de este hongo. Las fuentes consultadas no recogen tradición de ningún pueblo ni relatos de uso, solo descripciones científicas.",
+   "Es un caso de nombre cambiado. Bolton lo describió en 1791 como <em>Agaricus cinctulus</em>. Berkeley y Broome publicaron en 1861 <em>Agaricus subbalteatus</em>, con ejemplares del Reino Unido, y bajo ese nombre se escribió buena parte de la literatura sobre el hongo.[1][3][4]",
+   "Hoy se considera el mismo hongo, y el nombre aceptado en las fuentes consultadas es <em>Panaeolus cinctulus</em>. Los estudios modernos todavía lo llaman a veces <em>P. subbalteatus</em>.[1][2][3]"
+  ],
+  "cronologia": [
+   [
+    "1791",
+    "Bolton describe <em>Agaricus cinctulus</em>, el nombre más antiguo.[1]"
+   ],
+   [
+    "1861",
+    "Berkeley y Broome publican <em>Agaricus subbalteatus</em> con material británico.[4]"
+   ],
+   [
+    "1887",
+    "Saccardo lleva la especie al género <em>Panaeolus</em>.[1]"
+   ],
+   [
+    "1977",
+    "Repke, Leslie y Guzmán citan la baeocistina en este hongo.[5]"
+   ],
+   [
+    "2022",
+    "Gotvaldová y su equipo analizan sus triptaminas con técnicas modernas.[2]"
+   ]
+  ],
+  "nombres": [
+   [
+    "Panaeolus cinctulus",
+    "nombre científico aceptado"
+   ],
+   [
+    "Panaeolus subbalteatus",
+    "sinónimo, muy usado"
+   ],
+   [
+    "belted panaeolus",
+    "inglés"
+   ],
+   [
+    "girdled panaeolus",
+    "inglés"
+   ],
+   [
+    "Panaeolus venenosus",
+    "sinónimo antiguo"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Donde alguien ha extendido abono",
+  "parrafos": [
+   "Se describe como una especie cosmopolita, es decir, presente en casi todo el mundo. En Estados Unidos aparece en los cincuenta estados y es común en Oregón, Washington, Alaska y California.[1]",
+   "El mapa señala solo los países que las fuentes consultadas nombran de forma expresa: Estados Unidos, y el Reino Unido, de donde procede el ejemplar de Berkeley y Broome.[1][4]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Recoger sin remover el compost ni el suelo abonado, donde vive el micelio.",
+   "No pisotear los céspedes y los parterres de jardines públicos.",
+   "No llevar el hongo a otros jardines: una especie cosmopolita se extiende sin ayuda."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-panaeolus-subbalteatus.svg",
+   "alt": "Mapa del mundo con los Estados Unidos y el Reino Unido en color, países nombrados expresamente por las fuentes; la especie se describe además como cosmopolita.",
+   "mundo": true,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Países que las fuentes nombran"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Una mezcla muy variable",
+  "parrafos": [
+   "Contiene psilocibina y baeocistina, y en menor medida psilocina y norbaeocistina. En doce cuerpos fructíferos de tres colecciones, la psilocibina fue del 0,01 al 0,16 % del peso seco y la baeocistina del 0,01 al 0,15 %.[2]",
+   "Los autores recuerdan que sus concentraciones son «muy variables» y que, en general, las triptaminas de los hongos cambian mucho de un ejemplar a otro.[2]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Psilocibina",
+    "clase": "Triptamina, profármaco",
+    "img": "psilocibina.svg",
+    "texto": "Se transforma en el cuerpo en psilocina, que activa receptores de serotonina y causa los efectos psicodélicos.[2]"
+   },
+   {
+    "nombre": "Baeocistina",
+    "clase": "Triptamina parecida a la psilocibina",
+    "img": "baeocistina.svg",
+    "texto": "Aparece aquí en cantidades parecidas a las de psilocibina. No se sabe bien qué aporta a la experiencia.[2][5]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Poco escrito, y con matices",
+  "parrafos": [
+   "Las fuentes consultadas lo describen solo como «suavemente psicoactivo» y no dan relatos fiables ni los tiempos.[1]",
+   "Dado que su contenido varía tanto, no se puede dar por hecho cómo será. Aquí se habla de lo que se mide, no de lo que se vive.[2]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "No hay ensayos clínicos con este hongo. Lo que se estudia en personas es la psilocibina pura, no esta especie.",
+   "Los trabajos sobre el hongo son de taxonomía y de química: medir sus triptaminas y comprobar que cambia de un ejemplar a otro.[2]"
+  ],
+  "alcance": "Es un campo de laboratorio, no de efectos en personas."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Confundirlo con otro hongo pequeño de césped y compost. Los parecidos que se citan, como <em>P. fimicola</em> y <em>P. foenisecii</em>, no son lo mismo.[1]"
+   ],
+   [
+    "Un contenido imprevisible",
+    "La concentración de sus triptaminas varía mucho entre ejemplares, así que el efecto no se puede prever.[2]"
+   ],
+   [
+    "Algunos parecidos no tienen nada",
+    "En otros hongos de césped, como <em>P. olivaceus</em> y <em>Panaeolina foenisecii</em>, no se detectaron triptaminas.[2]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Medicamentos que actúan sobre la serotonina o el ánimo. Conviene consultarlo con un profesional de la salud."
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Psilocybin Mushrooms of the World",
+   "autor": "Paul Stamets · 1996",
+   "img": "biblioteca/portadas/libro-024.jpg",
+   "url": "biblioteca/psilocybin-mushrooms-of-the-world/"
+  },
+  {
+   "titulo": "The Genus Psilocybe",
+   "autor": "Gastón Guzmán · 1983",
+   "img": null,
+   "url": "biblioteca/the-genus-psilocybe/"
+  },
+  {
+   "titulo": "Narrenschwämme",
+   "autor": "Jochen Gartz · 1993",
+   "img": null,
+   "url": "biblioteca/narrenschwamme/"
+  }
+ ],
+ "parientes": [
+  [
+   "hongo",
+   "Copelandia",
+   "Copelandia cyanescens",
+   "Otro hongo de estiércol, de la misma familia.",
+   "enciclopedia/copelandia/"
+  ],
+  [
+   "hongo",
+   "San Isidro",
+   "Psilocybe cubensis",
+   "El hongo de estiércol más extendido del mundo.",
+   "enciclopedia/san-isidro/"
+  ],
+  [
+   "hongo",
+   "Mongui",
+   "Psilocybe semilanceata",
+   "El hongo europeo de los prados húmedos.",
+   "enciclopedia/mongui/"
+  ],
+  [
+   "molecula",
+   "Psilocibina",
+   "Fosfato de 4-hidroxi-DMT",
+   "La molécula central de todos estos hongos.",
+   "enciclopedia/psilocibina/"
+  ]
+ ],
+ "fuentes": [
+  "Wikipedia. <em>Panaeolus cinctulus</em>. en.wikipedia.org/wiki/Panaeolus_cinctulus",
+  "Gotvaldová K, Borovička J, Hájková K, Cihlářová P, Rockefeller A, Kuchař M. Extensive collection of psychotropic mushrooms with determination of their tryptamine alkaloids. Int J Mol Sci. 2022;23(22):14068. doi:10.3390/ijms232214068",
+  "NZOR (New Zealand Organisms Register). <em>Agaricus subbalteatus</em> Berk. & Broome, sinónimo de <em>Panaeolus cinctulus</em>. nzor.org.nz/names/14DE904E-5828-47C8-B4CA-84D1A76E413E",
+  "Berkeley MJ, Broome CE. Notices of British fungi (nos. 901-951). Ann Mag Nat Hist. 1861;7:373-382.",
+  "Repke DB, Leslie DT, Guzmán G. Baeocystin in <em>Psilocybe</em>, <em>Conocybe</em> and <em>Panaeolus</em>. Lloydia. 1977;40(6):566-578."
+ ],
+ "tipo_txt": "Hongo",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Pajaritos",
+  "pajaritos"
+ ],
+ "siguiente": [
+  "Pericón",
+  "pericon"
+ ]
+}

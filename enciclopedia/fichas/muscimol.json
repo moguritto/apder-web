@@ -1,113 +1,163 @@
 {
  "slug": "muscimol",
  "tipo": "molecula",
- "migas": "Molécula · Psicoactivo",
+ "migas": "Molécula · Isoxazoles · Hongos del género Amanita",
  "nombre": "Muscimol",
- "cientifico": "5-aminometil-isoxazol-3-ol",
+ "cientifico": "5-aminometil-1,2-oxazol-3-ol",
  "autoridad": "",
- "descripcion": "Muscimol: principal compuesto psicoactivo de la amanita muscaria, agonista GABA-A con efectos sedantes y alucinógenos; derivado del ácido iboténico.",
- "entrada": "El muscimol es uno de los principales compuestos psicoactivos de la amanita muscaria y de la amanita pantera. Es un agonista del receptor GABA-A con efectos sedantes y alucinógenos. Se origina por descarboxilación del ácido iboténico, y su uso recreativo y de «microdosis» ha crecido en los años recientes.[1][2][3]",
- "otros": "agarina · pantherina · ácido piroiboténico",
- "portada": {
-  "img": "muscimol-hero.jpg",
-  "alt": "Dibujo de la estructura química de Muscimol.",
-  "pie": "Estructura química de Muscimol (5-aminometil-isoxazol-3-ol).",
-  "cred": "Dibujo de APDER"
- },
+ "descripcion": "Muscimol: el freno de la matamoscas. Qué es, de dónde sale, cómo actúa sobre el GABA, qué se ha estudiado y qué hay detrás de las gominolas «de amanita».",
+ "entrada": "Es la molécula que explica el sopor y los sueños de la matamoscas. Nace del ácido iboténico al secar la seta, imita al GABA, el principal freno del cerebro, y en los últimos años da nombre a un mercado de gominolas y extractos.[1][2]",
+ "otros": "agarina · pantherina · ácido piroiboténico · muscimole",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Agonista GABA-A psicoactivo"
+   "Isoxazol que imita al GABA del cerebro"
   ],
   [
    "territorio",
    "Territorio",
-   "Hongos Amanita de zonas templadas"
+   "Bosques del hemisferio norte, con las amanitas"
   ],
   [
    "parte",
-   "Fuente",
-   "Amanita muscaria y A. pantherina"
+   "Parte usada",
+   "El sombrero de la seta, sobre todo bajo la piel"
   ],
   [
    "activos",
-   "Mecanismo",
-   "Agonista del receptor GABA-A"
+   "Principios activos",
+   "Muscimol; nace del ácido iboténico al secarse"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "No aplica"
+   "En la seta: 30 min – 3 h · 5–24 horas"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Tradiciones siberianas y micología"
+   "Tradición siberiana, micología y neurociencia"
   ]
  ],
  "guia": null,
  "planta": {
   "id": "la-planta",
-  "etq": "La sustancia",
-  "titulo": "Un agonista del GABA",
+  "etq": "Química",
+  "titulo": "La otra cara del ácido iboténico",
   "parrafos": [
-   "Es el principal componente psicoactivo de hongos Amanita como la muscaria y la pantera; en el hongo convive con muscarina en trazas, muscazona y ácido iboténico.[1][2]",
-   "En la amanita muscaria, la capa justo bajo la piel del sombrero contiene la mayor cantidad de muscimol.[1]",
-   "El ácido iboténico actúa como profármaco: se convierte en muscimol al ingerir o secar el hongo.[1]"
+   "El muscimol es un isoxazol que se parece al GABA, el neurotransmisor que frena la actividad del cerebro.[3] No lo fabrica la seta directamente: aparece cuando el ácido iboténico pierde una molécula de dióxido de carbono, cosa que ocurre al secarla o al calentarla, y también dentro del cuerpo.[1][7]",
+   "Por eso la matamoscas seca y la fresca no son la misma cosa. Según Ott, solo una fracción del ácido iboténico llega a convertirse, de modo que en una seta conviven siempre los dos: el acelerador y el freno.[10] La mayor cantidad está en la capa que queda justo debajo de la piel del sombrero.[2]",
+   "Se encuentra sobre todo en el matamoscas y en la amanita pantera, que comparten el mismo grupo de genes, con el enzima IboD encargado de ese último paso.[7] También se obtiene por síntesis desde 1965, y así es como llega a los laboratorios.[2]"
   ],
   "rasgos": [
    [
-    "Clase",
-    "Agonista GABA-A"
+    "Familia química",
+    "Isoxazol; análogo del GABA"
    ],
    [
-    "Fuentes",
-    "Amanita muscaria, A. pantherina"
+    "Fórmula",
+    "C₄H₆N₂O₂"
    ],
    [
-    "Precursor",
-    "Ácido iboténico"
+    "Origen",
+    "Hongos del género Amanita; también por síntesis"
    ],
    [
-    "Efectos",
-    "Sedantes y alucinógenos"
+    "Descubierta",
+    "1964, aislado de la amanita pantera"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha descriptiva: sin preparación ni dosis."
+  "aviso": "<b>Esto no es una clave de identificación ni una guía de preparación.</b> En el género <em>Amanita</em> hay setas mortales. Ante la duda, no se come ninguna."
  },
  "tradicion": {
   "id": "memoria",
-  "etq": "Memoria e historia",
-  "titulo": "De la tradición a la tendencia",
+  "etq": "Memoria y tradición",
+  "titulo": "De las fiestas de Siberia a las gominolas",
   "parrafos": [
-   "Históricamente se ha usado muy poco como droga recreativa, pero hacia mediados de los años 2020 han aumentado el uso recreativo y la «microdosis» con fines terapéuticos declarados en Estados Unidos y Europa.[2]",
-   "Los efectos de la intoxicación por amanita dependen de varios compuestos, y su historia cultural se trata en la ficha de la amanita muscaria."
+   "Su historia larga es la de la seta. En Siberia, koriakos, chukchis, itelmenos y janty tomaron la matamoscas seca en ritos y en fiestas, y esa costumbre de secarla —que a ellos les constaba por experiencia, no por química— es justamente la que convierte el ácido iboténico en muscimol.[1]",
+   "Su historia corta empieza en 1964, cuando Onda lo aisló de la amanita pantera; al principio se pensó que era un aminoácido o un péptido. Se sintetizó en 1965, Eugster publicó su estructura en 1967 y ese mismo año Waser describió sus efectos en personas.[2] Durante un tiempo se le llamó agarina y pantherina, nombres que hoy casi no se usan.[2]",
+   "Luego vino el laboratorio. En 1981, Krogsgaard-Larsen y su equipo lo propusieron como estructura modelo para diseñar fármacos que actuaran sobre el GABA, y desde entonces es uno de los reactivos habituales para estudiar ese receptor.[6][3]",
+   "Y en los últimos años, el mercado: gominolas, chocolates y extractos «de amanita» o «de muscimol», con etiquetas poco fiables. La agencia estadounidense del medicamento concluyó en diciembre de 2024 que su uso en alimentos puede no ser seguro.[1]"
   ],
   "cronologia": [
    [
-    "Años 2020",
-    "Aumento del interés recreativo y de microdosis"
+    "1964",
+    "Onda lo aísla de la amanita pantera.[2]"
+   ],
+   [
+    "1965",
+    "Se consigue por síntesis química.[2]"
+   ],
+   [
+    "1967",
+    "Eugster publica su estructura y Waser describe sus efectos en personas.[2]"
+   ],
+   [
+    "Años setenta",
+    "Se prueba en la enfermedad de Huntington, la discinesia tardía y la esquizofrenia, sin utilidad.[2]"
+   ],
+   [
+    "1981",
+    "Krogsgaard-Larsen lo propone como estructura modelo para diseñar fármacos del GABA.[6]"
+   ],
+   [
+    "2019",
+    "Llega a un ensayo de fase I en epilepsia resistente a los fármacos.[5]"
+   ],
+   [
+    "2024",
+    "La agencia del medicamento de Estados Unidos avisa de su uso en alimentos.[1]"
    ]
   ],
-  "nombres": [],
+  "nombres": [
+   [
+    "muscimol",
+    "castellano e inglés"
+   ],
+   [
+    "agarina",
+    "nombre antiguo"
+   ],
+   [
+    "pantherina",
+    "nombre antiguo, por la amanita pantera"
+   ],
+   [
+    "ácido piroiboténico",
+    "nombre antiguo"
+   ],
+   [
+    "5-aminometil-1,2-oxazol-3-ol",
+    "nombre químico"
+   ],
+   [
+    "mujomor (мухомор)",
+    "ruso, la seta de la que se obtiene"
+   ],
+   [
+    "benitengutake (ベニテングタケ)",
+    "japonés, el matamoscas"
+   ]
+  ],
   "nota_nombres": "",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
-  "etq": "Contexto y cuidado",
-  "titulo": "Origen y contexto",
+  "etq": "Territorio y cuidado",
+  "titulo": "El territorio es el de sus setas",
   "parrafos": [
-   "Históricamente se ha usado muy poco como droga recreativa, pero hacia mediados de los años 2020 han aumentado el uso recreativo y la «microdosis» con fines terapéuticos declarados en Estados Unidos y Europa.[2]"
+   "El muscimol no tiene territorio propio: lo tienen las amanitas que lo producen. El grupo de genes aparece en <em>Amanita muscaria</em>, <em>A. pantherina</em> y <em>A. crenulata</em>,[7] setas que viven unidas a las raíces de abedules, pinos y robles por los bosques templados y fríos del hemisferio norte.[1] Su tradición mejor documentada, sin embargo, está en un rincón concreto: Siberia.[1]"
   ],
   "uicn": null,
   "ayuda": [
-   "Informarse en fuentes fiables.",
-   "Distinguir investigación, experiencia y uso regulado.",
-   "Respetar los marcos legales y clínicos."
+   "No llamar «chamánico» a un producto comercial: confunde una tradición viva con un objeto de mercado.",
+   "Desconfiar de las etiquetas de gominolas y extractos: no son fiables.[1]",
+   "Recordar que la cantidad cambia entre setas, lugares y estaciones: no hay forma de saber qué lleva una seta.[1]",
+   "No dar por hecho que secar la seta la vuelve inofensiva: cambia su química, no su riesgo.[1]"
   ],
   "foto": null,
   "mapa": {
@@ -116,38 +166,77 @@
    "mundo": true,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Zonas donde crecen las amanitas"
+    ],
+    [
+     "#e3a98b",
+     "Introducida o cultivada"
     ]
    ]
   }
  },
  "quimica": {
   "id": "quimica",
-  "etq": "Química y mecanismo",
-  "titulo": "Un agonista GABA-A",
+  "etq": "Qué contiene",
+  "titulo": "El freno del cerebro, abierto de par en par",
   "parrafos": [
-   "Es un potente agonista del receptor GABA-A, el receptor del principal neurotransmisor inhibidor del cerebro, con afinidad muy alta por GABA-A delta.[3]",
-   "También es agonista parcial de GABA-A rho, y su abanico de efectos resulta de esa combinación.[3]",
-   "Una parte se excreta sin metabolizar en la orina.[3]"
+   "El GABA es el principal freno del sistema nervioso, y el muscimol ocupa su lugar en el receptor GABA-A: lo activa por completo, y de ahí vienen la sedación, la torpeza, la sensación de embriaguez y el sueño profundo con sueños vívidos.[3][1] Es el mismo receptor sobre el que actúan, por otras puertas, el alcohol y las benzodiacepinas, y por eso sus efectos se suman.[1]",
+   "No todos los receptores GABA-A son iguales: los que llevan la subunidad delta, situados fuera de la sinapsis, lo fijan con una afinidad altísima, y sobre otra variante, la rho, actúa solo en parte.[4][3] Una fracción se elimina por la orina sin transformar, detalle que explica una vieja costumbre siberiana.[9][1]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "Muscimol",
+    "clase": "Isoxazol, análogo del GABA",
+    "img": "amanita.svg",
+    "texto": "Agonista completo del receptor GABA-A, con afinidad muy alta por los que llevan la subunidad delta.[3][4]"
+   },
+   {
+    "nombre": "Ácido iboténico",
+    "clase": "Aminoácido isoxazólico",
+    "img": "acido-ibotenico.svg",
+    "texto": "Su precursor: al secar o calentar la seta se descarboxila y se convierte en muscimol.[1][7]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Lo que se describe",
+  "titulo": "Sopor, sueños y un cuerpo que no responde",
   "parrafos": [
-   "Se describe como sedante y alucinógeno.[2]",
-   "Los textos divulgativos añaden que el hongo debe consumirse con precaución y preparado correctamente para reducir las náuseas.[1]"
+   "Nadie lo toma aislado: lo que se conoce es el cuadro de la seta entera, donde conviven el freno y el acelerador. Empieza entre la media hora y las tres horas, casi siempre con náuseas y vómitos, y sigue con confusión, euforia o agitación, cosas que parecen cambiar de tamaño y, al final, un sueño muy profundo. Puede durar de cinco a veinticuatro horas.[1]",
+   "La parte que se le atribuye es la sedante y onírica, y la del ácido iboténico la excitada.[1] Como las proporciones cambian de una seta a otra, la experiencia alterna sopor y agitación, es difícil de prever y con frecuencia resulta desagradable.[1] No se parece a la de los hongos de psilocibina.[1]"
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 24,
+   "tramos": [
+    [
+     "a",
+     0.5,
+     3,
+     "Sube"
+    ],
+    [
+     "b",
+     3,
+     10,
+     "Efecto pleno"
+    ],
+    [
+     "c",
+     10,
+     24,
+     "Sueño y bajada"
+    ]
+   ],
    "res": [
     [
-     "Duración",
-     "no aplica"
+     "Empieza",
+     "30 min – 3 h, comido en la seta"
+    ],
+    [
+     "Dura",
+     "5–24 h"
     ]
    ]
   }
@@ -158,10 +247,10 @@
   "titulo": "Qué se ha estudiado",
   "nivel": 2,
   "parrafos": [
-   "El muscimol llegó a un ensayo clínico de fase I para epilepsia, que se interrumpió.[3]",
-   "No hay uso clínico establecido."
+   "No hay ningún medicamento con muscimol ni usos terapéuticos demostrados de la amanita.[1] En los años setenta se probó en la enfermedad de Huntington, en la discinesia tardía y en la esquizofrenia, sin resultado clínico, y su recorrido más serio ha sido un ensayo de fase I en epilepsia resistente a los fármacos, con administración directa en el cerebro.[2][5]",
+   "Lo que sí tiene es una carrera de reactivo: se usa a diario para estudiar el receptor GABA-A y sirvió de modelo para diseñar fármacos que actúan sobre él.[3][6] Sobre las «microdosis de amanita» no hay ningún ensayo con placebo: lo que existe son testimonios, como el análisis de 2023 de comentarios en redes, cuyos autores avisan de que no hay grupo de comparación.[1][8]"
   ],
-  "alcance": "Farmacología básica; un ensayo de fase I interrumpido."
+  "alcance": "Reactivo de laboratorio, un ensayo de fase I y testimonios. Ningún medicamento ni ensayo con placebo."
  },
  "cuidado": {
   "id": "cuidado",
@@ -169,58 +258,101 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Variabilidad",
-    "El contenido varía entre hongos y entre partes del hongo.[1]"
+    "Lo más delicado",
+    "Confundir la seta. En el mismo género está la oronja verde (<em>Amanita phalloides</em>), la más peligrosa de Europa.[1]"
    ],
    [
-    "Náuseas",
-    "Se describen náuseas sin preparación adecuada.[1]"
+    "Lo que no se mezcla",
+    "Alcohol, benzodiacepinas, GHB, opioides y otros sedantes: la sedación se suma y la respiración se puede comprometer.[1]"
    ],
    [
-    "Contexto",
-    "Esta ficha no es una guía de consumo."
+    "Productos «de muscimol»",
+    "Gominolas, chocolates y extractos con etiquetas poco fiables; algunos llevan sustancias sin declarar.[1]"
+   ],
+   [
+    "La seta entera",
+    "La intoxicación es imprevisible y a veces necesita atención en un hospital.[1][8]"
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "Fly Agaric",
+   "autor": "Kevin Feeney (eds.) · 2020",
+   "img": null,
+   "url": "biblioteca/fly-agaric/"
+  },
+  {
+   "titulo": "Tu cerebro con psicodélicos",
+   "autor": "Genís Oña · 2023",
+   "img": "biblioteca/portadas/libro-166.jpg",
+   "url": "biblioteca/tu-cerebro-con-psicodelicos/"
+  },
+  {
+   "titulo": "Soma",
+   "autor": "R. Gordon Wasson · 1968",
+   "img": "biblioteca/portadas/libro-053.jpg",
+   "url": "biblioteca/soma/"
+  }
+ ],
  "parientes": [
   [
+   "molecula",
+   "Ácido iboténico",
+   "Aminoácido isoxazólico",
+   "Su precursor: el acelerador que se vuelve freno.",
+   "enciclopedia/acido-ibotenico/"
+  ],
+  [
    "hongo",
+   "Matamoscas",
    "Amanita muscaria",
-   "Amanita muscaria",
-   "Su principal fuente.",
+   "La seta roja de los cuentos, su fuente principal.",
    "enciclopedia/amanita-muscaria/"
   ],
   [
    "hongo",
    "Amanita pantera",
    "Amanita pantherina",
-   "Otra fuente.",
+   "La seta de la que se aisló en 1964.",
    "enciclopedia/amanita-pantera/"
   ],
   [
-   "molecula",
-   "Ácido iboténico",
-   "Su precursor",
-   "Se descarboxila a muscimol.",
-   "enciclopedia/acido-ibotenico/"
+   "preparado",
+   "Soma",
+   "Bebida de los himnos védicos",
+   "El enigma al que Wasson quiso dar respuesta con esta seta.",
+   "enciclopedia/soma/"
   ]
  ],
  "fuentes": [
-  "Wikipedia. <em>Muscimol</em>. wikipedia.com/wiki/Muscimol.",
-  "Wikiwand. <em>Muscimol</em>. wikiwand.com/en/articles/Muscimol.",
-  "Wikipedia (borrador). Muscimol, farmacología y ensayo de fase I. en.wikipedia.com/wiki/User:Jclay3/sandbox/chm275."
+  "APDER. Guía completa: Amanita muscaria. 2026. apder.org/sustancias/amanita-muscaria/",
+  "Wikipedia. Muscimol: historia, química, farmacología y ensayos. en.wikipedia.org/wiki/Muscimol",
+  "Johnston GAR. Muscimol as an ionotropic GABA receptor agonist. Neurochem Res. 2014;39(10):1942-1947. Citado en Wikipedia, «Muscimol». en.wikipedia.org/wiki/Muscimol",
+  "Benkherouf AY, et al. Extrasynaptic δ-GABA-A receptors are high-affinity muscimol receptors. J Neurochem. 2019;149(1):41-53. Citado en Wikipedia, «Muscimol». en.wikipedia.org/wiki/Muscimol",
+  "Heiss JD, et al. Convection-enhanced delivery of muscimol in patients with drug-resistant epilepsy. Neurosurgery. 2019;85(1):E4-E15. Citado en Wikipedia, «Muscimol». en.wikipedia.org/wiki/Muscimol",
+  "Krogsgaard-Larsen P, Brehm L, Schaumburg K. Muscimol, a psychoactive constituent of <em>Amanita muscaria</em>, as a medicinal chemical model structure. Acta Chem Scand B. 1981;35(5):311-324. Citado en Wikipedia, «Muscimol». en.wikipedia.org/wiki/Muscimol",
+  "Obermaier S, Müller M. Ibotenic acid biosynthesis in the fly agaric is initiated by glutamate hydroxylation. Angew Chem Int Ed. 2020;59(30):12432-12435. pmc.ncbi.nlm.nih.gov/articles/PMC7383597",
+  "Ordak M, Galazka A, Nasierowski T, et al. Reasons, form of ingestion and side effects associated with consumption of <em>Amanita muscaria</em>. Toxics. 2023;11(4):383. Citado en la guía de APDER. apder.org/sustancias/amanita-muscaria/",
+  "Stebelska K. Fungal hallucinogens psilocin, ibotenic acid and muscimol: analytical methods and biologic activities. Ther Drug Monit. 2013;35(4):420-442. Citado en Wikipedia, «Muscimol». en.wikipedia.org/wiki/Muscimol",
+  "Ott J. <em>Pharmacotheon</em>, capítulo «Ibotenic Acid-Muscimol». 2.ª ed., 1996. Citado en Wikipedia, «Muscimol». en.wikipedia.org/wiki/Muscimol"
  ],
  "tipo_txt": "Molécula",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
-  "Mongui",
-  "mongui"
+  "Mulungu",
+  "mulungu"
  ],
  "siguiente": [
-  "Nuez de betel",
-  "nuez-de-betel"
- ]
+  "Niños",
+  "ninos"
+ ],
+ "portada": {
+  "img": "muscimol-hero.jpg",
+  "alt": "Dibujo de la estructura química de Muscimol.",
+  "pie": "Estructura química de Muscimol (5-aminometil-isoxazol-3-ol).",
+  "cred": "Dibujo de APDER"
+ }
 }

@@ -1,0 +1,311 @@
+{
+ "slug": "rododendro-del-ponto",
+ "tipo": "planta",
+ "migas": "Planta · Ericáceas · Mar Negro, Cáucaso y suroeste ibérico",
+ "nombre": "Rododendro del Ponto",
+ "cientifico": "Rhododendron ponticum",
+ "autoridad": "L.",
+ "descripcion": "Rododendro del Ponto (Rhododendron ponticum): el arbusto de la miel loca del mar Negro. Jenofonte, grayanotoxinas, usos populares y riesgos.",
+ "entrada": "Es un arbusto de flores violeta que crece entre el mar Negro y el Cáucaso. Con su néctar, las abejas hacen la miel loca, la <em>deli bal</em> turca: un remedio popular y un veneno que ya enfermó a los soldados de Jenofonte.[1][2]",
+ "otros": "rododendro póntico · adelfeira · common rhododendron · pontic rhododendron · deli bal · mad honey",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Arbusto de hoja perenne y flor violeta, tóxico"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Mar Negro, Cáucaso, Líbano y suroeste de la península ibérica"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "La miel que las abejas hacen con su néctar"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Grayanotoxinas, diterpenos que actúan sobre los canales de sodio"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "20 min–3 h · 1–2 días"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Apicultores de la costa turca del mar Negro"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Un arbusto morado entre dos mares",
+  "parrafos": [
+   "Es un arbusto denso y siempre verde, o un arbolillo, que suele quedarse en unos cinco metros. Echa brotes desde la base y forma matorrales cerrados. Sus hojas son grandes, alargadas y coriáceas.[3]",
+   "Las flores son violeta o púrpura, a menudo con motas verdeamarillentas en el pétalo de arriba. El fruto es una cápsula seca con muchas semillas diminutas.[3]",
+   "Toda la planta lleva grayanotoxinas. Su néctar mata a las abejas de la miel en pocas horas, aunque el abejorro común lo tolera.[3]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Ericaceae"
+   ],
+   [
+    "Forma de vida",
+    "Arbusto de hoja perenne"
+   ],
+   [
+    "Flor",
+    "Violeta o púrpura, en ramilletes"
+   ],
+   [
+    "Subespecies",
+    "<em>ponticum</em> y <em>baeticum</em>"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "La miel que detuvo a dos ejércitos",
+  "parrafos": [
+   "La historia más antigua la cuenta Jenofonte en la <em>Anábasis</em>. Los Diez Mil, en su retirada hacia el mar, pasaron por la región de Trebisonda. Los soldados que comieron panales de la zona enfermaron, y se recuperaron al cabo de unos días.[1][2][4]",
+   "Siglos después, según Estrabón, los heptacometas dejaron panales de esa miel en el camino de las tropas de Pompeyo y atacaron cuando los soldados ya estaban aturdidos.[2][5]",
+   "Para los griegos y los romanos también era medicina. Aristóteles la menciona con ese fin, y Plinio el Viejo se fijó en su color rojizo y en su olor.[2]",
+   "En la costa oriental del mar Negro la <em>deli bal</em> se sigue tomando como remedio: para el estómago, la tensión, la diabetes y el vigor sexual. De esa región salen también la mayoría de los casos de intoxicación descritos.[1][2]"
+  ],
+  "cronologia": [
+   [
+    "Hacia 401 a. C.",
+    "Jenofonte narra cómo enferman los soldados griegos que comen miel cerca de Trebisonda.[1][4]"
+   ],
+   [
+    "Siglo IV a. C.",
+    "Aristóteles la recoge como medicina.[2]"
+   ],
+   [
+    "65 a. C.",
+    "Los heptacometas emboscan a las tropas de Pompeyo con panales de miel loca, según Estrabón.[2][5]"
+   ],
+   [
+    "Siglo I",
+    "Plinio el Viejo describe su color rojizo y su olor y la incluye entre los remedios.[2]"
+   ],
+   [
+    "1763",
+    "El arbusto llega a Gran Bretaña como planta de jardín.[3]"
+   ]
+  ],
+  "nombres": [
+   [
+    "rododendro del Ponto, rododendro póntico",
+    "castellano"
+   ],
+   [
+    "adelfeira",
+    "portugués"
+   ],
+   [
+    "common rhododendron, pontic rhododendron",
+    "inglés"
+   ],
+   [
+    "mountain rose",
+    "inglés"
+   ],
+   [
+    "deli bal, la miel",
+    "turco"
+   ],
+   [
+    "mad honey, bitter honey",
+    "inglés, la miel"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del Ponto a las sierras de Cádiz",
+  "parrafos": [
+   "Su área natural está partida en trozos. La mayor rodea el mar Negro: este de Bulgaria, norte de Turquía, Georgia y el norte del Cáucaso. Hay otra en el centro del Líbano y otra en el suroeste de la península ibérica, en sierras como Monchique, Caramulo y el Aljibe, donde vive la subespecie <em>baeticum</em>.[3]",
+   "Desde 1763 se plantó en Gran Bretaña como adorno y refugio para la caza. Se asilvestró y hoy cubre laderas de Gales, Escocia e Irlanda; también invade otras zonas de Europa occidental y de Nueva Zelanda.[3]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "En la península ibérica sus poblaciones son pequeñas y aisladas: no cortar ramas ni arrancar plantas.",
+   "Fuera de su área, no plantarlo cerca del monte: se escapa de los jardines y desplaza a la flora local.",
+   "Recordar que la miel loca es un saber de apicultores del mar Negro, no un producto de moda."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-rododendro-del-ponto.svg",
+   "alt": "Mapa de Europa y Oriente Próximo: en color oscuro, el área natural del rododendro del Ponto alrededor del mar Negro, en el Líbano y en el suroeste ibérico; en color claro, los países donde se ha asilvestrado.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área natural aproximada del rododendro del Ponto"
+    ],
+    [
+     "#e3a98b",
+     "Asilvestrado fuera de su área"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Un canal que no se cierra",
+  "parrafos": [
+   "Las grayanotoxinas son diterpenos. Se unen a los canales de sodio de las células nerviosas y musculares e impiden que se cierren a tiempo. Las células quedan excitadas y el nervio vago, el freno del corazón, gana fuerza.[1]",
+   "Por eso el pulso se hace lento y la tensión cae. Entre los rododendros de Turquía, el del Ponto es el que más grayanotoxinas acumula; con el amarillo, <em>Rhododendron luteum</em>, es la fuente principal de la miel loca.[1][2]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Grayanotoxinas",
+    "clase": "Diterpenos",
+    "img": null,
+    "texto": "Mantienen abiertos los canales de sodio. Pasan del néctar a la miel y explican la bradicardia y la tensión baja.[1]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Mareo, sudor y un pulso que se frena",
+  "parrafos": [
+   "Lo primero suele ser mareo, debilidad, sudor, náuseas, vómitos y hormigueo. Con más cantidad llegan el pulso muy lento, la tensión baja, el desmayo y la conciencia nublada. Los síntomas aparecen entre los veinte minutos y las tres horas, y duran uno o dos días.[1][2]",
+   "Su fama de «loca» viene de ese aturdimiento. Las fuentes clínicas consultadas no describen visiones.[1]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "20 min–3 h"
+    ],
+    [
+     "Dura",
+     "1–2 días"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "Lo mejor documentado son las intoxicaciones: series de casos de Turquía y casos sueltos en Corea, Nepal, Europa y la isla de la Reunión. Con atención médica, casi todos se recuperan.[1][2]",
+   "Sobre los usos populares hay muy poco: algún estudio en ratas y en el laboratorio. La revisión de 2012 advierte de que tomarla como remedio puede hacer daño.[1]"
+  ],
+  "alcance": "Casos clínicos de intoxicación y laboratorio. Ningún uso terapéutico demostrado."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "El corazón. Puede frenar mucho el pulso y bajar la tensión; a veces hace falta atención urgente en un hospital.[1]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Fármacos que bajan el pulso o la tensión: sus efectos podrían sumarse."
+   ],
+   [
+    "Niños",
+    "No es para niños: se han descrito intoxicaciones en bebés a los que se dio esta miel.[1]"
+   ],
+   [
+    "La planta",
+    "Hojas, tallos y néctar son tóxicos. El ganado lo evita; su savia se usó para el dolor de muelas.[3][6]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "The Chemical Muse",
+   "autor": "D. C. A. Hillman · 2008",
+   "img": null,
+   "url": "biblioteca/the-chemical-muse/"
+  },
+  {
+   "titulo": "Essential Substances",
+   "autor": "Richard Rudgley · 1993",
+   "img": "biblioteca/portadas/libro-081.jpg",
+   "url": "biblioteca/essential-substances/"
+  },
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  }
+ ],
+ "parientes": [
+  [
+   "preparado",
+   "Hidromiel",
+   "Miel y agua fermentadas",
+   "Otra miel que embriaga, esta vez por fermentación.",
+   "enciclopedia/hidromiel/"
+  ],
+  [
+   "preparado",
+   "Kykeon",
+   "Mezcla de cebada, agua y menta",
+   "Otra bebida del mundo griego con fama de alterar la mente.",
+   "enciclopedia/kykeon/"
+  ],
+  [
+   "planta",
+   "Acónito",
+   "Aconitum napellus",
+   "Otro veneno de canales de sodio, mucho más peligroso.",
+   "enciclopedia/aconito/"
+  ],
+  [
+   "preparado",
+   "Balché",
+   "Lonchocarpus longistylus y miel",
+   "Una bebida maya en la que la miel también es protagonista.",
+   "enciclopedia/balche/"
+  ]
+ ],
+ "fuentes": [
+  "Jansen SA, Kleerekooper I, Hofman ZLM, Kappen IFPM, Stary-Weinzinger A, van der Heyden MAG. Grayanotoxin poisoning: «mad honey disease» and beyond. Cardiovascular Toxicology. 2012;12(3):208-215. pmc.ncbi.nlm.nih.gov/articles/PMC3404272",
+  "Turner MD. Mad honey and the poisoner king: a case of mass grayanotoxin poisoning in the Roman military. Cureus. 2023;15(4):e38289. pmc.ncbi.nlm.nih.gov/articles/PMC10226383",
+  "Wikipedia. <em>Rhododendron ponticum</em>. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Rhododendron_ponticum",
+  "Jenofonte. <em>Anábasis</em>, trad. Brownson, rev. Dillery 1998, citado en Jansen et al. 2012. pmc.ncbi.nlm.nih.gov/articles/PMC3404272",
+  "Estrabón. <em>Geografía</em>, libro 12, cap. 3, citado en Turner 2023. pmc.ncbi.nlm.nih.gov/articles/PMC10226383",
+  "Erdemoglu N et al. Journal of Ethnopharmacology. 2008, citado en Wikipedia. en.wikipedia.org/wiki/Rhododendron_ponticum"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Rauvolfia",
+  "rauvolfia"
+ ],
+ "siguiente": [
+  "Rosa lisérgica",
+  "rosa-lisergica"
+ ]
+}

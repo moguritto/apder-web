@@ -1,0 +1,332 @@
+{
+ "slug": "sapo-de-cana",
+ "tipo": "animal",
+ "migas": "Animal · Bufónidos · De Texas al Amazonas; invasor en Australia",
+ "nombre": "Sapo de caña",
+ "cientifico": "Rhinella marina",
+ "autoridad": "(Linnaeus, 1758)",
+ "descripcion": "Sapo de caña (Rhinella marina): el gran sapo americano de veneno cardiaco. Bufotoxinas, bufotenina, su lugar en el arte olmeca y maya, e invasor en Australia.",
+ "entrada": "Es un sapo enorme y verrugoso de América tropical, con glándulas de veneno sobre los hombros. Aparece en yacimientos olmecas y mayas, pero su secreción es tóxica para el corazón y no es el sapo de Sonora.[1][2]",
+ "otros": "sapo marino · sapo gigante · cane toad · marine toad · maco toro · crapaud · Aga-Kröte",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Sapo grande y tóxico, no visionario"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Del sur de Texas a Sudamérica; invasor en otros continentes"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "La secreción de las glándulas parótidas"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Bufadienólidos cardiotóxicos y bufotenina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables: tragarlo intoxica"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Olmecas y mayas, en su arte; hoy, biólogos"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Zoología",
+  "titulo": "Un sapo con dos bolsas de veneno",
+  "parrafos": [
+   "Es un sapo robusto, de patas cortas y piel verrugosa parda, verdosa o negra. Puede pasar de veinte centímetros, y las hembras suelen ser mayores que los machos.[2][3]",
+   "Sobre los hombros tiene dos grandes glándulas parótidas. Cuando se le aprieta o se le ataca, sueltan una secreción lechosa y venenosa.[2]",
+   "Come casi cualquier animal pequeño que quepa en su boca, madura en un año y la hembra pone puestas enormes de huevos.[2][3][4]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Bufonidae"
+   ],
+   [
+    "Tamaño",
+    "De 10 a más de 20 cm"
+   ],
+   [
+    "Veneno",
+    "Glándulas parótidas"
+   ],
+   [
+    "Hábitat",
+    "Sabanas, campos y pueblos"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": "<b>No es el sapo de Sonora.</b> El sapo de caña no tiene 5-MeO-DMT y su secreción daña el corazón. Confundirlos, o lamer o tragar su veneno, puede ser mortal."
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Huesos de sapo en los templos",
+  "parrafos": [
+   "Los sapos aparecen a menudo en el arte olmeca, maya y mexica, y se han hallado huesos de sapo de caña en San Lorenzo, Mayapán, Seibal y Cozumel, a veces en depósitos rituales.[1] Para algunos autores fue una figura sagrada en toda la historia mesoamericana.[5]",
+   "Desde los años setenta se propuso que olmecas y mayas lo usaban como embriagante. Otros leyeron esos sapos como símbolos de lluvia y fertilidad, o como simple comida.[1][7]",
+   "En 1992, Wade Davis y Andrew Weil respondieron que su veneno es demasiado tóxico para eso, y propusieron que el sapo visionario, si lo hubo, era el de Sonora. No afirmaron que se usara: pidieron revisar los huesos de nuevo.[1]"
+  ],
+  "cronologia": [
+   [
+    "Época prehispánica",
+    "Sus huesos quedan en ofrendas de ciudades olmecas y mayas.[1]"
+   ],
+   [
+    "1758",
+    "Linneo lo describe; durante siglos se llamará <em>Bufo marinus</em>.[3]"
+   ],
+   [
+    "Siglo XX",
+    "Se suelta en Australia, Hawái, Filipinas y el Caribe para comer las plagas de la caña.[3][4]"
+   ],
+   [
+    "1956",
+    "Fabing y Hawkins describen visiones con bufotenina inyectada en vena.[1][6]"
+   ],
+   [
+    "1959",
+    "Turner y Merlis no consiguen repetirlo y observan una reacción cardiaca peligrosa.[1][6]"
+   ],
+   [
+    "1971",
+    "Michael Coe sugiere que los olmecas usaban el sapo como alucinógeno.[1][7]"
+   ],
+   [
+    "1992",
+    "Davis y Weil proponen que el sapo visionario de América es el de Sonora.[1]"
+   ]
+  ],
+  "nombres": [
+   [
+    "sapo de caña, sapo marino",
+    "castellano"
+   ],
+   [
+    "sapo gigante",
+    "castellano"
+   ],
+   [
+    "cane toad, marine toad",
+    "inglés"
+   ],
+   [
+    "maco toro, macao",
+    "castellano dominicano"
+   ],
+   [
+    "crapaud",
+    "criollo y francés del Caribe"
+   ],
+   [
+    "Aga-Kröte",
+    "alemán"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "De la sabana al otro lado del mundo",
+  "parrafos": [
+   "Es nativo del extremo sur de Texas, México, Centroamérica y buena parte de Sudamérica, hasta Bolivia, Paraguay y Argentina. Su hábitat original eran las sabanas estacionales con lagunas de agua dulce.[2][3]",
+   "Se soltó en plantaciones de caña de Australia, Filipinas, Papúa Nueva Guinea, Fiyi, Hawái, Florida y muchas islas del Caribe para controlar plagas. En Australia avanza hasta 55 kilómetros al año y envenena a los lagartos y serpientes que lo comen.[3][4]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Dejarlo en paz en su tierra: allí forma parte de la fauna nativa.",
+   "Fuera de ella, no transportarlo ni soltarlo nunca.",
+   "No manipularlo sin guantes ni tocarse luego los ojos o la boca.",
+   "Vigilar a perros y gatos, que pueden envenenarse al morderlo."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-sapo-de-cana.svg",
+   "alt": "Mapa del mundo: en color oscuro, el área nativa del sapo de caña, del sur de Texas a Sudamérica; en color claro, Australia, Filipinas, Nueva Guinea, el Caribe y Florida, donde se introdujo.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área nativa aproximada"
+    ],
+    [
+     "#e3a98b",
+     "Introducido"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Un veneno para el corazón",
+  "parrafos": [
+   "Lo principal de su secreción son los bufadienólidos, esteroides que actúan sobre el corazón como la digital: bloquean la bomba de sodio y potasio de las células. La marinobufagenina es de los más potentes.[4]",
+   "También lleva bufotenina, una triptamina que en su día se asoció a visiones, pero que entra mal en el cerebro.[1]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Bufotenina",
+    "clase": "Triptamina",
+    "img": "bufotenina.svg",
+    "texto": "Pasa mal del torrente sanguíneo al cerebro. Inyectada, sus efectos visionarios no se confirmaron.[1]"
+   },
+   {
+    "nombre": "Marinobufagenina",
+    "clase": "Bufadienólido",
+    "img": null,
+    "texto": "Esteroide cardiotónico muy potente; en el laboratorio daña las células del músculo cardiaco.[4]"
+   },
+   {
+    "nombre": "Bufalina",
+    "clase": "Bufadienólido",
+    "img": null,
+    "texto": "Otro de los cinco bufadienólidos principales del sapo adulto.[4]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Intoxicación, no visión",
+  "parrafos": [
+   "No hay datos fiables de un efecto visionario. Un preparado tradicional descrito en Veracruz produjo intoxicación, no visiones.[1] Mal preparada o en exceso, su secreción puede ser mortal.[5]",
+   "Es lo opuesto al sapo de Sonora, cuyo veneno, rico en 5-MeO-DMT, sí es visionario cuando se fuma.[1]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "La investigación sobre el sapo es sobre todo química y ecológica: qué contiene su secreción, cómo varía entre poblaciones y cómo afecta a la fauna allí donde invade.[3][4]",
+   "Los experimentos de los años cincuenta con bufotenina inyectada dieron resultados contradictorios y un problema cardiaco serio.[1][6]"
+  ],
+  "alcance": "Química, ecología y arqueología. Ningún uso terapéutico estudiado del sapo."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Su secreción contiene venenos cardiacos. Tragarla, lamerla o concentrarla puede ser mortal.[2][5]"
+   ],
+   [
+    "Confusiones",
+    "No es el sapo de Sonora ni contiene 5-MeO-DMT. Vender uno por otro es muy peligroso.[1]"
+   ],
+   [
+    "Los ojos",
+    "Si la secreción llega a los ojos causa un dolor intenso.[3]"
+   ],
+   [
+    "Animales de casa",
+    "Perros y gatos se envenenan con frecuencia al morderlo.[2][3]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Hallucinogens and Culture",
+   "autor": "Peter T. Furst · 1976",
+   "img": "biblioteca/portadas/libro-060.jpg",
+   "url": "biblioteca/hallucinogens-and-culture/"
+  },
+  {
+   "titulo": "The Toad and the Jaguar",
+   "autor": "Ralph Metzner · 2013",
+   "img": "biblioteca/portadas/libro-212.jpg",
+   "url": "biblioteca/the-toad-and-the-jaguar/"
+  },
+  {
+   "titulo": "Bufo Alvarius: The Psychedelic Toad of the Sonoran Desert",
+   "autor": "Albert Most",
+   "img": null,
+   "url": "biblioteca/bufo-alvarius-the-psychedelic-toad-of-the-sonoran-desert-545/"
+  }
+ ],
+ "parientes": [
+  [
+   "animal",
+   "Sapo de Sonora",
+   "Incilius alvarius",
+   "El sapo visionario de verdad, con 5-MeO-DMT.",
+   "enciclopedia/sapo-de-sonora/"
+  ],
+  [
+   "molecula",
+   "Bufotenina",
+   "Triptamina",
+   "La triptamina que comparte con otros sapos y plantas.",
+   "enciclopedia/bufotenina/"
+  ],
+  [
+   "animal",
+   "Kambó",
+   "Phyllomedusa bicolor",
+   "La secreción de una rana amazónica, con otra química.",
+   "enciclopedia/kambo/"
+  ],
+  [
+   "planta",
+   "Lirio acuático maya",
+   "Nymphaea ampla",
+   "Otra figura del arte maya leída como embriagante.",
+   "enciclopedia/lirio-acuatico-maya/"
+  ]
+ ],
+ "fuentes": [
+  "Davis W, Weil AT. Identity of a New World psychoactive toad. Ancient Mesoamerica. 1992;3:51-59. bibliography.maps.org/resources/download/12239",
+  "IUCN SSC Invasive Species Specialist Group. <em>Rhinella marina</em>. Global Invasive Species Database. 2010. iucngisd.org/gisd/pdf.php?sc=113",
+  "U.S. Fish and Wildlife Service. Cane toad (<em>Rhinella marina</em>): ecological risk screening summary. 2018. fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Cane-Toad.pdf",
+  "Gardner ST, Kepas M, Simons CR, Horne LM, Savitzky AH, Mendonça MT. Differences in morphology and in composition and release of parotoid gland secretion in introduced cane toads (<em>Rhinella marina</em>) from established populations in Florida, USA. Ecology and Evolution. 2020. pmc.ncbi.nlm.nih.gov/articles/PMC7820141",
+  "Wikipedia. Entheogenics and the Maya. Wikipedia en inglés. 2026. en.wikipedia.org/wiki/Entheogenics_and_the_Maya",
+  "Fabing y Hawkins 1956; Turner y Merlis 1959: ensayos con bufotenina, citados en Davis y Weil 1992. bibliography.maps.org/resources/download/12239",
+  "Coe 1971; Kennedy 1982: el sapo en el arte olmeca, citados en Davis y Weil 1992. bibliography.maps.org/resources/download/12239"
+ ],
+ "tipo_txt": "Animal",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Sananga",
+  "sananga"
+ ],
+ "siguiente": [
+  "Sapo de Sonora",
+  "sapo-de-sonora"
+ ]
+}

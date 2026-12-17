@@ -1,0 +1,318 @@
+{
+ "slug": "agara",
+ "tipo": "planta",
+ "migas": "Planta · Himantandráceas · Nueva Guinea y noreste de Australia",
+ "nombre": "Agara",
+ "cientifico": "Galbulimima belgraveana",
+ "autoridad": "(F.Muell.) Sprague",
+ "descripcion": "Agara (Galbulimima belgraveana): el árbol de corteza embriagante de Papúa Nueva Guinea. Su uso, sus alcaloides y lo que se sabe de sus efectos.",
+ "entrada": "Es un árbol de las selvas de montaña de Nueva Guinea. Varios pueblos mascan su corteza para entrar en trance o caer en un sueño profundo, y su química, con decenas de alcaloides, sigue siendo un enigma.[1][2]",
+ "otros": "white magnolia · pigeonberry ash · <em>Himantandra baccata</em> · <em>Eupomatia belgraveana</em>",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Árbol de selva, de corteza aromática y embriagante"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "Nueva Guinea, islas vecinas y noreste de Australia"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "La corteza y, a veces, las hojas"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Más de cuarenta alcaloides; el principal, la himbacina"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Gimi, bimin-kuskusmin y pueblos de Okapa y Aseki"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Un pariente lejano de las magnolias",
+  "parrafos": [
+   "Es un árbol perenne de hasta unos 27 metros, con aspecto de magnolia, que vive en selvas lluviosas de montaña.[2][3]",
+   "La corteza es pardo grisácea, escamosa y muy aromática. Las hojas son elípticas, enteras y brillantes. Las flores, amarillentas, no tienen pétalos ni sépalos: lo vistoso son muchos estambres que parecen pétalos. El fruto es rojizo, carnoso y redondeado.[2]",
+   "Ferdinand von Mueller la describió como <em>Eupomatia belgraveana</em>. Hoy está en las himantandráceas, una familia pequeña del linaje de las magnolias.[2]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Himantandraceae"
+   ],
+   [
+    "Forma de vida",
+    "Árbol perenne"
+   ],
+   [
+    "Corteza",
+    "Escamosa y muy aromática"
+   ],
+   [
+    "Flor",
+    "Sin pétalos, con muchos estambres"
+   ]
+  ],
+  "foto": null,
+  "lamina": null,
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "Corteza para soñar en las tierras altas",
+  "parrafos": [
+   "En Papúa Nueva Guinea la usan varios pueblos. En las tierras altas orientales, los gimi y la gente de la zona de Okapa mascan la corteza; en el valle de Aseki, en Morobe, la mascan y la escupen en un tubo de bambú con sal tradicional; en otros lugares hierven la corteza y las hojas en una infusión.[1]",
+   "A menudo se toma junto con las hojas de una arácea del género <em>Homalomena</em>.[2] Los relatos hablan de un estado de trance entre los gimi y, entre los bimin-kuskusmin, de un uso ritual ligado a estados como de sueño.[1] También sirve de medicina para dormir profundamente o calmar los dolores de vientre.[3]",
+   "En 1957, un hombre de Okapa llamado Ogia la tomó ante el investigador Hamilton: tuvo temblores, agitación y las pupilas muy cerradas. Pero también mascó hojas de <em>Homalomena</em> y jengibre y fumó tabaco.[2][5]"
+  ],
+  "cronologia": [
+   [
+    "Posguerra",
+    "La farmacéutica Smith, Kline &amp; French y la agencia científica australiana CSIRO se fijan en sus efectos.[4]"
+   ],
+   [
+    "1951",
+    "Se recoge corteza en Aiyura, en las tierras altas orientales, para estudiar sus alcaloides.[3]"
+   ],
+   [
+    "1957",
+    "Ogia la masca en Okapa ante Hamilton, que publica la observación en 1960.[5]"
+   ],
+   [
+    "2005",
+    "Un repaso concluye que aún no se conocen sus principios psicoactivos.[6]"
+   ],
+   [
+    "2014",
+    "Se aprueba en EE. UU. el vorapaxar, un fármaco derivado de la himbacina.[1]"
+   ],
+   [
+    "2022",
+    "Varios equipos sintetizan en pocos pasos el GB18 y la himgalina.[1][4]"
+   ]
+  ],
+  "nombres": [
+   [
+    "agara",
+    "Papúa Nueva Guinea"
+   ],
+   [
+    "white magnolia",
+    "inglés"
+   ],
+   [
+    "pigeonberry ash",
+    "inglés de Australia"
+   ],
+   [
+    "<em>Eupomatia belgraveana</em>",
+    "nombre original de Mueller"
+   ],
+   [
+    "<em>Himantandra baccata</em>",
+    "sinónimo botánico"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Selvas de montaña a ambos lados del estrecho de Torres",
+  "parrafos": [
+   "Crece en Nueva Guinea, el archipiélago Bismarck, las islas Salomón y Queensland, en Australia.[2] Algunos botánicos separan la población australiana como otra especie, <em>Galbulimima baccata</em>.[3]",
+   "Según Wikipedia, la UICN la evaluó en 2018 como especie de preocupación menor.[2]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Recordar que su uso pertenece a pueblos concretos de Nueva Guinea.",
+   "No descortezar árboles silvestres por curiosidad.",
+   "Desconfiar de cortezas vendidas sin origen claro."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-agara.svg",
+   "alt": "Mapa de Nueva Guinea y el norte de Australia: en color oscuro, Papúa Nueva Guinea, las islas Salomón, el oeste de Nueva Guinea y el noreste de Queensland; dos puntos marcan Okapa y Aseki.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Área aproximada de la agara"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Cuarenta alcaloides y ninguna certeza",
+  "parrafos": [
+   "De la corteza y las hojas se han aislado al menos cuarenta alcaloides, llamados GB por el género. El más abundante, con mucho, es la himbacina; los demás están en cantidades muy pequeñas.[1][2]",
+   "Todavía no se sabe qué sustancia causa sus efectos sobre la mente.[6] Las que se conocen mejor actúan sobre receptores de la acetilcolina y de los opioides.[1]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Himbacina",
+    "clase": "Alcaloide principal",
+    "img": null,
+    "texto": "Bloquea con fuerza un receptor de la acetilcolina, el muscarínico M2. De ella deriva el vorapaxar.[1]"
+   },
+   {
+    "nombre": "GB18",
+    "clase": "Alcaloide minoritario",
+    "img": null,
+    "texto": "Bloquea los receptores opioides mu y kappa. No se ha demostrado que explique los efectos en personas.[1]"
+   },
+   {
+    "nombre": "Himgalina",
+    "clase": "Alcaloide GB",
+    "img": null,
+    "texto": "Tiene acción antiespasmódica y parece actuar de otro modo que la himbacina.[4]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Violencia, euforia y un sueño profundo",
+  "parrafos": [
+   "Los relatos de Okapa describen temblores y un arrebato violento con las pupilas contraídas, después euforia y, al final, somnolencia y dolor de estómago.[1] Otros cuentan visiones que terminan en un sueño muy profundo, con sueños vívidos.[2]",
+   "Entre los bimin-kuskusmin se habla de estados como de sueño, de trance y de sinestesias, cuando los sentidos se mezclan.[1] No hay datos fiables sobre cuándo empieza ni cuánto dura."
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 2,
+  "parrafos": [
+   "De la himbacina, que se sintetizó en 1996, salió el vorapaxar, un fármaco aprobado en 2014 para personas que han sufrido un infarto o tienen enfermedad arterial periférica.[1] Es un derivado de laboratorio, no la corteza.",
+   "En 2022 se lograron fabricar en pocos pasos alcaloides como la himgalina y el GB18, lo que permite estudiar a qué receptores se unen; en ratones, el GB18 reduce el acicalamiento.[1][4]"
+  ],
+  "alcance": "Química y estudios en animales; ningún estudio en personas explica sus efectos."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "Los relatos hablan de temblores, agitación y conducta violenta antes del sueño. Su química es compleja y poco conocida.[1][2]"
+   ],
+   [
+    "El corazón",
+    "La himbacina actúa sobre receptores que regulan el ritmo cardiaco; se estudió contra la bradicardia.[1]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Plantas o fármacos anticolinérgicos, como el estramonio: la himbacina también bloquea receptores de la acetilcolina.[1]"
+   ],
+   [
+    "Mezclas tradicionales",
+    "Suele tomarse con <em>Homalomena</em>, jengibre o tabaco: parte de lo que se le atribuye puede venir de la mezcla.[2]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Plants of the Gods",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1979",
+   "img": null,
+   "url": "biblioteca/plants-of-the-gods/"
+  },
+  {
+   "titulo": "Enciclopedia de las plantas psicoactivas",
+   "autor": "Christian Rätsch",
+   "img": null,
+   "url": "biblioteca/enciclopedia-de-las-plantas-psicoactivas-561/"
+  },
+  {
+   "titulo": "Drugs of the Dreaming",
+   "autor": "Gianluca Toro; Benjamin Thomas · 2007",
+   "img": null,
+   "url": "biblioteca/drugs-of-the-dreaming/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Kava",
+   "Piper methysticum",
+   "La raíz ceremonial de Melanesia y la Polinesia.",
+   "enciclopedia/kava/"
+  ],
+  [
+   "planta",
+   "Nuez de betel",
+   "Areca catechu",
+   "La semilla que también se masca en Nueva Guinea.",
+   "enciclopedia/nuez-de-betel/"
+  ],
+  [
+   "planta",
+   "Raíz africana de los sueños",
+   "Silene capensis",
+   "Otra planta que se toma para soñar.",
+   "enciclopedia/raiz-africana-de-los-suenos/"
+  ],
+  [
+   "planta",
+   "Hierba de los sueños",
+   "Calea ternifolia",
+   "La planta mexicana de los sueños que adivinan.",
+   "enciclopedia/hierba-de-los-suenos/"
+  ]
+ ],
+ "fuentes": [
+  "Woo S, Landwehr EM, Shenvi RA. Synthesis of psychotropic alkaloids from <em>Galbulimima</em>. Tetrahedron. 2022;126:133064. doi.org/10.1016/j.tet.2022.133064",
+  "Wikipedia. «Galbulimima belgraveana». en.wikipedia.org/wiki/Galbulimima_belgraveana (consultada el 13-12-2026).",
+  "Lan P, Herlt AJ, Willis AC, Taylor WC, Mander LN. Structures of new alkaloids from rain forest trees <em>Galbulimima belgraveana</em> and <em>Galbulimima baccata</em> in Papua New Guinea, Indonesia, and Northern Australia. ACS Omega. 2018;3:1912-1921. doi.org/10.1021/acsomega.7b02065",
+  "Scripps Research. Chemists synthesize neuroactive compounds from a rainforest tree. Nota de prensa. 2022. www.scripps.edu/news-and-events/press-room/2022/20220317-shenvi-neuroactive-compounds-in-rainforest-tree.html",
+  "Hamilton L. 1960, Trans Papua New Guinea Sci Soc 1:16-18, citado en Wikipedia «Galbulimima belgraveana». en.wikipedia.org/wiki/Galbulimima_belgraveana",
+  "Thomas B. Psychoactive properties of <em>Galbulimima</em> bark. J Psychoactive Drugs. 2005;37(1):109-111, citado en Lan et al. 2018 y en Wikipedia «Galbulimima belgraveana»."
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Adormidera",
+  "adormidera"
+ ],
+ "siguiente": [
+  "Ajenjo",
+  "ajenjo"
+ ]
+}

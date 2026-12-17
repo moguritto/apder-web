@@ -131,10 +131,10 @@
   "mapa": {
    "img": "mapa-raiz-africana-de-los-suenos.svg",
    "alt": "Mapa con una zona sombreada en ocre en el Cabo Oriental, Sudáfrica.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada de la raíz africana de los sueños"
     ]
    ]
@@ -241,8 +241,8 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Psilocibina",
-  "psilocibina"
+  "Quebracho blanco",
+  "quebracho-blanco"
  ],
  "siguiente": [
   "Rapé",

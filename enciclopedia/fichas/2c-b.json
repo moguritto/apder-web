@@ -1,49 +1,43 @@
 {
  "slug": "2c-b",
  "tipo": "molecula",
- "migas": "Molécula · Psicoactivo",
+ "migas": "Molécula · Fenetilaminas · Laboratorio; nacida en Estados Unidos",
  "nombre": "2C-B",
  "cientifico": "4-bromo-2,5-dimetoxifenetilamina",
  "autoridad": "",
- "descripcion": "2C-B: fenetilamina sintetizada por Shulgin en 1974, emparentada con la mescalina; psicodélico con matiz empatógeno y duración más corta que el LSD.",
- "entrada": "2C-B es una fenetilamina sintética creada por Alexander Shulgin en 1974, cercana estructuralmente a la mescalina. Se la describe como psicodélico con un leve componente entactógeno. Es poco estudiada clínicamente.[1][2][3]",
- "otros": "2C-B · Nexus · Venus · Erox (nombre comercial histórico)",
- "portada": {
-  "img": "2c-b-hero.jpg",
-  "alt": "Dibujo de la estructura química de 2C-B.",
-  "pie": "Estructura química de 2C-B (4-bromo-2,5-dimetoxifenetilamina).",
-  "cred": "Dibujo de APDER"
- },
+ "descripcion": "2C-B: la fenetilamina que Shulgin hizo en 1974. Qué es, su historia, cómo actúa, qué se ha estudiado en personas y sus riesgos.",
+ "entrada": "No existe en la naturaleza: Alexander Shulgin la sintetizó en 1974 y la describió en <em>PiHKAL</em>. Es prima química de la mescalina, dura menos que las setas y casi nada de lo que se vende como «tusi» la contiene.[1][2][6]",
+ "otros": "2C-B · Nexus · venus · bees · bromo · Erox · Performax",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Fenetilamina psicodélica sintética"
+   "Fenetilamina psicodélica de síntesis"
   ],
   [
    "territorio",
    "Territorio",
-   "Origen de laboratorio, Estados Unidos"
+   "Sin territorio: nació en un laboratorio de Estados Unidos"
   ],
   [
    "parte",
-   "Fuente",
-   "Síntesis química"
+   "Parte usada",
+   "Síntesis química; polvo y pastillas"
   ],
   [
    "activos",
-   "Mecanismo",
-   "Agonista parcial de receptores serotoninérgicos 5-HT2"
+   "Principios activos",
+   "Agonista parcial de receptores de serotonina"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Varias horas, según la fuente"
+   "20–75 min · 4–8 horas"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   " Shulgin, la literatura psiconáutica y la farmacología"
+   "Shulgin, <em>PiHKAL</em> y la escena de fiesta"
   ]
  ],
  "guia": {
@@ -53,83 +47,128 @@
  },
  "planta": {
   "id": "la-planta",
-  "etq": "La sustancia",
-  "titulo": "Una fenetilamina de la familia 2C",
+  "etq": "Química",
+  "titulo": "Una fenetilamina con un bromo",
   "parrafos": [
-   "Es un derivado de la fenetilamina con sustituciones metoxi en las posiciones 2 y 5, estructuralmente próximo a la mescalina; es uno de los fármacos 2C más antiguos y conocidos.[4]",
-   "La única fenetilamina psicodélica clásica es la mescalina, y 2C-B se considera además un leve entactógeno.[5]"
+   "El 2C-B es una fenetilamina: el mismo esqueleto químico de la mescalina, con dos grupos metoxi en el anillo y un átomo de bromo en el cuarto lugar. De ahí viene el nombre de la familia «2C», a la que pertenecen también otros compuestos emparentados.[4]",
+   "No lo fabrica ninguna planta ni ningún animal: todo el que existe salió de un laboratorio.[5] Se encuentra en polvo y en pastillas, y se toma casi siempre por boca.[1]",
+   "Su cercanía con la mescalina es química, no de efecto. Dura mucho menos, se describe como más corporal y más ligero de cabeza, y en un ensayo con placebo resultó menos abrumador que la psilocibina.[2]"
   ],
   "rasgos": [
    [
-    "Clase",
-    "Fenetilamina 2C"
+    "Familia química",
+    "Fenetilamina de la serie 2C"
    ],
    [
-    "Pariente",
-    "Mescalina"
+    "Fórmula",
+    "C₁₀H₁₄BrNO₂"
    ],
    [
-    "Creador",
-    "Alexander Shulgin"
+    "Origen",
+    "Laboratorio; no existe en la naturaleza"
    ],
    [
-    "Año",
-    "1974"
+    "Descubierta",
+    "1974, por Alexander Shulgin"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha descriptiva: sin dosis ni síntesis."
+  "aviso": null
  },
  "tradicion": {
   "id": "memoria",
-  "etq": "Memoria e historia",
-  "titulo": "De PiHKAL a los comercios holandeses",
+  "etq": "Memoria y tradición",
+  "titulo": "De la libreta de Shulgin al polvo rosa",
   "parrafos": [
-   "Shulgin la sintetizó en 1974 y descubrió su actividad el 25 de junio de 1975, describiéndola como «bellamente activa»; la escribió después en PiHKAL.[6]",
-   "En los años ochenta se vendió como sustituto del éxtasis y, antes de su prohibición, como afrodisíaco bajo el nombre Erox, de la empresa alemana Drittewelle.[6][7]",
-   "Durante años se vendió en tiendas holandesas bajo el nombre Nexus.[1]",
-   "Se cuenta que, cuando era legal, terapeutas como Ann Shulgin la usaron como apoyo en terapia.[7]"
+   "Su historia cabe en medio siglo y empieza en una libreta. Shulgin la sintetizó en 1974 buscando parientes de otras fenetilaminas, y el 25 de junio de 1975 anotó que era «bellamente activa».[3] Después la describió, con cientos de compuestos más, en <em>PiHKAL</em>, el libro que escribió con Ann Shulgin.[8]",
+   "En los años ochenta salió del laboratorio. Se vendió primero como afrodisíaco con el nombre comercial Erox, de la casa alemana Drittewelle, y en tiendas de los Países Bajos como Nexus; a finales de esa década se difundió como sustituto de la MDMA.[4] Hubo psiquiatras que lo probaron como apoyo en psicoterapia y lo dejaron, entre otras cosas porque no producía el efecto emocional que buscaban.[4]",
+   "La ciencia llegó tarde: los dos primeros estudios en personas son de 2018, en Barcelona, y de 2023, en Maastricht.[1][2] Y en estos años su nombre se ha usado para otra cosa: el polvo rosa que se vende como «tusi» o «cocaína rosa» debe su apodo a cómo suena «2C» en inglés, pero casi nunca lleva 2C-B.[6][7]"
   ],
   "cronologia": [
    [
     "1974",
-    "Shulgin la sintetiza"
+    "Alexander Shulgin la sintetiza en su laboratorio.[3]"
    ],
    [
-    "1975",
-    "Descubre su actividad"
+    "25 de junio de 1975",
+    "Descubre su actividad y la describe como «bellamente activa».[3]"
    ],
    [
     "Años ochenta",
-    "Se comercializa como Erox"
+    "Se vende como Erox, de la alemana Drittewelle, y en tiendas holandesas como Nexus.[4]"
+   ],
+   [
+    "1991",
+    "Aparece descrita en <em>PiHKAL</em>, de Alexander y Ann Shulgin.[8]"
+   ],
+   [
+    "2018",
+    "Primer estudio en personas, con dieciséis voluntarios, en Barcelona.[1]"
+   ],
+   [
+    "2023",
+    "Un ensayo con placebo en Maastricht la compara con la psilocibina.[2]"
+   ],
+   [
+    "Años 2020",
+    "En España se extiende el «tusi», un polvo rosa que casi nunca la contiene.[6]"
    ]
   ],
-  "nombres": [],
+  "nombres": [
+   [
+    "2C-B",
+    "castellano e inglés"
+   ],
+   [
+    "4-bromo-2,5-dimetoxifenetilamina",
+    "nombre químico"
+   ],
+   [
+    "Erox, Performax",
+    "nombres comerciales de los años ochenta"
+   ],
+   [
+    "Nexus",
+    "nombre de las tiendas holandesas"
+   ],
+   [
+    "bees, bromo",
+    "inglés coloquial"
+   ],
+   [
+    "venus",
+    "castellano coloquial"
+   ],
+   [
+    "tusi",
+    "apodo prestado, casi siempre a otra mezcla"
+   ]
+  ],
   "nota_nombres": "",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
-  "etq": "Contexto y cuidado",
-  "titulo": "Origen y contexto",
+  "etq": "Territorio y cuidado",
+  "titulo": "Sin territorio, con una genealogía",
   "parrafos": [
-   "Shulgin la sintetizó en 1974 y descubrió su actividad el 25 de junio de 1975, describiéndola como «bellamente activa»; la escribió después en PiHKAL.[6]"
+   "El 2C-B no tiene pueblos, ni paisaje, ni plantas: su origen es un laboratorio de Estados Unidos, y de ahí pasó a unas tiendas de Europa y a las fiestas.[3][4] El mapa señala ese punto de partida, no un lugar de tradición. Su única genealogía es química, y lleva a los cactus de mescalina."
   ],
   "uicn": null,
   "ayuda": [
-   "Informarse en fuentes fiables.",
-   "Distinguir investigación, experiencia y uso regulado.",
-   "Respetar los marcos legales y clínicos."
+   "No confundir el parentesco químico con la mescalina con un linaje cultural: no lo hay.",
+   "Recordar que lo vendido como «tusi» o «cocaína rosa» casi nunca es 2C-B.[6]",
+   "No llamar «ceremonia» a un consumo de fiesta: son contextos distintos, con riesgos distintos."
   ],
   "foto": null,
   "mapa": {
    "img": "mapa-2c-b.svg",
    "alt": "Mapa de Estados Unidos.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Origen de la síntesis"
     ]
    ]
@@ -137,30 +176,65 @@
  },
  "quimica": {
   "id": "quimica",
-  "etq": "Química y mecanismo",
-  "titulo": "Un agonista parcial serotoninérgico",
+  "etq": "Qué contiene",
+  "titulo": "Un agonista parcial, y poco más",
   "parrafos": [
-   "Actúa como agonista parcial de los receptores 5-HT2A, 5-HT2B y 5-HT2C.[4]",
-   "Hay evidencia contradictoria sobre su acción en 5-HT2A: unos estudios apuntan a agonista parcial y otros a antagonista.[3]",
-   "Provoca una respuesta débil en las vías de señalización de 5-HT2A, y en orina se han detectado la sustancia y nueve metabolitos.[4]"
+   "Se une a varios receptores de serotonina, sobre todo a los 5-HT2A, 5-HT2B y 5-HT2C, y los activa solo en parte: es un agonista parcial. El 5-HT2A es el receptor que comparten los psicodélicos clásicos y el que explica los cambios en la percepción.[1] Sobre los transportadores de serotonina y noradrenalina actúa con muy poca fuerza, al contrario que las anfetaminas.[1]",
+   "Por eso no se parece a la MDMA: no provoca una descarga de serotonina, y en un ensayo con placebo no aumentó la empatía medida con pruebas de laboratorio.[2] El cuerpo lo elimina sobre todo con las monoaminooxidasas, y en orina se han identificado el compuesto intacto y nueve metabolitos.[1]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "2C-B",
+    "clase": "Fenetilamina de síntesis",
+    "img": "2c-b.svg",
+    "texto": "Agonista parcial de los receptores 5-HT2A, 5-HT2B y 5-HT2C, la vía de los psicodélicos clásicos.[1]"
+   },
+   {
+    "nombre": "Serotonina",
+    "clase": "Triptamina del cuerpo",
+    "img": "serotonina.svg",
+    "texto": "El mensajero propio de esos receptores, que interviene en la percepción, el ánimo y el pensamiento.[1]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Lo que se describe",
+  "titulo": "Corta, sensorial y muy dependiente de la cantidad",
   "parrafos": [
-   "Shulgin la resumió en PiHKAL como un «lujo de realce sensorial», visual, sexual y gustativo, con un mínimo de distorsión.[2]",
-   "Se describe una curva dosis-respuesta muy empinada, por lo que pequeñas diferencias cambian mucho la experiencia.[3]"
+   "Empieza entre los veinte minutos y la hora y cuarto, a menudo con náuseas, escalofríos o inquietud. Lo más intenso llega entre la primera y la tercera hora: colores vivos, patrones, superficies que parecen moverse, más sensibilidad al tacto y a la música, risa. En el estudio de Barcelona todo había pasado a las seis horas.[1][5]",
+   "La curva es muy empinada: una diferencia pequeña en la cantidad cambia la experiencia entera.[5] En el ensayo de Maastricht produjo mejor ánimo que la psilocibina y menos malestar, con una disolución del yo parecida pero una duración más corta; los dos enlentecieron los movimientos y empeoraron la memoria espacial.[2]"
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 10,
+   "tramos": [
+    [
+     "a",
+     0.33,
+     1.25,
+     "Sube"
+    ],
+    [
+     "b",
+     1.25,
+     3,
+     "Pico"
+    ],
+    [
+     "c",
+     3,
+     6,
+     "Baja"
+    ]
+   ],
    "res": [
     [
-     "Duración",
-     "entre 4 y 8 horas por vía oral, según una fuente divulgativa[5]"
+     "Empieza",
+     "20–75 min"
+    ],
+    [
+     "Dura",
+     "4–8 h, con alguna hora más de resaca"
     ]
    ]
   }
@@ -169,12 +243,12 @@
   "id": "investigacion",
   "etq": "Investigación",
   "titulo": "Qué se ha estudiado",
-  "nivel": 2,
+  "nivel": 3,
   "parrafos": [
-   "Existe poca investigación en comparación con los psicodélicos clásicos.[5]",
-   "Hay estudios sobre su farmacología en humanos y sus efectos en cortisol.[4]"
+   "No hay ningún medicamento con 2C-B ni ensayos en ningún trastorno: lo que existe son dos estudios pequeños con personas sanas y con experiencia previa.[5]",
+   "El primero, en Barcelona, siguió a dieciséis voluntarios que lo tomaron por su cuenta: aumentó la euforia, cambió la percepción de colores, formas y luces, y subió la tensión y el pulso durante unas cuatro horas.[1] El segundo, en Maastricht, comparó a doble ciego el 2C-B con la psilocibina y con placebo en veintidós adultos.[2]"
   ],
-  "alcance": "Farmacología básica y estudios observacionales; sin ensayos clínicos terapéuticos consolidados."
+  "alcance": "Dos estudios con personas sanas y con experiencia. No dicen nada sobre el uso repetido ni sobre personas con problemas de salud."
  },
  "cuidado": {
   "id": "cuidado",
@@ -182,49 +256,87 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Pureza",
-    "Las sustancias del mercado ilícito suelen venir adulteradas o con impurezas.[1]"
+    "Lo más delicado",
+    "No saber qué se toma. El «tusi» o «cocaína rosa» casi nunca lleva 2C-B: en 470 muestras analizadas en España, solo diecisiete lo contenían.[6]"
    ],
    [
-    "Salud",
-    "Aumenta frecuencia cardiaca y presión arterial.[3]"
+    "El cuerpo",
+    "Sube la tensión arterial y el pulso durante unas horas.[1] Desaconsejado con hipertensión, arritmias o enfermedad del corazón.[5]"
    ],
    [
-    "Evidencia",
-    "Hay poca investigación clínica.[5]"
+    "Lo que no se mezcla",
+    "El litio y el tramadol, por el riesgo de convulsiones. Los IMAO lo potencian de forma imprevisible.[5]"
+   ],
+   [
+    "La salud mental",
+    "Antecedentes personales o familiares de psicosis o trastorno bipolar: la investigación con psicodélicos excluye a estas personas.[5]"
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "PiHKAL",
+   "autor": "Alexander Shulgin y Ann Shulgin · 1991",
+   "img": "biblioteca/portadas/libro-367.jpg",
+   "url": "biblioteca/pihkal/"
+  },
+  {
+   "titulo": "The Shulgin Index, Volume One",
+   "autor": "Alexander Shulgin, Tania Manning y Paul F. Daley · 2011",
+   "img": "biblioteca/portadas/libro-376.jpg",
+   "url": "biblioteca/the-shulgin-index-volume-one/"
+  },
+  {
+   "titulo": "Psiconautas",
+   "autor": "Juanjo Piñeiro · 2000",
+   "img": null,
+   "url": "biblioteca/psiconautas-2/"
+  }
+ ],
  "parientes": [
   [
    "molecula",
    "Mescalina",
-   "Fenetilamina natural",
-   "Su pariente estructural.",
+   "Fenetilamina de los cactus",
+   "Su pariente químico, natural y mucho más largo.",
    "enciclopedia/mescalina/"
   ],
   [
    "molecula",
    "MDMA",
-   "Entactógeno",
-   "Mezcla histórica «Nexus flip».",
+   "Empatógeno de laboratorio",
+   "Aquella a la que sustituyó en los años ochenta.",
    "enciclopedia/mdma/"
+  ],
+  [
+   "molecula",
+   "Psilocibina",
+   "Triptamina de los hongos",
+   "Con la que se comparó en el ensayo de Maastricht.",
+   "enciclopedia/psilocibina/"
+  ],
+  [
+   "molecula",
+   "Ketamina",
+   "Disociativo de hospital",
+   "El componente principal de casi todo el «tusi».",
+   "enciclopedia/ketamina/"
   ]
  ],
  "fuentes": [
-  "Wikipedia. <em>2C-B</em>. en.wikipedia.com/wiki/2cb.",
-  "Wikiwand. <em>2C-B</em> (PiHKAL). wikiwand.com/en/articles/2CB.",
-  "Drug Science. <em>2C-B</em>. drugscience.org.uk/2c-b.",
-  "Artículo de farmacología de 2C-B, PubMed Central. pmc.ncbi.nlm.nih.gov/articles/PMC5859368.",
-  "Healing Maps. <em>2C-B: Receptor Action, Effects, &amp; More</em>. healingmaps.com/?p=31267.",
-  "Erowid. <em>2C-B basics</em>. erowid.org/2cb/2cb_basics.shtml.",
-  "Healing Maps. <em>2C-B – Graceful, Erotic, and Sensual?</em>. healingmaps.com/2c-b-effects-dosage/."
+  "Papaseit E, Farré M, Pérez-Mañá C, et al. Acute pharmacological effects of 2C-B in humans: an observational study. Front Pharmacol. 2018;9:206. ddd.uab.cat/pub/artpub/2018/253483/fphar-09-00206.pdf",
+  "Mallaroni P, Mason NL, Reckweg JT, et al. Assessment of the acute effects of 2C-B vs psilocybin on subjective experience, mood and cognition. Clin Pharmacol Ther. 2023 (versión de acceso abierto). biorxiv.org/content/10.1101/2023.02.16.528808v1.full.pdf",
+  "Erowid. 2C-B basics. erowid.org/2cb/2cb_basics.shtml",
+  "Wikipedia (Wikiwand). 2C-B: historia y nombres comerciales. wikiwand.com/en/articles/2C-B",
+  "APDER. Guía completa: 2C-B. 2026. apder.org/sustancias/2c-b/",
+  "Vidal Giné C, de la Vega Moreno B, Navarro López J. Los mercados de drogas en España vistos a través de un servicio de análisis de sustancias. Energy Control; 2025. Citado en la guía de 2C-B de APDER. apder.org/sustancias/2c-b/",
+  "Agencia de la Unión Europea sobre Drogas (EUDA). Other drugs: the current situation in Europe. European Drug Report 2025. Citado en la guía de 2C-B de APDER. apder.org/sustancias/2c-b/",
+  "Shulgin A, Shulgin A. <em>PiHKAL: A Chemical Love Story</em>. Transform Press; 1991. Citado en Papaseit et al. 2018 y en la guía de APDER."
  ],
  "tipo_txt": "Molécula",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Yopo",
   "yopo"
@@ -232,5 +344,11 @@
  "siguiente": [
   "4-AcO-DMT",
   "4-aco-dmt"
- ]
+ ],
+ "portada": {
+  "img": "2c-b-hero.jpg",
+  "alt": "Dibujo de la estructura química de 2C-B.",
+  "pie": "Estructura química de 2C-B (4-bromo-2,5-dimetoxifenetilamina).",
+  "cred": "Dibujo de APDER"
+ }
 }

@@ -129,10 +129,10 @@
   "mapa": {
    "img": "mapa-marihuanilla.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre Asia oriental y Siberia.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área nativa aproximada de la marihuanilla"
     ]
    ]
@@ -150,7 +150,7 @@
    {
     "nombre": "Leonurina",
     "clase": "Alcaloide",
-    "img": null,
+    "img": "leonurina.svg",
     "texto": "Compuesto citado en las hojas.[6]"
    }
   ]
@@ -238,11 +238,11 @@
  "galeria": [],
  "revisado": "24 de noviembre de 2026",
  "anterior": [
-  "Mapacho",
-  "mapacho"
+  "Maquira",
+  "maquira"
  ],
  "siguiente": [
-  "Matamoscas",
-  "amanita-muscaria"
+  "Mascagnia",
+  "mascagnia"
  ]
 }

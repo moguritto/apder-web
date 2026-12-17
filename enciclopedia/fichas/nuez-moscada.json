@@ -138,10 +138,10 @@
   "mapa": {
    "img": "mapa-nuez-moscada.svg",
    "alt": "Mapa con zonas sombreadas en ocre sobre las Molucas y el sur de India.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Origen y cultivo de la nuez moscada"
     ]
    ]
@@ -161,13 +161,13 @@
    {
     "nombre": "Miristicina",
     "clase": "Fenilpropanoide",
-    "img": null,
+    "img": "miristicina.svg",
     "texto": "Principal componente psicoactivo atribuido a la nuez moscada.[7]"
    },
    {
     "nombre": "Elemicina",
     "clase": "Fenilpropanoide",
-    "img": null,
+    "img": "elemicina.svg",
     "texto": "Segundo compuesto psicoactivo propuesto.[7]"
    }
   ]
@@ -262,7 +262,7 @@
   "nuez-de-betel"
  ],
  "siguiente": [
-  "Ololiuqui",
-  "ololiuqui"
+  "Nuez vómica",
+  "nuez-vomica"
  ]
 }

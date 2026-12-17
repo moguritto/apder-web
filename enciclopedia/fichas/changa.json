@@ -1,145 +1,162 @@
 {
  "slug": "changa",
  "tipo": "preparado",
- "migas": "Preparado · Mezcla moderna · Australia",
+ "migas": "Preparado · Mezcla moderna para fumar · Australia y festivales de medio mundo",
  "nombre": "Changa",
  "cientifico": "DMT con planta inhibidora de la MAO",
  "autoridad": "",
- "descripcion": "Changa: mezcla moderna para fumar que combina DMT con plantas inhibidoras de la MAO, creada en Australia hacia 2003–2004; no es una tradición indígena.",
- "entrada": "Una mezcla de hierbas para fumar que combina DMT con una planta con inhibidores de la monoaminooxidasa (IMAO), casi siempre la liana del ayahuasca o la ruda siria. La creó el australiano Julian Palmer en 2003–2004 y la difundió después por festivales de varios continentes. Es una invención moderna inspirada en el saber amazónico, no una tradición indígena.[1][2]",
- "otros": "changa · xanga · fumable de ayahuasca · smokeable ayahuasca",
- "portada": {
-  "img": "changa-hero.jpg",
-  "alt": "Fotografía: Hojas de Banisteriopsis caapi, una de las plantas que se mezclan en la changa.",
-  "pie": "Hojas de <em>Banisteriopsis caapi</em>, una de las plantas que se mezclan en la changa.",
-  "cred": "Forest y Kim Starr · CC BY 3.0"
- },
+ "descripcion": "Changa: la mezcla de DMT y liana de ayahuasca para fumar. Quién la inventó en Australia, cómo se extendió, qué contiene, qué se sabe y sus riesgos.",
+ "entrada": "Es una mezcla de hierbas para fumar que lleva DMT y una planta que frena la enzima MAO, casi siempre la liana del ayahuasca. Nació en Australia hacia 2003 y viajó de festival en festival. No es una tradición indígena.[1][2]",
+ "otros": "changa · xanga · ayahuasca fumable · smokable ayahuasca",
  "vistazo": [
   [
    "que",
    "Qué es",
-   "Mezcla fumable de DMT e inhibidores de la MAO"
+   "Mezcla de hierbas para fumar con DMT"
   ],
   [
    "territorio",
    "Territorio",
-   "Origen en Australia; difusión mundial"
+   "Nacida en Australia; hoy, en festivales de medio mundo"
   ],
   [
    "parte",
    "Parte usada",
-   "Hierbas con DMT o extracto sobre hierbas IMAO"
+   "Liana de ayahuasca y otras hierbas, impregnadas de DMT"
   ],
   [
    "activos",
    "Principios activos",
-   "DMT y alcaloides β-carbolínicos"
+   "DMT y alcaloides de la harmala"
   ],
   [
    "tiempo",
    "Empieza y dura",
-   "Experiencia más breve que la del ayahuasca, según una fuente divulgativa"
+   "Segundos · 15–30 min"
   ],
   [
    "pueblos",
    "Quién guarda su memoria",
-   "Sin pueblo originario; el conocimiento de mezclar DMT e IMAO viene de culturas amazónicas"
+   "Ningún pueblo: es una invención reciente"
   ]
  ],
- "guia": null,
+ "guia": {
+  "titulo": "Guía completa del DMT",
+  "texto": "Qué es, cómo actúa, interacciones y quién no debería tomarlo.",
+  "url": "sustancias/dmt/"
+ },
  "planta": {
   "id": "la-planta",
-  "etq": "Ingredientes",
-  "titulo": "Dos piezas",
+  "etq": "Qué es",
+  "titulo": "Una liana, unas hierbas y un cristal",
   "parrafos": [
-   "La changa consta de dos componentes principales: dimetiltriptamina (DMT) y un inhibidor de la monoaminooxidasa (IMAO), típicamente de origen vegetal como <em>Banisteriopsis caapi</em> o <em>Peganum harmala</em> (ruda siria).[1]",
-   "Las plantas con DMT que se usan en estas mezclas incluyen especies de <em>Mimosa</em>, <em>Psychotria viridis</em>, <em>Diplopterys cabrerana</em> y <em>Acacia</em>.[1]",
-   "A menudo se añaden otras hierbas, como pasiflora, menta, gordolobo o loto azul, para modificar la experiencia.[3]",
-   "No hay una receta única: las mezclas varían mucho según los ingredientes y su proporción, y hay debate sobre qué es una «verdadera» changa.[4][5]"
+   "La changa es una mezcla vegetal, parda y en trozos, que se fuma. Su base suele ser la hoja o la corteza triturada de la liana del ayahuasca, <em>Banisteriopsis caapi</em>, impregnada de DMT. En Australia, esa DMT sale casi siempre de acacias locales como <em>Acacia obtusifolia</em> o <em>A. acuminata</em>.[1]",
+   "Se le añaden otras hierbas: pasiflora, gordolobo, menta, caléndula, loto azul o damiana. No hay una receta única, y cada mezcla cambia la experiencia.[1][2] En vez de la liana, a veces se usa ruda siria.[2][5]"
   ],
   "rasgos": [
    [
-    "Tipo",
-    "Mezcla para fumar"
+    "Base",
+    "Liana de ayahuasca o ruda siria, con DMT"
    ],
    [
-    "Activos",
-    "DMT + IMAO"
+    "Elaboración",
+    "Hierbas secas impregnadas de un extracto"
    ],
    [
-    "Creada",
-    "Australia, 2003–2004"
+    "Quién lo hace",
+    "Mezcladores y vendedores, sin linaje"
    ],
    [
-    "Variantes",
-    "Muchas, sin receta fija"
+    "Origen",
+    "Australia, 2003–2004[3]"
    ]
   ],
   "foto": null,
   "lamina": null,
-  "aviso": "Ficha descriptiva; no incluye recetas ni indicaciones de preparación."
+  "aviso": null
  },
  "tradicion": {
   "id": "memoria",
   "etq": "Memoria y tradición",
-  "titulo": "Una invención reciente",
+  "titulo": "Una invención de festival",
   "parrafos": [
-   "La changa fue nombrada y desarrollada por el australiano Julian Palmer en 2003–2004; desde mediados de esa década la promovió en festivales de Europa, Asia, África y Sudamérica.[1][6]",
-   "Palmer la concibió como alternativa a fumar cristales de DMT puros, que a su juicio dejaban a menudo a las personas desbordadas.[6]",
-   "Según se cuenta, el nombre surgió durante una sesión de ayahuasca en la que Palmer «pidió» un nombre.[1]",
-   "Un texto de Erowid recuerda que mezclas de DMT con sustratos de caapi ya se describían en 2006 en <em>The Entheogen Review</em>, sin llamarlas changa, y que en 1985 Gracie y Zarkov describieron experiencias con extractos fumados de pasiflora, ruda siria y caapi.[7]",
-   "El conocimiento de mezclar DMT con inhibidores de la MAO procede de culturas nativas.[1]",
-   "Como dice Palmer, la changa «es ya su propia tradición».[8]"
+   "La idea de fumar DMT con una planta que la potencia no es nueva. En 1985 Gracie y Zarkov describieron extractos fumados de pasiflora, ruda siria y liana de caapi como potenciadores de la DMT, y en 2006 <em>The Entheogen Review</em> publicó dos mezclas para fumar sobre liana, aún sin nombre.[1]",
+   "El nombre llegó con el australiano Julian Palmer, que la creó y bautizó entre 2003 y 2004. Buscaba una alternativa a fumar cristales de DMT puros, que a su juicio dejaban desbordada a mucha gente.[3] Según se cuenta, el nombre le vino durante una sesión de ayahuasca.[2]",
+   "Desde mediados de esa década la llevó a festivales de Europa, Asia, África y Sudamérica, del Rainbow Serpent australiano al Boom de Portugal, donde en 2008 dio el salto fuera de su país.[2][3] El antropólogo Graham St John la estudió dentro de lo que llama la cultura de los análogos del ayahuasca en Australia.[4]"
   ],
   "cronologia": [
    [
     "1985",
-    "Gracie y Zarkov describen extractos fumados con plantas β-carbolínicas"
+    "Gracie y Zarkov describen extractos fumados que potencian la DMT.[1]"
+   ],
+   [
+    "1993",
+    "Terence McKenna cuenta que fumaba corteza de caapi.[1]"
    ],
    [
     "2003–2004",
-    "Julian Palmer crea la changa"
+    "Julian Palmer crea y nombra la changa en Australia.[3]"
    ],
    [
-    "Mediados de los 2000",
-    "Difusión por festivales en varios continentes"
+    "2005",
+    "Primera mención en internet, un relato de experiencia en Erowid.[1]"
+   ],
+   [
+    "2008",
+    "Llega al Boom Festival de Portugal y se extiende por Europa.[2]"
+   ],
+   [
+    "2014",
+    "Palmer publica <em>Articulations</em>, sobre los usos y sentidos de los psicodélicos.[3]"
+   ],
+   [
+    "2019",
+    "Ona y Troncoso publican el primer caso clínico con changa.[5]"
    ]
   ],
   "nombres": [
    [
-    "changa, xanga",
-    "nombre moderno"
+    "changa",
+    "nombre que le dio Palmer"
+   ],
+   [
+    "xanga",
+    "variante gráfica"
    ],
    [
     "ayahuasca fumable",
-    "descripción popular"
+    "castellano"
+   ],
+   [
+    "smokable ayahuasca",
+    "inglés"
    ]
   ],
-  "nota_nombres": "",
+  "nota_nombres": "Lo de «ayahuasca fumable» es una imagen, no una equivalencia: ni se toma igual ni dura lo mismo.[2]",
   "banda": null
  },
  "territorio": {
   "id": "territorio",
   "etq": "Territorio y cuidado",
-  "titulo": "De Australia al mundo",
+  "titulo": "De las acacias australianas al mundo",
   "parrafos": [
-   "Según un colaborador de Erowid, la changa se produce sobre todo en Australia.[7]",
-   "Una de sus bases es el DMT extraído de especies locales de <em>Acacia</em>.[8]"
+   "Se produce sobre todo en Australia, donde las acacias dan la DMT de la mezcla.[1] Desde allí viajó por los circuitos de festivales y llegó a casi todos los continentes.[3]",
+   "Toma su idea del saber amazónico, que une una planta con DMT y otra que la deja actuar, pero no procede de ningún pueblo concreto.[2]"
   ],
   "uicn": null,
   "ayuda": [
-   "Conocer que es una creación moderna.",
-   "Respetar la tradición amazónica de la que toma ideas.",
-   "No confundirla con una medicina tradicional."
+   "No recolectar acacias silvestres de forma que se dañen sus poblaciones.",
+   "No presentarla como medicina tradicional.",
+   "Reconocer a los pueblos amazónicos de los que toma la idea."
   ],
   "foto": null,
   "mapa": {
    "img": "mapa-changa.svg",
    "alt": "Mapa con Australia sombreada.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Origen de la changa"
     ]
    ]
@@ -148,42 +165,85 @@
  "quimica": {
   "id": "quimica",
   "etq": "Qué contiene",
-  "titulo": "DMT y β-carbolinas",
+  "titulo": "Una molécula breve y un freno que la alarga",
   "parrafos": [
-   "La DMT por vía fumada se potencia y alarga con los alcaloides β-carbolínicos de la planta IMAO.[9]",
-   "Una fuente divulgativa describe una experiencia en torno a un 75 % más corta y más suave que la del ayahuasca; es una valoración de esa fuente.[5]",
-   "Los alcaloides IMAO de la hoja de <em>B. caapi</em> están en concentraciones bajas, de aproximadamente 0,28–0,7 %, según Erowid.[7]"
+   "Fumada sola, la DMT dura unos minutos, porque la enzima MAO la destruye enseguida. La liana y la ruda siria aportan alcaloides de la harmala, que frenan esa enzima y alargan el efecto.[2][6]",
+   "La hoja de caapi tiene poca harmala, menos del 1 %, y no está claro cuánto llega a frenar la enzima al fumarla.[1] Un análisis de una muestra encontró DMT y otras tres sustancias sin identificar.[1]"
   ],
-  "moleculas": []
+  "moleculas": [
+   {
+    "nombre": "DMT",
+    "clase": "Triptamina",
+    "img": "dmt.svg",
+    "texto": "La molécula visionaria. Activa el receptor de serotonina 5-HT2A.[6]"
+   },
+   {
+    "nombre": "Harmina",
+    "clase": "β-carbolina",
+    "img": "ayahuasca.svg",
+    "texto": "Está en la liana y en la ruda siria: frena la enzima MAO.[2]"
+   },
+   {
+    "nombre": "Harmalina",
+    "clase": "β-carbolina",
+    "img": "harmalina.svg",
+    "texto": "Está en la semilla de la ruda siria y hace el mismo papel.[2]"
+   }
+  ]
  },
  "experiencia": {
   "id": "experiencia",
   "etq": "La experiencia",
-  "titulo": "Más breve que el ayahuasca",
+  "titulo": "Más suave y más larga que la DMT sola",
   "parrafos": [
-   "Las fuentes divulgativas la describen como más breve y suave que el ayahuasca, y más sostenida que la DMT fumada sola.[9][5]",
-   "No hay datos fiables de aparición ni de duración procedentes de estudios."
+   "Como toda DMT inhalada, llega en segundos.[6] Quien la ha comparado la describe más suave y más larga que la DMT sola, pero profunda; hay quien habla de un cosquilleo en las manos, los «dedos de changa».[1]",
+   "El efecto dura de quince a treinta minutos, frente a las horas del ayahuasca.[2] Es breve, pero no leve: puede costar tiempo integrar lo vivido."
   ],
   "tiempo": {
-   "horas": 0,
-   "tramos": [],
+   "horas": 40,
+   "tramos": [
+    [
+     "a",
+     0,
+     1,
+     "Sube"
+    ],
+    [
+     "b",
+     1,
+     15,
+     "Efecto pleno"
+    ],
+    [
+     "c",
+     15,
+     30,
+     "Baja"
+    ]
+   ],
    "res": [
     [
+     "Empieza",
+     "En segundos"
+    ],
+    [
      "Dura",
-     "más breve que el ayahuasca (fuente divulgativa)"
+     "15–30 min"
     ]
-   ]
+   ],
+   "unidad": "min"
   }
  },
  "investigacion": {
   "id": "investigacion",
   "etq": "Investigación",
   "titulo": "Qué se ha estudiado",
-  "nivel": 1,
+  "nivel": 2,
   "parrafos": [
-   "Hay poca investigación formal: los datos vienen de informes de usuarios, de divulgación y de análisis de muestras.[7]"
+   "Sus dos componentes, la DMT y las harmalas, están bien estudiados por separado. De la mezcla, en cambio, solo hay relatos de usuarios, análisis de muestras y un caso clínico.[1][6]",
+   "Ese caso, publicado en 2019, describe un alivio del dolor que duró mucho tiempo después de fumarla. Los autores lo consideran una pista preliminar y piden más estudios.[5]"
   ],
-  "alcance": "Casi sin investigación formal."
+  "alcance": "Un solo caso, sin grupo de comparación: no demuestra que funcione."
  },
  "cuidado": {
   "id": "cuidado",
@@ -191,64 +251,97 @@
   "titulo": "Lo que conviene saber antes",
   "tarjetas": [
    [
-    "Composición variable",
-    "Las dosis y los ingredientes varían mucho entre muestras.[4]"
+    "Lo más delicado",
+    "Lleva un inhibidor de la MAO: con antidepresivos, estimulantes, MDMA o tramadol puede causar un síndrome serotoninérgico, muy peligroso.[6]"
    ],
    [
-    "Contexto",
-    "Es una creación reciente, no una práctica de pueblos originarios.[1][6]"
+    "Lo repentino",
+    "Llega en segundos: caídas, quemaduras y pánico. Sube el pulso y la tensión.[6]"
    ],
    [
-    "Interacciones",
-    "Los inhibidores de la MAO pueden interactuar con otras sustancias y con fármacos."
+    "Composición incierta",
+    "Cada mezcla es distinta y quien la vende no siempre sabe lo que lleva.[1][2]"
+   ],
+   [
+    "Si algo va mal",
+    "Fiebre, rigidez, temblores fuertes, confusión o convulsiones: llamar al 112.[6]"
    ]
   ],
   "parecidos": null
  },
- "libros": [],
+ "libros": [
+  {
+   "titulo": "Ayahuasca Analogues",
+   "autor": "Jonathan Ott · 1994",
+   "img": "biblioteca/portadas/libro-369.jpg",
+   "url": "biblioteca/ayahuasca-analogues/"
+  },
+  {
+   "titulo": "Shamanic Snuffs or Entheogenic Errhines",
+   "autor": "Jonathan Ott",
+   "img": null,
+   "url": "biblioteca/shamanic-snuffs-or-entheogenic-errhines-600/"
+  },
+  {
+   "titulo": "A ciência encantada de Jurema",
+   "autor": "Marcelo Leite · 2025",
+   "img": null,
+   "url": "biblioteca/a-ciencia-encantada-de-jurema/"
+  }
+ ],
  "parientes": [
   [
-   "planta",
-   "Chacruna",
-   "Psychotria viridis",
-   "Una de las plantas con DMT que se usan.",
-   "enciclopedia/chacruna/"
+   "preparado",
+   "Ayahuasca",
+   "Banisteriopsis caapi + Psychotria viridis",
+   "La bebida amazónica de la que toma la idea.",
+   "enciclopedia/ayahuasca/"
   ],
   [
    "planta",
    "Acacias",
    "Acacia spp.",
-   "Fuente de DMT en la changa australiana.",
+   "Dan la DMT de la changa australiana.",
    "enciclopedia/acacias/"
   ],
   [
-   "preparado",
-   "Ayahuasca",
-   "Banisteriopsis caapi + Psychotria viridis",
-   "La bebida amazónica de la que se inspira.",
-   "enciclopedia/ayahuasca/"
+   "planta",
+   "Ruda siria",
+   "Peganum harmala",
+   "El otro freno de la MAO que se usa.",
+   "enciclopedia/ruda-siria/"
+  ],
+  [
+   "planta",
+   "Jurema",
+   "Mimosa tenuiflora",
+   "Otra gran fuente vegetal de DMT.",
+   "enciclopedia/jurema/"
   ]
  ],
  "fuentes": [
-  "Wikipedia. <em>Changa (drug)</em>. en.wikipedia.org/wiki/Changa_(drug).",
-  "Double Blind Mag. <em>What to Know About Changa, the Smokable «Ayahuasca»</em>. newsletter.doubleblindmag.com/p/what-to-know-about-changa-the-smokable-ayahuasca.",
-  "Double Blind Mag. <em>DMT plants</em>. doubleblindmag.com/dmt-plants/.",
-  "Double Blind Mag. <em>What is changa, smokeable ayahuasca?</em>. doubleblindmag.com/what-is-changa-smokeable-ayahausca/.",
-  "Tripsitter. <em>Changa: Smokeable Ayahuasca</em>. tripsitter.substack.com/p/changa.",
-  "Wikipedia. <em>Julian Palmer</em>. en.wikipedia.org/wiki/Julian_Palmer.",
-  "Erowid. <em>Got Changa?</em>. erowid.org/dmt/dmt_article1.shtml.",
-  "Knowledge Mapping (HEIG-VD). Changa. knowledge-mapping.heig-vd.ch/view/3083.",
-  "Healing Maps. <em>What Is Changa?</em>. healingmaps.com/what-is-changa-effects-dosage-recipes/."
+  "Hanna J. Got Changa? <em>Erowid Extracts</em> 15. 2008. erowid.org/dmt/dmt_article1.shtml.",
+  "Wikipedia. Changa (drug) (con St John G 2015 y 2017; Berger M 2017; Palmer J 2014). en.wikipedia.org/wiki/Changa_(drug).",
+  "Wikipedia. Julian Palmer. en.wikipedia.org/wiki/Julian_Palmer.",
+  "St John G. Aussiewaska: A Cultural History of Changa and Ayahuasca Analogues in Australia. En: Labate BC, Cavnar C, Gearin AK (eds.). <em>The World Ayahuasca Diaspora</em>. Routledge; 2017. Citado en Wikipedia. en.wikipedia.org/wiki/Changa_(drug).",
+  "Ona G, Troncoso S. Long-lasting analgesic effect of the psychedelic drug changa: A case report. <em>J Psychedelic Stud</em>. 2019;3(1):7-13. doi:10.1556/2054.2019.001. open-foundation.org/long-lasting-analgesic-effect-of-the-psychedelic-drug-changa-a-case-report/.",
+  "APDER. DMT: guía completa (interacciones, riesgos y tiempos). apder.org/sustancias/dmt/."
  ],
  "tipo_txt": "Preparado",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
   "Chaliponga",
   "chaliponga"
  ],
  "siguiente": [
-  "Chiric sanango",
-  "chiric-sanango"
- ]
+  "Chautle",
+  "chautle"
+ ],
+ "portada": {
+  "img": "changa-hero.jpg",
+  "alt": "Fotografía: Hojas de Banisteriopsis caapi, una de las plantas que se mezclan en la changa.",
+  "pie": "Hojas de <em>Banisteriopsis caapi</em>, una de las plantas que se mezclan en la changa.",
+  "cred": "Forest y Kim Starr · CC BY 3.0"
+ }
 }

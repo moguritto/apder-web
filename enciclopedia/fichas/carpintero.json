@@ -1,0 +1,343 @@
+{
+ "slug": "carpintero",
+ "tipo": "planta",
+ "migas": "Planta · Acantáceas · De México a la Sudamérica tropical",
+ "nombre": "Carpintero",
+ "cientifico": "Justicia pectoralis",
+ "autoridad": "Jacq.",
+ "descripcion": "Carpintero (Justicia pectoralis): la hierba aromática que se añade al rapé yanomami de virola. Cómo es, qué contiene y qué se ha estudiado.",
+ "entrada": "Es una hierba baja de hojas fragantes. Los yanomami a veces la añaden seca a su rapé de resina de virola, según ellos para que huela mejor. En el Caribe y en Brasil es una planta medicinal de uso diario.[1][3]",
+ "otros": "tilo · curía · curibano · chambá · trevo-cumaru · carpenter’s bush · <em>Dianthera pectoralis</em>",
+ "vistazo": [
+  [
+   "que",
+   "Qué es",
+   "Hierba aromática perenne, de olor dulce"
+  ],
+  [
+   "territorio",
+   "Territorio",
+   "De México y Centroamérica a la Sudamérica tropical"
+  ],
+  [
+   "parte",
+   "Parte usada",
+   "Las hojas secas y molidas, en el rapé"
+  ],
+  [
+   "activos",
+   "Principios activos",
+   "Cumarina y umbeliferona; triptaminas discutidas"
+  ],
+  [
+   "tiempo",
+   "Empieza y dura",
+   "Sin datos fiables en las fuentes consultadas"
+  ],
+  [
+   "pueblos",
+   "Quién guarda su memoria",
+   "Los yanomami (waika) y curanderos del Caribe y Brasil"
+  ]
+ ],
+ "guia": null,
+ "planta": {
+  "id": "la-planta",
+  "etq": "Botánica",
+  "titulo": "Una hierba de olor dulce",
+  "parrafos": [
+   "Es una hierba o una mata pequeña, de hasta medio metro. Tiene hojas opuestas, estrechas y fragantes, y flores de base blanca y corola entre violeta y rosa.[5]",
+   "Su olor dulce viene de la cumarina de las hojas.[3] De ahí su nombre brasileño de trevo-cumaru.",
+   "Jacquin la describió en 1760, y su nombre, <em>pectoralis</em>, significa «del pecho».[5] Kew acepta hoy el nombre <em>Dianthera pectoralis</em>, que le dio Gmelin en 1791.[4]"
+  ],
+  "rasgos": [
+   [
+    "Familia",
+    "Acanthaceae"
+   ],
+   [
+    "Forma de vida",
+    "Hierba o mata perenne"
+   ],
+   [
+    "Flor",
+    "Blanca en la base, violeta o rosa"
+   ],
+   [
+    "Hoja",
+    "Estrecha y aromática"
+   ]
+  ],
+  "foto": null,
+  "lamina": {
+   "img": "carpintero-lamina.jpg",
+   "alt": "Lámina antigua: Michel Étienne Descourtilz, Flore médicale des Antilles. París, 1821-1829.",
+   "titulo": "Carmantine pectorale",
+   "pie": "Michel Étienne Descourtilz, <em>Flore médicale des Antilles</em>. París, 1821-1829.",
+   "cred": "Dominio público"
+  },
+  "aviso": null
+ },
+ "tradicion": {
+  "id": "memoria",
+  "etq": "Memoria y tradición",
+  "titulo": "El aroma del epená",
+  "parrafos": [
+   "En 1967 Schultes y Bo Holmstedt visitaron a los waika, un grupo yanomami, en el río Toototobi. Su rapé de resina de <em>Virola</em> era potente por sí solo, pero a veces le añadían hojas secas y molidas de esta hierba. Decían que era «para que oliera mejor».[1]",
+   "Otros estudios fueron más allá. En 1971, Chagnon y sus colegas describieron rapés yanomami hechos solo con <em>Justicia</em>, aunque sin ejemplares de herbario. En 1976, Brewer-Carías y Steyermark lo confirmaron con plantas bien identificadas.[1]",
+   "Lejos de la selva es una planta casera. En Cuba y otras islas del Caribe se toma su infusión como calmante, y en Brasil se usa contra la tos, la bronquitis y el asma.[3] Los krahô del Brasil central perfuman con sus hojas.[5]"
+  ],
+  "cronologia": [
+   [
+    "1760",
+    "Jacquin la describe como <em>Justicia pectoralis</em>.[5]"
+   ],
+   [
+    "1791",
+    "Gmelin la traslada al género <em>Dianthera</em>.[4][5]"
+   ],
+   [
+    "1967",
+    "Schultes y Holmstedt la ven añadida al rapé de virola de los waika.[1]"
+   ],
+   [
+    "1971",
+    "Se publica que los yanomami preparan rapés solo con <em>Justicia</em>.[1]"
+   ],
+   [
+    "1976",
+    "Brewer-Carías y Steyermark lo confirman con ejemplares de herbario.[1]"
+   ],
+   [
+    "1984",
+    "MacRae y Towers no encuentran alcaloides en la planta.[3][6]"
+   ],
+   [
+    "2017",
+    "Una revisión resume su uso contra el asma y su química de cumarinas.[3]"
+   ]
+  ],
+  "nombres": [
+   [
+    "carpintero, curibano",
+    "castellano"
+   ],
+   [
+    "tilo, tila",
+    "castellano de Cuba y Costa Rica"
+   ],
+   [
+    "curía",
+    "sur de México, Venezuela, Trinidad y Panamá"
+   ],
+   [
+    "chambá, anador, trevo-cumaru",
+    "portugués de Brasil"
+   ],
+   [
+    "carpenter’s bush",
+    "inglés"
+   ],
+   [
+    "<em>Dianthera pectoralis</em>",
+    "nombre aceptado hoy por Kew"
+   ]
+  ],
+  "nota_nombres": "",
+  "banda": null
+ },
+ "territorio": {
+  "id": "territorio",
+  "etq": "Territorio y cuidado",
+  "titulo": "Del monte seco a la selva",
+  "parrafos": [
+   "Es nativa de México, Centroamérica y buena parte de la Sudamérica tropical, hasta Paraguay y el noreste de Argentina. Vive sobre todo en zonas tropicales con estación seca.[4] Se ha naturalizado en Florida y en las Antillas, de Cuba a Trinidad.[4]",
+   "Su uso en el rapé se sitúa en el territorio yanomami, entre Brasil y Venezuela.[1]"
+  ],
+  "uicn": null,
+  "ayuda": [
+   "Reconocer que el rapé de virola es parte de la vida ritual yanomami.",
+   "Si se cultiva como planta medicinal, hacerlo a partir de esquejes o semillas.",
+   "No presentarla como «la planta del epená»: su papel ahí es sobre todo aromático."
+  ],
+  "foto": null,
+  "mapa": {
+   "img": "mapa-carpintero.svg",
+   "alt": "Mapa de América tropical: en color oscuro, el área aproximada del carpintero, de México al norte de Argentina; en color claro, Florida y las Antillas, donde se ha naturalizado; un punto marca el río Toototobi.",
+   "mundo": false,
+   "leyenda": [
+    [
+     "#9c4a26",
+     "Nativa"
+    ],
+    [
+     "#e3a98b",
+     "Naturalizada"
+    ]
+   ]
+  }
+ },
+ "quimica": {
+  "id": "quimica",
+  "etq": "Qué contiene",
+  "titulo": "Un perfume con preguntas",
+  "parrafos": [
+   "Sus sustancias mejor conocidas son la cumarina y la umbeliferona, que se usan para controlar la calidad de la planta.[2][3] Tiene también dihidrocumarina, justicidina B y flavonoides.[3]",
+   "La duda está en las triptaminas. Un análisis preliminar sugirió DMT en las hojas, y en 1971 se describieron triptaminas en rapés yanomami de <em>Justicia</em>.[1] Pero MacRae y Towers no hallaron alcaloides en 1984, y otros análisis tampoco.[6][3] Sigue sin aclararse.[7]"
+  ],
+  "moleculas": [
+   {
+    "nombre": "Cumarina",
+    "clase": "Lactona aromática",
+    "img": null,
+    "texto": "Da a las hojas su olor dulce.[3]"
+   },
+   {
+    "nombre": "Umbeliferona",
+    "clase": "Hidroxicumarina",
+    "img": null,
+    "texto": "La otra cumarina principal de la hoja.[2][3]"
+   },
+   {
+    "nombre": "DMT (discutida)",
+    "clase": "Triptamina",
+    "img": "dmt.svg",
+    "texto": "Sugerida en análisis antiguos sin confirmar; otros estudios no la encuentran.[1][6]"
+   }
+  ]
+ },
+ "experiencia": {
+  "id": "experiencia",
+  "etq": "La experiencia",
+  "titulo": "Lo que cambia el olor",
+  "parrafos": [
+   "En el rapé de virola, su papel declarado es el aroma.[1] No hay descripciones fiables de un efecto propio cuando se añade, ni de cuándo empieza o cuánto dura.",
+   "Como infusión se toma por su efecto calmante.[3] En animales, sus extractos tienen un efecto ansiolítico y sedante ligado al mismo receptor que las benzodiacepinas.[3]"
+  ],
+  "tiempo": {
+   "horas": 0,
+   "tramos": [],
+   "res": [
+    [
+     "Empieza",
+     "Sin datos fiables"
+    ],
+    [
+     "Dura",
+     "Sin datos fiables"
+    ]
+   ]
+  }
+ },
+ "investigacion": {
+  "id": "investigacion",
+  "etq": "Investigación",
+  "titulo": "Qué se ha estudiado",
+  "nivel": 3,
+  "parrafos": [
+   "Hay estudios en animales que describen efectos antiinflamatorios, analgésicos, broncodilatadores, ansiolíticos y anticonvulsivos.[3]",
+   "En personas hay tres ensayos pequeños con jarabes para el asma. El más riguroso, con placebo, no mejoró la función pulmonar, aunque sí la calidad de vida.[3]"
+  ],
+  "alcance": "Los estudios en personas son pequeños, con jarabes mezclados, y tratan el asma. Sobre su uso en el rapé no hay ninguno."
+ },
+ "cuidado": {
+  "id": "cuidado",
+  "etq": "Con cuidado",
+  "titulo": "Lo que conviene saber antes",
+  "tarjetas": [
+   [
+    "Lo más delicado",
+    "En el rapé, lo que pesa es la resina de virola, muy potente por sí sola.[1] Sus precauciones son las del epená."
+   ],
+   [
+    "La cumarina",
+    "Cada persona la metaboliza de forma distinta, y el zumo de pomelo aumenta su exposición.[3]"
+   ],
+   [
+    "Lo que no se mezcla",
+    "Tranquilizantes y otros sedantes: en animales actúa sobre el mismo receptor.[3]"
+   ],
+   [
+    "Un nombre que engaña",
+    "Se llama tilo, como el árbol europeo de las tisanas, pero es otra planta.[3]"
+   ]
+  ],
+  "parecidos": null
+ },
+ "libros": [
+  {
+   "titulo": "Shamanic Snuffs or Entheogenic Errhines",
+   "autor": "Jonathan Ott",
+   "img": null,
+   "url": "biblioteca/shamanic-snuffs-or-entheogenic-errhines-600/"
+  },
+  {
+   "titulo": "La chute du ciel (The Falling Sky)",
+   "autor": "Davi Kopenawa; Bruce Albert · 2010",
+   "img": null,
+   "url": "biblioteca/la-chute-du-ciel/"
+  },
+  {
+   "titulo": "Plants of the Gods",
+   "autor": "Richard Evans Schultes y Albert Hofmann · 1979",
+   "img": null,
+   "url": "biblioteca/plants-of-the-gods/"
+  }
+ ],
+ "parientes": [
+  [
+   "planta",
+   "Epená",
+   "Virola spp.",
+   "La resina a cuyo rapé se añade.",
+   "enciclopedia/epena/"
+  ],
+  [
+   "planta",
+   "Yopo",
+   "Anadenanthera peregrina",
+   "El otro gran rapé visionario del Orinoco.",
+   "enciclopedia/yopo/"
+  ],
+  [
+   "planta",
+   "Koribo",
+   "Tanaecium nocturnum",
+   "Otra hoja que se añade a un rapé amazónico.",
+   "enciclopedia/koribo/"
+  ],
+  [
+   "molecula",
+   "DMT",
+   "N,N-dimetiltriptamina",
+   "La molécula que se le atribuyó sin confirmarse.",
+   "enciclopedia/dmt/"
+  ]
+ ],
+ "fuentes": [
+  "Schultes RE. Fifteen years of study of psychoactive snuffs of South America: 1967–1982, a review. J Ethnopharmacol. 1984;11(1):17-32.",
+  "De Smet PAGM, Rivier L. Intoxicating snuffs of the Venezuelan Piaroa Indians. J Psychoactive Drugs. 1985;17(2):93-103.",
+  "Leal LKAM, Silva AH, Viana GSB. <em>Justicia pectoralis</em>, a coumarin medicinal plant have potential for the development of antiasthmatic drugs? Rev Bras Farmacogn. 2017;27(6):794-802. doi.org/10.1016/j.bjp.2017.09.005",
+  "Royal Botanic Gardens, Kew. <em>Dianthera pectoralis</em> (Jacq.) J.F.Gmel. Plants of the World Online. powo.science.kew.org/taxon/urn:lsid:ipni.org:names:47290-1",
+  "Wikipedia. «Dianthera pectoralis». es.wikipedia.org/wiki/Dianthera_pectoralis (consultada el 13-12-2026).",
+  "MacRae WD, Towers GHN. <em>Justicia pectoralis</em>: a study of the basis for its use as a hallucinogenic snuff ingredient. J Ethnopharmacol. 1984;12(1):93-111.",
+  "De Smet PAGM. A multidisciplinary overview of intoxicating snuff rituals in the western hemisphere. J Ethnopharmacol. 1985;13(1):3-49. doi.org/10.1016/0378-8741(85)90060-1"
+ ],
+ "tipo_txt": "Planta",
+ "galeria": [],
+ "revisado": "13 de diciembre de 2026",
+ "anterior": [
+  "Cardón grande",
+  "cardon-grande"
+ ],
+ "siguiente": [
+  "Cawé",
+  "cawe"
+ ],
+ "portada": {
+  "img": "carpintero-hero.jpg",
+  "alt": "Fotografía: Carpintero (Justicia pectoralis) con sus pequeñas flores lilas.",
+  "pie": "Carpintero (<em>Justicia pectoralis</em>) con sus pequeñas flores lilas.",
+  "cred": "scott.zona · CC BY 2.0"
+ }
+}

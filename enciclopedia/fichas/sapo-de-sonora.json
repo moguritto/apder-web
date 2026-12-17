@@ -8,12 +8,6 @@
  "descripcion": "Sapo de Sonora (Incilius alvarius): anfibio del desierto de Sonora cuya secreción contiene 5-MeO-DMT. Biología, historia, investigación y cuidados.",
  "entrada": "Un sapo grande del desierto de Sonora que sale de noche, tras las lluvias. Sus glándulas guardan 5-MeO-DMT, una de las triptaminas más breves e intensas que se conocen, y su uso humano es reciente y discutido.[3][4][5]",
  "otros": "sapo del río Colorado · Bufo alvarius · el sapo · sapo del desierto de Sonora",
- "portada": {
-  "img": "idx-sapo.jpg",
-  "alt": "Un sapo grande de piel lisa y parda sobre la tierra seca, con las glándulas parotoideas visibles tras los ojos.",
-  "pie": "Sapo de Sonora (<em>Incilius alvarius</em>).",
-  "cred": "Rstanton13 · CC BY-SA 4.0"
- },
  "vistazo": [
   [
    "que",
@@ -52,8 +46,8 @@
   "url": "sustancias/5-meo-dmt/"
  },
  "planta": {
-  "id": "el-animal",
-  "etq": "Biología",
+  "id": "la-planta",
+  "etq": "Zoología",
   "titulo": "Un sapo de piel lisa que espera la lluvia",
   "parrafos": [
    "Es uno de los sapos más grandes de Norteamérica: puede superar los 17 centímetros. Tiene la piel lisa, de color oliva o pardo, con grandes glándulas tras los ojos y otras en las patas.[1][2]",
@@ -138,20 +132,20 @@
    "Vive en el desierto de Sonora y zonas vecinas: el sur de Arizona y el suroeste de Nuevo México en EE. UU., y los estados mexicanos de Sonora, Sinaloa y Chihuahua.[1][2]",
    "Es un animal salvaje y su demanda en ceremonias fuera de su tierra preocupa a quienes lo cuidan; la 5-MeO-DMT sintética es la alternativa que no toca al animal."
   ],
+  "uicn": null,
   "ayuda": [
    "Preferir la 5-MeO-DMT sintética, que no requiere capturar animales.",
    "No capturar ni ordeñar sapos: es un animal salvaje de un desierto frágil.",
    "Preguntar por el origen de cualquier secreción antes de dar por buena su procedencia."
   ],
   "foto": null,
-  "uicn": null,
   "mapa": {
    "img": "mapa-sapo-de-sonora.svg",
    "alt": "Mapa con una zona sombreada en ocre sobre el noroeste de México y el suroeste de EE. UU.",
-   "mundo": true,
+   "mundo": false,
    "leyenda": [
     [
-     "#e0b25a",
+     "#9c4a26",
      "Área aproximada del sapo de Sonora"
     ]
    ]
@@ -279,13 +273,19 @@
  ],
  "tipo_txt": "Animal",
  "galeria": [],
- "revisado": "24 de noviembre de 2026",
+ "revisado": "13 de diciembre de 2026",
  "anterior": [
-  "Sananga",
-  "sananga"
+  "Sapo de caña",
+  "sapo-de-cana"
  ],
  "siguiente": [
   "Sinicuichi",
   "sinicuichi"
- ]
+ ],
+ "portada": {
+  "img": "idx-sapo.jpg",
+  "alt": "Un sapo grande de piel lisa y parda sobre la tierra seca, con las glándulas parotoideas visibles tras los ojos.",
+  "pie": "Sapo de Sonora (<em>Incilius alvarius</em>).",
+  "cred": "Rstanton13 · CC BY-SA 4.0"
+ }
 }

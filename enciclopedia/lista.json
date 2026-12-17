@@ -850,397 +850,397 @@
    "nombre": "Acónito",
    "detalle": "Aconitum napellus",
    "tipo": "planta",
-   "slug": null
+   "slug": "aconito"
   },
   {
    "nombre": "Coca de Levante",
    "detalle": "Anamirta cocculus",
    "tipo": "planta",
-   "slug": null
+   "slug": "coca-de-levante"
   },
   {
    "nombre": "Cardo santo",
    "detalle": "Argemone mexicana",
    "tipo": "planta",
-   "slug": null
+   "slug": "cardo-santo"
   },
   {
    "nombre": "Rododendro del Ponto (miel loca)",
    "detalle": "Rhododendron ponticum",
    "tipo": "planta",
-   "slug": null
+   "slug": "rododendro-del-ponto"
   },
   {
    "nombre": "Brahmi",
    "detalle": "Bacopa monnieri",
    "tipo": "planta",
-   "slug": null
+   "slug": "brahmi"
   },
   {
    "nombre": "Manacá",
    "detalle": "Brunfelsia uniflora",
    "tipo": "planta",
-   "slug": null
+   "slug": "manaca"
   },
   {
    "nombre": "Rosita de cacao",
    "detalle": "Quararibea funebris",
    "tipo": "planta",
-   "slug": null
+   "slug": "rosita-de-cacao"
   },
   {
    "nombre": "Celastro",
    "detalle": "Celastrus paniculatus",
    "tipo": "planta",
-   "slug": null
+   "slug": "celastro"
   },
   {
    "nombre": "Cicuta",
    "detalle": "Conium maculatum",
    "tipo": "planta",
-   "slug": null
+   "slug": "cicuta"
   },
   {
    "nombre": "Donana",
    "detalle": "Coryphantha macromeris",
    "tipo": "cactus",
-   "slug": null
+   "slug": "donana"
   },
   {
    "nombre": "Desmanto",
    "detalle": "Desmanthus illinoensis",
    "tipo": "planta",
-   "slug": null
+   "slug": "desmanto"
   },
   {
    "nombre": "Corcho australiano",
    "detalle": "Duboisia myoporoides",
    "tipo": "planta",
-   "slug": null
+   "slug": "corcho-australiano"
   },
   {
    "nombre": "Achuma",
    "detalle": "Echinopsis lageniformis",
    "tipo": "cactus",
-   "slug": null
+   "slug": "achuma"
   },
   {
    "nombre": "Cardón grande",
    "detalle": "Echinopsis terscheckii",
    "tipo": "cactus",
-   "slug": null
+   "slug": "cardon-grande"
   },
   {
    "nombre": "Cactus peruano",
    "detalle": "Echinopsis macrogona",
    "tipo": "cactus",
-   "slug": null
+   "slug": "cactus-peruano"
   },
   {
    "nombre": "Agara",
    "detalle": "Galbulimima belgraveana",
    "tipo": "planta",
-   "slug": null
+   "slug": "agara"
   },
   {
    "nombre": "Beleño blanco",
    "detalle": "Hyoscyamus albus",
    "tipo": "planta",
-   "slug": null
+   "slug": "beleno-blanco"
   },
   {
    "nombre": "Beleño egipcio",
    "detalle": "Hyoscyamus muticus",
    "tipo": "planta",
-   "slug": null
+   "slug": "beleno-egipcio"
   },
   {
    "nombre": "Hierba de San Juan",
    "detalle": "Hypericum perforatum",
    "tipo": "planta",
-   "slug": null
+   "slug": "hierba-de-san-juan"
   },
   {
    "nombre": "Yaupón",
    "detalle": "Ilex vomitoria",
    "tipo": "planta",
-   "slug": null
+   "slug": "yaupon"
   },
   {
    "nombre": "Carpintero",
    "detalle": "Justicia pectoralis",
    "tipo": "planta",
-   "slug": null
+   "slug": "carpintero"
   },
   {
    "nombre": "Lobelia",
    "detalle": "Lobelia inflata",
    "tipo": "planta",
-   "slug": null
+   "slug": "lobelia"
   },
   {
    "nombre": "Tupa",
    "detalle": "Lobelia tupa",
    "tipo": "planta",
-   "slug": null
+   "slug": "tupa"
   },
   {
    "nombre": "Cizaña",
    "detalle": "Lolium temulentum",
    "tipo": "planta",
-   "slug": null
+   "slug": "cizana"
   },
   {
    "nombre": "Peyote queretano",
    "detalle": "Lophophora diffusa",
    "tipo": "cactus",
-   "slug": null
+   "slug": "peyote-queretano"
   },
   {
    "nombre": "Loto sagrado",
    "detalle": "Nelumbo nucifera",
    "tipo": "planta",
-   "slug": null
+   "slug": "loto-sagrado"
   },
   {
    "nombre": "Lirio acuático maya",
    "detalle": "Nymphaea ampla",
    "tipo": "planta",
-   "slug": null
+   "slug": "lirio-acuatico-maya"
   },
   {
    "nombre": "Maquira",
    "detalle": "Maquira sclerophylla",
    "tipo": "planta",
-   "slug": null
+   "slug": "maquira"
   },
   {
    "nombre": "Mascagnia",
    "detalle": "Mascagnia psilophylla",
    "tipo": "planta",
-   "slug": null
+   "slug": "mascagnia"
   },
   {
    "nombre": "Mucuna",
    "detalle": "Mucuna pruriens",
    "tipo": "planta",
-   "slug": null
+   "slug": "mucuna"
   },
   {
    "nombre": "Muira puama",
    "detalle": "Ptychopetalum olacoides",
    "tipo": "planta",
-   "slug": null
+   "slug": "muira-puama"
   },
   {
    "nombre": "Mirra",
    "detalle": "Commiphora myrrha",
    "tipo": "planta",
-   "slug": null
+   "slug": "mirra"
   },
   {
    "nombre": "Taglli",
    "detalle": "Pernettya parvifolia",
    "tipo": "planta",
-   "slug": null
+   "slug": "taglli"
   },
   {
    "nombre": "Chacruna amazónica",
    "detalle": "Psychotria carthagenensis",
    "tipo": "planta",
-   "slug": null
+   "slug": "chacruna-amazonica"
   },
   {
    "nombre": "Rauvolfia",
    "detalle": "Rauvolfia serpentina",
    "tipo": "planta",
-   "slug": null
+   "slug": "rauvolfia"
   },
   {
    "nombre": "Hierba durmiente",
    "detalle": "Stipa robusta",
    "tipo": "planta",
-   "slug": null
+   "slug": "hierba-durmiente"
   },
   {
    "nombre": "Nuez vómica",
    "detalle": "Strychnos nux-vomica",
    "tipo": "planta",
-   "slug": null
+   "slug": "nuez-vomica"
   },
   {
    "nombre": "Koribo",
    "detalle": "Tanaecium nocturnum",
    "tipo": "planta",
-   "slug": null
+   "slug": "koribo"
   },
   {
    "nombre": "Tetrapteris",
    "detalle": "Tetrapteris methystica",
    "tipo": "planta",
-   "slug": null
+   "slug": "tetrapteris"
   },
   {
    "nombre": "Maconha brava",
    "detalle": "Zornia latifolia",
    "tipo": "planta",
-   "slug": null
+   "slug": "maconha-brava"
   },
   {
    "nombre": "Matarique",
    "detalle": "Psacalium decompositum",
    "tipo": "planta",
-   "slug": null
+   "slug": "matarique"
   },
   {
    "nombre": "Mulungu",
    "detalle": "Erythrina mulungu",
    "tipo": "planta",
-   "slug": null
+   "slug": "mulungu"
   },
   {
    "nombre": "Galphimia",
    "detalle": "Galphimia glauca",
    "tipo": "planta",
-   "slug": null
+   "slug": "galphimia"
   },
   {
    "nombre": "Quebracho blanco",
    "detalle": "Aspidosperma quebracho-blanco",
    "tipo": "planta",
-   "slug": null
+   "slug": "quebracho-blanco"
   },
   {
    "nombre": "Chautle",
    "detalle": "Ariocarpus retusus",
    "tipo": "cactus",
-   "slug": null
+   "slug": "chautle"
   },
   {
    "nombre": "Pezuña de venado",
    "detalle": "Ariocarpus kotschoubeyanus",
    "tipo": "cactus",
-   "slug": null
+   "slug": "pezuna-de-venado"
   },
   {
    "nombre": "Hierba loca",
    "detalle": "Astragalus mollissimus",
    "tipo": "planta",
-   "slug": null
+   "slug": "hierba-loca"
   },
   {
    "nombre": "Azurescens",
    "detalle": "Psilocybe azurescens",
    "tipo": "hongo",
-   "slug": null
+   "slug": "azurescens"
   },
   {
    "nombre": "Pajarito zapoteca",
    "detalle": "Psilocybe zapotecorum",
    "tipo": "hongo",
-   "slug": null
+   "slug": "pajarito-zapoteca"
   },
   {
    "nombre": "Niños",
    "detalle": "Psilocybe aztecorum",
    "tipo": "hongo",
-   "slug": null
+   "slug": "ninos"
   },
   {
    "nombre": "Psilocibe baeocystis",
    "detalle": "Psilocybe baeocystis",
    "tipo": "hongo",
-   "slug": null
+   "slug": "psilocibe-baeocystis"
   },
   {
    "nombre": "Trufas mágicas",
    "detalle": "Psilocybe tampanensis (esclerocios)",
    "tipo": "hongo",
-   "slug": null
+   "slug": "trufas-magicas"
   },
   {
    "nombre": "Panaeolus subbalteatus",
    "detalle": "Panaeolus subbalteatus",
    "tipo": "hongo",
-   "slug": null
+   "slug": "panaeolus-subbalteatus"
   },
   {
    "nombre": "Pluteus salicinus",
    "detalle": "Pluteus salicinus",
    "tipo": "hongo",
-   "slug": null
+   "slug": "pluteus-salicinus"
   },
   {
    "nombre": "Conocybe",
    "detalle": "Conocybe siligineoides",
    "tipo": "hongo",
-   "slug": null
+   "slug": "conocybe"
   },
   {
    "nombre": "Inocybe aeruginascens",
    "detalle": "Inocybe aeruginascens",
    "tipo": "hongo",
-   "slug": null
+   "slug": "inocybe-aeruginascens"
   },
   {
    "nombre": "Bovista mixteca",
    "detalle": "Lycoperdon mixtecorum",
    "tipo": "hongo",
-   "slug": null
+   "slug": "bovista-mixteca"
   },
   {
    "nombre": "Sapo de caña",
    "detalle": "Rhinella marina",
    "tipo": "animal",
-   "slug": null
+   "slug": "sapo-de-cana"
   },
   {
    "nombre": "Chicha",
    "detalle": "Bebida de maíz fermentado",
    "tipo": "preparado",
-   "slug": null
+   "slug": "chicha"
   },
   {
    "nombre": "Bebida negra",
    "detalle": "Infusión de yaupón de los pueblos del sureste de Norteamérica",
    "tipo": "preparado",
-   "slug": null
+   "slug": "bebida-negra"
   },
   {
    "nombre": "Hachís",
    "detalle": "Resina de cannabis",
    "tipo": "preparado",
-   "slug": null
+   "slug": "hachis"
   },
   {
    "nombre": "Bhang",
    "detalle": "Cannabis con leche y especias",
    "tipo": "preparado",
-   "slug": null
+   "slug": "bhang"
   },
   {
    "nombre": "Opio",
    "detalle": "Látex de la adormidera",
    "tipo": "preparado",
-   "slug": null
+   "slug": "opio"
   },
   {
    "nombre": "Hidromiel",
    "detalle": "Bebida de miel fermentada",
    "tipo": "preparado",
-   "slug": null
+   "slug": "hidromiel"
   },
   {
    "nombre": "Vino de palma",
    "detalle": "Savia de palma fermentada",
    "tipo": "preparado",
-   "slug": null
+   "slug": "vino-de-palma"
   },
   {
    "nombre": "Copal",
    "detalle": "Resina aromática mesoamericana",
    "tipo": "preparado",
-   "slug": null
+   "slug": "copal"
   },
   {
    "nombre": "Café",
