@@ -4,9 +4,9 @@
 
 /* ---------- 1. Apertura: titular, buscador y retablo de tres arcos ---------- */
 .ini .i-portada .e-portada-in{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:48px;padding-top:60px;padding-bottom:128px}
-.ini .i-sigla{font-size:.72rem;line-height:1.6;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:#c9bb93;text-wrap:balance}
+.ini .i-sigla{color:#f4efe2}
 .ini .i-sigla b{font-weight:800;color:var(--oro-claro)}
-.ini .i-portada h1{font-size:clamp(2.5rem,4.7cqw,4rem);line-height:1.02;letter-spacing:-.015em;margin:16px 0 22px}
+.ini .i-portada h1{font-size:clamp(2.5rem,4.7cqw,4rem);line-height:1.02;letter-spacing:-.015em;margin:0 0 22px}
 .ini .i-portada h1 em{display:block;margin-top:.1em;font-size:.86em;line-height:1.1;color:var(--oro-claro)}
 .ini .i-busca{display:flex;align-items:center;gap:10px;max-width:560px;min-height:58px;margin-top:28px;padding:0 8px 0 20px;border-radius:999px;background:#fffcf4;color:var(--suave)}
 .ini .i-busca:focus-within{outline:3px solid var(--oro);outline-offset:3px}
@@ -22,13 +22,12 @@
 .ini .i-retablo::before{left:calc(19% - 14px);width:calc(62% + 28px);top:calc(1% - 14px);height:calc(89.42% + 28px);border:1px solid rgba(225,186,113,.42);border-radius:50% 50% 34px 34px/34.5% 34.5% 34px 34px}
 .ini .i-retablo::after{left:5%;right:1%;top:-6%;aspect-ratio:1;border:1px dotted rgba(225,186,113,.5);border-radius:50%}
 .ini .i-arco{position:absolute;z-index:1;overflow:hidden;background:var(--pino-2);box-shadow:0 0 0 6px var(--pino),0 0 0 7px rgba(225,186,113,.55)}
-.ini .i-arco img{width:100%;height:100%;object-fit:cover}
+.ini .i-arco img{width:100%;height:100%;object-fit:cover;filter:saturate(.9)}
+/* la flor azul, más callada: que acompañe al peyote sin competir con él */
+.ini .i-arco-3 img{filter:saturate(.68) brightness(.96)}
 .ini .i-arco-1{left:19%;width:62%;top:1%;aspect-ratio:2/3;border-radius:50% 50% 22px 22px/33.333% 33.333% 22px 22px}
 .ini .i-arco-2{z-index:2;left:0;width:31%;bottom:3%;aspect-ratio:5/8;border-radius:50% 50% 16px 16px/31.25% 31.25% 16px 16px}
 .ini .i-arco-3{z-index:2;right:0;width:28%;top:21%;aspect-ratio:5/7;border-radius:50% 50% 16px 16px/35.714% 35.714% 16px 16px}
-.ini .i-retablo .chispa{position:absolute;color:var(--oro);font:1.4rem/1 Georgia,serif}
-.ini .i-retablo .chispa.a{top:4%;left:9%}
-.ini .i-retablo .chispa.b{bottom:17%;right:7%;font-size:1rem}
 .ini .i-retablo figcaption{position:absolute;left:-8%;right:-8%;top:100%;margin-top:14px;text-align:center;font-family:var(--serif);font-style:italic;font-size:1.08rem;line-height:1.35;color:#e1cead;text-wrap:balance}
 /* Al cargar, los arcos suben uno tras otro. El grande no cambia de opacidad: es la imagen principal
    de la página y así se pinta desde el primer instante. */
@@ -36,7 +35,7 @@
   .ini .i-arco-1{animation:i-sube .8s cubic-bezier(.2,.7,.2,1) backwards}
   .ini .i-arco-2{animation:i-sube-fino .8s .14s cubic-bezier(.2,.7,.2,1) backwards}
   .ini .i-arco-3{animation:i-sube-fino .8s .26s cubic-bezier(.2,.7,.2,1) backwards}
-  .ini .i-retablo::before,.ini .i-retablo::after,.ini .i-retablo .chispa,.ini .i-retablo figcaption{animation:i-aparece 1s .45s ease backwards}
+  .ini .i-retablo::before,.ini .i-retablo::after,.ini .i-retablo figcaption{animation:i-aparece 1s .45s ease backwards}
 }
 @keyframes i-sube{from{transform:translateY(22px)}}
 @keyframes i-sube-fino{from{opacity:0;transform:translateY(22px)}}
@@ -51,11 +50,11 @@
 .ini .i-puertas a:hover{background:#fff}
 .ini .i-puertas a:focus-visible{outline-offset:-5px;border-radius:20px}
 .ini .i-puertas svg{margin-bottom:12px;color:var(--tierra-osc)}
-.ini .i-puertas span{font-size:.68rem;line-height:1.5;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--suave)}
-.ini .i-puertas b{margin-top:2px;font-family:var(--serif);font-weight:400;font-size:1.24rem;line-height:1.15;text-wrap:balance}
+.ini .i-puertas span{margin-top:4px;font-size:.88rem;line-height:1.35;color:var(--suave)}
+.ini .i-puertas b{font-family:var(--serif);font-weight:400;font-size:1.24rem;line-height:1.15;text-wrap:balance}
 /* extras: lo que no es una de las seis puertas, aparte y en pequeño */
 .ini .i-puertas .i-extras{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px;margin:16px 0 0;padding:0 26px}
-.ini .i-puertas .i-extras span{margin-right:2px}
+.ini .i-puertas .i-extras span{margin:0 2px 0 0}
 .ini .i-puertas .i-extras a{display:inline-flex;flex-direction:row;align-items:center;gap:8px;height:auto;min-height:40px;padding:0;font-weight:600;font-size:.98rem;color:var(--texto);text-decoration:none;transition:color .18s}
 .ini .i-puertas .i-extras a::after{content:"";width:6px;height:6px;border-top:1.6px solid var(--tierra-osc);border-right:1.6px solid var(--tierra-osc);transform:rotate(45deg)}
 .ini .i-puertas .i-extras a:hover{background:none;color:var(--tierra-hondo);text-decoration:underline;text-underline-offset:4px}
@@ -67,64 +66,60 @@
 .ini .e-mas a{transition:background .2s,color .2s}
 .ini .e-mas a:hover{background:var(--texto);color:var(--crema)}
 
-/* ---------- 4. Moléculas: índice de las guías ---------- */
-.ini .i-guias .e-mapa-in{grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:52px;align-items:start}
+/* ---------- 4. Moléculas: seis guías a la vista (17-12-2026). El índice entero está en /sustancias/ y en el menú ---------- */
+.ini .i-guias .e-mapa-in{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:56px;align-items:center}
 .ini .i-guias .i-guias-ir{margin-top:24px}
-.ini .i-guias .i-guias-mas{margin-top:18px;font-size:.92rem}
-.ini .i-guias .i-guias-mas a{color:#f1ece2;text-decoration:underline;text-decoration-color:rgba(241,236,226,.45);text-underline-offset:4px}
-.ini .i-guias .i-guias-mas a:hover{text-decoration-color:var(--oro-claro);color:var(--oro-claro)}
-.ini .i-indice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 30px}
-.ini .i-indice h3{padding-bottom:10px;font-family:var(--sans);font-weight:700;font-size:.72rem;line-height:1.5;letter-spacing:.14em;text-transform:uppercase;color:#e8b79f}
-.ini .i-indice ul{list-style:none;margin:0;padding:0}
-.ini .i-indice li{border-top:1px solid rgba(241,236,226,.2)}
-.ini .i-indice a{display:flex;align-items:center;gap:14px;min-height:54px;padding:5px 0;font-weight:600;font-size:.97rem;line-height:1.25;color:#f1ece2;text-decoration:none;transition:color .18s}
-.ini .i-indice img{flex:none;width:54px;height:42px;object-fit:contain;filter:invert(1) drop-shadow(0 0 .45px #fff);opacity:.9;transition:opacity .18s}
-.ini .i-indice a:hover{color:var(--oro-claro)}
-.ini .i-indice a:hover img{opacity:1}
+.ini .i-moleculas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 34px;list-style:none;margin:0;padding:0;border-bottom:1px solid rgba(241,236,226,.2)}
+.ini .i-moleculas li{margin:0;border-top:1px solid rgba(241,236,226,.2)}
+.ini .i-moleculas a{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:22px 0 20px;color:#f1ece2;text-decoration:none;transition:color .18s}
+.ini .i-moleculas img{width:108px;height:84px;object-fit:contain;object-position:left center;filter:invert(1) drop-shadow(0 0 .45px #fff);opacity:.9;transition:opacity .18s}
+.ini .i-moleculas b{font-family:var(--serif);font-weight:400;font-size:1.3rem;line-height:1.15}
+.ini .i-moleculas a:hover{color:var(--oro-claro)}
+.ini .i-moleculas a:hover img{opacity:1}
 
-/* ---------- 5. Conciencia: la experiencia y la terapia ---------- */
-.ini .i-cuidar{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:18px}
+/* ---------- 5. Conciencia: la experiencia y la terapia (listas llanas desde el 17-12-2026) ---------- */
+.ini .i-cuidar{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:26px 48px}
 .ini .i-lema{display:flex;flex-direction:column;align-items:flex-start;padding:40px 38px 36px}
-.ini .i-lema h3{margin:8px 0 14px;font-size:clamp(2rem,3.5cqw,2.7rem)}
-.ini .i-lema p:not(.etq){color:#fdeee6}
+.ini .i-lema h3{margin:0 0 14px;font-size:clamp(2rem,3.5cqw,2.7rem)}
+.ini .i-lema p{color:#fdeee6}
 .ini .i-lema .btn{margin-top:auto;background:#fffcf4;color:var(--tierra-hondo)}
 .ini .i-lema .btn:hover{background:#fff}
 .ini .i-lema .i-aire{flex:1;min-height:26px}
-.ini .i-cuidado{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.ini .i-cuidado a{display:block;padding:24px 26px 22px;border-radius:22px;background:#fff;text-decoration:none}
-.ini .i-cuidado h3{margin-bottom:6px;font-size:1.42rem;line-height:1.2;color:var(--tierra-hondo)}
-.ini .i-cuidado p{font-size:.95rem;line-height:1.5;color:var(--suave)}
-.ini .i-cuidado a:hover h3,.ini .i-via:hover h4,.ini .i-personas a:hover b{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}
-.ini .i-tambien{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px;font-size:.92rem;color:var(--suave)}
-.ini .i-tambien a{display:inline-flex;align-items:center;min-height:38px;padding:0 15px;border:1px solid var(--linea);border-radius:999px;background:var(--papel);font-weight:600;color:var(--texto);text-decoration:none;transition:border-color .18s,background .18s}
-.ini .i-tambien a:hover{border-color:var(--tierra-osc);background:#fff}
+.ini .i-cuidado-col{display:flex;flex-direction:column;justify-content:center}
+.ini .i-cuidado{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 34px;list-style:none;margin:0;padding:0;border-bottom:1px solid var(--linea)}
+.ini .i-cuidado li{margin:0;border-top:1px solid var(--linea)}
+.ini .i-cuidado a{display:block;height:100%;padding:20px 0 22px;text-decoration:none}
+.ini .i-cuidado b{display:block;margin-bottom:6px;font-family:var(--serif);font-weight:400;font-size:1.42rem;line-height:1.2;color:var(--tierra-hondo)}
+.ini .i-cuidado span{display:block;font-size:.95rem;line-height:1.5;color:var(--suave)}
+.ini .i-cuidado a:hover b,.ini .i-tres a:hover b,.ini .i-personas a:hover b{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}
+.ini .i-seguir{margin-top:18px}
+.ini .i-seguir a,.ini .i-escribe a{font-weight:700;color:var(--tierra-osc);text-decoration:underline;text-decoration-color:rgba(156,74,38,.35);text-underline-offset:5px}
+.ini .i-seguir a{display:inline-flex;align-items:center;min-height:44px}
+.ini .i-seguir a:hover,.ini .i-escribe a:hover{color:var(--tierra-hondo);text-decoration-color:currentColor}
 .ini .i-sub{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:10px 24px;margin:58px 0 22px}
 .ini .i-sub h3{font-size:clamp(1.8rem,3cqw,2.4rem)}
 .ini .i-sub p{max-width:31em;font-size:.98rem;color:var(--suave)}
-.ini .i-tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.ini .i-via{display:flex;flex-direction:column;padding:28px 28px 24px;border-radius:24px;background:#fff;text-decoration:none}
-.ini .i-via svg{width:30px;height:30px;margin-bottom:18px;color:var(--tierra-osc)}
-.ini .i-via h4{margin-bottom:8px;font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.15}
-.ini .i-via p{font-size:.95rem;line-height:1.5}
-.ini .i-via .i-via-lista{margin-top:auto;padding-top:14px;font-size:.86rem;color:var(--suave)}
-.ini .i-via .i-via-lista::before{content:"";display:block;height:1px;margin-bottom:12px;background:var(--linea)}
+.ini .i-tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;margin:0;padding:0;border-top:1px solid var(--linea)}
+.ini .i-tres li{margin:0;border-left:1px solid var(--linea)}
+.ini .i-tres li:first-child{border-left:0}
+.ini .i-tres a{display:block;height:100%;padding:24px 28px 4px;text-decoration:none}
+.ini .i-tres li:first-child a{padding-left:0}
+.ini .i-tres li:last-child a{padding-right:0}
+.ini .i-tres b{display:block;margin-bottom:8px;font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.15}
+.ini .i-tres span{display:block;font-size:.95rem;line-height:1.5;color:var(--suave)}
 
 /* ---------- 6. Para leer: biblioteca y personas ---------- */
 .ini .i-leer .e-caja{display:flex;flex-direction:column;align-items:flex-start}
 .ini .i-leer .e-caja>p:not(.etq){max-width:30em}
-.ini .i-balda{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:end;gap:14px;width:100%;margin:26px 0 20px;padding:0 4px 12px;border-bottom:1px solid var(--linea)}
+.ini .i-balda{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:end;gap:14px;width:100%;margin:26px 0 28px;padding:0 4px 12px;border-bottom:1px solid var(--linea)}
 .ini .i-balda a{display:block;transition:transform .25s cubic-bezier(.2,.7,.2,1)}
 .ini .i-balda a:hover{transform:translateY(-5px)}
 .ini .i-balda img{width:100%;height:auto;border-radius:5px;box-shadow:0 12px 22px -14px rgba(40,26,12,.8)}
-.ini .i-entradas{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 26px;font-size:.9rem;color:var(--suave)}
-.ini .i-entradas a{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border:1px solid var(--linea);border-radius:999px;font-weight:600;color:var(--texto);text-decoration:none;transition:border-color .18s,background .18s}
-.ini .i-entradas a:hover{border-color:var(--tierra-osc);background:var(--papel)}
 .ini .i-leer .btn{margin-top:auto}
 .ini .e-caja .i-personas{display:block;list-style:none;width:100%;margin:18px 0 26px;padding:0}
 .ini .i-personas li{border-top:1px solid rgba(255,255,255,.24)}
 .ini .i-personas li:last-child{border-bottom:1px solid rgba(255,255,255,.24)}
-.ini .i-personas a{display:flex;align-items:center;gap:14px;padding:10px 0;text-decoration:none}
-.ini .i-personas svg{flex:none;width:46px;height:46px}
+.ini .i-personas a{display:block;padding:12px 0;text-decoration:none}
 .ini .i-personas b{display:block;font-family:var(--serif);font-weight:400;font-size:1.2rem;line-height:1.2;color:#fff}
 .ini .i-personas span{display:block;margin-top:1px;font-size:.86rem;line-height:1.35;color:#fbe3d6}
 .ini .e-caja.o .btn{background:#fffcf4;color:var(--tierra-hondo)}
@@ -138,14 +133,14 @@
 .ini .i-somos{margin-top:88px;scroll-margin-top:96px}
 .ini .i-somos .e-caja{padding:46px 44px 38px}
 .ini .i-somos-cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:12px 40px;align-items:end;margin-bottom:34px}
-.ini .i-somos-cab h2{margin:8px 0 0;font-size:clamp(2.1rem,4cqw,3.1rem)}
+.ini .i-somos-cab h2{margin:0;font-size:clamp(2.1rem,4cqw,3.1rem)}
 .ini .i-somos-cab>p{color:var(--suave)}
 /* Quiénes somos, ampliado (30-11-2026): presentación, cifras, tres líneas de trabajo y cómo trabajamos */
 .ini .i-somos-txt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 40px;margin-bottom:30px}
 .ini .i-somos-txt p{font-size:1.02rem;line-height:1.65}
-.ini .i-somos .i-cifras{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin:0 0 36px;padding:0;border:1px solid var(--linea);border-radius:18px;background:var(--papel,#fcf8ef)}
+.ini .i-somos .i-cifras{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin:0 0 36px;padding:0;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}
 .ini .i-somos .i-cifras li{margin:0;padding:18px 22px;border-left:1px solid var(--linea)}
-.ini .i-somos .i-cifras li:first-child{border-left:0}
+.ini .i-somos .i-cifras li:first-child{padding-left:0;border-left:0}
 .ini .i-somos .i-cifras b{display:block;font-family:var(--serif);font-weight:400;font-size:2rem;line-height:1.1;color:var(--tierra-osc)}
 .ini .i-somos .i-cifras span{display:block;margin-top:4px;font-size:.88rem;line-height:1.35;color:var(--suave)}
 .ini .i-somos-sub{margin:0 0 14px;font-family:var(--sans);font-weight:700;font-size:.95rem;line-height:1.3;color:var(--texto)}
@@ -157,7 +152,7 @@
 @media (max-width:900px){
   .ini .i-somos-txt{grid-template-columns:minmax(0,1fr)}
   .ini .i-somos .i-cifras,.ini .i-somos .i-principios{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .ini .i-somos .i-cifras li:nth-child(3){border-left:0}
+  .ini .i-somos .i-cifras li:nth-child(3){padding-left:0;border-left:0}
   .ini .i-somos .i-cifras li:nth-child(n+3){border-top:1px solid var(--linea)}
 }
 @media (max-width:520px){
@@ -169,19 +164,14 @@
 .ini .i-raices>div{display:flex;flex-direction:column;align-items:flex-start;padding:26px 28px 0;border-left:1px solid var(--linea)}
 .ini .i-raices>div:first-child{padding-left:0;border-left:0}
 .ini .i-raices>div:last-child{padding-right:0}
-.ini .i-raiz-en{font-size:.72rem;line-height:1.5;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--suave)}
-.ini .i-raiz-en b{font-weight:800;color:var(--tierra-osc)}
-.ini .i-raices h3{margin:4px 0 10px;font-size:1.75rem}
+.ini .i-raiz-cab{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px;align-items:center;margin-bottom:12px}
+.ini .i-letra{grid-row:1/3;font-family:var(--serif);font-size:3.5rem;line-height:.9;color:var(--tierra-osc)}
+.ini .i-raiz-en{font-family:var(--serif);font-style:italic;font-size:1rem;line-height:1.3;color:var(--suave)}
+.ini .i-raices h3{margin:0;font-size:1.75rem;line-height:1.1}
 .ini .i-raices p:not(.i-raiz-en){font-size:.97rem;line-height:1.55}
 .ini .i-raices a{display:inline-flex;align-items:center;min-height:44px;margin-top:auto;padding-top:6px;font-weight:700;color:var(--tierra-osc);text-decoration:underline;text-decoration-color:rgba(156,74,38,.35);text-underline-offset:5px}
 .ini .i-raices a:hover{color:var(--tierra-hondo);text-decoration-color:currentColor}
-.ini .i-hablemos{margin-top:18px;padding:28px 34px;border-radius:32px;scroll-margin-top:96px}
-.ini .i-hablemos h2{font-size:2rem;line-height:1.1}
-.ini .i-hablemos p{margin-top:4px;max-width:30em;font-size:.97rem;color:#d3d8c6}
-.ini .i-hablemos-ir{display:flex;flex-wrap:wrap;gap:10px}
-.ini .i-hablemos .btn.l{border:1.5px solid rgba(241,236,226,.55);color:#f1ece2;padding:12.5px 22px}
-.ini .i-hablemos .btn.l:hover{border-color:var(--oro-claro);color:var(--oro-claro)}
-.ini .i-hablemos .btn.o:hover{background:#f3dcae}
+.ini .i-escribe{margin-top:34px;padding-top:22px;border-top:1px solid var(--linea);font-size:1.02rem;line-height:1.6;scroll-margin-top:110px}
 .ini .i-creditos{margin-top:30px;font-size:.78rem;line-height:1.6;color:var(--suave)}
 .ini .i-creditos p{max-width:76em}
 .ini .i-creditos b{color:var(--texto)}
@@ -211,13 +201,18 @@
   .ini .i-raices{grid-template-columns:minmax(0,1fr)}
   .ini .i-raices>div,.ini .i-raices>div:first-child,.ini .i-raices>div:last-child{padding:22px 0 14px;border-left:0;border-top:1px solid var(--linea)}
   .ini .i-raices>div:first-child{border-top:0}
-  .ini .i-hablemos-ir{width:100%}
+  .ini .i-tres{border-top:0;border-bottom:1px solid var(--linea)}
+  .ini .i-tres li,.ini .i-tres li:first-child{border-left:0;border-top:1px solid var(--linea)}
+  .ini .i-tres a,.ini .i-tres li:first-child a,.ini .i-tres li:last-child a{padding:20px 0 22px}
+  .ini .i-cuidar{gap:22px}
 }
 @container enc (max-width:560px){
-  .ini .i-portada h1{font-size:clamp(2.35rem,11.4cqw,3rem)}
+  .ini .i-portada .e-portada-in{gap:30px;padding-top:26px;padding-bottom:116px}
+  .ini .i-portada h1{font-size:clamp(2.05rem,9.9cqw,2.65rem)}
+  .ini .e-atajos{display:none}
+  .ini .i-retablo{width:min(76%,310px)}
   .ini .i-retablo figcaption{font-size:.98rem}
-  .ini .i-puertas span{font-size:.64rem;letter-spacing:.1em}
-  .ini .i-sigla{font-size:.68rem;letter-spacing:.12em}
+  .ini .i-puertas span{font-size:.82rem}
   .ini .i-busca{padding-left:16px}
   .ini .i-busca button{padding:0 16px}
   .ini .i-puertas{margin-top:-58px}
@@ -231,22 +226,16 @@
   .ini .i-puertas .i-extras{gap:0 20px;padding:0 6px;margin-top:12px}
   .ini .i-puertas .i-extras span{flex-basis:100%}
   .ini .i-puertas .i-extras a{min-height:44px}
-  .ini .i-indice{grid-template-columns:minmax(0,1fr);gap:22px}
-  .ini .i-indice ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
-  .ini .i-indice ul::after{content:"";grid-column:1/-1;border-top:1px solid rgba(241,236,226,.2)}
-  .ini .i-indice a{gap:9px;font-size:.92rem}
-  .ini .i-indice img{width:38px;height:30px}
-  .ini .i-cuidado{grid-template-columns:minmax(0,1fr);gap:10px}
-  .ini .i-cuidado a{padding:20px 22px 18px}
+  .ini .i-moleculas{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px}
+  .ini .i-moleculas img{width:92px;height:72px}
+  .ini .i-moleculas b{font-size:1.14rem}
+  .ini .i-cuidado{grid-template-columns:minmax(0,1fr)}
   .ini .i-lema{padding:30px 24px 26px}
   .ini .i-sub{margin-top:46px}
-  .ini .i-via{padding:24px 22px 20px}
   .ini .i-balda{gap:9px;padding:0 0 10px}
   .ini .i-cita{padding-top:64px}
   .ini .i-somos{margin-top:64px}
   .ini .i-somos .e-caja{padding:30px 24px 22px}
-  .ini .i-hablemos{padding:26px 24px;border-radius:26px}
-  .ini .i-hablemos-ir .btn{flex:1 1 auto;justify-content:center}
 }
 @media (prefers-reduced-motion:reduce){
   .ini .i-rejilla .e-ficha figure img,.ini .i-balda a{transition:none}
