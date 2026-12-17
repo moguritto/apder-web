@@ -48,7 +48,7 @@ def monograma(iniciales, nombre):
             f'font-size="{92 if len(iniciales) == 1 else 68}" fill="#9c4a26">{iniciales}</text></svg>')
 
 
-VERSION_CSS = "20261125a"   # estilos en docs/quien-es-quien/quien.css (seña: lacre y monogramas, como la Biblioteca)
+VERSION_CSS = "20261217a"   # estilos en docs/quien-es-quien/quien.css (seña: lacre; la portada es un rol de nombres)
 CLASE_TIPO = {"Ciencia": "t1", "Psicología y terapia": "t2", "Pensamiento y espiritualidad": "t3", "Saber tradicional": "t4"}
 ANCLA_TIPO = {"Ciencia": "ciencia", "Psicología y terapia": "terapia", "Pensamiento y espiritualidad": "pensamiento", "Saber tradicional": "tradicion"}
 
@@ -238,6 +238,22 @@ Object.keys(m).forEach(function(id){{var h=document.getElementById(id);if(h)o.ob
     open(os.path.join(destino, "index.html"), "w", encoding="utf-8").write(pagina)
 
 
+def nacio(p):
+    """Año de nacimiento para el rol: solo si hay fecha publicada y la ficha es de una sola persona."""
+    if not p.get("nacio_iso") or " y " in p["nombre"]:
+        return ""
+    return p["nacio_iso"][:4]
+
+
+def vida(p):
+    """Años de vida para el directorio («1906–2008», «n. 1931») o nada si no hay fecha publicada."""
+    n = nacio(p)
+    if not n:
+        return ""
+    m = (p.get("murio_iso") or "")[:4]
+    return f"<small>{n}–{m}</small>" if m else f"<small>n. {n}</small>"
+
+
 def portada():
     url = BASE + "quien-es-quien/"
     grupos = []
@@ -246,14 +262,14 @@ def portada():
         if not ps:
             continue
         tarjetas = "\n".join(
-            f'<li><a href="{p["slug"]}/">{monograma(p["iniciales"], p["nombre"])}'
-            f'<div><strong>{p["nombre"]}</strong><span>{p["tarjeta"]}</span></div></a></li>' for p in ps)
+            f'<li><a href="{p["slug"]}/"><strong>{p["nombre"]}</strong>{vida(p)}<span>{p["tarjeta"]}</span></a></li>' for p in ps)
         grupos.append(f'<section class="q-seccion {CLASE_TIPO[tipo]}" id="{ANCLA_TIPO[tipo]}"><h2 class="q-grupo">{tipo}</h2>\n'
                       f'<ul class="q-tarjetas">\n{tarjetas}\n</ul></section>')
-    # muro de la apertura: todas las personas, por año de nacimiento; el aro dice a qué grupo pertenecen
-    muro = "".join(
-        f'<a class="{CLASE_TIPO[p["tipo"]]}" href="{p["slug"]}/" title="{html.escape(p["nombre"])}">{monograma(p["iniciales"], p["nombre"])}'
-        f'<span>{html.escape(p["nombre"])}</span></a>' for p in sorted(PERSONAS, key=lambda q: q["anio"]))
+    # rol de la apertura: todas las personas, por año de nacimiento (antes del 17-12-2026 era un muro de iniciales,
+    # con varias repetidas: AH, RS, RD). El año solo sale si hay fecha publicada.
+    orden = sorted(PERSONAS, key=lambda q: q["anio"])
+    rol = "".join(f'<li><a href="{p["slug"]}/"><span class="q-anio">{nacio(p)}</span>{html.escape(p["nombre"])}</a></li>' for p in orden)
+    filas = (len(orden) + 1) // 2
     leyenda = "".join(f'<a class="{CLASE_TIPO[t]}" href="#{ANCLA_TIPO[t]}">{t} <small>{sum(1 for q in PERSONAS if q["tipo"] == t)}</small></a>'
                       for t in ORDEN_TIPOS)
     assert sum(1 for q in PERSONAS if q["tipo"] not in ORDEN_TIPOS) == 0
@@ -277,10 +293,10 @@ def portada():
 <p class="s-antetitulo"><a href="../biblioteca/">Biblioteca</a> · Personas</p>
 <h1>Quién es <em>quién</em></h1>
 <p class="s-alias">{PORTADA['alias']}</p>
-<p class="s-nota">{PORTADA['nota']}</p>
+<p class="q-entrada">{PORTADA['nota']}</p>
 <p class="q-leyenda">{leyenda}</p>
 </div>
-<nav class="q-muro" aria-label="Las {len(PERSONAS)} personas, de la más antigua a la más reciente">{muro}</nav>
+<nav class="q-rol" aria-label="Las {len(PERSONAS)} personas, por año de nacimiento"><ol style="--filas:{filas}">{rol}</ol></nav>
 </div>
 </section>
 <div class="s-ancho q-cuerpo">
